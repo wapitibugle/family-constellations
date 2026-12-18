@@ -81,6 +81,8 @@ const historicalEvents=[
  {year:1679,title:"Johannes Breyel baptized in Dußlingen",sub:"Photographed original parish excerpt inspected; parents Conrad and Margaretha.",section:"source-germanBaptism1679"},
  {year:1703,title:"Johannes and Ursula marry in Ötisheim",sub:"Photographed original identifies both fathers and connects the two German villages.",section:"source-germanMarriage1703"},
  {year:1705,title:"Hans Jacob and Conrad baptized as twins",sub:"Photographed original parish excerpt; parents Johannes and Ursula.",section:"source-germanTwins1705"},
+ {year:1949,title:"Bertha Blanton reports a Phoenix residence",sub:"1950 federal census supplemental entry establishes an Arizona residence before the later criminal case.",section:"source-oregon1950bertha"},
+ {year:1950,title:"Warnie and Bertha work at Ken-Mar Auto Court in Redmond, Oregon",sub:"Original census; Warnie indexed as Warren H. Household members and ages match.",section:"source-oregon1950warnie"},
  {year:1958,title:"Court record places Warnie Blanton in Phoenix",sub:"Ohio appellate opinion; first-degree manslaughter conviction affirmed in 1960.",person:"warnie"},
  {year:1966,title:"Arizona Republic death notice identifies Betty as Warnie’s daughter",sub:"Indexed notice also names Bertha and eight children; date of migration still unknown.",section:"source-warnie1966notice"},
 
