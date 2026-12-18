@@ -3163,7 +3163,11 @@ const people=[
    "oetisheim",
    "germanna",
    "hebron-church"
-  ]
+  ],
+  "parents": [
+   "hansjacobruop"
+  ],
+  "parentLead": true
  },
  {
   "id": "conrad",
@@ -3171,7 +3175,7 @@ const people=[
   "dates": "1652–1703",
   "branch": "k",
   "status": "Research lead",
-  "bio": "A Dußlingen farmer. The specialist genealogy transcribes his death register and identifies him as the father of Johannes. A transcribed 1703 burial entry describes a fall involving a crabapple tree, a broken back and five days of survival. The precise nature of the fall depends on interpretation of the German wording.",
+  "bio": "A Dußlingen resident described in Historic Germanna’s research as the miller. Another compiled account identifies him as a farmer; the original entries should resolve whether he held both roles. The specialist genealogy transcribes his death register and identifies him as the father of Johannes. A transcribed 1703 burial entry describes a fall involving a crabapple tree, a broken back and five days of survival. The precise nature of the fall depends on interpretation of the German wording.",
   "facts": [
    [
     "Evidence",
@@ -3179,7 +3183,7 @@ const people=[
    ],
    [
     "Work",
-    "Farmer (reported parish research)"
+    "Miller (Historic Germanna research); also reported as farmer, original record to be checked"
    ]
   ],
   "sources": [
@@ -5104,7 +5108,7 @@ const people=[
   "stories": [
    {
     "title": "In his own words: hunger and relief",
-    "text": "His 1676 letter denounces fellow colonists taking advantage of desperate people, asks for food and calls for organized distribution through a church deacon. It also calls Indigenous enemies “wolfish heathen,” language that reflected his religious worldview and dehumanized Native people. The letter records real civilian suffering, but must be read alongside Indigenous accounts of dispossession and resistance.",
+    "text": "His 1676 letter denounces fellow colonists taking advantage of desperate people, asks for food and calls for organized distribution through a church deacon. It also calls Indigenous enemies “wolfish heathen,” language that reflected his religious worldview and dehumanized Native people. The letter records real civilian suffering, but must be read alongside Indigenous accounts of dispossession and resistance. His appeal includes the words “Now misery cales for mersey” and “O new ingle., when wilt thou leave opresing”. Spelling follows the published transcript.",
     "sources": [
      "johnletter1676",
      "connecticutrelief",
@@ -5423,6 +5427,35 @@ const people=[
   "places": [
    "ware-hertfordshire"
   ]
+ },
+ {
+  "id": "hansjacobruop",
+  "name": "Hans Jacob Ruop",
+  "dates": "17th century",
+  "branch": "k",
+  "status": "Research lead · German parish citation",
+  "bio": "Reported father of Ursula Ruop. Historic Germanna’s summary of Stephen Broyles’s German parish research identifies him as a gravedigger when Ursula married Johannes Breyel in Ötisheim in 1703. This unusual occupation provides a useful clue for the church books and local employment records. The original parish entry has not yet been independently inspected.",
+  "facts": [
+   [
+    "Occupation",
+    "Gravedigger"
+   ],
+   [
+    "Daughter",
+    "Ursula Ruop, married November 6, 1703"
+   ],
+   [
+    "Place",
+    "Ötisheim, Württemberg"
+   ]
+  ],
+  "sources": [
+   "germannanote70",
+   "otisheimarchion"
+  ],
+  "places": [
+   "oetisheim"
+  ]
  }
 ];
 const journal=[
@@ -5682,7 +5715,8 @@ const places=[
   "persons": [
    "johannes",
    "ursula",
-   "jacob"
+   "jacob",
+   "hansjacobruop"
   ],
   "sources": [
    "johannes",
@@ -6559,7 +6593,7 @@ const themes=[
   "entries": [
    {
     "title": "English farming, shops and trades",
-    "text": "The Hampshire Archives associates the Hopkins and Williams families with Norman Court farm in Upper Clatford. Mary Hopkins’s 1613 inventory indicates that she and Stephen operated a shop. A carriage maker in Lechlade was father of Governor Prence, and William Collier’s English guild records are evidence of his trade. German parish scholarship reports a miller, farmer and weaver on the Breyel line. These occupations illuminate an ordinary working background, rather than a speculative claim of nobility.",
+    "text": "The Hampshire Archives associates the Hopkins and Williams families with Norman Court farm in Upper Clatford. Mary Hopkins’s 1613 inventory indicates that she and Stephen operated a shop. A carriage maker in Lechlade was father of Governor Prence, and William Collier’s English guild records are evidence of his trade. German parish scholarship reports millers and a weaver on the Breyel line, and a gravedigger in the Ruop family. These occupations illuminate an ordinary working background, rather than a speculative claim of nobility.",
     "persons": [
      "johnhopkinseng",
      "elizabethwilliams",
@@ -6568,7 +6602,8 @@ const themes=[
      "williamcollier",
      "martin",
      "conrad",
-     "johannes"
+     "johannes",
+     "hansjacobruop"
     ],
     "sources": [
      "hopkinsengarchives",
