@@ -1078,6 +1078,90 @@ const sources={
   "url": "https://www.familysearch.org/en/search/catalog/228810",
   "description": "Catalog of Luzerne County deeds and indexes; grantor I–L film 008036867, grantee K–L film 008085805. Identify early Kingsley transactions, then inspect original deeds for relatives and geographic descriptions, including land later transferred to Bradford County.",
   "person": "chester"
+ },
+ "darcriteria": {
+  "title": "DAR membership and proof requirements",
+  "type": "Official lineage society guidance",
+  "url": "https://www.dar.org/discover/become-member/how-join",
+  "description": "Women 18 and older may apply on the basis of documented biological descent from a qualifying Revolutionary patriot. Vital events, parent-child relationships and service require evidence; membership is not automatic.",
+  "person": "nathan"
+ },
+ "darchapterkingsley": {
+  "title": "Ponte Vedra DAR chapter — recognized patriot ancestors",
+  "type": "DAR chapter listing",
+  "url": "https://darpontevedra.org/our-chapter/our-patriots/",
+  "description": "The chapter names Nathan Kingsley (lieutenant) and Salmon Kingsley Sr. (soldier and patriotic service) under Connecticut. The Mayflower Society compilation supplies their DAR ancestor numbers. The DAR live application database returned HTTP 522 on December 18, 2026, so the particular approved lines remain to be inspected.",
+  "person": "nathan"
+ },
+ "darnathan70498": {
+  "title": "Nathan Kingsley — published DAR lineage reference",
+  "type": "Ohio History Connection patriot register, updated 2024",
+  "url": "https://www.ohiohistory.org/wp-content/uploads/2025/06/Revolutionary-War-Patriots-Buried-in-Ohio_opt.pdf#page=1247",
+  "description": "Identifies Nathan Kingsley, born Connecticut c. 1743, died 1822 Chillicothe, Ohio, husband of Roccelan Wareham, as a lieutenant. Cites DAR national membership number 70498, Lineage Book vol. 71, pp. 180–181. Original application and its branch have not been examined.",
+  "person": "nathan"
+ },
+ "dargrs": {
+  "title": "DAR Genealogical Research System",
+  "type": "Official research portal and guidance",
+  "url": "https://www.dar.org/research/genealogy-resources/using-genealogical-research-system-grs",
+  "description": "Search ancestor A065077 for Nathan and A065211 for Salmon Sr.; then use the descendants search for Chester, Roswell, or a proven collateral line. DAR applications and their supporting documents can help, but old approvals are not a guarantee for a new applicant.",
+  "person": "nathan"
+ },
+ "nashmetts": {
+  "title": "Metts family history — Nash family and Revolutionary records",
+  "type": "Compiled genealogy citing original records and Bible",
+  "url": "https://www.thebrownlows.com/PDF/Metts%20Family%20in%20America.pdf#page=64",
+  "description": "Printed pp. 57–59: cites Abner Nash’s Bible for his sister Lusinda’s 10 August 1790 birth, and an 1876 Nash genealogy for her marriage to Major Cain Broyles. Reproduces military record cards attributed to John and discusses an approved DAR line through John’s son Reuben. The text is inconsistent about the second regiment, and the modern DAR patriot entry has not yet been verified. Reports 1783 and 1790 slaveholding and transcribes the 1794 will.",
+  "person": "johnnash"
+ },
+ "nashwill1794": {
+  "title": "John Nash’s signed last will — October 20, 1794",
+  "type": "Original Abbeville County probate packet · box 70, package 1720, image 85",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-T41Z?view=fullText&searchForm=advanced&lang=en",
+  "description": "Visually examined signed will in film 007705265. Names wife Polly Harrison, four sons Reuben, Abner, Ezekiel and Nimrod, and five daughters including Lusinda. He left his estate to Polly during her life or widowhood with provisions for the children afterward. His three younger sons were to divide his home tract (appears to read 401 acres). Remaining estate to all nine children. Original confirms father–daughter relationship for Lusinda; identification with Cain’s wife is supported by the Nash family history.",
+  "person": "johnnash"
+ },
+ "nashinventory1795": {
+  "title": "John Nash estate inventory — July 1795",
+  "type": "Original Abbeville County probate packet · box 70, package 1720, image 86",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-T4YJ?view=fullText&searchForm=advanced&lang=en",
+  "description": "Visually examined inventory. The first four entries identify enslaved Edmond (30), a woman whose name appears to read Palliss (age appears 20), Carroline (21), and Hannah (14). They were listed among property with monetary appraisals. Spellings and one age are provisional paleographic readings. The inventory is dated July 1795; their lives and subsequent disposition are unknown.",
+  "person": "johnnash"
+ },
+ "nashappraise1795": {
+  "title": "John Nash estate — warrant to appraise",
+  "type": "Original Abbeville County probate packet · image 89",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-T4TB?view=fullText&searchForm=advanced&lang=en",
+  "description": "Names Polly Harrison Nash executrix and Reuben and Abner Nash executors; authorizes five freeholders, including Nicholas Long, to appraise the estate. The 1795 date and identities are independently corroborated by the probate packet.",
+  "person": "marylong"
+ },
+ "longhistory": {
+  "title": "Long family genealogy — Reuben Long and Polly Harrison",
+  "type": "Compiled genealogy · printed p. 14",
+  "url": "https://publiclibrary.cc/digitalcollections/files/original/12/13647/Longs-Davises-Thompsons-Cratins-and-Slatons.pdf#page=32",
+  "description": "Names Mary Harrison as wife of Reuben Long and Polly Harrison Long as daughter married to John Nash; cites DAR national member 154379 and supporting source for straw supplied to the Culpeper Battalion. The original record should be obtained before application.",
+  "person": "reubenlong"
+ },
+ "longwillabstract": {
+  "title": "Reuben Long’s 1791 will — published abstract reference",
+  "type": "Secondary abstract reference · primary still needed",
+  "url": "https://www.werelate.org/wiki/Person%3AReuben_Long_%284%29",
+  "description": "Cites 1900 Genealogical and Historical Notes on Culpeper County, Virginia, part 2 p. 52, for a will dated 29 Dec. 1791 and proved 18 June 1792 naming wife Mary and daughter Polly married to John Nash. Verify original; do not confuse this older Culpeper planter with a younger same-named Continental officer.",
+  "person": "reubenlong"
+ },
+ "broylesdescendant1993": {
+  "title": "1993 Old Pendleton Genealogical Society newsletter — Kingsley/Broyles inquiry",
+  "type": "Published family testimony · secondary",
+  "url": "https://www.oldpendleton.scgen.org/newsletters/1993/1993-05.pdf#page=2",
+  "description": "A descendant of Chester Kingsley and Emeline identified Emeline as Major Cain Broyles’s daughter. This is useful independent family testimony, though not a contemporary parentage record.",
+  "person": "emeline"
+ },
+ "cainlucindahistory": {
+  "title": "Cain and Lucinda Broyles — household chronology",
+  "type": "Compiled census and cemetery research",
+  "url": "https://greenpickup.us/getperson.php?personID=I254&tree=Pickel_Bartlett",
+  "description": "Lists Frances Emeline as a daughter and reconstructs Cain’s early census household. The 1860 census places Cain in Varnells Station, Whitfield County, Georgia, suggesting Georgia probate records as an additional avenue.",
+  "person": "cain"
  }
 };
 const certificateImages={
@@ -2109,7 +2193,9 @@ const people=[
    "ctprobateindex",
    "ctprobatemilford",
    "luzernedeedcatalog",
-   "luzernegrantor46"
+   "luzernegrantor46",
+   "darcriteria",
+   "dargrs"
   ],
   "spouse": "emeline",
   "parents": [
@@ -2153,7 +2239,7 @@ const people=[
   "dates": "1812–1845",
   "branch": "k",
   "status": "Strongly supported",
-  "bio": "UT’s finding aid names Emeline Kingsley as Roswell’s mother. Compiled records identify her as Frances Emeline Broyles, daughter of Cain Broyles and Lucinda Nash. The Shady Grove cemetery record and 1928 local history corroborate the Kingsley–Broyles marriage. The direct primary link to Cain has not yet been established. The 1846 Chester estate deeds name her husband’s three minor children. Although the deeds do not name their mother, the UT archival biography identifies Emeline as Roswell’s mother. The connection to Cain is still under review.",
+  "bio": "UT’s finding aid names Emeline Kingsley as Roswell’s mother. Compiled records identify her as Frances Emeline Broyles, daughter of Cain Broyles and Lucinda Nash. The Shady Grove cemetery record and 1928 local history corroborate the Kingsley–Broyles marriage. The direct primary link to Cain has not yet been established. The 1846 Chester estate deeds name her husband’s three minor children. Although the deeds do not name their mother, the UT archival biography identifies Emeline as Roswell’s mother. The connection to Cain is still under review. A descendant’s 1993 research inquiry in the Old Pendleton Genealogical Society newsletter likewise identifies Emeline as Cain’s daughter. This is corroborating family testimony, not an original parentage record. Her proposed mother’s father John Nash is a separate Revolutionary patriot candidate; his 1794 will has now been found.",
   "facts": [
    [
     "Evidence",
@@ -2167,7 +2253,10 @@ const people=[
    "emelinegrave",
    "chesterhistory",
    "chesterheirs",
-   "chesterpayments"
+   "chesterpayments",
+   "broylesdescendant1993",
+   "nashwill1794",
+   "nashmetts"
   ],
   "spouse": "chester",
   "parents": [
@@ -2308,7 +2397,7 @@ const people=[
   "dates": "1788–1864",
   "branch": "k",
   "status": "Research lead",
-  "bio": "Proposed grandfather of Roswell. The original 1845 estate-sale ledger of Aaron Broyles explicitly lists Cain Broyles as the purchaser of Sam, his wife and their child for $500, as well as household items. A transcription of the 1850 federal slave schedule in Greene County, Tennessee lists six enslaved Black people under Cain: a woman of 50, two men aged 23 and 22, a woman of 21, and boys aged 3 and 1. The contemporary population census places young Erasmus Kingsley in Cain’s household. The identities of those six people and fate of Sam’s family remain unverified. The real-estate division petition names Cain, a Tennessee resident, as a child of Aaron. This directly establishes his paternal relationship independently of the estate sale. The 1846 estate case identifies Dr. O. R. Broyles, not Cain, as the representative of Chester’s minor heirs; Cain subsequently housed young Erasmus. These facts should not be conflated.",
+  "bio": "Proposed grandfather of Roswell. The original 1845 estate-sale ledger of Aaron Broyles explicitly lists Cain Broyles as the purchaser of Sam, his wife and their child for $500, as well as household items. A transcription of the 1850 federal slave schedule in Greene County, Tennessee lists six enslaved Black people under Cain: a woman of 50, two men aged 23 and 22, a woman of 21, and boys aged 3 and 1. The contemporary population census places young Erasmus Kingsley in Cain’s household. The identities of those six people and fate of Sam’s family remain unverified. The real-estate division petition names Cain, a Tennessee resident, as a child of Aaron. This directly establishes his paternal relationship independently of the estate sale. The 1846 estate case identifies Dr. O. R. Broyles, not Cain, as the representative of Chester’s minor heirs; Cain subsequently housed young Erasmus. These facts should not be conflated. A compiled Nash genealogy referencing an 1876 family record identifies Lucinda as the wife of Major Cain Broyles. A later documented household in Whitfield County, Georgia suggests a new avenue for Cain’s probate search.",
   "facts": [
    [
     "Evidence of enslaving",
@@ -2337,7 +2426,10 @@ const people=[
    "emelinegrave",
    "shadygrove",
    "broylespartition",
-   "chesterheirs"
+   "chesterheirs",
+   "cainlucindahistory",
+   "nashmetts",
+   "broylesdescendant1993"
   ],
   "spouse": "lucinda",
   "parents": [
@@ -2367,17 +2459,37 @@ const people=[
   "name": "Lucinda Nash",
   "dates": "1790–1868",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "Proposed grandmother of Roswell. A later census places a young Erasmus Kingsley in her household with Cain; relationship is not stated in that census.",
+  "status": "Strongly supported · father named in will",
+  "bio": "Proposed grandmother of Roswell. Her father John Nash’s original signed will of October 20, 1794 explicitly names his daughter Lusinda; it names his wife Polly Harrison. The Metts family history reports Lucinda’s birth on August 10, 1790 from Abner Nash’s Bible and marriage to Major Cain Broyles from an 1876 Nash family genealogy. The 1850 census includes young Erasmus Kingsley in the Broyles household; the exact relationship is not given. Lucinda and the daughter in the will are strongly correlated; her mother’s identity is supported by the will and family history. A direct record linking her daughter Emeline remains vital.",
   "facts": [
    [
-    "Evidence",
-    "Original records cited but not yet independently verified"
+    "Birth",
+    "August 10, 1790 (reported family Bible)"
+   ],
+   [
+    "Father",
+    "John Nash — original 1794 will names daughter Lusinda"
+   ],
+   [
+    "Mother",
+    "Polly Harrison (Long) Nash, strongly supported"
+   ],
+   [
+    "Spouse",
+    "Major Cain Broyles (1876 family history as cited in later compilation)"
+   ],
+   [
+    "Death",
+    "1868 · Georgia (reported)"
    ]
   ],
   "sources": [
    "cain",
-   "nash"
+   "nash",
+   "nashmetts",
+   "nashwill1794",
+   "nashappraise1795",
+   "cainlucindahistory"
   ],
   "spouse": "cain",
   "parents": [
@@ -2386,44 +2498,118 @@ const people=[
   ],
   "parentLead": true,
   "places": [
-   "greeneville"
+   "greeneville",
+   "abbeville"
   ]
  },
  {
   "id": "johnnash",
   "name": "John Nash",
-  "dates": "1747–1794 (lead)",
+  "dates": "1747–1794 (birth reported; will 1794)",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "A contributed pedigree proposes John as Lucinda’s father; original records are needed.",
+  "status": "Documented person · patriot lead",
+  "bio": "A Culpeper County, Virginia man who relocated to Abbeville County, South Carolina. His signed October 20, 1794 will names his wife Polly Harrison, four sons and five daughters, including Lusinda. A published family history reproduces military cards attributed to John, reports approved DAR/SAR lines through his son Reuben, and cites John’s service in Virginia Continental regiments. Verify the precise service and identity in the current DAR register. A July 1795 original inventory records four enslaved people by name; the separate patriot and slaveholding records are part of the same history.",
   "facts": [
    [
-    "Evidence",
-    "Original records cited but not yet independently verified"
+    "Birth",
+    "May 16, 1747 · Culpeper County (reported Bible)"
+   ],
+   [
+    "Marriage",
+    "January 2, 1770 · Polly Harrison Long (reported Bible)"
+   ],
+   [
+    "Will",
+    "October 20, 1794 · Abbeville County, South Carolina"
+   ],
+   [
+    "Children named",
+    "Reuben, Abner, Ezekiel, Nimrod; Theodosia, Betty Evans, Melinda, Lusinda, Mertilday"
+   ],
+   [
+    "Revolutionary service",
+    "Virginia Continental Line (family history with service records; DAR entry pending)"
+   ],
+   [
+    "Property",
+    "Home tract described as approximately 401 acres (manuscript reading provisional)"
+   ],
+   [
+    "Enslavement",
+    "July 1795 estate inventory names Edmond, Palliss (reading uncertain), Carroline, and Hannah"
    ]
   ],
   "sources": [
-   "nash"
+   "nash",
+   "nashmetts",
+   "nashwill1794",
+   "nashinventory1795",
+   "nashappraise1795"
   ],
-  "spouse": "marylong"
+  "spouse": "marylong",
+  "stories": [
+   {
+    "title": "A will establishes the Nash link",
+    "text": "John left his property to Polly Harrison during her life or widowhood. His home tract would later be divided among three sons; other property was to be distributed among all nine children, including Lusinda. The original will and 1795 appraisal warrant verify the family relationships and the executor names. The exact modern parcel is not yet identified.",
+    "sources": [
+     "nashwill1794",
+     "nashappraise1795",
+     "nashmetts"
+    ]
+   },
+   {
+    "title": "Four people enslaved by John Nash",
+    "text": "The July 1795 probate inventory lists Edmond, about 30; a woman whose name appears to be Palliss, about 20; Carroline, 21; and Hannah, 14. It appraises them as property. These are names recovered directly from the manuscript rather than invented from a census count. Spelling and the second age are uncertain, and their later lives and any family relationships are not yet known. A later genealogy also reports four enslaved people in the 1783 tax list and 1790 census, not yet independently inspected.",
+    "sources": [
+     "nashinventory1795",
+     "nashmetts"
+    ]
+   }
+  ],
+  "places": [
+   "abbeville",
+   "culpeper"
+  ]
  },
  {
   "id": "marylong",
-  "name": "Mary Harrison Long",
+  "name": "Mary “Polly” Harrison Long Nash",
   "dates": "1753–1821 (lead)",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "A contributed pedigree proposes Mary as Lucinda’s mother; original records are needed.",
+  "status": "Documented spouse · earlier ancestry lead",
+  "bio": "John Nash’s original 1794 will names his wife Polly Harrison and appoints her an executor. The 1795 appraisal warrant explicitly calls her Polly Harrison Nash. Compiled Long and Nash histories identify her as the daughter of Reuben Long and Mary Harrison, citing Reuben’s 1791 will naming Polly married to John Nash. The original Virginia will is still sought.",
   "facts": [
    [
-    "Evidence",
-    "Original records cited but not yet independently verified"
+    "Spouse",
+    "John Nash — his 1794 original will and 1795 probate warrant"
+   ],
+   [
+    "Parents",
+    "Reuben Long and Mary Harrison (1791 will abstract; primary pending)"
+   ],
+   [
+    "Birth",
+    "c. 1754 (reported)"
    ]
   ],
   "sources": [
-   "nash"
+   "nash",
+   "nashwill1794",
+   "nashappraise1795",
+   "nashmetts",
+   "longhistory",
+   "longwillabstract"
   ],
-  "spouse": "johnnash"
+  "spouse": "johnnash",
+  "parents": [
+   "reubenlong",
+   "maryharrison"
+  ],
+  "parentLead": true,
+  "places": [
+   "abbeville",
+   "culpeper"
+  ]
  },
  {
   "id": "aaron",
@@ -3152,6 +3338,14 @@ const people=[
    [
     "SAR patriot ID",
     "P-330991 · DAR A065077"
+   ],
+   [
+    "DAR ancestor number",
+    "A065077 · published Mayflower Society patriot list"
+   ],
+   [
+    "Historic DAR application",
+    "National no. 70498, Lineage Book 71:180–181 (Ohio History Connection reference)"
    ]
   ],
   "sources": [
@@ -3165,7 +3359,11 @@ const people=[
    "sarnathan",
    "warehampension",
    "warehamwitness",
-   "luzernegrantor46"
+   "luzernegrantor46",
+   "darcriteria",
+   "darchapterkingsley",
+   "darnathan70498",
+   "dargrs"
   ],
   "parents": [
    "salmon",
@@ -3190,6 +3388,18 @@ const people=[
     "sources": [
      "sarnathan",
      "bradford"
+    ]
+   },
+   {
+    "title": "Daughters of the American Revolution",
+    "text": "Nathan and his father Salmon Sr. are established patriot leads; both are named by a DAR chapter and have published DAR ancestor numbers. A current membership applicant must document each parent–child relationship, including Chester’s link to Wareham. Service itself has strong evidence; proof of this particular descendant line is not yet complete. The DAR database was temporarily unavailable when searched.",
+    "sources": [
+     "darcriteria",
+     "darchapterkingsley",
+     "darnathan70498",
+     "dargrs",
+     "mayflowerpatriots",
+     "warehamwitness"
     ]
    }
   ],
@@ -3235,7 +3445,7 @@ const people=[
   "dates": "1723–1813 (reported)",
   "branch": "k",
   "status": "Documented",
-  "bio": "Windham’s vital record index names Ezra and Elizabeth as parents of Salmon, born September 27, 1723. The marriage register records Salmon and Lydia Burgee (also written Burgess) on January 24, 1743. Their son Nathan’s birth is recorded January 23, 1744/45. An 1884 biography of Judge Nathan Kingsley independently names Salmon as his father.",
+  "bio": "Windham’s vital record index names Ezra and Elizabeth as parents of Salmon, born September 27, 1723. The marriage register records Salmon and Lydia Burgee (also written Burgess) on January 24, 1743. Their son Nathan’s birth is recorded January 23, 1744/45. An 1884 biography of Judge Nathan Kingsley independently names Salmon as his father. The DAR chapter patriot list names him as a Connecticut soldier and provider of patriotic service; the Mayflower Society lists A065211 and cites Connecticut military records. Nathan’s own service offers a shorter proposed application line.",
   "facts": [
    [
     "Birth",
@@ -3265,7 +3475,10 @@ const people=[
    "salmon1723",
    "salmon1743",
    "nathan1744",
-   "mayflowerpatriots"
+   "mayflowerpatriots",
+   "darchapterkingsley",
+   "darcriteria",
+   "dargrs"
   ],
   "parents": [
    "ezra",
@@ -4367,6 +4580,68 @@ const people=[
    "johnadkins1823",
    "johnadkinstree"
   ]
+ },
+ {
+  "id": "reubenlong",
+  "name": "Reuben Long",
+  "dates": "c. 1730–1791/92",
+  "branch": "k",
+  "status": "Research lead · patriot candidate",
+  "bio": "Culpeper County, Virginia landholder proposed as Mary “Polly” Harrison Long’s father. A published will abstract names his wife Mary and daughter Polly, wife of John Nash. Compiled histories cite patriotic material support for the Culpeper Battalion and DAR National Number 154379. The 1783 tax list is reported to list 16 enslaved people under Reuben; the original list and will remain to be inspected. He must not be confused with the younger Reuben Long who obtained a Continental service pension.",
+  "facts": [
+   [
+    "Residence",
+    "Culpeper County, Virginia"
+   ],
+   [
+    "Will",
+    "December 29, 1791; proved June 18, 1792 (published abstract)"
+   ],
+   [
+    "Patriotic service",
+    "Straw supplied to Culpeper Battalion, reported; DAR application reference 154379"
+   ],
+   [
+    "Slavery",
+    "16 enslaved people reported in 1783 tax list; original sought"
+   ]
+  ],
+  "sources": [
+   "longhistory",
+   "longwillabstract",
+   "nashmetts"
+  ],
+  "spouse": "maryharrison",
+  "places": [
+   "culpeper"
+  ],
+  "note": "Exact military service and current DAR patriot identification not independently verified."
+ },
+ {
+  "id": "maryharrison",
+  "name": "Mary Harrison Long",
+  "dates": "18th century",
+  "branch": "k",
+  "status": "Research lead",
+  "bio": "Proposed mother of Polly Harrison Long Nash and wife of Reuben Long, identified in the published 1791 will abstract and Long family history. Original probate records still needed.",
+  "facts": [
+   [
+    "Spouse",
+    "Reuben Long (published will abstract)"
+   ],
+   [
+    "Daughter",
+    "Polly Harrison Long Nash (proposed)"
+   ]
+  ],
+  "sources": [
+   "longhistory",
+   "longwillabstract"
+  ],
+  "spouse": "reubenlong",
+  "places": [
+   "culpeper"
+  ]
  }
 ];
 const journal=[
@@ -4481,6 +4756,20 @@ const journal=[
   "next": "Examine the original deeds and the grantee index, then search Bradford probate and deeds for Wareham’s collateral relatives. Continue locating a contemporary Chester-to-Wareham record.",
   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSX1-6QST-F?cat=228810&view=explore&lang=en&groupId=TH-909-67483-106709-63",
   "label": "Kingsley grantor deed index, p. 46"
+ },
+ {
+  "title": "DAR eligibility — two established Kingsley patriot IDs",
+  "text": "Nathan Kingsley (A065077) and Salmon Kingsley Sr. (A065211) appear in the Mayflower Society’s 2025 patriot publication and a DAR chapter’s patriot list. An Ohio History Connection register also cites DAR national member 70498, Lineage Book 71:180–181, for Nathan. A biological descendant could apply once the line is proved. The major historical gap remains Chester’s relationship to Wareham. DAR’s live research database returned a server timeout on December 18, 2026; approved lineage applications have not been reviewed.",
+  "next": "When DAR’s GRS is accessible, search ancestor numbers and descendants Chester B. Kingsley and Roswell Erasmus Kingsley. Request registrar guidance on existing lineage evidence; verify vital records generation by generation. No member applications have been purchased.",
+  "link": "https://www.dar.org/research/genealogy-resources/using-genealogical-research-system-grs",
+  "label": "DAR Genealogical Research System guidance"
+ },
+ {
+  "title": "Nash family — a second Revolutionary lineage route",
+  "text": "John Nash’s signed will dated 20 October 1794 (Abbeville Box 70, packet 1720, film 007705265, image 85) names daughter Lusinda and wife Polly Harrison. The Metts family history cites a family Bible and 1876 genealogy supporting Lusinda’s marriage to Cain Broyles. The July 1795 estate inventory names four enslaved people. This route avoids the Chester–Wareham gap but requires proof that Emeline was Cain and Lucinda’s daughter and verification of John’s service. Reuben Long, Polly’s proposed father, is another patriot candidate.",
+  "next": "Seek Cain and Lucinda estate records in Whitfield/Murray County, Georgia, Greene County, Tennessee and Anderson County, South Carolina; locate Reuben Long’s will and John Nash’s military record and land grants. Investigate what happened to the people named in the Nash estate inventory.",
+  "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-T41Z?view=fullText&searchForm=advanced&lang=en",
+  "label": "Original signed John Nash will"
  }
 ];
 const places=[
@@ -4629,17 +4918,24 @@ const places=[
   "region": "Virginia",
   "precision": "County",
   "query": "Culpeper County, Virginia",
-  "note": "The compiled Broyles genealogy places Aaron’s 1767 birth here and traces earlier Virginia records. Historic county boundaries changed.",
+  "note": "The compiled Broyles genealogy places Aaron’s 1767 birth here and traces earlier Virginia records. Historic county boundaries changed. Culpeper is also the reported Revolutionary-era home of John Nash and Reuben Long.",
   "persons": [
    "aaron",
    "adam",
    "jacob",
-   "catharina"
+   "catharina",
+   "johnnash",
+   "marylong",
+   "reubenlong",
+   "maryharrison"
   ],
   "sources": [
    "aaronland",
    "adam",
-   "jacob"
+   "jacob",
+   "nashmetts",
+   "longhistory",
+   "longwillabstract"
   ]
  },
  {
@@ -5197,6 +5493,24 @@ const places=[
   "sources": [
    "johnadkins1823",
    "johnadkinstree"
+  ]
+ },
+ {
+  "id": "abbeville",
+  "label": "Abbeville County — Nash home tract and estate",
+  "region": "South Carolina (historic Ninety-Six District)",
+  "precision": "County only; precise home site unknown",
+  "query": "Abbeville County, South Carolina",
+  "note": "John Nash’s signed 1794 will names his home tract and nine children. The July 1795 estate inventory lists four enslaved people by name. Historic county boundaries differ from modern boundaries; land grants and plats are needed to locate the actual parcel.",
+  "persons": [
+   "johnnash",
+   "marylong",
+   "lucinda"
+  ],
+  "sources": [
+   "nashwill1794",
+   "nashinventory1795",
+   "nashmetts"
   ]
  }
 ];
