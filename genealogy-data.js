@@ -2198,6 +2198,27 @@ const sources={
     "url": "https://www.tngenweb.org/carter/marriage-records-inventory-and-access-physical-and-on-line/",
     "description": "Identifies loose marriage bonds and licenses, 1790–1829, TSLA film 59, and marriage books beginning 1796/97. This is an archival finding aid, not proof of Elizabeth’s parentage or even the location of either wedding.",
     "person": "nancyhendry"
+  },
+  "vancewill1738": {
+    "title": "James Vance — 1738 original signed will naming Hannah Kilpatrick",
+    "type": "Original loose probate packet · Kent County, Delaware · film 104429236 image 511 of 914",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR9-HVPK?lang=en&i=510",
+    "description": "The photographed handwritten will was directly inspected. James calls Hannah his cousin, identifies her as the wife of John Kilpatrick in Nottingham and leaves her a feather bed and blanket. The will also names cousin George Vance of Chestnut Level and other relatives. This is contemporary evidence tying a Vance relative to a specifically identified John Kilpatrick; it does not name Hugh or establish that Hannah was minister Patrick Vance’s sister. The family’s descent from the Kirkpatricks remains conditional.",
+    "person": "hughkirkpatrick"
+  },
+  "vancewill1738end": {
+    "title": "James Vance — 1738 original will, signature and probate",
+    "type": "Original loose probate packet · Kent County, Delaware · film 104429236 image 512 of 914",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR9-HK2W?lang=en",
+    "description": "Second photographed leaf with the signed will and probate endorsement, inspected directly. Together with the preceding leaf this identifies the original document and confirms that the bequest to Hannah is part of James Vance’s actual testament, rather than a later family-tree claim.",
+    "person": "hughkirkpatrick"
+  },
+  "vancewilltranscript": {
+    "title": "James Vance’s will — transcription with links to Ireland",
+    "type": "Independent transcribed probate with original image reference",
+    "url": "https://holmes-history.com/donegal/#",
+    "description": "The transcription names a minister John Homes near Donegal, uncle Alexander Vance in Londonderry, half-brother Charles Stewart, sister Mary Vance’s children Patrick and Elizabeth, and Hannah Kilpatrick of Nottingham. The key Hannah bequest has been visually corroborated; the remaining names should be checked against the original handwriting. The Patrick named as a child of Mary is not automatically the minister Patrick Vance.",
+    "person": "hughkirkpatrick"
   }
 };
 const certificateImages={
@@ -7032,7 +7053,10 @@ const people=[
       "vancesynod1735",
       "vancestavely",
       "vancefasti",
-      "vancestavely1989"
+      "vancestavely1989",
+      "vancewill1738",
+      "vancewill1738end",
+      "vancewilltranscript"
     ],
     "places": [
       "nottingham-lots",
@@ -7103,13 +7127,25 @@ const people=[
       },
       {
         "title": "A new Vance trail from Donegal into Scottish religious records",
-        "text": "Independent Irish biography and the Reformed Presbyterian ministerial register identify William Stavely as a grandson of Patrick Vance of Ray. His mother, Vance’s daughter, married Aaron Stavely in 1741 according to a 1989 historical study; William was born near Kells, Antrim, studied in Glasgow, and later trained at Paisley. His sisters reportedly emigrated to America. This establishes a separate family trail around the minister named in Franklin’s 1735 pamphlet, not Hugh’s Scottish birth, the identity of Hugh’s parents, or descent from a clan. The crucial original Kirkpatrick relationship document remains the 1738 Delaware will of James Vance; the original Vance-to-Kilpatrick letter has not been found.",
+        "text": "Independent Irish biography and the Reformed Presbyterian ministerial register identify William Stavely as a grandson of Patrick Vance of Ray. His mother, Vance’s daughter, married Aaron Stavely in 1741 according to a 1989 historical study; William was born near Kells, Antrim, studied in Glasgow, and later trained at Paisley. His sisters reportedly emigrated to America. This establishes a separate family trail around the minister named in Franklin’s 1735 pamphlet, not Hugh’s Scottish birth, the identity of Hugh’s parents, or descent from a clan. The original 1738 Delaware will of James Vance now independently documents Hannah’s marriage to John of Nottingham; the original Vance-to-Kilpatrick letter has not been found.",
         "sources": [
           "vancestavely",
           "vancefasti",
           "vancestavely1989",
           "hemphillireland",
           "franklin1735"
+        ]
+      },
+      {
+        "title": "Breakthrough: James Vance’s original 1738 will located",
+        "text": "The actual signed probate packet, film 104429236, images 511 and 512, is now located and examined. On the first leaf James calls Hanah Killpattrick his cousin, identifies her husband as John Killpattrick of Nottingham, and leaves her a feather bed and blanket. A separate transcript reports bequests to relatives in Londonderry, a minister near Donegal, and cousins in Pennsylvania. Franklin’s 1735 pamphlet had identified J. Kilpatrick as the brother-in-law of an Irish minister Vance; the 1738 will ties Hannah and John specifically to the Vance network. Together with Gayley’s 1865 church history, this makes the identification of elder John very compelling. It does not prove Hugh and elder John were brothers, Hannah’s exact relationship to Rev. Patrick Vance, or Hugh’s European birthplace. Those links still need independent evidence.",
+        "sources": [
+          "vancewill1738",
+          "vancewill1738end",
+          "vancewilltranscript",
+          "franklin1735",
+          "hemphillireland",
+          "kirkjohncollateral"
         ]
       }
     ]
@@ -8033,8 +8069,8 @@ const journal=[
   },
   {
     "title": "Kirkpatrick origins — an Irish link in Franklin’s 1735 pamphlet",
-    "text": "Franklin’s contemporary pamphlet names J. Kilpatrick as northern Irish minister Vance’s brother-in-law. Gayley’s later church history reportedly identifies elder John as Patrick Vance’s brother-in-law. The Dictionary of Irish Biography identifies Vance as minister of Ray. Cresswell’s Burt session-book extracts cover 1676–1719; Vance is present but no exact Kirkpatrick or Kilpatrick match was found. No verified European generation is added. Located the printed 1735 synod minutes: Vance acknowledges his letter and argues he wrote to protect the American church.",
-    "next": "Recover the 1722/23 Hugh land survey, 1738 James Vance will (Kent County Delaware, H-I), Gayley 1865 pp. 10 and relevant sibling entries, and compare the digitized Irish General Synod vol. 2 pp. 208–209 with pp. 215–223. Test variants in Ray and adjacent parishes and Scottish records only with identifying evidence.",
+    "text": "Franklin’s contemporary pamphlet names J. Kilpatrick as northern Irish minister Vance’s brother-in-law. Gayley’s later church history reportedly identifies elder John as Patrick Vance’s brother-in-law. The Dictionary of Irish Biography identifies Vance as minister of Ray. Cresswell’s Burt session-book extracts cover 1676–1719; Vance is present but no exact Kirkpatrick or Kilpatrick match was found. No verified European generation is added. Located the printed 1735 synod minutes: Vance acknowledges his letter and argues he wrote to protect the American church. Original 1738 will now inspected: James Vance names cousin Hannah, wife of John Kilpatrick of Nottingham.",
+    "next": "Recover the 1722/23 Hugh land survey, other Vance estate papers, Gayley 1865 pp. 10 and relevant sibling entries, and compare the digitized Irish General Synod vol. 2 pp. 208–209 with pp. 215–223. Test variants in Ray and adjacent parishes and Scottish records only with identifying evidence.",
     "link": "https://www.dib.ie/biography/hemphill-samuel-a3919",
     "label": "Dictionary of Irish Biography"
   },
@@ -8054,10 +8090,10 @@ const journal=[
   },
   {
     "title": "Patrick Vance’s Irish and Scottish family network",
-    "text": "Franklin’s 1735 printed pamphlet identifies Vance and J. Kilpatrick as brothers-in-law, and Irish Synod minutes document Vance’s response. The Dictionary of Irish Biography and Reformed Presbyterian Fasti identify his grandson William Stavely. His Scottish education and the Ray/Kells family trail are concrete geographical evidence but are not a Kirkpatrick ancestry record.",
-    "next": "Inspect the original James Vance will, Kent County Delaware, 1738 (Register of Wills H–I); compare Hannah Killpatrick and John to the church and deed records. Search Ray parish/ministerial records and surviving Glasgow matriculation registers for Patrick, not just people with similar surnames. No original Vance letter or Scottish birthplace for Hugh has been located.",
-    "link": "https://www.rpc.org/wp-content/uploads/2018/04/Fasti-RPCI-2018.pdf#page=27",
-    "label": "Read the Irish Presbyterian ministerial register"
+    "text": "Franklin’s 1735 printed pamphlet identifies Vance and J. Kilpatrick as brothers-in-law, and Irish Synod minutes document Vance’s response. The Dictionary of Irish Biography and Reformed Presbyterian Fasti identify his grandson William Stavely. His Scottish education and the Ray/Kells family trail are concrete geographical evidence but are not a Kirkpatrick ancestry record. The 1738 James Vance original will (film 104429236, images 511–512) now directly proves his cousin Hannah was John Kilpatrick’s wife in Nottingham.",
+    "next": "Check the 1738 will’s other Irish relatives against surviving records; follow the Nottingham deeds and John’s probate to confirm Hugh’s relationship to elder John. Search Ray ministerial and Glasgow matriculation records for Patrick. No original 1735 letter, or Scottish birth record for Hugh, was located.",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR9-HVPK?lang=en&i=510",
+    "label": "Read original Hannah bequest, image 511"
   }
 ];
 const places=[
@@ -9394,7 +9430,7 @@ const themes=[
       },
       {
         "title": "1735 · Franklin, Vance and the Kilpatrick letter",
-        "text": "Benjamin Franklin defended Samuel Hemphill in an early religious dispute and named the Irish minister Vance’s brother-in-law J. Kilpatrick in his pamphlet. A later Nottingham history connects elder John Kirkpatrick to Patrick Vance. Hugh’s exact birthplace and sibling relationship remain provisional. The 1735 Irish synod minutes record Vance acknowledging that he wrote the letter and explaining his reasons. The available printed minutes have been located.",
+        "text": "Benjamin Franklin defended Samuel Hemphill in an early religious dispute and named the Irish minister Vance’s brother-in-law J. Kilpatrick in his pamphlet. A later Nottingham history connects elder John Kirkpatrick to Patrick Vance. Hugh’s exact birthplace and sibling relationship remain provisional. The 1735 Irish synod minutes record Vance acknowledging that he wrote the letter and explaining his reasons. The available printed minutes have been located. The original 1738 will of James Vance now names his cousin Hannah as the wife of John Kilpatrick of Nottingham, reinforcing the identification of the pamphlet’s recipient.",
         "persons": [
           "hughkirkpatrick"
         ],
@@ -9404,7 +9440,9 @@ const themes=[
           "hemphillireland",
           "hemphilllebeau",
           "kirkjohncollateral",
-          "vancesynod1735"
+          "vancesynod1735",
+          "vancewill1738",
+          "vancewill1738end"
         ]
       },
       {
@@ -9421,7 +9459,7 @@ const themes=[
       },
       {
         "title": "1735 · An Irish church dispute reaches Benjamin Franklin",
-        "text": "Franklin reports that Reverend Vance of northern Ireland sent a letter to his brother-in-law J. Kilpatrick in Pennsylvania. The Irish synod minutes and historical biography identify the controversy with Rev. Samuel Hemphill and the minister Patrick Vance of Ray. A later church history connects elder John Kirkpatrick to Vance, but the reported relationship of elder John to Hugh and descent to the modern family remain conditional. The original letter itself has not been located.",
+        "text": "Franklin reports that Reverend Vance of northern Ireland sent a letter to his brother-in-law J. Kilpatrick in Pennsylvania. The Irish synod minutes and historical biography identify the controversy with Rev. Samuel Hemphill and the minister Patrick Vance of Ray. A later church history connects elder John Kirkpatrick to Vance, but the reported relationship of elder John to Hugh and descent to the modern family remain conditional. The original letter itself has not been located. The original 1738 will of James Vance now names his cousin Hannah as the wife of John Kilpatrick of Nottingham, reinforcing the identification of the pamphlet’s recipient.",
         "persons": [
           "hughkirkpatrick"
         ],
@@ -9429,7 +9467,9 @@ const themes=[
           "franklin1735",
           "vancesynod1735",
           "hemphillireland",
-          "vancestavely"
+          "vancestavely",
+          "vancewill1738",
+          "vancewill1738end"
         ]
       }
     ]
@@ -10476,16 +10516,18 @@ const noteworthy = [
       "Religion & clergy",
       "Migration & settlement"
     ],
-    "title": "A 1735 religious dispute printed by Benjamin Franklin",
-    "text": "Franklin’s pamphlet refers to the Irish Presbyterian minister Vance’s letter to J. Kilpatrick in Pennsylvania, his brother-in-law. Irish Synod records reveal the dispute over Samuel Hemphill’s theology. The Vance family also had documented Irish and Scottish Presbyterian connections.",
+    "title": "A 1735 religious dispute in Franklin’s pamphlet, corroborated by a 1738 will",
+    "text": "Franklin’s pamphlet refers to a letter sent by Irish minister Vance to his brother-in-law J. Kilpatrick in Pennsylvania. The original two-page 1738 will of James Vance names his cousin Hannah, wife of John Kilpatrick of Nottingham, and leaves her a feather bed and blanket. Irish Synod records document the Hemphill controversy; later the Vance family’s Scottish religious training is independently recorded.",
     "sources": [
       "franklin1735",
+      "vancewill1738",
+      "vancewill1738end",
       "vancesynod1735",
       "kirkjohncollateral",
       "hemphillireland",
       "vancefasti"
     ],
-    "caution": "Elder John’s identification as Hugh’s brother and thus any family connection are unproved. The original letter has not been located."
+    "caution": "The will confirms Hannah’s marriage and Vance kinship, not that elder John was Hugh’s brother or that Hannah was the minister’s sister. The original 1735 letter and proof of the complete family connection are still missing."
   },
   {
     "id": "johnkirkpatrick",
