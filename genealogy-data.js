@@ -560,6 +560,174 @@ const sources={
   "url": "https://ancestors.familysearch.org/en/K1DK-CXK/amanda-jane-worley-1830-1889",
   "description": "A proposed sibling’s contributed tree names Joseph Worley and Jane Kirkpatrick as parents. The UT correspondence supports the Worley family names but does not itself prove Jane’s maiden name or Nannie’s parentage.",
   "person": "nannie"
+ },
+ "sabin1882": {
+  "title": "The Sabin Family of America — Samuel and Mary’s daughter Sarah",
+  "type": "Published genealogy · 1882",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/The_Sabin_family_of_America_-_the_four_earliest_generations_%28IA_sabinfamilyofame00titurich%29.pdf#page=10",
+  "description": "Names Sarah, born August 10, 1667, as a daughter of Samuel Sabin and Mary Billington, and gives her July 1, 1686 marriage to John Kingsly. Lists a different Sarah in the family of William Sabin.",
+  "person": "sarahsabin"
+ },
+ "sarah1686": {
+  "title": "Rehoboth marriage register — John Kingsley and Sarah Saben",
+  "type": "Town vital record index · 1686",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:QG1V-RMTX",
+  "description": "The index records their July 1, 1686 marriage in Rehoboth, Massachusetts. The register image is accessible via the index.",
+  "person": "sarahsabin"
+ },
+ "ezra1698": {
+  "title": "Ezra Kingsley — Rehoboth birth register",
+  "type": "Town vital record index · 1698",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:FC7V-5BW",
+  "description": "Born December 10, 1698 in Rehoboth, Massachusetts, to John Kingsley and Sarah. This establishes the parent-child link.",
+  "person": "ezra"
+ },
+ "salmon1723": {
+  "title": "Salmon Kingsley — Windham birth register",
+  "type": "Connecticut town vital record index · 1723",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:QP7Z-LQM1",
+  "description": "Records Salmon’s September 27, 1723 birth, father Ezra and mother Elizabeth.",
+  "person": "salmon"
+ },
+ "salmon1743": {
+  "title": "Salmon Kingsley and Lydia Burgee — Windham marriage",
+  "type": "Connecticut town vital record index · 1743",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:QP7Z-LQ9S",
+  "description": "The indexed marriage is dated January 24, 1743. Lydia’s surname appears as Burgee in the index; Burgess in other sources.",
+  "person": "salmon"
+ },
+ "nathan1744": {
+  "title": "Nathan Kingsley — Windham birth register",
+  "type": "Connecticut town vital record index · 1744/45",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:QPSF-7TL4",
+  "description": "Records Nathan’s January 23 birth, naming Salmon and Lydia. Old Style double-year dating accounts for 1744/45; county histories differ slightly.",
+  "person": "nathan"
+ },
+ "heverly1913": {
+  "title": "Pioneer and Patriot Families of Bradford County — Kingsleys",
+  "type": "County history · 1913",
+  "url": "https://www.seekingmyroots.com/members/files/H010539.pdf#page=108",
+  "description": "Clement F. Heverly identifies Wareham as Nathan’s son, names Urania Turrell as his wife, lists Chester B. among their children and notes that Chester moved south. This supports the 1878 account, but may draw on it.",
+  "person": "wareham"
+ },
+ "billingtonmuseum": {
+  "title": "John Billington — Pilgrim Hall Museum biography",
+  "type": "Museum biography",
+  "url": "https://www.pilgrimhall.org/john-and-eleanor-billington/",
+  "description": "The family sailed in 1620. John was not a member of the Leiden Separatist community; describes his disputes with colonial leaders, the 1630 murder trial and hanging.",
+  "person": "johnbillington"
+ },
+ "billingtonrecords": {
+  "title": "Billingtons in seventeenth-century documents — Pilgrim Hall Museum",
+  "type": "Historical source excerpts",
+  "url": "https://www.pilgrimhall.org/jeb-in-17th-century-documents/",
+  "description": "Includes Bradford’s account of Billington’s murder trial and the opposing account by Thomas Morton, plus land, cattle and other early records.",
+  "person": "johnbillington"
+ },
+ "billingtonamerican": {
+  "title": "John Billington — The Pilgrim Migration",
+  "type": "Expert genealogical biography",
+  "url": "https://mayflower.americanancestors.org/john-billington-biography",
+  "description": "New England Historic Genealogical Society biography, with references to Plymouth records, Bradford, and a 1650 Lincolnshire lease survey identifying Francis as John’s son.",
+  "person": "johnbillington"
+ },
+ "broylespartition": {
+  "title": "Aaron Broyles estate — petition for division of real estate",
+  "type": "Original equity petition · Anderson District, 1847–48, image 403",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J9HV-5?view=fullText&lang=en",
+  "description": "O. R. and John T. Broyles petition for division of Aaron’s land. The case names Cain in Tennessee as a child of Aaron and describes three tracts totaling 1,080 acres: Home 493, Gambrell/Calhoun 175, Campbell 412.",
+  "person": "aaron"
+ },
+ "broyleshomeplat": {
+  "title": "Aaron Broyles residence — 493-acre survey",
+  "type": "Original survey plat · February 12, 1846, image 420",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J94Q-T?view=fullText&lang=en",
+  "description": "Deputy surveyor Joseph Cox mapped the residence tract. Landmarks include the Hamburg road, Baptist meeting house, academy, streams and neighboring land. The survey provides historic boundary courses but no modern parcel identification.",
+  "person": "aaron"
+ },
+ "broylescalhounplat": {
+  "title": "Gambrell or Calhoun tract — 175-acre survey",
+  "type": "Original survey plat · February 1846, image 418",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J9CY-4?view=fullText&lang=en",
+  "description": "Maps the adjacent 175-acre tract with roads, neighbors and buildings, including store and dwelling labels. Identifies it as the Calhoun tract.",
+  "person": "aaron"
+ },
+ "broylesdivision": {
+  "title": "Aaron Broyles estate — allocation of land",
+  "type": "Original equity order · Anderson District, image 416",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J942-V?view=fullText&lang=en",
+  "description": "The home tract was valued at $2,200 and Gambrell/Calhoun tract at $650; the two were allocated to O. R. Broyles. The order discusses payments due January 1852.",
+  "person": "aaron"
+ },
+ "broylesgambrellbond": {
+  "title": "Home Place sale bond — James Madison Gambrell",
+  "type": "Original bond · January 8, 1850, image 422",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J9WC-6?view=fullText&lang=en",
+  "description": "O. R. Broyles, administrator, agrees to convey the late Major Aaron’s home place of about 490 acres after James Madison Gambrell pays $2,500. The bond cites Joseph Cox’s survey; final deed is still sought.",
+  "person": "aaron"
+ },
+ "calhounroad": {
+  "title": "Belton street names — historic town of Calhoun",
+  "type": "Anderson County Genealogical Society local history",
+  "url": "https://www.andersoncounty.scgen.org/street_names_project/municipalities/Belton%20Streets.pdf#page=1",
+  "description": "Identifies Calhoun Road as the route to the former town of Calhoun, now the Shady Grove area.",
+  "person": "aaron"
+ },
+ "shadychurch": {
+  "title": "Shady Grove Baptist Church — present location",
+  "type": "Saluda Baptist Association church directory",
+  "url": "https://www.saludabaptist.net/church/ShadyGrove",
+  "description": "The present church is at 1201 Shady Grove Road, Belton, South Carolina. It is a geographic anchor, not a proved plantation boundary.",
+  "person": "aaron"
+ },
+ "shady1833": {
+  "title": "Shady Grove Baptist (1833) — cemetery directory",
+  "type": "Anderson County Genealogical Society cemetery index",
+  "url": "https://www.andersoncounty.scgen.org/library/holdings.html",
+  "description": "Lists Shady Grove Baptist, founded in 1833, about four miles east of Belton. Consistent with the 1846 survey’s Baptist meeting house; identity not conclusively proved.",
+  "person": "aaron"
+ },
+ "reedcalhoun": {
+  "title": "Reed family papers — Calhoun and the Broadmouth Creek settlement",
+  "type": "Historical family narrative · Anderson County Genealogical Society",
+  "url": "https://www.andersoncounty.scgen.org/library/family%20collections/fc-004.pdf#page=11",
+  "description": "Places Jacob Pinckney Reed’s home Red Hill on Broadmouth Creek near old Shady Grove Church and describes historic Calhoun as a trading settlement. Red Hill was Reed’s home, not established as Aaron’s house.",
+  "person": "aaron"
+ },
+ "william1880": {
+  "title": "William A. Blanton in James H. and Lear’s household",
+  "type": "Federal census · 1880, Magoffin County",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:MCZ6-JKP",
+  "description": "Age nine, born in Kentucky, recorded as son of James H. and Lear with siblings. The index gives middle initial A, not B, so confirmation of his identity as William Benjamin remains needed.",
+  "person": "william"
+ },
+ "jamescert": {
+  "title": "James H. Blanton — death certificate no. 26136",
+  "type": "Original Kentucky death certificate · 1919",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-LSTH-8?view=index&lang=en",
+  "description": "Image 3044 identifies a widowed farmer who died September 4, 1919 in Magoffin County; father John Blanton and mother Sally Simpson. Birth given as December 25, 1844; age calculation slightly inconsistent.",
+  "person": "jamesbl"
+ },
+ "james1850": {
+  "title": "James Blanton in John N. and Sarah’s household",
+  "type": "Federal census index · 1850",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:M658-M3Y",
+  "description": "James is five, Kentucky-born; John N. Blanton is 29, Tennessee-born; Sarah is 26, Kentucky-born. Their matching ages and names corroborate James’s death certificate.",
+  "person": "jamesbl"
+ },
+ "james1860": {
+  "title": "James Blanton in John N. Blanton’s household",
+  "type": "Federal census index · 1860",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:MZ19-6HS",
+  "description": "James is fifteen, Kentucky-born; John N. is 40, Tennessee-born. A woman named Patsey is in the household instead of Sarah. The reason needs documentation.",
+  "person": "jamesbl"
+ },
+ "williamgrave": {
+  "title": "William Benjamin Blanton — cemetery index",
+  "type": "Find a Grave index · 1922",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:QVLN-XCTT",
+  "description": "An indexed memorial for William Benjamin “Willie” Blanton gives 1870–1922; full original adult death certificate still sought.",
+  "person": "william"
  }
 };
 
@@ -998,7 +1166,7 @@ const people=[
  {
   "id": "william",
   "name": "William Benjamin Blanton",
-  "dates": "Born c. 1870–1875 · death uncertain",
+  "dates": "c. 1870–1875 · died 1922 (strongly supported)",
   "branch": "b",
   "x": 730,
   "y": 330,
@@ -1009,7 +1177,7 @@ const people=[
   "parentLead": true,
   "status": "Strongly supported",
   "spouse": "iness",
-  "bio": "The 1910 and 1920 census indexes identify William and Inness as Warnie’s parents. An 1893 marriage record names Willie Blanton and Innis Phipps; their other son William Claude’s 1961 certificate corroborates this couple. William Benjamin’s own death date remains unresolved: a 1922 certificate previously linked to the family names a child, not this father.",
+  "bio": "The 1910 and 1920 census indexes identify William and Inness as Warnie’s parents. Their 1893 marriage and a son’s 1961 death certificate corroborate the couple. An 1880 Magoffin County census lists a nine-year-old William A. Blanton, son of James H. and Lear, which supports the proposed parentage but has a conflicting middle initial. A cemetery index for William Benjamin “Willie” Blanton records 1870–1922; his own original adult death certificate is still sought.",
   "facts": [
    [
     "Relationship",
@@ -1024,8 +1192,12 @@ const people=[
     "Hunnewell, Greenup County, Kentucky, 1910"
    ],
    [
-    "Death date",
-    "Unverified; do not confuse with another William Blanton"
+    "Death",
+    "1922 (cemetery index; original certificate sought)"
+   ],
+   [
+    "Possible parents",
+    "James H. Blanton and Lear Hensley — verify William A. vs William Benjamin"
    ]
   ],
   "sources": [
@@ -1036,9 +1208,11 @@ const people=[
    "warnie1910",
    "warnie1920",
    "william1893",
-   "claudecert"
+   "claudecert",
+   "william1880",
+   "williamgrave"
   ],
-  "note": "Compiled trees disagree on his birth year; original 1922 Kentucky death certificate and early censuses are the priority.",
+  "note": "The 1880 census is excellent evidence of this household but not conclusive of the identity of the adult William Benjamin. Do not confuse an attached death certificate for another William with the father.",
   "places": [
    "magoffin",
    "hunnewell",
@@ -1048,7 +1222,7 @@ const people=[
  {
   "id": "iness",
   "name": "Inness “Annie” Phipps",
-  "dates": "1879–1925 (reported)",
+  "dates": "1879–1925",
   "branch": "b",
   "x": 970,
   "y": 330,
@@ -1067,7 +1241,7 @@ const people=[
    ],
    [
     "Death",
-    "June 3, 1925 · Ashland, Boyd County (reported; death index confirms 1925)"
+    "June 3, 1925 · Boyd County, Kentucky (indexed)"
    ],
    [
     "Marriage",
@@ -1093,7 +1267,7 @@ const people=[
    "inessprofile",
    "claudecert"
   ],
-  "note": "The claimed link to Warnie as well as her documentation of parentage still needs primary evidence.",
+  "note": "Her 1925 death index confirms the date and age 45 but does not list parents. The full certificate is still needed for the maiden name Jenkins; a published genealogical account says it records her father as Mart Phipps and mother as Jenkins. The 1880 and later censuses strongly support her relationship to Warnie.",
   "places": [
    "magoffin",
    "hunnewell",
@@ -1350,7 +1524,7 @@ const people=[
   "dates": "1798–1846",
   "branch": "k",
   "status": "Strongly supported",
-  "bio": "The 1878 Bradford County history identifies Wareham and Urania’s son Chester B. Kingsley, who moved south. That independently corroborates the compiled pedigree. The 1928 Anderson County history remembers him as a cabinetmaker from the Northeast, married to a Broyles woman, who built a house at the fork of Hencoop and Cherokee creeks. UT’s finding aid names Chester and Emeline as Roswell’s parents. The original birth and marriage records are still sought.",
+  "bio": "The 1878 Bradford County history identifies Wareham and Urania’s son Chester B. Kingsley, who moved south. That independently corroborates the compiled pedigree. The 1928 Anderson County history remembers him as a cabinetmaker from the Northeast, married to a Broyles woman, who built a house at the fork of Hencoop and Cherokee creeks. UT’s finding aid names Chester and Emeline as Roswell’s parents. The original birth and marriage records are still sought. A 1913 Bradford County history also lists Chester B. in Wareham’s family and states he moved south. The rare matching name, migration and 1928 South Carolina biography make this identification strong; a Pennsylvania probate or South Carolina deed would make it more definitive.",
   "facts": [
    [
     "Occupation",
@@ -1379,7 +1553,8 @@ const people=[
    "creekhistory",
    "creekgeog",
    "cherokee",
-   "shadygrove"
+   "shadygrove",
+   "heverly1913"
   ],
   "spouse": "emeline",
   "parents": [
@@ -1430,7 +1605,7 @@ const people=[
   "dates": "1766–1845",
   "branch": "k",
   "status": "Strongly supported",
-  "bio": "A 19th-century county history names Wareham as the surviving son of Nathan and Roccelana, identifies his wife Urania Turrell, and lists six children including Chester B. The historical accounts describe a difficult childhood during the Revolutionary era, including captivity and eventual reunion with family. An early store ledger places Wareham and Nathan in the Wyalusing area. Date specifics remain secondary.",
+  "bio": "A 19th-century county history names Wareham as the surviving son of Nathan and Roccelana, identifies his wife Urania Turrell, and lists six children including Chester B. The historical accounts describe a difficult childhood during the Revolutionary era, including captivity and eventual reunion with family. An early store ledger places Wareham and Nathan in the Wyalusing area. Date specifics remain secondary. Clement Heverly’s 1913 history corroborates the named children, including Chester, who settled in the South. Both histories are secondary evidence and may draw on the same earlier account.",
   "facts": [
    [
     "Birth",
@@ -1453,7 +1628,8 @@ const people=[
    "chester",
    "bradford",
    "warehamtree",
-   "storeledger"
+   "storeledger",
+   "heverly1913"
   ],
   "spouse": "urania",
   "parents": [
@@ -1507,7 +1683,7 @@ const people=[
   "dates": "1788–1864",
   "branch": "k",
   "status": "Research lead",
-  "bio": "Proposed grandfather of Roswell. The original 1845 estate-sale ledger of Aaron Broyles explicitly lists Cain Broyles as the purchaser of Sam, his wife and their child for $500, as well as household items. A transcription of the 1850 federal slave schedule in Greene County, Tennessee lists six enslaved Black people under Cain: a woman of 50, two men aged 23 and 22, a woman of 21, and boys aged 3 and 1. The contemporary population census places young Erasmus Kingsley in Cain’s household. The identities of those six people and fate of Sam’s family remain unverified.",
+  "bio": "Proposed grandfather of Roswell. The original 1845 estate-sale ledger of Aaron Broyles explicitly lists Cain Broyles as the purchaser of Sam, his wife and their child for $500, as well as household items. A transcription of the 1850 federal slave schedule in Greene County, Tennessee lists six enslaved Black people under Cain: a woman of 50, two men aged 23 and 22, a woman of 21, and boys aged 3 and 1. The contemporary population census places young Erasmus Kingsley in Cain’s household. The identities of those six people and fate of Sam’s family remain unverified. The real-estate division petition names Cain, a Tennessee resident, as a child of Aaron. This directly establishes his paternal relationship independently of the estate sale.",
   "facts": [
    [
     "Evidence of enslaving",
@@ -1520,6 +1696,10 @@ const people=[
    [
     "Kinship",
     "Proposed grandfather of Roswell; verify Emeline’s parentage"
+   ],
+   [
+    "Father",
+    "Aaron Broyles — named in original estate petition"
    ]
   ],
   "sources": [
@@ -1530,7 +1710,8 @@ const people=[
    "broylesapp",
    "cainslave",
    "emelinegrave",
-   "shadygrove"
+   "shadygrove",
+   "broylespartition"
   ],
   "spouse": "lucinda",
   "parents": [
@@ -1538,7 +1719,7 @@ const people=[
    "fanny"
   ],
   "parentLead": true,
-  "note": "The purchase is documented by an original record. The identification of Cain as Roswell’s maternal grandfather remains a research lead; no link between the three people purchased in 1845 and the six people listed in 1850 has been established.",
+  "note": "Aaron is documented as Cain’s father by the partition petition; Frances as his mother remains supported by compiled genealogy. Cain’s proposed relationship to Emeline and Roswell still needs a direct record. No link between Sam’s family and the six people in the 1850 slave schedule has been established.",
   "stories": [
    {
     "title": "The Tennessee household and South Carolina family ties",
@@ -1624,7 +1805,7 @@ const people=[
   "dates": "1767–1845",
   "branch": "k",
   "status": "Research lead",
-  "bio": "Proposed ancestor on the Kingsley maternal line and documented South Carolina enslaver. Original county probate records contain his December 12, 1845 appraisal and the December 17–19 sale of personal property and people. A working reading counts 34 people in groups and individually. The sale bill includes names such as Sam, Ezekiel, Polly, Emeline, Martha, Manuel, Eliza, Violet, Baylis and Abram. The full working index is in the Archive. Earlier compiled census evidence lists 3 enslaved people in 1800, 9 in 1810, 24 in 1820, 22 in 1830 and 33 in 1840.",
+  "bio": "Proposed ancestor on the Kingsley maternal line and documented South Carolina enslaver. Original county probate records contain his December 12, 1845 appraisal and the December 17–19 sale of personal property and people. A working reading counts 34 people in groups and individually. The sale bill includes names such as Sam, Ezekiel, Polly, Emeline, Martha, Manuel, Eliza, Violet, Baylis and Abram. The full working index is in the Archive. Earlier compiled census evidence lists 3 enslaved people in 1800, 9 in 1810, 24 in 1820, 22 in 1830 and 33 in 1840. A subsequent equity petition identifies the three land tracts held by his estate and explicitly names Cain as one of his children. The 1846 maps of the home and Calhoun properties are now located.",
   "facts": [
    [
     "Original document",
@@ -1637,6 +1818,22 @@ const people=[
    [
     "Sale",
     "Dec. 17–19, 1845; $15,026.39 total, including other property"
+   ],
+   [
+    "Home Place",
+    "493 acres, surveyed February 12, 1846"
+   ],
+   [
+    "Other land",
+    "Gambrell / Calhoun (175 acres) and Campbell (412 acres)"
+   ],
+   [
+    "Estate acreage",
+    "1,080 acres described in partition petition"
+   ],
+   [
+    "Location",
+    "Former Calhoun, now Shady Grove area east of Belton; survey mapped, modern boundaries unverified"
    ]
   ],
   "sources": [
@@ -1649,7 +1846,16 @@ const people=[
    "aaronequity",
    "adamwill",
    "emelinegrave",
-   "aaronland"
+   "aaronland",
+   "broylespartition",
+   "broyleshomeplat",
+   "broylescalhounplat",
+   "broylesdivision",
+   "broylesgambrellbond",
+   "calhounroad",
+   "shadychurch",
+   "shady1833",
+   "reedcalhoun"
   ],
   "spouse": "fanny",
   "parents": [
@@ -1657,15 +1863,37 @@ const people=[
    "maryunknown"
   ],
   "parentLead": true,
-  "note": "The probate images document enslavement and sale. The reader’s count and some spellings are provisional; an earlier abstract reports approximately 36. Aaron’s relationship to Roswell depends on establishing the Broyles family links.",
+  "note": "The probate images document enslavement and sale; some names and the exact count need a second reader. The 1847–48 land petition is primary evidence of Cain’s relationship to Aaron and specifies 1,080 acres across three tracts; it does not substantiate the older 7,000-acre claim. The maternal link between Cain and Emeline still requires a direct record.",
   "stories": [
    {
-    "title": "Where was his plantation?",
-    "text": "Historical accounts place his early home near the old Calhoun section of present-day Anderson County. He produced tobacco, and a compiled history reports substantial landholdings (about 7,000 acres at his death). This agricultural wealth was built in part on the labor of enslaved people, directly documented in his probate records. Neither a verified plantation name nor surveyed boundaries have been recovered.",
+    "title": "The actual plantation survey — 493-acre Home Place",
+    "text": "An equity case filed by his sons O. R. and John T. Broyles after Aaron’s death identifies the Home Place (493 acres), the Gambrell or Calhoun tract (175 acres), and the Campbell tract (412 acres) at the fork of the Middle and North forks of Broadmouth Creek. The home survey dated February 12, 1846 by Joseph Cox maps the main residence, branches of local creeks, road to Hamburg, Baptist meeting house (A), academy (B), and adjacent land of families including Horton and Mattison. The separate 175-acre plat identifies buildings and neighboring owners. The original plats are linked; they are not georeferenced to modern parcels.",
     "sources": [
-     "aaronland",
+     "broylespartition",
+     "broyleshomeplat",
+     "broylescalhounplat"
+    ]
+   },
+   {
+    "title": "Where to visit today: old Calhoun, near Shady Grove",
+    "text": "Local histories identify the old Calhoun community with the Shady Grove area four miles east of Belton. Shady Grove Baptist Church dates to 1833 and the present church at 1201 Shady Grove Road is beside the family cemetery. A Reed family account places the historic settlement and Red Hill home near the church on Broadmouth Creek. These clues narrow the search dramatically, though whether the meeting house on the 1846 survey is the exact same site remains to be confirmed. The church is a visitable landmark, NOT a pin for the plantation house.",
+    "sources": [
+     "calhounroad",
+     "shady1833",
+     "shadychurch",
+     "reedcalhoun",
+     "broyleshomeplat"
+    ]
+   },
+   {
+    "title": "The estate land and its sale",
+    "text": "The partition papers describe 1,080 acres in three tracts. An allocation document values the home tract at $2,200 and Calhoun at $650; a January 8, 1850 bond describes James Madison Gambrell’s $2,500 agreement to buy the Home Place, then estimated at about 490 acres, referring to Cox’s survey. The final title deed and later chain of ownership are the next targets. A compiled history reports about 7,000 acres, but the land described in the actual partition does not support that number at death. The plantation wealth was inseparable from the enslaved people documented in the 1845 appraisal and sale.",
+    "sources": [
+     "broylespartition",
+     "broylesdivision",
+     "broylesgambrellbond",
      "broylesapp",
-     "aaronequity"
+     "aaronland"
     ]
    }
   ],
@@ -1673,7 +1901,8 @@ const people=[
    "shady-grove",
    "calhoun",
    "culpeper",
-   "limestone"
+   "limestone",
+   "campbell-broyles"
   ]
  },
  {
@@ -1691,7 +1920,9 @@ const people=[
   ],
   "sources": [
    "aaron",
-   "cain"
+   "cain",
+   "broyleshomeplat",
+   "calhounroad"
   ],
   "spouse": "aaron",
   "places": [
@@ -1977,44 +2208,74 @@ const people=[
  {
   "id": "jamesbl",
   "name": "James H. Blanton",
-  "dates": "Born c. 1844–1846 · died 1919",
+  "dates": "1844–1919",
   "branch": "b",
-  "status": "Research lead",
-  "bio": "Proposed father of William Benjamin. Compiled trees give differing birth years.",
+  "status": "Strongly supported",
+  "bio": "His original 1919 death certificate, no. 26136, identifies John Blanton and Sally Simpson as his parents. The 1850 census lists Kentucky-born James, 5, in the household of Tennessee-born John N. Blanton, 29, and Sarah Blanton, 26. In 1860 James is 15 with John N., 40, and siblings of matching names and ages. A woman named Patsey appears instead of Sarah; the reason is not known. The 1880 census names his wife Lear and son William A., who may be William Benjamin.",
   "facts": [
    [
-    "Evidence",
-    "Original records cited but not yet independently verified"
+    "Birth",
+    "December 25, 1844 · Kentucky (certificate; age slightly inconsistent)"
+   ],
+   [
+    "Death",
+    "September 4, 1919 · Magoffin County, Kentucky"
+   ],
+   [
+    "Occupation",
+    "Farmer"
+   ],
+   [
+    "Parents",
+    "John Blanton and Sally Simpson — original death certificate"
+   ],
+   [
+    "1880 household",
+    "James H., Lear, and son William A. (nine years old)"
    ]
   ],
   "sources": [
    "williamtree",
    "marthatree",
-   "jamesbl"
+   "jamesbl",
+   "jamescert",
+   "james1850",
+   "james1860",
+   "william1880"
   ],
   "spouse": "lear",
   "parents": [
    "newton",
    "sarahsimpson"
   ],
-  "parentLead": true
+  "parentLead": false,
+  "note": "The census gives John N. a Tennessee birthplace, while the death certificate reports Kentucky for James’s father; independently verify John’s earlier records and middle name. The link from James to William Benjamin remains provisional."
  },
  {
   "id": "lear",
   "name": "Lear Anna Hensley",
   "dates": "1846–1907",
   "branch": "b",
-  "status": "Research lead",
-  "bio": "Also called Farlina or Lear in compiled family trees; proposed mother of William Benjamin.",
+  "status": "Strongly supported",
+  "bio": "The 1880 census identifies Lear Blanton, age 33, as a member of James H. Blanton’s household and mother of William A. Blanton, age nine. Her maiden name Hensley and her proposed parents need original marriage or vital record documentation.",
   "facts": [
    [
-    "Evidence",
-    "Original records cited but not yet independently verified"
+    "1880 residence",
+    "Magoffin County, Kentucky"
+   ],
+   [
+    "Age in 1880",
+    "33"
+   ],
+   [
+    "Recorded son",
+    "William A. Blanton (age nine; possible William Benjamin)"
    ]
   ],
   "sources": [
    "marthatree",
-   "hensley"
+   "hensley",
+   "william1880"
   ],
   "spouse": "jamesbl",
   "parents": [
@@ -2028,17 +2289,28 @@ const people=[
   "name": "John Newton Blanton",
   "dates": "1817–1900 (lead)",
   "branch": "b",
-  "status": "Research lead",
-  "bio": "Proposed father of James H. Kentucky and Tennessee records require checking; distinguish other men of the same name.",
+  "status": "Strongly supported",
+  "bio": "John N. Blanton appears in the 1850 and 1860 census indexes, born in Tennessee, with James in his household. James’s 1919 death certificate names John Blanton as his father. The middle name Newton, proposed parents James D. Blanton and Margaret Trimm, and precise dates still need independent proof.",
   "facts": [
    [
-    "Evidence",
-    "Original records cited but not yet independently verified"
+    "1850 census",
+    "Age 29 · Tennessee-born"
+   ],
+   [
+    "1860 census",
+    "Age 40 · Tennessee-born"
+   ],
+   [
+    "Son",
+    "James H. Blanton — corroborated by census and death certificate"
    ]
   ],
   "sources": [
    "jamesbl",
-   "newton"
+   "newton",
+   "james1850",
+   "james1860",
+   "jamescert"
   ],
   "spouse": "sarahsimpson",
   "parents": [
@@ -2052,17 +2324,23 @@ const people=[
   "name": "Sarah “Sally” Simpson",
   "dates": "Born c. 1827",
   "branch": "b",
-  "status": "Research lead",
-  "bio": "Proposed mother of James H. Blanton.",
+  "status": "Strongly supported",
+  "bio": "James H. Blanton’s 1919 death certificate names his mother as Sally Simpson. The 1850 census records Sarah Blanton, age 26, in John N. Blanton’s household with James, age five. The 1860 household lists Patsey instead of Sarah; no assumption is made about death or remarriage.",
   "facts": [
    [
-    "Evidence",
-    "Original records cited but not yet independently verified"
+    "1850 census",
+    "Age 26, born in Kentucky"
+   ],
+   [
+    "Son",
+    "James H. Blanton — death certificate names Sally Simpson"
    ]
   ],
   "sources": [
    "jamesbl",
-   "newton"
+   "newton",
+   "james1850",
+   "jamescert"
   ],
   "spouse": "newton"
  },
@@ -2223,11 +2501,11 @@ const people=[
   "dates": "c. 1743–1822",
   "branch": "k",
   "status": "Strongly supported",
-  "bio": "A Connecticut-born settler of Wyalusing, Pennsylvania, and Revolutionary-era militia lieutenant. Historical accounts describe wartime family displacement and captivity; he eventually returned to his property. In 1787 he became one of Luzerne County’s early judges. His 1790 resignation explained the travel hardships, insufficient compensation and need to care for his farm.",
+  "bio": "A Connecticut-born settler of Wyalusing, Pennsylvania, and Revolutionary-era militia lieutenant. Historical accounts describe wartime family displacement and captivity; he eventually returned to his property. In 1787 he became one of Luzerne County’s early judges. His 1790 resignation explained the travel hardships, insufficient compensation and need to care for his farm. The Windham birth register names Salmon and Lydia. An 1884 biography of the Pennsylvania judge identifies Salmon as his father, supporting the identification of the Connecticut child with the later judge. The old records’ double-year date is January 23, 1744/45; some histories give 1743.",
   "facts": [
    [
     "Birth",
-    "January 23, c. 1743–45 · Windham, Connecticut"
+    "January 23, 1744/45 · Windham, Connecticut (old-style dating; later history gives 1743)"
    ],
    [
     "Public service",
@@ -2246,13 +2524,15 @@ const people=[
    "bradford",
    "nathanhistory",
    "nathanbench",
-   "kingsleygenealogy"
+   "kingsleygenealogy",
+   "nathan1744",
+   "heverly1913"
   ],
   "parents": [
    "salmon",
    "lydiaburgess"
   ],
-  "parentLead": true,
+  "parentLead": false,
   "spouse": "roccelana",
   "stories": [
    {
@@ -2305,8 +2585,8 @@ const people=[
   "name": "Salmon Kingsley",
   "dates": "1723–1813 (reported)",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "The town-record-based Kingsley genealogy names Salmon as the child of Ezra and Elizabeth and identifies Nathan among his children with Lydia. An 1884 biography separately names Salmon as Nathan’s father. His exact birth, death and any military service still need original documentation.",
+  "status": "Documented",
+  "bio": "Windham’s vital record index names Ezra and Elizabeth as parents of Salmon, born September 27, 1723. The marriage register records Salmon and Lydia Burgee (also written Burgess) on January 24, 1743. Their son Nathan’s birth is recorded January 23, 1744/45. An 1884 biography of Judge Nathan Kingsley independently names Salmon as his father.",
   "facts": [
    [
     "Birth",
@@ -2314,7 +2594,11 @@ const people=[
    ],
    [
     "Marriage",
-    "January 24, 1743 · Lydia Burgess (reported)"
+    "January 24, 1743 · Lydia Burgee/Burgess"
+   ],
+   [
+    "Son",
+    "Nathan Kingsley, January 23, 1744/45"
    ],
    [
     "Death",
@@ -2324,13 +2608,16 @@ const people=[
   "sources": [
    "kingsleygenealogy",
    "nathanbench",
-   "salmonprofile"
+   "salmonprofile",
+   "salmon1723",
+   "salmon1743",
+   "nathan1744"
   ],
   "parents": [
    "ezra",
    "elizabethwright"
   ],
-  "parentLead": true,
+  "parentLead": false,
   "spouse": "lydiaburgess",
   "places": [
    "windham"
@@ -2341,21 +2628,23 @@ const people=[
   "name": "Lydia Burgess Kingsley",
   "dates": "c. 1724–1811 (reported)",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "A Connecticut woman named in the town-record-based Kingsley genealogy as Salmon’s wife and Nathan’s mother. Her surname appears in varying forms, including Burg and Burgess.",
+  "status": "Documented",
+  "bio": "The Windham marriage register records Lydia Burgee and Salmon Kingsley in 1743. Nathan’s 1744/45 birth record names Lydia and Salmon as his parents. Her maiden surname is written as Burgess in many compiled genealogies.",
   "facts": [
    [
     "Marriage",
-    "January 24, 1743 (reported)"
+    "January 24, 1743 · Windham"
    ],
    [
-    "Children",
-    "Nathan and other children listed in the compiled Windham records"
+    "Son",
+    "Nathan Kingsley, January 23, 1744/45"
    ]
   ],
   "sources": [
    "kingsleygenealogy",
-   "salmonprofile"
+   "salmonprofile",
+   "salmon1743",
+   "nathan1744"
   ],
   "spouse": "salmon",
   "places": [
@@ -2365,33 +2654,40 @@ const people=[
  {
   "id": "ezra",
   "name": "Ezra Kingsley",
-  "dates": "1698–death uncertain",
+  "dates": "1698–1759 (death reported)",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "The published Kingsley genealogy identifies Ezra as son of John Kingsley and Sarah Sabin, born December 10, 1698, and father of Salmon. Compilations disagree on his birthplace and whether he died in 1733 or 1759; these differences must be resolved from original records.",
+  "status": "Documented",
+  "bio": "The Rehoboth vital record gives his birth on December 10, 1698 to John Kingsley and Sarah. The Windham register records his son Salmon’s birth on September 27, 1723, naming Ezra and Elizabeth as parents. The two records provide independent links between generations. Published sources give April 8, 1759 as Ezra’s death; the reported 1733 death may relate to another Ezra and needs direct verification.",
   "facts": [
    [
     "Birth",
-    "December 10, 1698 · Rehoboth, Massachusetts or Windham, Connecticut"
+    "December 10, 1698 · Rehoboth, Massachusetts"
    ],
    [
     "Marriage",
-    "December 31, 1719"
+    "December 31, 1719 (reported)"
+   ],
+   [
+    "Son",
+    "Salmon, born September 27, 1723 · Windham"
    ],
    [
     "Death",
-    "Conflicting accounts; unverified"
+    "April 8, 1759 (reported; original needed)"
    ]
   ],
   "sources": [
    "kingsleygenealogy",
-   "panejoyce"
+   "panejoyce",
+   "ezra1698",
+   "salmon1723",
+   "sarah1686"
   ],
   "parents": [
    "johnk",
    "sarahsabin"
   ],
-  "parentLead": true,
+  "parentLead": false,
   "spouse": "elizabethwright",
   "places": [
    "windham",
@@ -2403,8 +2699,8 @@ const people=[
   "name": "Elizabeth Wight / Wright Kingsley",
   "dates": "c. 1700–1735 (reported)",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "The genealogy naming Salmon’s parents calls Ezra’s wife Elizabeth Wright; variants Wight and White are found in other compilations. Avoid assigning her parents until the original marriage record is located.",
+  "status": "Strongly supported",
+  "bio": "The Windham record of Salmon’s 1723 birth identifies his mother as Elizabeth and his father as Ezra Kingsley. The maiden name appears as Wight, Wright or White in different compiled genealogies; the marriage record remains needed.",
   "facts": [
    [
     "Marriage",
@@ -2416,7 +2712,8 @@ const people=[
    ]
   ],
   "sources": [
-   "kingsleygenealogy"
+   "kingsleygenealogy",
+   "salmon1723"
   ],
   "spouse": "ezra",
   "places": [
@@ -2428,8 +2725,8 @@ const people=[
   "name": "John Kingsley",
   "dates": "1665–1732/33",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "The compiled genealogy identifies John as son of Eldad and Mehitable. He married Sarah Sabin in Rehoboth and their son Ezra is named in two compilations. This marriage is the proposed connection from the Kingsley family to early Plymouth Colony and the Mayflower passengers.",
+  "status": "Strongly supported",
+  "bio": "His marriage to Sarah Saben on July 1, 1686 is recorded in Rehoboth town records, and the 1698 birth record of Ezra names John and Sarah as parents. The 1882 Sabin genealogy links Sarah to Samuel Sabin and Mary Billington. John’s own reported parents still need original-record verification.",
   "facts": [
    [
     "Birth",
@@ -2446,7 +2743,10 @@ const people=[
   ],
   "sources": [
    "panejoyce",
-   "kingsleygenealogy"
+   "kingsleygenealogy",
+   "sarah1686",
+   "ezra1698",
+   "sabin1882"
   ],
   "parents": [
    "eldad",
@@ -2464,8 +2764,8 @@ const people=[
   "name": "Sarah Sabin Kingsley",
   "dates": "1667–1708/09 (reported)",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "The Pane-Joyce compilation identifies Sarah as daughter of Samuel Sabin and Mary Billington. The Mayflower Society’s official passenger genealogy independently names Sarah among Mary and Samuel’s children. She reportedly married John Kingsley at Rehoboth in 1686; the proposed connection to Ezra and subsequent Kingsley generations is not certified.",
+  "status": "Strongly supported",
+  "bio": "The 1882 Sabin genealogy explicitly identifies Sarah, born August 10, 1667, as the daughter of Samuel Sabin and Mary Billington and records her marriage to John Kingsley. The Mayflower Society independently lists Sarah among this couple’s children. The Rehoboth town marriage index confirms July 1, 1686, and the recorded birth of Ezra in 1698 names father John and mother Sarah. These sources distinguish Sarah from another woman with the same name and support the Kingsley–Billington connection.",
   "facts": [
    [
     "Birth",
@@ -2483,18 +2783,22 @@ const people=[
   "sources": [
    "panejoyce",
    "kingsleygenealogy",
-   "billington"
+   "billington",
+   "sabin1882",
+   "sarah1686",
+   "ezra1698"
   ],
   "parents": [
    "samuelsabin",
    "marybillington"
   ],
-  "parentLead": true,
+  "parentLead": false,
   "spouse": "johnk",
   "places": [
    "windham",
    "rehoboth"
-  ]
+  ],
+  "note": "The early lineage is well supported; the complete descent to the modern Kingsleys still needs documentary review at the nineteenth-century generation. The official Silver Books should be checked for formal certification."
  },
  {
   "id": "eldad",
@@ -2543,8 +2847,8 @@ const people=[
   "name": "Samuel Sabin",
   "dates": "c. 1640–1699",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "Married Mary Billington in Rehoboth in January 1663/64. The Mayflower Society names their six children, including Sarah. The connection through Sarah to John and Ezra Kingsley comes from compiled genealogies.",
+  "status": "Strongly supported",
+  "bio": "Samuel married Mary Billington in Rehoboth. The Mayflower Society lists six children, including Sarah. The 1882 Sabin genealogy identifies their Sarah as the wife of John Kingsly, with an exact marriage date matching the town register.",
   "facts": [
    [
     "Marriage",
@@ -2557,7 +2861,9 @@ const people=[
   ],
   "sources": [
    "billington",
-   "panejoyce"
+   "panejoyce",
+   "sabin1882",
+   "sarah1686"
   ],
   "spouse": "marybillington",
   "places": [
@@ -2569,8 +2875,8 @@ const people=[
   "name": "Mary Billington Sabin",
   "dates": "c. 1640–after 1717",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "A second-generation resident of Plymouth Colony, and daughter of Mayflower passenger Francis Billington and Christian Penn. Her marriage to Samuel Sabin and their daughter Sarah are included in the Mayflower Society’s passenger genealogy.",
+  "status": "Documented",
+  "bio": "A second-generation resident of Plymouth Colony, and daughter of Mayflower passenger Francis Billington and Christian Penn. Her marriage to Samuel Sabin and their daughter Sarah are included in the Mayflower Society’s passenger genealogy. The 1882 Sabin genealogy specifically connects their daughter Sarah to John Kingsley, allowing the later Kingsley lineage to be followed through recorded births.",
   "facts": [
    [
     "Birth",
@@ -2587,7 +2893,9 @@ const people=[
   ],
   "sources": [
    "billington",
-   "panejoyce"
+   "panejoyce",
+   "sabin1882",
+   "sarah1686"
   ],
   "parents": [
    "francis",
@@ -2605,8 +2913,8 @@ const people=[
   "name": "Francis Billington",
   "dates": "c. 1606–1684",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "Francis traveled as a teenager with his parents and brother aboard the Mayflower in 1620. He settled in Plymouth Colony and married Christian Penn, widow of another passenger. A local body of water, Billington Sea, preserves his family’s name. His place in the official passenger genealogy is established; the proposed Kingsley descent is still being verified.",
+  "status": "Documented",
+  "bio": "Francis sailed on the Mayflower in 1620 with his parents and elder brother. An English manor survey of 1650 identifies him as the son of John Billington and living in New England, providing independent evidence of the relationship. He married Christian Penn Eaton, widow of Mayflower passenger Francis Eaton, in Plymouth in July 1634. Their daughter Mary married Samuel Sabin. The nearby freshwater pond Billington Sea preserves the family name.",
   "facts": [
    [
     "Birth",
@@ -2618,7 +2926,7 @@ const people=[
    ],
    [
     "Marriage",
-    "June 1634 · Plymouth"
+    "July 1634 · Plymouth"
    ],
    [
     "Death",
@@ -2626,7 +2934,10 @@ const people=[
    ]
   ],
   "sources": [
-   "billington"
+   "billington",
+   "billingtonamerican",
+   "billingtonmuseum",
+   "billingtonrecords"
   ],
   "parents": [
    "johnbillington",
@@ -2638,14 +2949,15 @@ const people=[
    "plymouth",
    "billington-sea",
    "middleboro"
-  ]
+  ],
+  "note": "The Mayflower passenger and early family relationships are documented. Descent through the later Kingsley generations is strongly supported, not a completed lineage society application."
  },
  {
   "id": "christianpenn",
   "name": "Christian Penn Eaton Billington",
   "dates": "17th century",
   "branch": "k",
-  "status": "Research lead",
+  "status": "Documented",
   "bio": "Christian married Francis Billington in 1634 after the death of her first husband Francis Eaton, a Mayflower passenger. The Mayflower Society names Mary as a child of this marriage.",
   "facts": [
    [
@@ -2658,7 +2970,9 @@ const people=[
    ]
   ],
   "sources": [
-   "billington"
+   "billington",
+   "billingtonamerican",
+   "billingtonmuseum"
   ],
   "spouse": "francis",
   "places": [
@@ -2670,28 +2984,67 @@ const people=[
   "name": "John Billington",
   "dates": "c. 1580–1630",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "A Mayflower passenger and signer of the Mayflower Compact. His family’s English origins have not been proven. In 1630 he was convicted of murder and executed in Plymouth Colony. This is part of the documented passenger history, not evidence by itself of Kingsley descent.",
+  "status": "Documented",
+  "bio": "John Billington sailed to Plymouth in 1620 with his wife Elinor and sons John and Francis and signed the Mayflower Compact. Possibly from Lincolnshire, England, he was not one of the Leiden Separatists. In 1630 he killed fellow colonist John Newcomen after an earlier dispute, was convicted of intentional murder and hanged at Plymouth — the colony’s first execution.",
   "facts": [
    [
     "Voyage",
-    "Mayflower, 1620"
+    "Mayflower, 1620 · Compact signer"
    ],
    [
     "Spouse",
     "Elinor / Ellen"
    ],
    [
-    "Death",
-    "1630 · Plymouth Colony"
+    "Land",
+    "Three acres in the 1623 division"
+   ],
+   [
+    "Victim",
+    "John Newcomen"
+   ],
+   [
+    "Execution",
+    "Hanging, September 1630 · Plymouth"
    ]
   ],
   "sources": [
-   "billington"
+   "billington",
+   "billingtonamerican",
+   "billingtonmuseum",
+   "billingtonrecords"
   ],
   "spouse": "elinor",
   "places": [
    "plymouth"
+  ],
+  "stories": [
+   {
+    "title": "An outsider in early Plymouth",
+    "text": "Billington repeatedly clashed with colonial leaders. In March 1621 he was disciplined for disobeying the captain; he apologized and was released. He supported a challenge to Governor William Bradford’s leadership in 1624. Bradford’s correspondence records a strongly unfavorable opinion of him by 1625. The Billingtons received land in 1623 and shared in the 1627 cattle division.",
+    "sources": [
+     "billingtonmuseum",
+     "billingtonrecords"
+    ]
+   },
+   {
+    "title": "John Newcomen’s killing and the 1630 trial",
+    "text": "Bradford’s history identifies Newcomen, records an earlier quarrel and states that Newcomen died from a gunshot. A grand jury and trial jury found Billington guilty. Colony leaders consulted John Winthrop and others in Massachusetts Bay, who agreed on the death sentence. He was hanged in September 1630. The exact origin of the quarrel is not established: later accounts offer differing stories, and Thomas Morton, a critic of Plymouth’s leadership, portrayed Billington more sympathetically. The verdict and execution are documented, but the precise motive and details of the quarrel should not be treated as fact.",
+    "sources": [
+     "billingtonrecords",
+     "billingtonmuseum",
+     "billingtonamerican"
+    ]
+   },
+   {
+    "title": "His surviving family",
+    "text": "His eldest son John died before him. Elinor and Francis survived; Elinor remarried in 1638. In 1651 Bradford recorded that Francis had married and had eight children. The proposed modern descent is through Francis, his daughter Mary and her daughter Sarah Sabin.",
+    "sources": [
+     "billingtonamerican",
+     "billington",
+     "sabin1882"
+    ]
+   }
   ]
  },
  {
@@ -2699,8 +3052,8 @@ const people=[
   "name": "Elinor (Ellen) Billington",
   "dates": "died after 1642/43",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "Elinor sailed on the Mayflower with her husband John and their sons John and Francis. She later remarried Gregory Armstrong. Her birthplace and maiden name remain unknown; a Plymouth deed records her in 1642/43.",
+  "status": "Documented",
+  "bio": "Elinor sailed on the Mayflower with her husband John and their sons John and Francis. She later remarried Gregory Armstrong. Her birthplace and maiden name remain unknown; a Plymouth deed records her in 1642/43. The family remained in Plymouth after John’s execution. In 1638 she remarried Gregory Armstrong; a deed documents her in 1642/43.",
   "facts": [
    [
     "Voyage",
@@ -2716,7 +3069,10 @@ const people=[
    ]
   ],
   "sources": [
-   "billington"
+   "billington",
+   "billingtonamerican",
+   "billingtonmuseum",
+   "billingtonrecords"
   ],
   "spouse": "johnbillington",
   "places": [
@@ -2742,21 +3098,21 @@ const journal=[
  },
  {
   "title": "The Blanton bourbon question",
-  "text": "A proposed line through James H. Blanton and John Newton Blanton reaches Kentucky and Tennessee in the early 1800s. Albert Bacon Blanton’s reported father was Benjamin Harrison Blanton. No documented common ancestor has been found.",
-  "next": "Warnie’s parentage is now strongly supported by the 1910 and 1920 census records. Verify William Benjamin’s parents and trace Albert Bacon Blanton’s line independently.",
-  "link": "https://ancestors.familysearch.org/en/K63Y-LCM",
-  "label": "Review the Blanton tree lead"
+  "text": "A significant advance: James H. Blanton’s original 1919 death certificate identifies John Blanton and Sally Simpson. In 1850 and 1860 James appears with John N. Blanton, born in Tennessee. An 1880 Kentucky census places a William A. Blanton, aged nine, with parents James and Lear; the middle initial conflicts with William Benjamin, so that final identification is not proved. The Kentucky–Tennessee line has grown stronger, but no documented common ancestor with Albert Bacon Blanton of Frankfort has been found.",
+  "next": "Find William Benjamin’s adult death certificate or another record naming his parents, verify John N.’s parents, and separately trace Albert Bacon Blanton through Benjamin Harrison and Harrison Blanton.",
+  "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-LSTH-8?view=index&lang=en",
+  "label": "Original 1919 James H. Blanton death certificate"
  },
  {
   "title": "Additional family branches",
-  "text": "Rosa Nell’s death certificate names C. C. Cantwell and Martha Smith, giving us the first lead on her parents. The Cantwell and Craig branches have not yet been fully traced. The proposed Kingsley–Broyles line now reaches early seventeenth-century Württemberg in a specialist genealogy citing parish registers and wills. UT’s archival biography now corroborates Roswell’s parents; Emeline’s parentage and earlier connections still require primary proof.",
+  "text": "Rosa Nell’s death certificate names C. C. Cantwell and Martha Smith, giving us the first lead on her parents. The Cantwell and Craig branches have not yet been fully traced. The proposed Kingsley–Broyles line now reaches early seventeenth-century Württemberg in a specialist genealogy citing parish registers and wills. UT’s archival biography now corroborates Roswell’s parents; Emeline’s parentage and some earlier connections still require primary proof. The original estate petition establishes that Cain was a son of Aaron.",
   "next": "Search census schedules, marriage registers, vital certificates, land records, and cemetery registers. Add people only when their identity is supported.",
   "link": "https://www.sos.mo.gov/images/archives/deathcerts/1939/1939_00011362.PDF",
   "label": "Start with Roy's death certificate"
  },
  {
   "title": "Slavery and family history",
-  "text": "Original Anderson District probate records prove the 1845 appraisal and sale of enslaved people from Aaron Broyles’s estate. Our working reading counts 34 people and names many, including children. Page 90 explicitly records Cain’s purchase of Sam, his wife and child for $500. The 1850 Greene County slave schedule lists six unnamed enslaved people under Cain. There is no verified record of Roswell personally owning enslaved people. The Broyles connection remains a genealogical lead.",
+  "text": "Original Anderson District probate records prove the 1845 appraisal and sale of enslaved people from Aaron Broyles’s estate. Our working reading counts 34 people and names many, including children. Page 90 explicitly records Cain’s purchase of Sam, his wife and child for $500. The 1850 Greene County slave schedule lists six unnamed enslaved people under Cain. There is no verified record of Roswell personally owning enslaved people. Aaron’s equity petition also directly identifies Cain as his son. Emeline’s parentage and the full Broyles-to-Kingsley connection still need direct evidence.",
   "next": "Review ambiguous names with another reader; search Cain’s probate, tax and slave schedules, postwar records and Freedmen’s Bureau records for Sam and his family. Preserve and share the names responsibly; do not assume identities or fate.",
   "link": "https://www.familysearch.org/ark:/61903/3:1:939L-FFSC-VY?view=fullText&lang=en",
   "label": "Review original Cain purchase and certification"
@@ -2769,18 +3125,18 @@ const journal=[
   "label": "Official collection finding aid"
  },
  {
-  "title": "Potential Mayflower descent",
-  "text": "An 1878 county history names Chester B. as the son of Wareham and Urania. Two historical genealogies then point through Nathan, Salmon, Ezra, John Kingsley and Sarah Sabin to Mayflower passenger Francis Billington. The Mayflower Society confirms the Billington–Sabin family, but the intervening Kingsley links and conflicting dates must be verified before a claim of certified descent.",
-  "next": "Examine birth, marriage, church, probate and town records for each parent-child link, particularly Chester’s birthplace and the Kingsley–Sabin link.",
+  "title": "Mayflower descent — evidence audit",
+  "text": "The proposed line from Dr. Kirby Kingsley is Roy Craig → Worley Roswell → Roswell Erasmus → Chester B. → Wareham → Nathan → Salmon → Ezra → Sarah Sabin → Mary Billington → Francis Billington → John Billington. Kirby’s obituary and the 1939 and 1932 death certificates establish the recent three links. The UT finding aid names Roswell’s parents; 1878 and 1913 histories independently support Chester, Wareham and Nathan (the histories may share sources). The Windham birth indexes explicitly connect Nathan to Salmon and Lydia (1744/45), Salmon to Ezra and Elizabeth (1723), and the Rehoboth birth index connects Ezra to John and Sarah (1698). The 1686 marriage index and the 1882 Sabin genealogy establish that Sarah was Samuel Sabin and Mary Billington’s daughter; the official Mayflower Society lists the Billington–Sabin family. This is a strong candidate lineage, not a completed or approved society application.",
+  "next": "Obtain a primary guardianship, probate, family Bible or other record naming Roswell as Chester’s child; look for original evidence for Chester’s migration and the Wareham links. Confirm the published Silver Book (vol. 21) and privately document any living generations for a formal application.",
   "link": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-billington-family/",
-  "label": "Mayflower Society passenger genealogy"
+  "label": "Official Billington family genealogy"
  },
  {
-  "title": "Historic geography and property",
-  "text": "Shady Grove cemetery is mapped; the historic Chester Kingsley house is described at the fork of Hencoop and Cherokee creeks. Aaron Broyles lived near old Calhoun. The exact plantation name, boundaries and current ownership are not yet verified.",
-  "next": "Locate Anderson District real-estate equity file, deeds, plats and township maps. Correlate metes-and-bounds descriptions with historic stream names before identifying a parcel.",
-  "link": "https://www.andersoncounty.scgen.org/library/pdf-newsletters/2022/2022-07.pdf#page=6",
-  "label": "1928 township history reprint"
+  "title": "Original plantation plats found",
+  "text": "The 1847–48 Anderson equity petition identifies three tracts totaling 1,080 acres, and original 1846 surveys of the 493-acre Home Place and 175-acre Calhoun tract have been located. The Home Place map depicts roads, creeks, a church and academy; a later bond names James Madison Gambrell as a buyer. Calhoun corresponds to modern Shady Grove, about four miles east of Belton. The plantation footprint remains unverified. See Aaron’s profile or Family Places for the details and links.",
+  "next": "Use the survey bearings, neighboring owners, the 1850 Gambrell bond and county deed grantor/grantee indices to trace later conveyances and match modern parcel boundaries. Seek historical church records and maps.",
+  "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J94Q-T?view=fullText&lang=en",
+  "label": "1846 Home Place survey"
  },
  {
   "title": "Betty’s maternal Adkins branch",
@@ -2798,7 +3154,7 @@ const places=[
   "region": "Anderson County, South Carolina",
   "precision": "Mapped cemetery",
   "query": "34.537050,-82.437899",
-  "note": "The Broyles–Horton–Kingsley family plot sits east of Belton, near Shady Grove Baptist Church. The topographic cemetery point is distinct from the adjacent church. It is a burial site, not the plantation.",
+  "note": "The Broyles–Horton–Kingsley family plot sits east of Belton, near Shady Grove Baptist Church. The topographic cemetery point is distinct from the adjacent church. It is a burial site, not the plantation. Local history identifies this area as the former Calhoun settlement, and an 1846 Broyles home survey describes a nearby Baptist meeting house and academy. The precise church and home footprint have not been conclusively matched. Local history identifies this area as the former Calhoun settlement, and an 1846 Broyles home survey describes a nearby Baptist meeting house and academy. The precise church and home footprint have not been conclusively matched.",
   "persons": [
    "aaron",
    "fanny",
@@ -2809,16 +3165,19 @@ const places=[
   "sources": [
    "shadygrove",
    "shadytopo",
-   "creekhistory"
+   "creekhistory",
+   "calhounroad",
+   "shadychurch",
+   "broyleshomeplat"
   ]
  },
  {
   "id": "calhoun",
-  "label": "Aaron Broyles land near old Calhoun",
-  "region": "Anderson County, South Carolina",
-  "precision": "Approximate historical area",
-  "query": "Anderson County, South Carolina",
-  "note": "A historical account places Aaron and Frances’s early residence near old Calhoun; a compiled account reports 7,000 acres at his death. County-wide map only: exact tract, plantation name and boundaries have not yet been established.",
+  "label": "Aaron Broyles Home Place — historic Calhoun",
+  "region": "Shady Grove area, east of Belton, Anderson County, SC",
+  "precision": "Historic tract surveyed; modern footprint unresolved",
+  "query": "Shady Grove Baptist Church, 1201 Shady Grove Road, Belton, SC",
+  "note": "The estate petition describes the 493-acre Home Place, 175-acre Gambrell/Calhoun tract and 412-acre Campbell tract. Joseph Cox’s February 12, 1846 survey shows a road to Hamburg, Baptist meeting house, academy and adjoining land. Calhoun is now the Shady Grove area; the map points to the modern church as a geographic anchor, not the exact plantation home or boundaries. The 1850 sale bond names James Madison Gambrell. Total three described tracts: 1,080 acres.",
   "persons": [
    "aaron",
    "fanny",
@@ -2826,7 +3185,15 @@ const places=[
   ],
   "sources": [
    "aaronland",
-   "aaronequity"
+   "aaronequity",
+   "broylespartition",
+   "broyleshomeplat",
+   "broylescalhounplat",
+   "broylesgambrellbond",
+   "calhounroad",
+   "shadychurch",
+   "shady1833",
+   "reedcalhoun"
   ]
  },
  {
@@ -3300,6 +3667,20 @@ const places=[
   ],
   "sources": [
    "kirby"
+  ]
+ },
+ {
+  "id": "campbell-broyles",
+  "label": "Campbell tract — 412 acres",
+  "region": "Broadmouth Creek watershed, Anderson County, South Carolina",
+  "precision": "Historic watershed location; parcel not located",
+  "query": "Broad Mouth Creek, Anderson County, South Carolina",
+  "note": "The equity petition places the Campbell tract at the fork of the Middle and North forks of Broadmouth Creek. Neighboring landowners included Telford, Horton, Gambrell heirs, Wyatt and Cox. The map is a watershed search, not a verified parcel.",
+  "persons": [
+   "aaron"
+  ],
+  "sources": [
+   "broylespartition"
   ]
  }
 ];
