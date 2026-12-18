@@ -964,7 +964,7 @@ const sources={
   "title": "Amanda Jenkins — proposed parents",
   "type": "Contributed family tree · research lead",
   "url": "https://www.familysearch.org/en/tree/person/details/GNT9-MVQ",
-  "description": "The shared tree proposes Samuel Henry Jenkins and America V. Adkins, reportedly married May 31, 1848 in Morgan County. The census independently supports the proposed household; the marriage date, full names, maiden name and Amanda’s reported death year require originals.",
+  "description": "Shared genealogy proposes Samuel Henry Jenkins and America V. Adkins and reports Amanda died in 1886. Their 1848 original marriage and the three census household records independently substantiate their names, but Amanda’s reported death year needs an original. The May 31 marriage date previously shown in the tree conflicts with the original certification of August 31.",
   "person": "amanda"
  },
  "guionmiller": {
@@ -1008,6 +1008,62 @@ const sources={
   "url": "https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=7628919",
   "description": "New Milford probate file series, DGS 007628919, surnames Keeler through Loveridge, 1787–1880. Next search includes probate packets and local land or church records, as well as deeds in Pennsylvania where Wareham lived in the 1790s. No direct Chester relationship has been located here.",
   "person": "chester"
+ },
+ "jenkinsmarriage1848": {
+  "title": "1848 marriage register — Samuel H. Jenkins and America Adkins",
+  "type": "Original Morgan County marriage register · p. 92, image 80",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C91S-FQVF-B?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AQ2D4-262C&action=view&cc=1804888&lang=en",
+  "description": "The handwritten register names Samuel H. Jenkins and America Adkins. The officiant certifies the marriage on August 31, 1848. The left-hand column appears to record an August 5 license or fee entry. This explains the competing August 5 index; May 31 in the contributed tree is not supported by this original.",
+  "person": "samueljenkins"
+ },
+ "jenkins1850": {
+  "title": "1850 census — Jenkins and Adkins neighbors",
+  "type": "Original census · Morgan County, p. 275, image 316",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-68DS-STG?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AM65F-1F6&action=view&lang=en",
+  "description": "September 8, 1850: Samuel H. Jenkins, 23, farmer with real estate valued at $300, and America, 21, are household 696. Household 697, immediately following, is John M. Adkins, 44, Virginia-born farmer with $1,500 real estate, and Sarah, 43, Kentucky-born, with younger household members. Samuel is oddly recorded as Kentucky-born here, unlike later censuses. Neighboring Adkins households and an older woman Olivia (name reading approximate), 70, suggest further research. The enumeration does not explicitly state kinship.",
+  "person": "americajenkins"
+ },
+ "jenkins1870": {
+  "title": "1870 census — Amanda Jenkins at age 19",
+  "type": "Original census · Elliott County, p. 28, image 38",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6953-3QC?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMX7B-1Y1&action=view&cc=1438024&lang=en",
+  "description": "Samuel Jenkins, 47, Virginia-born farmer with $600 real estate and $200 personal estate; apparent wife indexed as Emerine, 40; Amanda, 19, keeping house; Maranda S., 17; Benjamin, 14, farm work; Julia, 9; Elizabeth, 8; John, 5; Jane, 2. All younger household members and apparent wife born Kentucky; all recorded white. The matching sibling names across 1860 and 1870, and Amanda’s 19 and 29 ages in 1870/1880, strongly support the identification.",
+  "person": "amanda"
+ },
+ "jenkins1880": {
+  "title": "1880 census — Samuel H. and America V. Jenkins",
+  "type": "Indexed census",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:MCCX-9RN",
+  "description": "Samuel H., 58, Virginia-born farmer, reports father born North Carolina, mother Virginia; America V., 53, Kentucky-born wife, both parents born Kentucky. Children include Julia, John L. and Penola. Both spouses recorded as white. This matches the earlier couple and helps distinguish same-name families.",
+  "person": "samueljenkins"
+ },
+ "johnjenkins1928": {
+  "title": "1928 death certificate — John Jinkins",
+  "type": "Original Kentucky death certificate · no. 26053",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-D93Z-L?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3ANS99-Z16&action=view&cc=1417491&lang=en",
+  "description": "Morgan County, died April 17, 1928, age 63; postmaster (handwritten occupation; exact wording uncertain); parents Samuel Jinkins, born Virginia, and America Adkins, born Elliott County, Kentucky per informant. Wife Nancy M. Jinkins. Cause recorded as liver trouble. His age and parents match John in the 1870 household and John L. in 1880.",
+  "person": "americajenkins"
+ },
+ "johnadkins1823": {
+  "title": "1823 Pike County marriage return — John and Sary Adkins",
+  "type": "Original marriage record · image 45",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S7-7WFH?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AFWBM-SVW&action=view&cc=1674849&lang=en",
+  "description": "A Pike County marriage return states that John Adkins and Sary Adkins were married August 14, 1823. Both surnames are Adkins. The record matches the proposed couple by names and timing; it does not identify their daughter America.",
+  "person": "johnmadkins"
+ },
+ "johnadkinstree": {
+  "title": "John Morgan Adkins — compiled family research",
+  "type": "Secondary genealogy · research lead",
+  "url": "https://adkinsmetcalffamily.wordpress.com/2009/01/19/john-morgan-adkins-1806-1865/",
+  "description": "This family history lists America V. Adkins as the daughter of John Morgan Adkins and Sarah Adkins. Gives John’s parents as Thomas Adkins and Olivia Morgan; death February 1865, second marriage in 1853. These are leads; verify relationships with estate, deed and other contemporary records. The location for the 1823 marriage is misstated in this account; original record is Pike County.",
+  "person": "johnmadkins"
+ },
+ "henryjenkinslead": {
+  "title": "Samuel Henry Jenkins — earlier ancestry hypothesis",
+  "type": "Contributed tree · unproved",
+  "url": "https://www.familysearch.org/en/tree/person/details/KCZJ-Z9V",
+  "description": "Shared genealogy proposes Henry B. Jenkins Jr. and Sarah “Sally” Peters as Samuel’s parents. His 1880 census states his father was born North Carolina and mother Virginia; an original record connecting Samuel to these proposed parents has not been located. Do not rely on unrelated Virginia Samuel Jenkins census records.",
+  "person": "samueljenkins"
  }
 };
 const certificateImages={
@@ -1840,17 +1896,17 @@ const people=[
  {
   "id": "amanda",
   "name": "Amanda S. “Mandy” Jenkins",
-  "dates": "Born c. 1851–1853",
+  "dates": "Born c. 1851",
   "branch": "b",
   "x": 970,
   "y": 148,
-  "status": "Strongly supported · ancestry lead",
+  "status": "Strongly supported",
   "spouse": "john",
-  "bio": "The 1880 census records Amanda, 29, as the Kentucky-born wife of John M. Phipps and mother of infant Inna. In 1874 and 1875, Elliott County birth indexes explicitly identify her as Amanda S. Jenkins. The original 1915 death certificate of daughter Loretta (apparently Maretta in the 1880 census) and another son’s 1948 death index corroborate her maiden name. A promising 1860 Morgan County census records a seven-year-old Amanda S. Jenkins with Samuel and America Jenkins. Their birthplaces match Amanda’s reported parental birthplaces in 1880. Family tradition remembers her as Flying Feather; no contemporary record yet confirms that name or Native ancestry.",
+  "bio": "Amanda S. Jenkins was 19 in the 1870 Elliott County census in the household of Samuel Jenkins and his wife, indexed as Emerine, with her siblings. The same family appears in Morgan County in 1860. Ten years later she was 29, wife of John M. Phipps and mother of infant Inna. Elliott County birth registrations for two daughters and a 1915 death certificate corroborate her maiden name. The 1848 marriage register proves Samuel H. Jenkins married America Adkins, confirming the couple’s identity, and their son John’s 1928 death certificate names both. The census series strongly supports Amanda’s parentage, though no explicit birth or death record naming her parents has yet been found. Family tradition remembers Amanda as Flying Feather, but the nickname and Native ancestry remain unverified.",
   "facts": [
    [
     "Birth",
-    "c. 1851–1853 · Kentucky (census age variation)"
+    "c. 1851 · Kentucky; age 19 in 1870 and 29 in 1880"
    ],
    [
     "Spouse",
@@ -1870,7 +1926,7 @@ const people=[
    ],
    [
     "Possible parents",
-    "Samuel Jenkins and America (possibly Adkins) Jenkins; 1860 household and matching birthplaces"
+    "Samuel H. Jenkins and America V. Adkins — strongly supported by correlated census and family records"
    ],
    [
     "Dawes card 3212",
@@ -1879,6 +1935,10 @@ const people=[
    [
     "1880 census classification",
     "White; does not establish or exclude distant Native ancestry"
+   ],
+   [
+    "Occupation in 1870",
+    "Keeping house in her parents’ Elliott County household"
    ]
   ],
   "sources": [
@@ -1893,9 +1953,14 @@ const people=[
    "maretta1915",
    "deewhite1948",
    "amandatree",
-   "guionmiller"
+   "guionmiller",
+   "jenkins1850",
+   "jenkins1870",
+   "jenkinsmarriage1848",
+   "johnjenkins1928",
+   "jenkins1880"
   ],
-  "note": "Amanda’s maiden name is now independently documented. The proposed parents are strong candidates, not yet directly proven; her nickname and Native ancestry remain family oral history. Dawes card 3212 refers to another Amanda Jenkins. Tribal citizenship is a separate determination made by the tribe.",
+  "note": "The 1860 and 1870 censuses place Amanda in the same family, and her 1870 and 1880 ages match exactly. This is strong correlated evidence of her parentage, not an explicit vital record of Amanda’s birth. Dawes card 3212 refers to a different Amanda Jenkins. No Native ancestry or tribal citizenship has yet been established.",
   "places": [
    "magoffin",
    "morgan-county",
@@ -1922,6 +1987,14 @@ const people=[
      "dawes",
      "guionmiller",
      "amanda1880"
+    ]
+   },
+   {
+    "title": "Amanda in the summer of 1870",
+    "text": "At age 19 she was recorded keeping house. Her sister Maranda, 17, also kept house; Benjamin, 14, worked on the farm. Four younger children were at home. Samuel owned real estate valued at $600 and personal property at $200. This is a snapshot of the family about four years before Amanda’s first documented birth registration with John Phipps.",
+    "sources": [
+     "jenkins1870",
+     "amanda1874"
     ]
    }
   ]
@@ -4078,16 +4151,16 @@ const people=[
  },
  {
   "id": "samueljenkins",
-  "name": "Samuel Jenkins",
-  "dates": "Born c. 1823",
+  "name": "Samuel H. Jenkins",
+  "dates": "Born c. 1822–1827 · died c. 1890 (reported)",
   "branch": "b",
-  "status": "Research lead · candidate parent",
+  "status": "Strongly supported · earlier ancestry lead",
   "spouse": "americajenkins",
-  "bio": "A farmer in District 1 of Morgan County, Kentucky, in 1860, aged 37 and born in Virginia. He headed the household containing seven-year-old Amanda S. Jenkins. Adult Amanda Phipps reported her father was born Virginia. This is a compelling but not definitive parentage lead.",
+  "bio": "An eastern Kentucky farmer, Samuel H. Jenkins married America Adkins in Morgan County on August 31, 1848. In 1850 they were enumerated next to John M. and Sarah Adkins. His real estate was valued at $300. The 1860 and 1870 censuses identify him in the same household as Amanda and her siblings; by 1870 his real estate was valued at $600, with $200 personal property. In 1880 he was 58, born Virginia, and reported his father was born North Carolina and mother Virginia. The 1850 census instead reports Kentucky and a younger age. Son John’s 1928 death certificate corroborates Samuel’s name and Virginia birthplace. The commonly reported full middle name Henry and birth/death dates remain to be confirmed.",
   "facts": [
    [
     "Birth",
-    "c. 1823 · Virginia (1860 census)"
+    "c. 1822–1827 (ages vary); Virginia in 1860, 1870 and 1880; Kentucky in 1850"
    ],
    [
     "Occupation",
@@ -4100,48 +4173,178 @@ const people=[
    [
     "Name",
     "Samuel Henry is reported in a contributed tree; middle name unverified"
+   ],
+   [
+    "Marriage",
+    "August 31, 1848 · Morgan County, Kentucky (original register)"
+   ],
+   [
+    "Property",
+    "1850: $300 real estate; 1870: $600 real estate and $200 personal estate"
+   ],
+   [
+    "Parents’ birthplaces",
+    "Father North Carolina; mother Virginia (1880 census)"
    ]
   ],
   "sources": [
    "amanda1860",
    "amanda1880",
-   "amandatree"
+   "amandatree",
+   "jenkinsmarriage1848",
+   "jenkins1850",
+   "jenkins1870",
+   "jenkins1880",
+   "johnjenkins1928",
+   "henryjenkinslead"
   ],
-  "note": "The 1860 census establishes the household but does not enumerate parent-child relationships. No Native ancestry or tribal affiliation has been established.",
+  "note": "The 1848 marriage and census series establish this person’s identity and his strong relationship to Amanda. The earlier proposed parents Henry B. Jenkins Jr. and Sarah Peters are not linked by a verified record; leave that connection unproven.",
   "places": [
-   "morgan-county"
+   "morgan-county",
+   "elliott-county"
   ]
  },
  {
   "id": "americajenkins",
-  "name": "America Jenkins",
-  "dates": "Born c. 1827",
+  "name": "America V. Adkins Jenkins",
+  "dates": "Born c. 1827 · after 1880",
   "branch": "b",
-  "status": "Research lead · candidate parent",
+  "status": "Strongly supported · earlier ancestry lead",
   "spouse": "samueljenkins",
-  "bio": "America was recorded as 33, born Kentucky, in Samuel Jenkins’s 1860 Morgan County household. The younger Amanda S. Jenkins in the same household matches the adult Amanda’s name and reported maternal birthplace. The contributed tree identifies her as America V. Adkins, but an original marriage record is still needed.",
+  "bio": "America Adkins married Samuel H. Jenkins in Morgan County on August 31, 1848, as certified in the original marriage register. In 1850 the young couple were next to John M. and Sarah Adkins, strongly supporting the proposal that these neighbors were America’s parents. She appears in the 1860 household with Amanda at age seven, and the 1870 household lists Amanda at nineteen (wife’s name indexed as Emerine). The 1880 census records America V., 53, born Kentucky, with both parents born Kentucky. Her son John’s 1928 death certificate independently confirms her maiden name. Her exact birthplace and death date are not verified.",
   "facts": [
    [
     "Birth",
     "c. 1827 · Kentucky (1860 census)"
    ],
    [
-    "Possible maiden name",
-    "Adkins, not yet confirmed"
+    "Maiden name",
+    "Adkins — confirmed by 1848 original marriage and son’s 1928 death certificate"
    ],
    [
-    "Possible marriage",
-    "May 31, 1848 · Morgan County (compiled family tree)"
+    "Marriage",
+    "August 31, 1848 · Morgan County, Kentucky (confirmed)"
+   ],
+   [
+    "Parents’ birthplaces",
+    "Both Kentucky, according to 1880 census; John M. Adkins recorded Virginia-born in 1850, a discrepancy"
    ]
   ],
   "sources": [
    "amanda1860",
    "amanda1880",
-   "amandatree"
+   "amandatree",
+   "jenkinsmarriage1848",
+   "jenkins1850",
+   "jenkins1870",
+   "jenkins1880",
+   "johnjenkins1928",
+   "johnadkins1823",
+   "johnadkinstree"
   ],
-  "note": "The 1860 census establishes the household but does not enumerate parent-child relationships. No Native ancestry or tribal affiliation has been established.",
+  "note": "John and Sarah are compelling candidate parents because of the 1850 census proximity and compiled records, but the 1880 census says America’s father was born Kentucky, while John was recorded Virginia-born in 1850. This conflict and lack of explicit kinship mean the relationship remains proposed.",
   "places": [
-   "morgan-county"
+   "morgan-county",
+   "elliott-county"
+  ],
+  "parents": [
+   "johnmadkins",
+   "sarahadkins"
+  ],
+  "parentLead": true,
+  "stories": [
+   {
+    "title": "A new marriage record solves a date conflict",
+    "text": "The original Morgan County register distinguishes the August license entry from the marriage certification on August 31, 1848. The 1850 census shows the couple next to John and Sarah Adkins, while the 1928 certificate of their son reaffirms America’s maiden name.",
+    "sources": [
+     "jenkinsmarriage1848",
+     "jenkins1850",
+     "johnjenkins1928"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "johnmadkins",
+  "name": "John M. Adkins",
+  "dates": "c. 1806–1865 (death reported)",
+  "branch": "b",
+  "status": "Research lead · candidate parent",
+  "spouse": "sarahadkins",
+  "bio": "Virginia-born farmer John M. Adkins, age 44, was recorded in 1850 with Sarah, 43, and a large family, immediately next to Samuel H. and America Jenkins. His property was valued at $1,500. A Pike County marriage return records John Adkins marrying Sary Adkins August 14, 1823. Compiled genealogy places America among their children and proposes Thomas Adkins and Olivia Morgan as John’s parents. An older woman whose name looks like Olivia Adkins, aged 70, appears in a nearby Adkins household in the 1850 census; that is a lead, not proven parentage.",
+  "facts": [
+   [
+    "Birth",
+    "c. 1806 · Virginia (1850 census)"
+   ],
+   [
+    "Occupation",
+    "Farmer"
+   ],
+   [
+    "Property",
+    "$1,500 real estate in 1850"
+   ],
+   [
+    "Possible marriage",
+    "August 14, 1823 · Pike County to Sary Adkins"
+   ],
+   [
+    "Possible parents",
+    "Thomas Adkins and Olivia Morgan (unverified compiled genealogy)"
+   ],
+   [
+    "Death",
+    "1865 in Morgan County (compiled; original pending)"
+   ]
+  ],
+  "note": "The relationship to America is strongly suggested by proximity and submitted family history, not an explicit record. America’s 1880 report of a Kentucky-born father conflicts with John’s Virginia birthplace.",
+  "places": [
+   "morgan-county",
+   "pike-county"
+  ],
+  "sources": [
+   "jenkins1850",
+   "johnadkins1823",
+   "johnadkinstree",
+   "jenkins1880"
+  ]
+ },
+ {
+  "id": "sarahadkins",
+  "name": "Sarah “Sary” Adkins",
+  "dates": "Born c. 1807 · died c. 1852 (reported)",
+  "branch": "b",
+  "status": "Research lead · candidate parent",
+  "spouse": "johnmadkins",
+  "bio": "Sarah Adkins, 43 and Kentucky-born, appears in the 1850 household of John M. Adkins, next to the young Jenkins couple. The original 1823 Pike County marriage return names John Adkins and Sary Adkins. The same maiden and married surname is explicitly recorded. A compiled Adkins genealogy proposes that America is their daughter.",
+  "facts": [
+   [
+    "Birth",
+    "c. 1807 · Kentucky (1850 census)"
+   ],
+   [
+    "Possible marriage",
+    "August 14, 1823 · Pike County, John Adkins and Sary Adkins"
+   ],
+   [
+    "Residence",
+    "Morgan County, Kentucky (1850)"
+   ],
+   [
+    "Death",
+    "c. 1852 reported; original not yet obtained"
+   ]
+  ],
+  "note": "The 1823 return corroborates the names and surname, but a direct record naming America as their daughter is still sought.",
+  "places": [
+   "morgan-county",
+   "pike-county"
+  ],
+  "sources": [
+   "jenkins1850",
+   "johnadkins1823",
+   "johnadkinstree"
   ]
  }
 ];
@@ -4155,10 +4358,10 @@ const journal=[
  },
  {
   "title": "The Flying Feather tradition",
-  "text": "Two Elliott County birth indexes explicitly name Amanda S. Jenkins; a 1915 original death certificate of her daughter corroborates the maiden name. The 1860 Morgan County census places a similarly aged Amanda S. Jenkins with Samuel and America Jenkins, matching her 1880 recorded parental birthplaces. The proposed parents are strong leads. Dawes card 3212 names a different Amanda, approximately 20 years younger; neither the family nickname Flying Feather nor Cherokee ancestry has been independently verified.",
-  "next": "Obtain John’s full Union pension and Inness’s death certificate; seek the Jenkins–Adkins marriage record and trace the family through eastern Kentucky records. Search Eastern Cherokee applications, including rejected and collateral claims.",
-  "link": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB9J-9VH7?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMZBX-BYP&action=view&cc=1473181&lang=en",
-  "label": "Original 1860 Jenkins household census"
+  "text": "Two Elliott County birth indexes name Amanda S. Jenkins; a 1915 original death certificate of her daughter corroborates the maiden name. The 1860 and 1870 census series finds Amanda with Samuel and America Jenkins; Amanda is 19 in 1870, 29 in 1880. The original August 31, 1848 marriage register confirms Samuel H. Jenkins married America Adkins. Their son’s 1928 death certificate independently identifies both parents. John M. and Sarah Adkins are compelling candidate parents of America; they appear in the next 1850 household, although her 1880 recorded father’s birthplace conflicts with John’s. Dawes card 3212 names a different Amanda. Flying Feather and Cherokee ancestry remain unverified.",
+  "next": "Obtain John Phipps’s full Union pension and Inness’s death certificate; locate documents explicitly naming Amanda’s parents, the Adkins heirs, and Samuel’s parents. Explore Guion Miller Eastern Cherokee applications without assuming a match.",
+  "link": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6953-3QC?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMX7B-1Y1&action=view&cc=1438024&lang=en",
+  "label": "Original 1870 census — Amanda, age 19"
  },
  {
   "title": "The Blanton bourbon question",
@@ -4243,6 +4446,13 @@ const journal=[
   "next": "Locate the complete military pension file through NARA. Compare the original marriage testimony, birth records and applications with the family’s known relationships.",
   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3MS-43QF-5?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3A7BLH-ZRZM&action=view&cc=2968245&lang=en",
   "label": "Original VA pension index card"
+ },
+ {
+  "title": "Jenkins–Adkins ancestry — 1848 marriage and 1850 neighbors",
+  "text": "Samuel H. Jenkins and America Adkins married August 31, 1848 according to the officiant’s certificate in the original register. The 1850 census shows their household immediately before John M. and Sarah Adkins, proposed parents of America. The original 1823 Pike County register records John Adkins marrying Sary Adkins. Other nearby Adkins households include an older woman who appears to be Olivia Adkins. These records make the earlier ancestry worth targeting, but do not independently establish every relationship.",
+  "next": "Look for deeds, estate distributions, marriage bonds and collateral children’s death certificates for the proposed Adkins relationships. Verify the Kentucky versus Virginia parental birthplace discrepancy.",
+  "link": "https://www.familysearch.org/ark:/61903/3:1:S3HT-68DS-STG?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AM65F-1F6&action=view&lang=en",
+  "label": "1850 census — adjacent Jenkins and Adkins households"
  }
 ];
 const places=[
@@ -4909,16 +5119,21 @@ const places=[
   "region": "Morgan County, Kentucky",
   "precision": "County / historical district",
   "query": "West Liberty, Morgan County, Kentucky",
-  "note": "1860 Jenkins household, West Liberty post office, District 1; John Phipps’s 1890 veterans schedule at Elk Fork. The marker is approximate, not a surveyed household location.",
+  "note": "1860 Jenkins household, West Liberty post office, District 1; John Phipps’s 1890 veterans schedule at Elk Fork. The marker is approximate, not a surveyed household location. Samuel and America married here in 1848, were enumerated next to John and Sarah Adkins in 1850, and their son John died here in 1928.",
   "persons": [
    "amanda",
    "samueljenkins",
    "americajenkins",
-   "john"
+   "john",
+   "johnmadkins",
+   "sarahadkins"
   ],
   "sources": [
    "amanda1860",
-   "john1890"
+   "john1890",
+   "jenkinsmarriage1848",
+   "jenkins1850",
+   "johnjenkins1928"
   ]
  },
  {
@@ -4927,14 +5142,33 @@ const places=[
   "region": "Kentucky",
   "precision": "County",
   "query": "Elliott County, Kentucky",
-  "note": "John M. Phipps and Amanda S. Jenkins recorded births of daughters in 1874 and 1875. Exact birth locations are unverified.",
+  "note": "John M. Phipps and Amanda S. Jenkins recorded births of daughters in 1874 and 1875. Exact birth locations are unverified. The 1870 census records Amanda, age 19, in the Jenkins household here.",
   "persons": [
    "amanda",
-   "john"
+   "john",
+   "samueljenkins",
+   "americajenkins"
   ],
   "sources": [
    "amanda1874",
-   "amanda1875"
+   "amanda1875",
+   "jenkins1870"
+  ]
+ },
+ {
+  "id": "pike-county",
+  "label": "Pike County",
+  "region": "Kentucky",
+  "precision": "County",
+  "query": "Pike County, Kentucky",
+  "note": "The August 14, 1823 original marriage return records John Adkins and Sary Adkins here; proposed parents of America, relationship still under investigation.",
+  "persons": [
+   "johnmadkins",
+   "sarahadkins"
+  ],
+  "sources": [
+   "johnadkins1823",
+   "johnadkinstree"
   ]
  }
 ];
