@@ -1,1399 +1,1553 @@
 "use strict";
 // Deceased-person-only dataset. Uncertain claims retain labels.
 const sources={
- "kirby": {
-  "title": "Kirby Kingsley — obituary",
-  "type": "Published obituary",
-  "url": "https://www.tributearchive.com/obituaries/733531/Dr-Kirby-Kingsley",
-  "description": "Confirms his parents, wife, Navy service, dental career and interment in Sarcoxie.",
-  "person": "kirby"
- },
- "betty": {
-  "title": "Betty Jean Kingsley — obituary",
-  "type": "Published obituary",
-  "url": "https://stjosephpost.com/posts/bdbbc5b8-8980-42ab-9309-e1fe7fcbe8e4",
-  "description": "Confirms her parents, marriage, dates of life and family and community activities.",
-  "person": "betty"
- },
- "roy": {
-  "title": "Roy C. Kingsley — death certificate",
-  "type": "Original record · 1939",
-  "url": "https://www.sos.mo.gov/images/archives/deathcerts/1939/1939_00011362.PDF",
-  "description": "Born March 13, 1883 in Greeneville, Tennessee; died February 24, 1939 in Lawrence County, Missouri. His father is recorded as Worley Roswell Kingsley and mother as Lou Craig.",
-  "person": "roy"
- },
- "rosa": {
-  "title": "Rosa Nell Kingsley — death certificate",
-  "type": "Original record · 1971",
-  "url": "https://www.sos.mo.gov/images/archives/deathcerts/1971/1971_00036447.PDF",
-  "description": "Born December 25, 1884 in Missouri; died September 10, 1971 in Jasper County. Her parents are recorded as C. C. Cantwell and Martha Smith.",
-  "person": "rosa"
- },
- "worley": {
-  "title": "Worley Roswell Kingsley — death certificate",
-  "type": "Original record · 1932",
-  "url": "https://www.sos.mo.gov/images/archives/deathcerts/1932/1932_00037058.PDF",
-  "description": "Born March 9, 1862 in Greeneville, Tennessee; died November 17, 1932 in Lawrence County, Missouri. His parents are recorded as Roswell Kingsley and Nannie Worley. His wife is listed as Lou Kingsley.",
-  "person": "worley"
- },
- "love": {
-  "title": "A Civil War love letter",
-  "type": "Tennessee State Library & Archives",
-  "url": "https://tslablog.blogspot.com/2013/02/love-letters-from-tsla.html",
-  "description": "The archive describes eight letters written by Roswell to Nannie and reproduces one. His pension file also contains marriage and military documents.",
-  "person": "roswell"
- },
- "pension": {
-  "title": "Nannie Kingsley — pension application no. 5576",
-  "type": "Archival collection · 1914 application",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GGYD-9FHL?i=2427&cc=1874474",
-  "description": "The file has been located and inspected. It contains the couple’s marriage certificate, several 1863 letters, Nannie’s 1914 account, a War Department service report and her son’s 1915 correspondence.",
-  "person": "nannie"
- },
- "marriage": {
-  "title": "Roswell and Nannie — marriage certificate",
-  "type": "Certified copy · July 29, 1914",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GGYD-9X5N?i=2430&cc=1874474",
-  "description": "Jefferson County, Tennessee marriage record, book 2, page 158: Roswell E. Kingsley and Nannie Worley were married October 24, 1857. This certified copy was submitted with the pension application.",
-  "person": "nannie"
- },
- "war": {
-  "title": "Roswell E. Kingsley — War Department response",
-  "type": "Official service record · September 11, 1914",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9GYD-9XB2?i=2446&cc=1874474",
-  "description": "The Adjutant General’s Office identifies R. E. Kingsley as a captain in Company G, 12th Georgia Cavalry, also recorded as 4th Georgia Cavalry and Avery’s Georgia Cavalry Regiment, Confederate States Army. It notes his 1862 enlistment and later departure from the rolls.",
-  "person": "roswell"
- },
- "nannieletter": {
-  "title": "Nannie's letter to the pension board",
-  "type": "Personal statement · September 1, 1914",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GGYD-9FHL?i=2427&cc=1874474",
-  "description": "Nannie describes her family’s move from Greeneville in 1860, Roswell’s service, pneumonia and lingering illness, and her own poor health. Her account explains why she submitted his letters and requested assistance.",
-  "person": "nannie"
- },
- "worleypension": {
-  "title": "Rev. Worley R. Kingsley — letter defending his mother's claim",
-  "type": "Personal correspondence · January 18, 1915",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9GYD-9FQ8?i=2451&cc=1874474",
-  "description": "Writing from Leesburg, Florida, Worley describes the difficulty of finding surviving witnesses to his father’s service and asks for prompt help for his elderly, infirm mother. The next page is signed Rev. W. R. Kingsley.",
-  "person": "worley"
- },
- "ut": {
-  "title": "Roswell Kingsley Collection — University of Tennessee",
-  "type": "Archival finding aid · MS-0003",
-  "url": "https://scout.lib.utk.edu/repositories/2/resources/150",
-  "description": "25 letters, 1850–1885, in four folders. The biographical note names Chester and Emeline Kingsley as Roswell’s parents and gives birth and death dates; original manuscripts still to obtain.",
-  "person": "roswell"
- },
- "blanton": {
-  "title": "Blanton/Phipps family tree lead",
-  "type": "Secondary genealogy · needs verification",
-  "url": "https://ancestors.familysearch.org/en/K63Y-LCM",
-  "description": "A shared genealogy profile identifies William Benjamin Blanton, Inness Phipps and Warnie Hager Blanton. Original records are needed to establish the connection.",
-  "person": "warnie"
- },
- "phipps": {
-  "title": "John M. Phipps of Magoffin County",
-  "type": "Secondary research · record leads",
-  "url": "https://phippsgenealogy.wordpress.com/2014/07/24/john-m-phipps-magoffin-co-kentucky/",
-  "description": "Genealogical research points to census entries, Inness's death certificate and John's Civil War pension index. Verify the originals.",
-  "person": "john"
- },
- "dawes": {
-  "title": "Dawes card 3212 — different Amanda Jenkins",
-  "type": "Official enrollment index · identity excluded",
-  "url": "https://www.okhistory.org/research/dawesresults?cardgroup=by+Blood&cardnum=3212&tribe=Cherokee",
-  "description": "This Cherokee-by-blood household lists Amanda Jenkins, age 30 around the time of the Dawes enrollment, alongside David E. Jenkins and children. Our Kentucky Amanda was already 29 in 1880, married to John M. Phipps. Dates and household do not match. The card does not support a Cherokee connection for this family.",
-  "person": "amanda"
- },
- "roswellparents": {
-  "title": "Roswell Kingsley — compiled biography",
-  "url": "https://greenpickup.us/getperson.php?personID=I1142&tree=Pickel_Bartlett",
-  "description": "Identifies Chester Kingsley and Frances Emeline Broyles as parents; cites an 1850 census household of Cain and Lucinda Broyles. The 1850 census does not state relationships.",
-  "person": "roswell",
-  "type": "Compiled genealogy · verify originals"
- },
- "chester": {
-  "title": "Chester B. Kingsley — compiled profile",
-  "url": "https://greenpickup.us/getperson.php?personID=I1141&tree=Pickel_Bartlett",
-  "description": "Lists Wareham Kingsley and Urania Terrell as Chester’s parents; verify underlying sources.",
-  "person": "chester",
-  "type": "Compiled genealogy · verify originals"
- },
- "frances": {
-  "title": "Frances Emeline Broyles — family records",
-  "url": "https://greenpickup.us/getperson.php?personID=I1134&tree=Pickel_Bartlett",
-  "description": "Identifies Cain Broyles and Lucinda Nash as her parents and Chester Kingsley as her husband.",
-  "person": "emeline",
-  "type": "Compiled genealogy · verify originals"
- },
- "cain": {
-  "title": "Cain Broyles — Broyles/Briles genealogy",
-  "url": "https://www.directlinesoftware.com/BroylesBriles/130.htm",
-  "description": "Cites marriage notices, census records and published family histories; identifies Aaron Broyles and Frances Reed and their granddaughter Emeline Frances.",
-  "person": "cain",
-  "type": "Compiled genealogy · verify originals"
- },
- "aaron": {
-  "title": "Aaron Broyles — census and estate record extracts",
-  "url": "https://www.directlinesoftware.com/BroylesBriles/47.htm",
-  "description": "Compiled research reports 3 enslaved people in 1800, 9 in 1810, 24 in 1820, 22 in 1830 and 33 in 1840; his December 1845 estate included about 36 enslaved people. Cites Anderson County estates and inventories. Original records should be examined.",
-  "person": "aaron",
-  "type": "Published research citing original records"
- },
- "adam": {
-  "title": "Adam Broyles — wills, deeds and genealogy",
-  "url": "https://www.directlinesoftware.com/BroylesBriles/16.htm",
-  "description": "Identifies Hans Jacob Broyle and Maria Catharina Fleischmann; Aaron is named among Adam’s children. The wife Mary’s maiden surname is unresolved.",
-  "person": "adam",
-  "type": "Published research citing original records"
- },
- "adamwill": {
-  "title": "Adam Broyles — 1782 will abstract",
-  "url": "https://tngenweb.org/washington/records-data/index-to-wills-and-inventories/will-books-1-2/",
-  "description": "Washington County will book 1, pp. 4–5; names sons Aron and Joshua.",
-  "person": "adam",
-  "type": "Abstract of original will"
- },
- "jacob": {
-  "title": "Hans Jacob Broyle — German and Virginia records",
-  "url": "https://www.directlinesoftware.com/BroylesBriles/3.htm",
-  "description": "Cites German church registers and the 1763 Virginia will naming children, including Adam.",
-  "person": "jacob",
-  "type": "Published research citing original records"
- },
- "johannes": {
-  "title": "Johannes Broyle — 1717 emigration",
-  "url": "https://www.directlinesoftware.com/BroylesBriles/1.htm",
-  "description": "Cites church records from Dußlingen and Ötisheim and Virginia land and probate records. Johannes and Ursula migrated to Virginia in 1717.",
-  "person": "johannes",
-  "type": "Published research citing original records"
- },
- "conrad": {
-  "title": "Conrad Breyel — Dußlingen church registers",
-  "url": "https://www.directlinesoftware.com/BroylesBriles/5529.htm",
-  "description": "Names Martin Breyel and Anna Dürr as parents, Margaretha Schelling as wife, and Johannes as son.",
-  "person": "conrad",
-  "type": "Compiled transcription of parish registers"
- },
- "martin": {
-  "title": "Martin Breyel — Dußlingen church registers",
-  "url": "https://www.directlinesoftware.com/BroylesBriles/5542.htm",
-  "description": "Gives Martin’s 1646 marriage to Anna Dürr and son Conrad’s 1652 birth; names Hans Breyel as father.",
-  "person": "martin",
-  "type": "Compiled transcription of parish registers"
- },
- "hans": {
-  "title": "Hans Breyel — earliest family record",
-  "url": "https://www.directlinesoftware.com/BroylesBriles/5551.htm",
-  "description": "Marriage entries reportedly confirm Hans as father of Martin. His widow Anna may not have been Martin’s mother.",
-  "person": "hans",
-  "type": "Compiled transcription of parish registers"
- },
- "nash": {
-  "title": "Lucinda Nash — compiled pedigree",
-  "url": "https://gw.geneanet.org/tdowling?lang=en&n=nash&oc=1&p=lucinda",
-  "description": "Proposes John Nash and Mary Harrison Long as parents. This is a contributed tree, not proof.",
-  "person": "lucinda",
-  "type": "Compiled genealogy · verify originals"
- },
- "census1940": {
-  "title": "1940 federal census — Warnie H. Blanton household",
-  "type": "Indexed census record",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:KWFM-GZM",
-  "description": "Warnie, age 40, born Kentucky, lived in Fairfield Township, Highland County, Ohio, with his wife Bertha. Their Ohio-born daughter Betty Jean, age 10, is explicitly recorded. Prior residence in 1935: Mount Sterling, Kentucky.",
-  "person": "warnie"
- },
- "williamtree": {
-  "title": "William Benjamin Blanton — compiled profile",
-  "url": "https://www.ancestry.com/genealogy/records/william-benjamin-blanton-24-1vqvtv",
-  "description": "Names James H. Blanton and Lear Hensley as parents; gives conflicting birth year relative to other trees.",
-  "person": "william",
-  "type": "Compiled genealogy · verify originals"
- },
- "marthatree": {
-  "title": "Martha A. Blanton — sibling profile",
-  "url": "https://ancestors.familysearch.org/en/L1J2-XFL/martha-a.-blanton-1878-1927",
-  "description": "Lists the same parents and brother William Benjamin Blanton; references 1880 and 1900 census records.",
-  "person": "william",
-  "type": "Compiled genealogy · verify originals"
- },
- "jamesbl": {
-  "title": "James H. Blanton — compiled profile",
-  "url": "https://www.ancestry.com/genealogy/records/james-h-blanton-24-hlzdt",
-  "description": "Proposes John Newton Blanton and Sarah Sally Simpson as his parents.",
-  "person": "jamesbl",
-  "type": "Compiled genealogy · verify originals"
- },
- "newton": {
-  "title": "John Newton Blanton — compiled profile",
-  "url": "https://www.ancestry.com.au/genealogy/records/john-newton-blanton-24-8s8vh",
-  "description": "Lists James D. Blanton and Margaret Trimm as parents; reports birth 1817 Tennessee.",
-  "person": "newton",
-  "type": "Compiled genealogy · verify originals"
- },
- "hensley": {
-  "title": "Stephen Hensley — compiled profile",
-  "url": "https://ancestors.familysearch.org/en/GMNJ-LNT/stephen-hensley-1826-1893",
-  "description": "Lists Stephen and Mary Ann Howard’s daughter Lear, and Stephen’s parents Isaac Hensley and Rebecca Crum. References 1850 census and 1846 marriage.",
-  "person": "stephen",
-  "type": "Compiled genealogy · verify originals"
- },
- "phippsparents": {
-  "title": "John and Cynthia Phipps — compiled family tree",
-  "url": "https://www.wikitree.com/wiki/Phipps-365",
-  "description": "Lists John and Cynthia Howard Phipps, married 1825, as parents of John Martin Phipps. The original records need verification.",
-  "person": "johnsr",
-  "type": "Compiled genealogy · verify originals"
- },
- "bourbon": {
-  "title": "Albert Bacon Blanton — biographical research",
-  "url": "https://sippinghistory.wordpress.com/2022/01/30/colonel-albert-bacon-blanton-biography/",
-  "description": "Identifies Albert’s parents as Benjamin Harrison Blanton and Alice Elizabeth Bacon Blanton. No demonstrated link to Betty’s proposed line.",
-  "person": "betty",
-  "type": "Secondary biography"
- },
- "aaronhistory": {
-  "title": "Horton family history — historical account",
-  "url": "https://www.seekingmyroots.com/members/files/G003488.pdf#page=183",
-  "description": "Describes Aaron Broyles as a planter and enslaver; independently corroborates the historical context, but is not itself a slave schedule.",
-  "person": "aaron",
-  "type": "Published family history"
- },
- "cainslave": {
-  "title": "1850 Greene County, Tennessee — slave schedule",
-  "url": "https://tngenweb.org/tncolor/1850-greene-county-slave-census/",
-  "type": "Transcription of federal census",
-  "description": "Page 877, right-hand lines 33–38, lists six enslaved Black people under Cain Broyles: a woman aged 50, men aged 23 and 22, a woman aged 21, and boys aged 3 and 1. Their names were not recorded in this schedule. The original image should be checked against the transcription.",
-  "person": "cain"
- },
- "ut1": {
-  "title": "UT Kingsley correspondence — 1850–1858",
-  "url": "https://scout.lib.utk.edu/repositories/2/archival_objects/13629",
-  "description": "Nine cataloged letters totaling 27 pages; courtship, marriage request, education and travel.",
-  "person": "roswell",
-  "type": "Finding aid · folder 1"
- },
- "ut2": {
-  "title": "UT Kingsley correspondence — 1860–1868",
-  "url": "https://scout.lib.utk.edu/repositories/2/archival_objects/13632",
-  "description": "Twelve cataloged letters totaling 21 pages; Civil War, return of Union government, family and business.",
-  "person": "roswell",
-  "type": "Finding aid · folder 2"
- },
- "ut3": {
-  "title": "UT Kingsley correspondence — 1871–1885",
-  "url": "https://scout.lib.utk.edu/repositories/2/archival_objects/13636",
-  "description": "Three cataloged letters totaling seven pages, including Nannie’s own 1871 letter.",
-  "person": "nannie",
-  "type": "Finding aid · folder 3"
- },
- "ut4": {
-  "title": "UT Kingsley letters and envelopes",
-  "url": "https://scout.lib.utk.edu/repositories/2/archival_objects/13639",
-  "description": "A three-page letter from Nannie to Ellis and four envelopes.",
-  "person": "nannie",
-  "type": "Finding aid · folder 4"
- },
- "broylesapp": {
-  "title": "Aaron Broyles estate appraisal · December 12, 1845",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:939L-FFSZ-ZR?view=fullText&lang=en",
-  "description": "Original Anderson District probate ledger, volume 2, pp. 84–85, film image 77. It names enslaved people and assigns values to them. The DGS is 004752977.",
-  "person": "aaron",
-  "type": "Original court record · FamilySearch"
- },
- "broyles87": {
-  "title": "Aaron Broyles sale bill · pp. 86–87",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:939L-FFSC-VB?view=fullText&lang=en",
-  "description": "Appraisal of notes due and the first page of the December 17–19 sale. The sale lists Manuel and Eliza and an unnamed girl.",
-  "person": "aaron",
-  "type": "Original court record · FamilySearch"
- },
- "broyles89": {
-  "title": "Aaron Broyles sale bill · pp. 88–89",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:939L-FFSZ-G2?view=fullText&lang=en",
-  "description": "Original sale entries giving purchasers, names or family groups, and prices; includes Dr. James Broyles and Major J. T. Broyles.",
-  "person": "aaron",
-  "type": "Original court record · FamilySearch"
- },
- "broyles90": {
-  "title": "Cain Broyles purchased Sam, his wife and child · p. 90",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:939L-FFSC-VY?view=fullText&lang=en",
-  "description": "Cain Broyles’s sale entry prices Sam, wife and child at $500. The ledger certifies the three-day estate sale and reports $15,026.39 total receipts including other property.",
-  "person": "cain",
-  "type": "Original court record · FamilySearch"
- },
- "aaronequity": {
-  "title": "Aaron Broyles estate equity accounts · 1854–1857",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-KS5D-B?view=fullText&lang=en",
-  "description": "Additional estate account record includes distributions of real-estate proceeds to related heirs. The machine transcription needs review against the manuscript.",
-  "person": "aaron",
-  "type": "Original court record · research lead"
- },
- "emelinegrave": {
-  "title": "Broyles and Kingsley family cemetery",
-  "url": "https://greenpickup.us/showmap.php?cemeteryID=19",
-  "description": "Shady Grove Baptist Church Cemetery includes graves associated with Cain, Aaron, Chester and Emeline; contributor’s relationship descriptions provide corroborating leads.",
-  "person": "emeline",
-  "type": "Cemetery record lead"
- },
- "chesterhistory": {
-  "title": "Traditions and History of Anderson County · 1928",
-  "url": "https://www.seekingmyroots.com/members/files/H010968.pdf#page=201",
-  "description": "Local history describes Chester as a cabinetmaker who married a Broyles woman, and describes their family residence and reburial at Shady Grove.",
-  "person": "chester",
-  "type": "Published local history · secondary"
- },
- "warnie1910": {
-  "title": "1910 federal census — Warnie Blanton",
-  "type": "Indexed census record",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:M2DQ-69S",
-  "description": "Warnie, 7, is in the household of William, 40, and Anice, 30, in Hunnewell, Greenup County, Kentucky. Birth year is inconsistent with his later reported birth in 1900.",
-  "person": "warnie"
- },
- "warnie1920": {
-  "title": "1920 federal census — Warnie Blanton",
-  "type": "Indexed census record",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:MH21-MLZ",
-  "description": "Warnie, 18, is recorded with W. B. Blanton, 47, and Ines, 38. Together with the 1910 household this strongly supports his proposed parents.",
-  "person": "warnie"
- },
- "warnieobit": {
-  "title": "Warnie H. Blanton — obituary index",
-  "type": "Indexed obituary",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:7B5H-M3N2",
-  "description": "Arizona obituary indexed June 30, 1966, age 66. The shared profile reports burial at Greenwood Memory Lawn Cemetery, Phoenix.",
-  "person": "warnie"
- },
- "warnieprofile": {
-  "title": "Warnie Hager Blanton — compiled profile",
-  "type": "Contributed family tree",
-  "url": "https://www.familysearch.org/en/tree/person/details/LRF7-4BB",
-  "description": "Reports March 6, 1900 birth in Magoffin County, June 28, 1966 death and marriage to Bertha in 1924; exact dates require originals.",
-  "person": "warnie"
- },
- "bertha1940": {
-  "title": "1940 census — Bertha Blanton",
-  "type": "Indexed census record",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:KWFM-5NL",
-  "description": "Bertha, 36, born Kentucky, recorded as wife of Warnie in Fairfield Township, Highland County, Ohio.",
-  "person": "bertha"
- },
- "berthabirth": {
-  "title": "Kentucky birth register — maiden name Adkins",
-  "type": "Indexed birth record",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:QKH5-R7DF",
-  "description": "A child’s Kentucky birth registration in 1928 identifies the mother as Bertha Adkins, corroborating the maiden name reported in the shared tree.",
-  "person": "bertha"
- },
- "berthaprofile": {
-  "title": "Bertha M. Adkins — compiled profile",
-  "type": "Contributed family tree",
-  "url": "https://www.familysearch.org/en/tree/person/details/LRF7-46H",
-  "description": "Reports birth August 5, 1905 in Kentucky, marriage May 29, 1924, death December 19, 1988 and burial in Phoenix. Parentage not established.",
-  "person": "bertha"
- },
- "iness1880": {
-  "title": "1880 census — Phipps household",
-  "type": "Indexed census record",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:MCZ6-XBB",
-  "description": "Inna Phipps, about seven months old, was recorded as daughter of John M. Phipps, 44, and Amanda, 29, in State Road Fork, Magoffin County, Kentucky.",
-  "person": "iness"
- },
- "william1893": {
-  "title": "1893 Blanton–Phipps marriage",
-  "type": "Indexed marriage record",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:V65S-4QG",
-  "description": "Willie Blanton and Innis Phipps married December 23, 1893 in Magoffin County, Kentucky.",
-  "person": "iness"
- },
- "inessdeath": {
-  "title": "Inness Blanton — Kentucky death index",
-  "type": "Indexed death record",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:QKCM-3HVP",
-  "description": "Death recorded in Boyd County, Kentucky in 1925, age 45. The complete certificate and maternal maiden name still need verification.",
-  "person": "iness"
- },
- "inessprofile": {
-  "title": "Inness Phipps — compiled profile",
-  "type": "Contributed family tree",
-  "url": "https://www.familysearch.org/en/tree/person/details/K4Y7-BV4",
-  "description": "Reports birth November 8, 1879, death June 3, 1925 in Ashland, and burial at Argillite. Names John Martin Phipps and Amanda S. Jenkins as parents.",
-  "person": "iness"
- },
- "claudecert": {
-  "title": "William Claude Blanton — death certificate, 1961",
-  "type": "Original state record (image inspected)",
-  "url": "https://familysearch.org/ark:/61903/3:1:3QS7-89DL-4LFK?cc=1417491",
-  "description": "Kentucky certificate names Willie Blanton as father and Ennis Phipps as mother; corroborates the couple. William Claude is a different person from his father. Original access may require a free account.",
-  "person": "william"
- },
- "bradford": {
-  "title": "David Craft, History of Bradford County (1878) — Kingsley family",
-  "type": "Published county history",
-  "url": "https://ldsgenealogy.com/PA/books/History-of-Bradford-County-Pennsylvania-with-Illustrations-and-biographical-sketches-part-112.htm",
-  "description": "Names Nathan’s wife Roccelana, his son Wareham, Wareham’s wife Urania Turrell and six children including Chester B., who moved south. Especially useful because it predates modern family-tree submissions.",
-  "person": "chester"
- },
- "nathanhistory": {
-  "title": "History of Bradford County — early settlements and Nathan Kingsley",
-  "type": "Published 1878 county history",
-  "url": "https://joycetice.com/craft/c03.htm",
-  "description": "Historical account of early settlements, land and Nathan’s public life; his resignation letter explains the difficulty of traveling to court while managing a farm.",
-  "person": "nathan"
- },
- "nathanbench": {
-  "title": "Families of the Wyoming Valley — Nathan Kingsley",
-  "type": "Published 1884 biographical history",
-  "url": "https://ldsgenealogy.com/PA/books/Families-of-the-Wyoming-Valley-biographical-genealogical-and-historical-Sketches-of-the-bench-and-bar-of-Luzerne-County-Pennsylvania-vol-III-part-2.htm",
-  "description": "A biographical account of Nathan’s family, Revolutionary-era experience and appointment as a judge. Names his father Salmon.",
-  "person": "nathan"
- },
- "warehamtree": {
-  "title": "Wareham Kingsley — compiled genealogy",
-  "type": "Compiled genealogy",
-  "url": "https://greenpickup.us/getperson.php?personID=I9251&tree=Pickel_Bartlett",
-  "description": "Reports birth in Connecticut, marriage to Urania, death at son Nathan’s home and interment in Upper Merryall. Verify exact dates against town and cemetery records.",
-  "person": "wareham"
- },
- "uraniatree": {
-  "title": "Urania Turrell — compiled genealogy",
-  "type": "Compiled genealogy",
-  "url": "https://greenpickup.us/getperson.php?personID=I9252&tree=Pickel_Bartlett",
-  "description": "Compiled birth, marriage and death details for Urania.",
-  "person": "urania"
- },
- "storeledger": {
-  "title": "Hollenback’s store ledger, 1787–1788",
-  "type": "Historical ledger transcription",
-  "url": "https://joycetice.com/business/hollstor.htm",
-  "description": "A published historical transcription lists Nathan and Wareham Kingsley in the Wyalusing area’s early commercial records.",
-  "person": "wareham"
- },
- "kingsleygenealogy": {
-  "title": "Kingsley Geneology — generations three through five",
-  "type": "Published family genealogy citing town registers",
-  "url": "https://www.seekingmyroots.com/members/files/G003830.pdf#page=13",
-  "description": "Identifies Ezra as the son of John Kingsley and Sarah Sabin, Salmon as Ezra and Elizabeth’s son, and Nathan as Salmon and Lydia’s child. Some dates conflict with other compilations; examine original town registers.",
-  "person": "salmon"
- },
- "panejoyce": {
-  "title": "Pane-Joyce genealogy — John Kingsley and Sarah Sabin",
-  "type": "Compiled genealogy citing vital records",
-  "url": "https://www.mathcs.clarku.edu/~djoyce/gen/report/rr07/rr07_141.html",
-  "description": "Identifies John as son of Eldad Kingsley and Mehitable Mowry; his wife Sarah as daughter of Samuel Sabin and Mary Billington. Lists their son Ezra.",
-  "person": "johnk"
- },
- "salmonprofile": {
-  "title": "Salmon Kingsley — genealogical profile",
-  "type": "Contributed family tree",
-  "url": "https://ancestors.familysearch.org/en/LHHB-GCS/minuteman-salmon-kingsley-1723-1813",
-  "description": "Reports Windham birth and death in Urbana, New York; marriage to Lydia Burgess.",
-  "person": "salmon"
- },
- "billington": {
-  "title": "The Billington family — General Society of Mayflower Descendants",
-  "type": "Official Mayflower Society genealogy",
-  "url": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-billington-family/",
-  "description": "Identifies John and Elinor Billington, son Francis, his wife Christian Penn, and their daughter Mary, who married Samuel Sabin and had a daughter Sarah. The historic passenger family is established; the full Kingsley descent is not yet certified.",
-  "person": "francis"
- },
- "shadygrove": {
-  "title": "Shady Grove Baptist Church Cemetery — family plot",
-  "type": "Cemetery listing and coordinates",
-  "url": "https://greenpickup.us/showmap.php?cemeteryID=19",
-  "description": "Reports the Broyles–Horton–Kingsley family plot near Belton, South Carolina, including Aaron, Frances, Cain and Emeline. A cemetery is not proof of the plantation’s location.",
-  "person": "aaron"
- },
- "shadytopo": {
-  "title": "Shady Grove Cemetery — USGS-based topographic listing",
-  "type": "Geographic reference",
-  "url": "https://topoquest.com/place/south-carolina/cemetery/shady-grove-cemetery/1236884",
-  "description": "Cemetery coordinates 34.537050, −82.437899; the adjacent church has separately mapped coordinates.",
-  "person": "aaron"
- },
- "creekhistory": {
-  "title": "Anderson Record — 1928 township history reprint",
-  "type": "Historical society publication",
-  "url": "https://www.andersoncounty.scgen.org/library/pdf-newsletters/2022/2022-07.pdf#page=6",
-  "description": "Places the Chester Kingsley residence at the fork of Hencoop and Cherokee creeks, says his wife was from the Calhoun area, and reports their reburial at Shady Grove.",
-  "person": "chester"
- },
- "creekgeog": {
-  "title": "South Carolina waterbody classification — Cherokee Creek",
-  "type": "Official geographic reference",
-  "url": "https://des.sc.gov/sites/des/files/media/document/BOW_2022TriennialReviewSubmission.pdf#page=200",
-  "description": "Identifies Anderson County’s Cherokee Creek as a tributary of Hencoop Creek; confirms the names in the historic account.",
-  "person": "chester"
- },
- "cherokee": {
-  "title": "Cherokee Creek topographic feature",
-  "type": "Geographic reference",
-  "url": "https://www.anyplaceamerica.com/directory/sc/anderson-county-45007/streams/cherokee-creek-1221536/",
-  "description": "Mapped creek feature; the map point is a geographic clue, not a surveyed location of the house.",
-  "person": "chester"
- },
- "aaronland": {
-  "title": "Aaron Broyles — land, family and local history",
-  "type": "Specialist genealogy citing historical accounts",
-  "url": "https://www.directlinesoftware.com/BroylesBriles/47.htm",
-  "description": "Reports birth June 7, 1767 in Culpeper, early life at Little Limestone Creek, Tennessee, settlement near old Calhoun, South Carolina, tobacco production and a reported 7,000 acres at death. The acreage and parcel boundaries require deeds/estate records.",
-  "person": "aaron"
- },
- "germanna": {
-  "title": "Historic Germanna — The Broyles Family, Germanna Record 22",
-  "type": "Historical foundation publication notice",
-  "url": "https://germanna.org/2022/02/08/new-germanna-record-22-published-the-broyles-family/",
-  "description": "The specialist publication traces the Broyles family of the 1717 migration from Germany to Virginia and covers their early American generations.",
-  "person": "johannes"
- },
- "dusslingen": {
-  "title": "Dußlingen municipality — official website",
-  "type": "Municipal website",
-  "url": "https://www.dusslingen.de/Rathaus",
-  "description": "Modern municipality near Tübingen in Baden-Württemberg, the place named in Breyel parish-register extracts.",
-  "person": "conrad"
- },
- "worleyparent": {
-  "title": "Amanda Jane Worley — family-tree profile",
-  "type": "Contributed genealogy",
-  "url": "https://ancestors.familysearch.org/en/K1DK-CXK/amanda-jane-worley-1830-1889",
-  "description": "A proposed sibling’s contributed tree names Joseph Worley and Jane Kirkpatrick as parents. The UT correspondence supports the Worley family names but does not itself prove Jane’s maiden name or Nannie’s parentage.",
-  "person": "nannie"
- },
- "sabin1882": {
-  "title": "The Sabin Family of America — Samuel and Mary’s daughter Sarah",
-  "type": "Published genealogy · 1882",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/The_Sabin_family_of_America_-_the_four_earliest_generations_%28IA_sabinfamilyofame00titurich%29.pdf#page=10",
-  "description": "Names Sarah, born August 10, 1667, as a daughter of Samuel Sabin and Mary Billington, and gives her July 1, 1686 marriage to John Kingsly. Lists a different Sarah in the family of William Sabin.",
-  "person": "sarahsabin"
- },
- "sarah1686": {
-  "title": "Rehoboth marriage register — John Kingsley and Sarah Saben",
-  "type": "Town vital record index · 1686",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:QG1V-RMTX",
-  "description": "The index records their July 1, 1686 marriage in Rehoboth, Massachusetts. The register image is accessible via the index.",
-  "person": "sarahsabin"
- },
- "ezra1698": {
-  "title": "Ezra Kingsley — Rehoboth birth register",
-  "type": "Town vital record index · 1698",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:FC7V-5BW",
-  "description": "Born December 10, 1698 in Rehoboth, Massachusetts, to John Kingsley and Sarah. This establishes the parent-child link.",
-  "person": "ezra"
- },
- "salmon1723": {
-  "title": "Salmon Kingsley — Windham birth register",
-  "type": "Connecticut town vital record index · 1723",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:QP7Z-LQM1",
-  "description": "Records Salmon’s September 27, 1723 birth, father Ezra and mother Elizabeth.",
-  "person": "salmon"
- },
- "salmon1743": {
-  "title": "Salmon Kingsley and Lydia Burgee — Windham marriage",
-  "type": "Connecticut town vital record index · 1743",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:QP7Z-LQ9S",
-  "description": "The indexed marriage is dated January 24, 1743. Lydia’s surname appears as Burgee in the index; Burgess in other sources.",
-  "person": "salmon"
- },
- "nathan1744": {
-  "title": "Nathan Kingsley — Windham birth register",
-  "type": "Connecticut town vital record index · 1744/45",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:QPSF-7TL4",
-  "description": "Records Nathan’s January 23 birth, naming Salmon and Lydia. Old Style double-year dating accounts for 1744/45; county histories differ slightly.",
-  "person": "nathan"
- },
- "heverly1913": {
-  "title": "Pioneer and Patriot Families of Bradford County — Kingsleys",
-  "type": "County history · 1913",
-  "url": "https://www.seekingmyroots.com/members/files/H010539.pdf#page=108",
-  "description": "Clement F. Heverly identifies Wareham as Nathan’s son, names Urania Turrell as his wife, lists Chester B. among their children and notes that Chester moved south. This supports the 1878 account, but may draw on it.",
-  "person": "wareham"
- },
- "billingtonmuseum": {
-  "title": "John Billington — Pilgrim Hall Museum biography",
-  "type": "Museum biography",
-  "url": "https://www.pilgrimhall.org/john-and-eleanor-billington/",
-  "description": "The family sailed in 1620. John was not a member of the Leiden Separatist community; describes his disputes with colonial leaders, the 1630 murder trial and hanging.",
-  "person": "johnbillington"
- },
- "billingtonrecords": {
-  "title": "Billingtons in seventeenth-century documents — Pilgrim Hall Museum",
-  "type": "Historical source excerpts",
-  "url": "https://www.pilgrimhall.org/jeb-in-17th-century-documents/",
-  "description": "Includes Bradford’s account of Billington’s murder trial and the opposing account by Thomas Morton, plus land, cattle and other early records.",
-  "person": "johnbillington"
- },
- "billingtonamerican": {
-  "title": "John Billington — The Pilgrim Migration",
-  "type": "Expert genealogical biography",
-  "url": "https://mayflower.americanancestors.org/john-billington-biography",
-  "description": "New England Historic Genealogical Society biography, with references to Plymouth records, Bradford, and a 1650 Lincolnshire lease survey identifying Francis as John’s son.",
-  "person": "johnbillington"
- },
- "broylespartition": {
-  "title": "Aaron Broyles estate — petition for division of real estate",
-  "type": "Original equity petition · Anderson District, 1847–48, image 403",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J9HV-5?view=fullText&lang=en",
-  "description": "O. R. and John T. Broyles petition for division of Aaron’s land. The case names Cain in Tennessee as a child of Aaron and describes three tracts totaling 1,080 acres: Home 493, Gambrell/Calhoun 175, Campbell 412.",
-  "person": "aaron"
- },
- "broyleshomeplat": {
-  "title": "Aaron Broyles residence — 493-acre survey",
-  "type": "Original survey plat · February 12, 1846, image 420",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J94Q-T?view=fullText&lang=en",
-  "description": "Deputy surveyor Joseph Cox mapped the residence tract. Landmarks include the Hamburg road, Baptist meeting house, academy, streams and neighboring land. The survey provides historic boundary courses but no modern parcel identification.",
-  "person": "aaron"
- },
- "broylescalhounplat": {
-  "title": "Gambrell or Calhoun tract — 175-acre survey",
-  "type": "Original survey plat · February 1846, image 418",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J9CY-4?view=fullText&lang=en",
-  "description": "Maps the adjacent 175-acre tract with roads, neighbors and buildings, including store and dwelling labels. Identifies it as the Calhoun tract.",
-  "person": "aaron"
- },
- "broylesdivision": {
-  "title": "Aaron Broyles estate — allocation of land",
-  "type": "Original equity order · Anderson District, image 416",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J942-V?view=fullText&lang=en",
-  "description": "The home tract was valued at $2,200 and Gambrell/Calhoun tract at $650; the two were allocated to O. R. Broyles. The order discusses payments due January 1852.",
-  "person": "aaron"
- },
- "broylesgambrellbond": {
-  "title": "Home Place sale bond — James Madison Gambrell",
-  "type": "Original bond · January 8, 1850, image 422",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J9WC-6?view=fullText&lang=en",
-  "description": "O. R. Broyles, administrator, agrees to convey the late Major Aaron’s home place of about 490 acres after James Madison Gambrell pays $2,500. The bond cites Joseph Cox’s survey; final deed is still sought.",
-  "person": "aaron"
- },
- "calhounroad": {
-  "title": "Belton street names — historic town of Calhoun",
-  "type": "Anderson County Genealogical Society local history",
-  "url": "https://www.andersoncounty.scgen.org/street_names_project/municipalities/Belton%20Streets.pdf#page=1",
-  "description": "Identifies Calhoun Road as the route to the former town of Calhoun, now the Shady Grove area.",
-  "person": "aaron"
- },
- "shadychurch": {
-  "title": "Shady Grove Baptist Church — present location",
-  "type": "Saluda Baptist Association church directory",
-  "url": "https://www.saludabaptist.net/church/ShadyGrove",
-  "description": "The present church is at 1201 Shady Grove Road, Belton, South Carolina. It is a geographic anchor, not a proved plantation boundary.",
-  "person": "aaron"
- },
- "shady1833": {
-  "title": "Shady Grove Baptist (1833) — cemetery directory",
-  "type": "Anderson County Genealogical Society cemetery index",
-  "url": "https://www.andersoncounty.scgen.org/library/holdings.html",
-  "description": "Lists Shady Grove Baptist, founded in 1833, about four miles east of Belton. Consistent with the 1846 survey’s Baptist meeting house; identity not conclusively proved.",
-  "person": "aaron"
- },
- "reedcalhoun": {
-  "title": "Reed family papers — Calhoun and the Broadmouth Creek settlement",
-  "type": "Historical family narrative · Anderson County Genealogical Society",
-  "url": "https://www.andersoncounty.scgen.org/library/family%20collections/fc-004.pdf#page=11",
-  "description": "Places Jacob Pinckney Reed’s home Red Hill on Broadmouth Creek near old Shady Grove Church and describes historic Calhoun as a trading settlement. Red Hill was Reed’s home, not established as Aaron’s house.",
-  "person": "aaron"
- },
- "william1880": {
-  "title": "William A. Blanton in James H. and Lear’s household",
-  "type": "Federal census · 1880, Magoffin County",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:MCZ6-JKP",
-  "description": "Age nine, born in Kentucky, recorded as son of James H. and Lear with siblings. The index gives middle initial A, not B, so confirmation of his identity as William Benjamin remains needed.",
-  "person": "william"
- },
- "jamescert": {
-  "title": "James H. Blanton — death certificate no. 26136",
-  "type": "Original Kentucky death certificate · 1919",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-LSTH-8?view=index&lang=en",
-  "description": "Image 3044 identifies a widowed farmer who died September 4, 1919 in Magoffin County; father John Blanton and mother Sally Simpson. Birth given as December 25, 1844; age calculation slightly inconsistent.",
-  "person": "jamesbl"
- },
- "james1850": {
-  "title": "James Blanton in John N. and Sarah’s household",
-  "type": "Federal census index · 1850",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:M658-M3Y",
-  "description": "James is five, Kentucky-born; John N. Blanton is 29, Tennessee-born; Sarah is 26, Kentucky-born. Their matching ages and names corroborate James’s death certificate.",
-  "person": "jamesbl"
- },
- "james1860": {
-  "title": "James Blanton in John N. Blanton’s household",
-  "type": "Federal census index · 1860",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:MZ19-6HS",
-  "description": "James is fifteen, Kentucky-born; John N. is 40, Tennessee-born. A woman named Patsey is in the household instead of Sarah. The reason needs documentation.",
-  "person": "jamesbl"
- },
- "williamgrave": {
-  "title": "William Benjamin Blanton — cemetery index",
-  "type": "Find a Grave index · 1922",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:QVLN-XCTT",
-  "description": "An indexed memorial for William Benjamin “Willie” Blanton gives 1870–1922; full original adult death certificate still sought.",
-  "person": "william"
- },
- "chesterheirs": {
-  "title": "Chester Kingsley — 1846 equity conveyances naming his minor heirs",
-  "type": "Original deed · November 5, 1846; recorded December 1849, pp. 48–49, image 36",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-V3Z7-J?view=fullText&lang=en",
-  "description": "The estate conveyances refer to a partition suit filed on behalf of Erasmus R. Kingsley, Eugene Kingsley and Frances E. Kingsley, named minor heirs at law of deceased Chester Kingsley. A 32-acre Trussell tract was partly Chester’s; George Mattison bought it. The second conveyance concerns Burrell Magee. This independently verifies Roswell Erasmus’s paternal relationship when read with the archival biography and later records.",
-  "person": "roswell"
- },
- "chesterbrock": {
-  "title": "Chester Kingsley estate — Brock tract conveyance",
-  "type": "Original deed · November 4, 1846; recorded December 1849, pp. 46–47, image 35",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-V3ZW-M?view=fullText&lang=en",
-  "description": "Joshua S. Acker purchased the 281-acre Brock tract for $662, on the waters of Cherokee Creek, a tributary of the Rocky River. Names the same three minor heirs and their representative Dr. O. R. Broyles.",
-  "person": "chester"
- },
- "chesterpayments": {
-  "title": "Estate of Chester Kingsley — guardianship payments",
-  "type": "Original equity accounts · 1848–1851, image 58",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-KSRY-R?view=fullText&lang=en",
-  "description": "Signed receipts by O. R. Broyles on behalf of his wards E. R., E. T. and F. E. Kingsley from the real estate of their deceased father Chester. The accounts carry a cumulative sum of $5,079.04.",
-  "person": "roswell"
- },
- "chesterpayments2": {
-  "title": "Estate of Chester Kingsley — guardianship payments continued",
-  "type": "Original equity accounts · 1852–1855, image 129",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-KS24-8?view=fullText&lang=en",
-  "description": "Continuation of receipts from the real estate of Chester, father of the same three wards. The ledger closes with a cumulative total of $7,613.71. Final receipt appears dated April 20, 1855.",
-  "person": "chester"
- },
- "mowry1900": {
-  "title": "Supplement to the Descendants of Nathaniel Mowry (1900), pp. 4–6",
-  "type": "Published historical genealogy · cites Salem church and Essex court records",
-  "url": "https://www.seekingmyroots.com/members/files/G004703.pdf#page=6",
-  "description": "Church baptisms name Roger and Mary Mowry; a 1700 deposition recalls Roger’s former land near Salem, identified by the author as in what is now Danvers. The author notes conflicting evidence for the exact date the family moved away; Roger died in Providence in January 1666/67.",
-  "person": "rogermowry"
- },
- "mowry1685": {
-  "title": "Mehitable Mowry’s 1685 land conveyance",
-  "type": "Genealogical compilation citing Providence Early Records, vol. XIV, pp. 129–131 and 188",
-  "url": "https://www.math.clarku.edu/~djoyce/gen/report/rr03/rr03_442.html",
-  "description": "The cited June 3, 1685 deed names Roger Mowry as Mehitable’s father and identifies her previous husband Eldad Kingsley. Original deed image not yet inspected.",
-  "person": "mehitable"
- },
- "mowrymigration": {
-  "title": "Roger Mowry — biographical sketch",
-  "type": "Historical society compilation · cites Robert Charles Anderson, The Great Migration Begins, vol. 2",
-  "url": "https://flagonandtrencher.org/wp-content/uploads/2025/11/mowry-roger.pdf",
-  "description": "Identifies his wife Mary Johnson and daughter Mehitable, her marriage to Eldad Kingsley, and their relatives; includes depiction of his Providence house.",
-  "person": "rogermowry"
- },
- "john1665": {
-  "title": "John Kingsley, born 6 May 1665 — Rehoboth vital record citation",
-  "type": "Compiled genealogy citing published town record",
-  "url": "https://www.werelate.org/wiki/Person:John_Kingsley_(5)",
-  "description": "Cites the Rehoboth vital record of John’s birth to Eldad and Mehittabell Kingsley. Original image still sought; corroborates the published Kingsley genealogy.",
-  "person": "johnk"
- },
- "mayflowerpatriots": {
-  "title": "Mayflower Society — Patriots to Passengers, 2025, printed p. 255",
-  "type": "Expert lineage compilation · Billington Silver Book 21:2:401 and Hopkins 6:143",
-  "url": "https://themayflowersociety.org/wp-content/uploads/2025/10/Patriots-to-Passengerst-9-Oct.-2025-26-sept.pdf#page=255",
-  "description": "Identifies Nathan Kingsley (DAR A065077), son of Salmon Kingsley and Lydia Burgess, with two distinct ancestral routes to John Billington and Stephen Hopkins. The pedigree is supported through Nathan; later family links still require documentation. The listed 1772 second marriage to Mary Thacher is inconsistent with local histories placing Roccelana with Nathan after the Revolution and may refer to a different Nathan; not asserted here.",
-  "person": "nathan"
- },
- "sarnathan": {
-  "title": "SAR Patriot Database — Nathan Kingsley P-330991",
-  "type": "Lineage society research index",
-  "url": "https://sarpatriots.sar.org/patriot/display/330991",
-  "description": "Names Roccelana Wareham as wife and Wareham as child; records a 2010 approved lineage through Wareham. The underlying SAR application and proof documents have not been purchased or inspected. Identifies militia service and biography; the database itself is a research aid, not primary proof.",
-  "person": "nathan"
- },
- "warehampension": {
-  "title": "Wareham Kingsley’s sworn declaration, 3 July 1835",
-  "type": "Original federal pension file R5971 · image 77 of 86",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-87MP-8B4J?view=fullText&lang=en",
-  "description": "New Milford, Litchfield County, Connecticut. Wareham, aged 69 on May 7, 1835, swore that his father Nathan Kingsley was a lieutenant in the military company in which Wareham served as his attendant. Direct firsthand evidence of paternity.",
-  "person": "wareham"
- },
- "warehampension2": {
-  "title": "Wareham’s declaration continued",
-  "type": "Original federal pension file R5971 · image 78 of 86",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-C7MP-8S4S-4?view=fullText&lang=en",
-  "description": "States he was born at East Windsor, Connecticut, later moved to the Wyoming region of Pennsylvania, then to Oblong, New York, and subsequently to New Milford, Connecticut. This correlates the Pennsylvania resident with his Connecticut death and burial.",
-  "person": "wareham"
- },
- "warehamwitness": {
-  "title": "Affidavits of William Huyck and H. Brown, 1835",
-  "type": "Original federal pension file R5971 · image 79 of 86",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-D7MP-DZSK?view=fullText&lang=en",
-  "description": "Two witnesses attest that Wareham attended his father Nathan, a lieutenant serving under Captain Simon Spalding, during the Revolution; they corroborate the July 3 declaration. Some date details in automated transcription are corrupt.",
-  "person": "wareham"
- },
- "warehamreview": {
-  "title": "Federal pension administrator’s retrospective case summary",
-  "type": "Federal pension file R5971 · later administrative correspondence",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-D7MP-DZSJ?view=fullText&lang=en",
-  "description": "Summarizes Wareham’s Revolutionary service as his father’s attendant, his moves and his War of 1812 military service. Pension eligibility was refused under the 1832 law for the attendant service; he also filed a disability claim for an injury to his left hand and wrist in the later war.",
-  "person": "wareham"
- },
- "warehambil": {
-  "title": "Proposed compensation for Wareham Kingsley, 1842",
-  "type": "27th Congress, 3rd session, Senate bill 53 · image 27",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-D7MP-DZ9T?view=fullText&lang=en",
-  "description": "Senate bill reported December 28, 1842 proposing a $4 monthly pension, effective March 4, 1842. The page establishes that the legislation was proposed, not that it was finally enacted or paid.",
-  "person": "wareham"
- },
- "warehamgrave1882": {
-  "title": "New Milford and Bridgewater town history (1882), p. 357",
-  "type": "Printed cemetery inscription",
-  "url": "https://www.cga.ct.gov/hco/books/History_of_the_Towns_of_New_Milford.pdf#page=371",
-  "description": "Upper Merryall burial-ground inscription places Wareham’s death on December 31, 1845, aged 80, near the graves of Nathan and Aurilla Kingsley. The age on the inscription differs slightly from his 1835 sworn birth age.",
-  "person": "wareham"
- },
- "hopkins": {
-  "title": "Mayflower Society — The Hopkins Family",
-  "type": "Official society passenger profile",
-  "url": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-hopkins-family/",
-  "description": "Identifies Stephen Hopkins, daughter Constance, their 1620 voyage, his earlier Bermuda shipwreck and Virginia experience, Constance’s marriage to Nicholas Snow and their son Mark. Stephen’s baptism in Upper Clatford and Constance’s baptism in Hursley are recorded.",
-  "person": "stephenhopkins"
- },
- "hopkins3": {
-  "title": "Pilgrim Hopkins Heritage Society — generation 3",
-  "type": "Expert family genealogy",
-  "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-third-generation/",
-  "description": "Mark Snow, son of Constance Hopkins, born 1628, married Jane Prence, daughter of Thomas Prence and Mary Collier. Lists their child Nicholas Snow.",
-  "person": "marksnow"
- },
- "hopkins4": {
-  "title": "Pilgrim Hopkins Heritage Society — generation 4",
-  "type": "Expert family genealogy",
-  "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-fourth-generation/",
-  "description": "Nicholas Snow, born 6 December 1663 at Eastham, married Lydia Shaw on 4 April 1689; daughter Thankful belongs to this family.",
-  "person": "nicholassnowjr"
- },
- "hopkins5": {
-  "title": "Pilgrim Hopkins Heritage Society — generation 5",
-  "type": "Expert family genealogy",
-  "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-fifth-generation-01/",
-  "description": "Thankful Snow, daughter of Nicholas and Lydia, married Joseph Burgess in 1723. Their children include Lydia Burges, wife of Salmon Kingsley.",
-  "person": "thankfulsnow"
- },
- "folgerhopkins": {
-  "title": "Folger Shakespeare Library — Stephen Hopkins and Stephano",
-  "type": "Historical discussion · qualified literary hypothesis",
-  "url": "https://www.folger.edu/podcasts/shakespeare-unlimited/stephen-hopkins-stephano-buckley/",
-  "description": "Discusses the theory that Hopkins and the Sea Venture wreck influenced Shakespeare’s The Tempest. It is a scholarly hypothesis rather than a proven identification.",
-  "person": "stephenhopkins"
- },
- "blanton1922": {
-  "title": "Big Sandy News, December 15, 1922 — Paul Herron case",
-  "type": "Historical local newspaper transcription",
-  "url": "https://lckghs.com/index.php/en/obituaries/2-uncategorised/371-obit-1922",
-  "description": "Reports William Blanton’s July death, Paul Herron’s acquittal, Harrison Blanton’s killing of Herron on December 9, and arrests of brothers Warnie and Erna on accessory allegations. It does not establish their convictions. Names, familial relationships, and locations correlate with the Blanton family.",
-  "person": "warnie"
- },
- "blanton1922scan": {
-  "title": "Yorkville Enquirer, December 12, 1922, p. 4",
-  "type": "Original digitized historical newspaper",
-  "url": "https://historicnewspapers.sc.edu/lccn/sn84026925/1922-12-12/ed-1/seq-4/",
-  "description": "Reports the Grayson killing and July 15 death of William Blanton at Wilson Creek; spells deputy Warnie’s name as Warner. The accounts disagree on some details but agree about the verdict and subsequent death.",
-  "person": "william"
- },
- "blanton1960": {
-  "title": "State v. Blanton, 111 Ohio App. 111 (1960), 170 N.E.2d 754",
-  "type": "Published judicial opinion · identity strongly indicated, not fully verified",
-  "url": "https://openjurist.org/111/ohioapp/111/state-v-blanton",
-  "description": "Ohio appellate opinion affirms a first-degree manslaughter conviction in the 1958 death of William Kenneth Hall. The defendant is named Warnie Blanton, age 59, formerly an Ashland police officer, then Phoenix resident and real estate/auction operator. These unusual matching biographical details strongly suggest the same individual; the full legal name or an independent prison record still needs verification.",
-  "person": "warnie"
- },
- "utclosure": {
-  "title": "UT Special Collections research services — access schedule",
-  "type": "Official archival access notice",
-  "url": "https://lib.utk.edu/services/special-collections-research-services",
-  "description": "Due to collection relocation, most reference and copying services are unavailable through 2026. Full manuscript access is scheduled for January 19, 2027. Requests require a research account.",
-  "person": "roswell"
- },
- "utcopy": {
-  "title": "UT Special Collections reproduction services",
-  "type": "Official archive reproduction terms and pricing",
-  "url": "https://lib.utk.edu/services/reproduction-services",
-  "description": "Lists $10 processing plus $3 per page for low-resolution scans or $10 per page for high-resolution scans; quote and availability must be confirmed. Archive asks users to determine copyright and credit the collection.",
-  "person": "roswell"
- },
- "tslaorder": {
-  "title": "Tennessee State Library & Archives — military record request form SS-2236",
-  "type": "Official order form",
-  "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-2236.pdf",
-  "description": "Lists Confederate widow pension copies at $10 for non-Tennessee residents; applicant name and pension number required. Request a separate confirmation on transcription and image publication.",
-  "person": "nannie"
- },
- "amanda1880": {
-  "title": "1880 census — Amanda Phipps",
-  "type": "Original census image; indexed fields",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBM-9BCT?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMCZ6-XBP&action=view&cc=1417683&lang=en",
-  "description": "Amanda Phipps, 29, wife of John, has a recorded birthplace of Kentucky, father born Virginia, mother born Kentucky. Recorded as white. The couple’s infant Inna appears in the same household. Census racial classifications are not proof of the absence of distant Native ancestry.",
-  "person": "amanda"
- },
- "amanda1860": {
-  "title": "1860 census — Samuel and America Jenkins household",
-  "type": "Original census image · Morgan County",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB9J-9VH7?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMZBX-BYP&action=view&cc=1473181&lang=en",
-  "description": "July 23, 1860, District 1, West Liberty post office, p. 89: Samuel Jenkins, 37, farmer born Virginia; America Jenkins, 33, born Kentucky; Amanda S. Jenkins, 7, born Kentucky; Maranda S., Benjamin F., William and Pietta Whitt also in household. The 1860 census does not specify family relationships. Amanda’s name, middle initial, age and parental birthplaces are consistent with John Phipps’s later wife.",
-  "person": "amanda"
- },
- "amanda1874": {
-  "title": "1874 birth record — Phipps daughter",
-  "type": "Indexed historical birth registration",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:FWKV-JX6",
-  "description": "January 1, 1874, Elliott County, Kentucky: indexed birth entry for Lillian Phipps identifies father John M. Phipps and mother Amanda S. Jenkins. The index also gives a January 1874 death; the original register must be checked to resolve that and spelling differences.",
-  "person": "amanda"
- },
- "amanda1875": {
-  "title": "1875 birth record — Mollie Phipps",
-  "type": "Indexed historical birth registration",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:FWNZ-2FN",
-  "description": "June 5, 1875, Elliott County, Kentucky: Mollie Phipps’s indexed birth names John M. Phipps and Amanda S. Jenkins as parents. Independently corroborates the maternal maiden name and middle initial.",
-  "person": "amanda"
- },
- "maretta1915": {
-  "title": "1915 death certificate — Loretta (Maretta) Tackett",
-  "type": "Original Kentucky death certificate · no. 27831",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-GS7K-V?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3ANSSL-WRQ&action=view&cc=1417491&lang=en",
-  "description": "The original certificate names John M. Phipps and Amanda Jenkins as parents, both recorded as born Kentucky. Loretta Tackett, apparently the Maretta in the 1880 family, was born January 16, 1876 and died November 1, 1915 in Magoffin County. Cause recorded as childbirth; occupation housewife.",
-  "person": "amanda"
- },
- "deewhite1948": {
-  "title": "1948 death index — Dee White Phipps",
-  "type": "Indexed Ohio death record",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:X6K6-NB2",
-  "description": "This son’s Ohio death index records birth in Morgan County, Kentucky and mother Amanda Jenkins. Original image still to be checked.",
-  "person": "john"
- },
- "amandatree": {
-  "title": "Amanda Jenkins — proposed parents",
-  "type": "Contributed family tree · research lead",
-  "url": "https://www.familysearch.org/en/tree/person/details/GNT9-MVQ",
-  "description": "Shared genealogy proposes Samuel Henry Jenkins and America V. Adkins and reports Amanda died in 1886. Their 1848 original marriage and the three census household records independently substantiate their names, but Amanda’s reported death year needs an original. The May 31 marriage date previously shown in the tree conflicts with the original certification of August 31.",
-  "person": "amanda"
- },
- "guionmiller": {
-  "title": "Guion Miller Eastern Cherokee applications",
-  "type": "National Archives · research pathway",
-  "url": "https://www.archives.gov/research/native-americans/rolls/guion-miller-rolls",
-  "description": "Digitized applications, including unsuccessful claims, can document family histories and sometimes Indigenous names. These are distinct from Dawes enrollment. Search the children and relatives of Amanda as well as Jenkins, Adkins, Phipps and Blanton. No matching application established yet.",
-  "person": "amanda"
- },
- "johnva": {
-  "title": "John M. Phipps — Veterans Administration master index card",
-  "type": "Original federal military/pension index card",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3MS-43QF-5?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3A7BLH-ZRZM&action=view&cc=2968245&lang=en",
-  "description": "Private, Co. D, 45th Kentucky Infantry; McCombs, Kentucky; birth January 15, 1835, died April 7, 1907; enrollment September 2, 1863, discharge December 24, 1864. Pension identifiers XC 2678543 and WC 646831 appear on the card. These identifiers may help NARA locate the consolidated file.",
-  "person": "john"
- },
- "john1890": {
-  "title": "1890 veterans census — John M. Phipps",
-  "type": "Historical veterans schedule",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:939V-55Z4-F?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AK8S6-H3H&action=view&cc=1877095&lang=en",
-  "description": "Elk Fork, Morgan County: Private John M. Phipps, Company D, 45th Kentucky Infantry. Corroborates the Union service of the Kentucky ancestor.",
-  "person": "john"
- },
- "williamjr1922": {
-  "title": "1922 death certificate — William Blanton, age 15",
-  "type": "Original Kentucky death certificate · no. 21433",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-V9RJ-P?cc=1417491&lang=en",
-  "description": "Grayson, Carter County: a 15-year-old William Blanton died October 9, 1922 of typhoid fever. Parents recorded as William Blanton and Ennis Phiffs. Informant Warnie Blanton; burial listed as Hunnewell. This is the younger William, not the adult father who died in July.",
-  "person": "warnie"
- },
- "ctprobateindex": {
-  "title": "Connecticut probate index — Kingsley surname cards",
-  "type": "Original archival index · negative search",
-  "url": "https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=7626847",
-  "description": "Statewide probate index film 007626847 (3,855 images) has alphabetized Kingsley cards. Manual inspection of the sequence at images 1958–1963 showed Thomas J., Timothy, Walter G., Willet W., and William L.; no Wareham card occurs between Walter and Willet. Exact-name full-text searches yielded no result. It does not prove there was no estate or other record; variant names, other jurisdictions and unindexed records remain possible.",
-  "person": "wareham"
- },
- "ctprobatemilford": {
-  "title": "New Milford probate files — Kingsley surname range",
-  "type": "Archival collection · research pathway",
-  "url": "https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=7628919",
-  "description": "New Milford probate file series, DGS 007628919, surnames Keeler through Loveridge, 1787–1880. Next search includes probate packets and local land or church records, as well as deeds in Pennsylvania where Wareham lived in the 1790s. No direct Chester relationship has been located here.",
-  "person": "chester"
- },
- "jenkinsmarriage1848": {
-  "title": "1848 marriage register — Samuel H. Jenkins and America Adkins",
-  "type": "Original Morgan County marriage register · p. 92, image 80",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C91S-FQVF-B?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AQ2D4-262C&action=view&cc=1804888&lang=en",
-  "description": "The handwritten register names Samuel H. Jenkins and America Adkins. The officiant certifies the marriage on August 31, 1848. The left-hand column appears to record an August 5 license or fee entry. This explains the competing August 5 index; May 31 in the contributed tree is not supported by this original.",
-  "person": "samueljenkins"
- },
- "jenkins1850": {
-  "title": "1850 census — Jenkins and Adkins neighbors",
-  "type": "Original census · Morgan County, p. 275, image 316",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-68DS-STG?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AM65F-1F6&action=view&lang=en",
-  "description": "September 8, 1850: Samuel H. Jenkins, 23, farmer with real estate valued at $300, and America, 21, are household 696. Household 697, immediately following, is John M. Adkins, 44, Virginia-born farmer with $1,500 real estate, and Sarah, 43, Kentucky-born, with younger household members. Samuel is oddly recorded as Kentucky-born here, unlike later censuses. Neighboring Adkins households and an older woman Olivia (name reading approximate), 70, suggest further research. The enumeration does not explicitly state kinship.",
-  "person": "americajenkins"
- },
- "jenkins1870": {
-  "title": "1870 census — Amanda Jenkins at age 19",
-  "type": "Original census · Elliott County, p. 28, image 38",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6953-3QC?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMX7B-1Y1&action=view&cc=1438024&lang=en",
-  "description": "Samuel Jenkins, 47, Virginia-born farmer with $600 real estate and $200 personal estate; apparent wife indexed as Emerine, 40; Amanda, 19, keeping house; Maranda S., 17; Benjamin, 14, farm work; Julia, 9; Elizabeth, 8; John, 5; Jane, 2. All younger household members and apparent wife born Kentucky; all recorded white. The matching sibling names across 1860 and 1870, and Amanda’s 19 and 29 ages in 1870/1880, strongly support the identification.",
-  "person": "amanda"
- },
- "jenkins1880": {
-  "title": "1880 census — Samuel H. and America V. Jenkins",
-  "type": "Indexed census",
-  "url": "https://www.familysearch.org/ark:/61903/1:1:MCCX-9RN",
-  "description": "Samuel H., 58, Virginia-born farmer, reports father born North Carolina, mother Virginia; America V., 53, Kentucky-born wife, both parents born Kentucky. Children include Julia, John L. and Penola. Both spouses recorded as white. This matches the earlier couple and helps distinguish same-name families.",
-  "person": "samueljenkins"
- },
- "johnjenkins1928": {
-  "title": "1928 death certificate — John Jinkins",
-  "type": "Original Kentucky death certificate · no. 26053",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-D93Z-L?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3ANS99-Z16&action=view&cc=1417491&lang=en",
-  "description": "Morgan County, died April 17, 1928, age 63; postmaster (handwritten occupation; exact wording uncertain); parents Samuel Jinkins, born Virginia, and America Adkins, born Elliott County, Kentucky per informant. Wife Nancy M. Jinkins. Cause recorded as liver trouble. His age and parents match John in the 1870 household and John L. in 1880.",
-  "person": "americajenkins"
- },
- "johnadkins1823": {
-  "title": "1823 Pike County marriage return — John and Sary Adkins",
-  "type": "Original marriage record · image 45",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S7-7WFH?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AFWBM-SVW&action=view&cc=1674849&lang=en",
-  "description": "A Pike County marriage return states that John Adkins and Sary Adkins were married August 14, 1823. Both surnames are Adkins. The record matches the proposed couple by names and timing; it does not identify their daughter America.",
-  "person": "johnmadkins"
- },
- "johnadkinstree": {
-  "title": "John Morgan Adkins — compiled family research",
-  "type": "Secondary genealogy · research lead",
-  "url": "https://adkinsmetcalffamily.wordpress.com/2009/01/19/john-morgan-adkins-1806-1865/",
-  "description": "This family history lists America V. Adkins as the daughter of John Morgan Adkins and Sarah Adkins. Gives John’s parents as Thomas Adkins and Olivia Morgan; death February 1865, second marriage in 1853. These are leads; verify relationships with estate, deed and other contemporary records. The location for the 1823 marriage is misstated in this account; original record is Pike County.",
-  "person": "johnmadkins"
- },
- "henryjenkinslead": {
-  "title": "Samuel Henry Jenkins — earlier ancestry hypothesis",
-  "type": "Contributed tree · unproved",
-  "url": "https://www.familysearch.org/en/tree/person/details/KCZJ-Z9V",
-  "description": "Shared genealogy proposes Henry B. Jenkins Jr. and Sarah “Sally” Peters as Samuel’s parents. His 1880 census states his father was born North Carolina and mother Virginia; an original record connecting Samuel to these proposed parents has not been located. Do not rely on unrelated Virginia Samuel Jenkins census records.",
-  "person": "samueljenkins"
- },
- "luzernegrantor46": {
-  "title": "Luzerne County grantor deed index, Kingsley entries (1780–1907)",
-  "type": "Original county index · land research",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSX1-6QST-F?cat=228810&view=explore&lang=en&groupId=TH-909-67483-106709-63",
-  "description": "Digital film 008036867, image 250, printed page 46. Lists early Nathan Kingsley conveyances recorded in the 1790s and 1800s; several identify Springfield, a valuable lead for original deeds. Chester and Wareham were not seen on this page. This is a grantor index only, not a complete search of all property or probate records. Identity of each Nathan must be checked against the deeds.",
-  "person": "nathan"
- },
- "luzernedeedcatalog": {
-  "title": "Luzerne County deeds and indexes, 1780–1907",
-  "type": "Archive finding aid",
-  "url": "https://www.familysearch.org/en/search/catalog/228810",
-  "description": "Catalog of Luzerne County deeds and indexes; grantor I–L film 008036867, grantee K–L film 008085805. Identify early Kingsley transactions, then inspect original deeds for relatives and geographic descriptions, including land later transferred to Bradford County.",
-  "person": "chester"
- },
- "darcriteria": {
-  "title": "DAR membership and proof requirements",
-  "type": "Official lineage society guidance",
-  "url": "https://www.dar.org/discover/become-member/how-join",
-  "description": "Women 18 and older may apply on the basis of documented biological descent from a qualifying Revolutionary patriot. Vital events, parent-child relationships and service require evidence; membership is not automatic.",
-  "person": "nathan"
- },
- "darchapterkingsley": {
-  "title": "Ponte Vedra DAR chapter — recognized patriot ancestors",
-  "type": "DAR chapter listing",
-  "url": "https://darpontevedra.org/our-chapter/our-patriots/",
-  "description": "The chapter names Nathan Kingsley (lieutenant) and Salmon Kingsley Sr. (soldier and patriotic service) under Connecticut. The Mayflower Society compilation supplies their DAR ancestor numbers. The DAR live application database returned HTTP 522 on December 18, 2026, so the particular approved lines remain to be inspected.",
-  "person": "nathan"
- },
- "darnathan70498": {
-  "title": "Nathan Kingsley — published DAR lineage reference",
-  "type": "Ohio History Connection patriot register, updated 2024",
-  "url": "https://www.ohiohistory.org/wp-content/uploads/2025/06/Revolutionary-War-Patriots-Buried-in-Ohio_opt.pdf#page=1247",
-  "description": "Identifies Nathan Kingsley, born Connecticut c. 1743, died 1822 Chillicothe, Ohio, husband of Roccelan Wareham, as a lieutenant. Cites DAR national membership number 70498, Lineage Book vol. 71, pp. 180–181. Original application and its branch have not been examined.",
-  "person": "nathan"
- },
- "dargrs": {
-  "title": "DAR Genealogical Research System",
-  "type": "Official research portal and guidance",
-  "url": "https://www.dar.org/research/genealogy-resources/using-genealogical-research-system-grs",
-  "description": "Search ancestor A065077 for Nathan and A065211 for Salmon Sr.; then use the descendants search for Chester, Roswell, or a proven collateral line. DAR applications and their supporting documents can help, but old approvals are not a guarantee for a new applicant.",
-  "person": "nathan"
- },
- "nashmetts": {
-  "title": "Metts family history — Nash family and Revolutionary records",
-  "type": "Compiled genealogy citing original records and Bible",
-  "url": "https://www.thebrownlows.com/PDF/Metts%20Family%20in%20America.pdf#page=64",
-  "description": "Printed pp. 57–59: cites Abner Nash’s Bible for his sister Lusinda’s 10 August 1790 birth, and an 1876 Nash genealogy for her marriage to Major Cain Broyles. Reproduces military record cards attributed to John and discusses an approved DAR line through John’s son Reuben. The text is inconsistent about the second regiment, and the modern DAR patriot entry has not yet been verified. Reports 1783 and 1790 slaveholding and transcribes the 1794 will.",
-  "person": "johnnash"
- },
- "nashwill1794": {
-  "title": "John Nash’s signed last will — October 20, 1794",
-  "type": "Original Abbeville County probate packet · box 70, package 1720, image 85",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-T41Z?view=fullText&searchForm=advanced&lang=en",
-  "description": "Visually examined signed will in film 007705265. Names wife Polly Harrison, four sons Reuben, Abner, Ezekiel and Nimrod, and five daughters including Lusinda. He left his estate to Polly during her life or widowhood with provisions for the children afterward. His three younger sons were to divide his home tract (appears to read 401 acres). Remaining estate to all nine children. Original confirms father–daughter relationship for Lusinda; identification with Cain’s wife is supported by the Nash family history.",
-  "person": "johnnash"
- },
- "nashinventory1795": {
-  "title": "John Nash estate inventory — July 1795",
-  "type": "Original Abbeville County probate packet · box 70, package 1720, image 86",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-T4YJ?view=fullText&searchForm=advanced&lang=en",
-  "description": "Visually examined inventory. The first four entries identify enslaved Edmond (30), a woman whose name appears to read Palliss (age appears 20), Carroline (21), and Hannah (14). They were listed among property with monetary appraisals. Spellings and one age are provisional paleographic readings. The inventory is dated July 1795; their lives and subsequent disposition are unknown.",
-  "person": "johnnash"
- },
- "nashappraise1795": {
-  "title": "John Nash estate — warrant to appraise",
-  "type": "Original Abbeville County probate packet · image 89",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-T4TB?view=fullText&searchForm=advanced&lang=en",
-  "description": "Names Polly Harrison Nash executrix and Reuben and Abner Nash executors; authorizes five freeholders, including Nicholas Long, to appraise the estate. The 1795 date and identities are independently corroborated by the probate packet.",
-  "person": "marylong"
- },
- "longhistory": {
-  "title": "Long family genealogy — Reuben Long and Polly Harrison",
-  "type": "Compiled genealogy · printed p. 14",
-  "url": "https://publiclibrary.cc/digitalcollections/files/original/12/13647/Longs-Davises-Thompsons-Cratins-and-Slatons.pdf#page=32",
-  "description": "Names Mary Harrison as wife of Reuben Long and Polly Harrison Long as daughter married to John Nash; cites DAR national member 154379 and supporting source for straw supplied to the Culpeper Battalion. The original record should be obtained before application.",
-  "person": "reubenlong"
- },
- "longwillabstract": {
-  "title": "Reuben Long’s 1791 will — published abstract reference",
-  "type": "Secondary abstract reference · primary still needed",
-  "url": "https://www.werelate.org/wiki/Person%3AReuben_Long_%284%29",
-  "description": "Cites 1900 Genealogical and Historical Notes on Culpeper County, Virginia, part 2 p. 52, for a will dated 29 Dec. 1791 and proved 18 June 1792 naming wife Mary and daughter Polly married to John Nash. Verify original; do not confuse this older Culpeper planter with a younger same-named Continental officer.",
-  "person": "reubenlong"
- },
- "broylesdescendant1993": {
-  "title": "1993 Old Pendleton Genealogical Society newsletter — Kingsley/Broyles inquiry",
-  "type": "Published family testimony · secondary",
-  "url": "https://www.oldpendleton.scgen.org/newsletters/1993/1993-05.pdf#page=2",
-  "description": "A descendant of Chester Kingsley and Emeline identified Emeline as Major Cain Broyles’s daughter. This is useful independent family testimony, though not a contemporary parentage record.",
-  "person": "emeline"
- },
- "cainlucindahistory": {
-  "title": "Cain and Lucinda Broyles — household chronology",
-  "type": "Compiled census and cemetery research",
-  "url": "https://greenpickup.us/getperson.php?personID=I254&tree=Pickel_Bartlett",
-  "description": "Lists Frances Emeline as a daughter and reconstructs Cain’s early census household. The 1860 census places Cain in Varnells Station, Whitfield County, Georgia, suggesting Georgia probate records as an additional avenue.",
-  "person": "cain"
- },
- "dusslingenarchion": {
-  "title": "Dußlingen parish register — mixed volume 1608–1748",
-  "type": "Original register catalog (images require access)",
-  "url": "https://www.archion.de/en/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-wuerttemberg/dekanat-tuebingen/dusslingen/104277",
-  "description": "Official Protestant church archive catalog. Volume 1 contains marriages 1639–1748, baptisms 1638–1712 plus earlier retrospective entries 1608–1655, and burials 1638–1748. Covers the reported Martin/Anna marriage, Conrad birth and death, Johannes baptism, and the 1703 marriage notice. Images have not been viewed independently; Archion requires access. Specialist genealogy cites FamilySearch film 1457448.",
-  "person": "martin"
- },
- "otisheimarchion": {
-  "title": "Ötisheim parish register — mixed volume 1691–1733",
-  "type": "Original register catalog (images require access)",
-  "url": "https://www.archion.de/en/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-wuerttemberg/dekanat-muehlacker/oetisheim/85857",
-  "description": "Official church archive catalog identifies volume 1, covering the reported 1703 marriage and child baptisms 1705–1716. Specialist genealogy cites FamilySearch film 1184989. The images have not yet been independently read.",
-  "person": "johannes"
- },
- "germannanote70": {
-  "title": "Historic Germanna — research on the Breyel family in two German villages",
-  "type": "Specialist research summary of German parish records",
-  "url": "https://germanna.org/wp-content/uploads/history/note0070.html",
-  "description": "Summarizes Stephen H. Broyles’s 1991 study: reported baptism of Johannes 1 May 1679, marriage to Ursula Ruop 6 Nov 1703 also noted in Dußlingen, twin baptism of Hans Jacob and Conrad 26 Mar 1705, and last documented German baptism (Maria Elisabetha, 5 Jul 1716). The cross-parish marriage notice provides key identity evidence.",
-  "person": "johannes"
- },
- "germannahistory": {
-  "title": "Historic Germanna — history of the German colonies in Virginia",
-  "type": "Historical institution",
-  "url": "https://germanna.org/about/history/",
-  "description": "Provides historical context for the two Germanna colonies, including the 1717 migration from southwestern Germany. Arrival date and voyage particulars are not fully settled.",
-  "person": "johannes"
- },
- "eldadwill1679": {
-  "title": "Eldad Kingsley’s 1679 will and inventory",
-  "type": "Primary record · manuscript inspected",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-997D-V3DL?cc=2018320",
-  "description": "Plymouth Colony probate, vol. 4, part 1, pp. 42–43, film image 500. Eldad’s will names wife Mehitable, son John (not of age), other sons and daughters. He leaves land and housing to his wife, with remainder to John; he mentions property received from his father. John Myles witnessed the will. The manuscript was inspected directly; summary is a working reading, not a complete transcription.",
-  "person": "eldad"
- },
- "johnwill1677": {
-  "title": "John Kingsley’s 1677 will",
-  "type": "Primary record · manuscript inspected",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G97D-V3L9?cc=2018320",
-  "description": "Plymouth Colony probate, vol. 4, part 1, p. 4, film image 479. Written in Rehoboth, John’s will names wife Mary and son Eldad, naming Eldad executor after Mary’s death. John provides for his wife during her life and discusses what should happen to his property. The original manuscript was inspected; no scan is republished here.",
-  "person": "johnkimmigrant"
- },
- "swanseabaptist": {
-  "title": "First Baptist Church, Swansea — historic registration",
-  "type": "National Register nomination",
-  "url": "https://npgallery.nps.gov/GetAsset/b5ef3fb3-93fb-43ae-b11d-a8933ec4393b#page=5",
-  "description": "National Park Service historic church documentation identifies Eldad Kingsley among the seven original members of the church founded in 1663 by John Myles.",
-  "person": "eldad"
- },
- "baptist1667": {
-  "title": "Plymouth court order concerning Baptist worship, 1667",
-  "type": "Published court record transcript",
-  "url": "https://biblicalstudies.org.uk/pdf/bq/05-8_382.pdf#page=2",
-  "description": "The July 2, 1667 proceedings name Governor Thomas Prence and assistants. Myles and Brown were each fined £5; Tanner also received a fine. Everyone concerned was ordered to stop the meetings in Rehoboth. The church moved to Swansea. Eldad’s individual fine is not documented in this order.",
-  "person": "eldad"
- },
- "dorchester1636": {
-  "title": "Dorchester church covenant, 1636",
-  "type": "Historical register transcript",
-  "url": "https://www.dorchesteratheneum.org/wp-content/uploads/2024/10/PDF1207-Dorchester-Old-North-Burying-Ground-Inscriptions-from-the-Old-Burial-Ground-Dorchester-in-The-New-England-Historical-and-Genealogical-Register.pdf#page=2",
-  "description": "John Kingsley appears among seven original signatories of the Dorchester church covenant associated with minister Richard Mather in 1636.",
-  "person": "johnkimmigrant"
- },
- "johnletter1676": {
-  "title": "John Kingsley’s appeal for food, 1676",
-  "type": "Historical publication · facsimile and transcript",
-  "url": "https://ldsgenealogy.com/books/earlyrehobothdoc03bowe.pdf#page=38",
-  "description": "Richard LeBaron Bowen, Early Rehoboth, vol. 3, pp. 20–22, prints the letter and reproduces the manuscript. Kingsley describes hunger, displacement, illness and the loss of property during King Philip’s War, condemns colonists who exploit shortages, and appeals to Connecticut for food relief. His use of dehumanizing religious language about Indigenous people is also evidence of colonial attitudes.",
-  "person": "johnkimmigrant"
- },
- "connecticutrelief": {
-  "title": "Connecticut response to Rehoboth’s distress, 1676",
-  "type": "Published historical records",
-  "url": "https://ldsgenealogy.com/books/earlyrehobothdoc03bowe.pdf#page=41",
-  "description": "Connecticut authorities issued an appeal to towns to assist the distressed settlements in May 1676. This establishes a public relief response; it does not establish how much food John personally received.",
-  "person": "johnkimmigrant"
- },
- "kingsleyhouse": {
-  "title": "Kingsley House, Rehoboth",
-  "type": "National Register of Historic Places",
-  "url": "https://npgallery.nps.gov/AssetDetail/NRIS/83000688",
-  "description": "Historic house at 96 Davis Street, Rehoboth, Massachusetts. The registration associates the property with John and Eldad, and dates the surviving early house approximately to the late seventeenth century. Private property; no access implied.",
-  "person": "johnkimmigrant"
- },
- "kingsleyhousenom": {
-  "title": "Kingsley House nomination — family and rebuilding",
-  "type": "Historic property documentation",
-  "url": "https://s3-us-west-2.amazonaws.com/gohistoric-docs/065.pdf#page=2",
-  "description": "The nomination describes John’s rebuilding after the destruction of his earlier house during King Philip’s War and the transfer of property through Eldad. The building date is approximate, not an exact verified construction day.",
-  "person": "eldad"
- },
- "janeprenceparents": {
-  "title": "Hopkins descendant lineage, third generation",
-  "type": "Lineage society reference",
-  "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-third-generation/",
-  "description": "The lineage identifies Jane Prence’s parents as Thomas Prence and Mary Collier, her husband as Mark Snow and their son Nicholas. The downstream family connection remains subject to the Chester–Wareham identification.",
-  "person": "janeprence"
- },
- "prenceodnb": {
-  "title": "Thomas Prence — Oxford Dictionary of National Biography",
-  "type": "Scholarly biographical reference",
-  "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581797268",
-  "description": "Jenny Hale Pulsipher identifies Prence as son of a Lechlade carriage maker, a 1621 Fortune immigrant, and one of the undertakers with exclusive colonial rights to trade with Indigenous peoples. He was an assistant or governor from 1632 to his death in 1673.",
-  "person": "thomasprence"
- },
- "prencequakers": {
-  "title": "Plymouth Colony: Quaker persecution",
-  "type": "National Park Service historical study",
-  "url": "https://www.govinfo.gov/content/pkg/GOVPUB-I29-PURL-gpo235837/pdf/GOVPUB-I29-PURL-gpo235837.pdf#page=76",
-  "description": "Documents restrictions, punishments, and property consequences imposed on Quakers in Plymouth Colony and royal intervention in 1661. The governor’s administration enforced these discriminatory policies.",
-  "person": "thomasprence"
- },
- "collier1658": {
-  "title": "Plymouth Court of Assistants, 1658",
-  "type": "Published primary court records",
-  "url": "https://sail1620.starchapter.com/images/downloads/Early_Records_of_Plymouth_Colony_and_Massachusetts_Bay/records_of_the_colony_of_new_plymouth_in_new_england_vols._3___4___new_plymouth_colony__1855_.pdf#page=161",
-  "description": "William Collier was listed as a court assistant on August 4, 1658 when fines relating to Quaker gatherings were ordered. This is institutional participation, not evidence he personally administered a punishment.",
-  "person": "williamcollier"
- },
- "collier1658dec": {
-  "title": "Plymouth Court of Assistants, December 1658",
-  "type": "Published primary court records",
-  "url": "https://sail1620.starchapter.com/images/downloads/Early_Records_of_Plymouth_Colony_and_Massachusetts_Bay/records_of_the_colony_of_new_plymouth_in_new_england_vols._3___4___new_plymouth_colony__1855_.pdf#page=168",
-  "description": "Court orders of 1658 document punitive responses to Quakers, including an order involving Quakers arriving by sea. Collier is listed among the assistants at the December 3 sitting.",
-  "person": "williamcollier"
- },
- "marycolliereng": {
-  "title": "Mary Collier — Southwark parish and marriage research",
-  "type": "Compiled genealogy citing records",
-  "url": "https://aleph0.clarku.edu/~djoyce/gen/report/rr01/rr01_455.html",
-  "description": "Cites Mary’s baptism at St. Olave, Southwark, 18 February 1612, her marriage to Prence in 1635, and her father William Collier. Parish scan not independently inspected.",
-  "person": "marycollier"
- },
- "colliermerchant": {
-  "title": "William Collier and Jane Clark — English origins",
-  "type": "Compiled research citing English records",
-  "url": "https://www.gdcooke.org/ss/org2-o/p10805.htm",
-  "description": "Cites London grocers’ guild records, marriage at St. Olave, Southwark in 1611, and Great Migration research on Collier as merchant and magistrate. English register and guild images still need independent inspection.",
-  "person": "williamcollier"
- },
- "awashonks1671": {
-  "title": "Awashonks’s 1671 letter to Governor Prence",
-  "type": "Primary-source teaching edition · Massachusetts Historical Society",
-  "url": "https://www.historysource.org/history-source-sets/dawnland-war",
-  "description": "The Sakonnet Wampanoag leader Awashonks addressed Prence to assert authority over her own community and negotiate the limits of Plymouth’s jurisdiction. The museum places the letter in the context of coercive colonial treaties and subsequent war.",
-  "person": "thomasprence"
- },
- "plymouthgovernance": {
-  "title": "Plymouth leadership and colonial government",
-  "type": "Pilgrim Hall Museum",
-  "url": "https://www.pilgrimhall.org/leadership-governance-in-plymouth-colony/",
-  "description": "Historical overview of colonial governance, including worsening relations with Indigenous communities and land pressures during Prence’s tenure.",
-  "person": "thomasprence"
- },
- "wabanaki": {
-  "title": "Wabanaki history and colonial trade",
-  "type": "National Park Service historical resource",
-  "url": "https://www.nps.gov/parkhistory/online_books/acad/wabanaki_peoples_vol1.pdf#page=152",
-  "description": "Provides context for the Kennebec River trading system and Wabanaki communities who negotiated with European traders. It is not evidence of a particular personal act of mistreatment by Prence.",
-  "person": "thomasprence"
- },
- "hopkinsindigenous": {
-  "title": "Indigenous leadership and governance",
-  "type": "Pilgrim Hall Museum",
-  "url": "https://www.pilgrimhall.org/indigenous-leadership-governance/",
-  "description": "Explains Wampanoag leadership on its own terms and early diplomacy at Plymouth, including the mission involving Edward Winslow, Stephen Hopkins and Tisquantum.",
-  "person": "stephenhopkins"
- },
- "hopkinsengarchives": {
-  "title": "Hampshire Archives — Hopkins parish and farm records",
-  "type": "County archive exhibit · original record images",
-  "url": "https://hampshirearchivesandlocalstudies681882241.wordpress.com/the-hopkins-family/",
-  "description": "Shows the 1581 Stephen baptism (HRO 11M69/PR1) and Hursley children’s baptisms (39M69/PR1). An inquisition, 29M82/371, identifies Norman Court, Upper Clatford, a farm associated with both the Hopkins and Williams families. No specific modern property boundary claimed.",
-  "person": "stephenhopkins"
- },
- "hopkinsengstudy": {
-  "title": "The English origins of Stephen Hopkins",
-  "type": "Lineage society summary of scholarly genealogical research",
-  "url": "https://pilgrimhopkins.com/the-english-origins-of-stephen-hopkins/",
-  "description": "Summarizes Ernest Martin Christensen’s 2004 and Caleb Johnson’s 1998 American Genealogist research. John Hopkins and Elizabeth Williams are identified as Stephen’s parents; Mary’s 1613 estate inventory supports the conclusion that the younger couple were shopkeepers.",
-  "person": "stephenhopkins"
- },
- "hopkinsprofileofficial": {
-  "title": "Stephen Hopkins and his family",
-  "type": "General Society of Mayflower Descendants",
-  "url": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-hopkins-family/",
-  "description": "Biographical profile identifies parents, children, travels, two indentured servants on the Mayflower, early diplomacy, public office, and later court fines for violence and liquor and pricing offenses.",
-  "person": "stephenhopkins"
- },
- "johnsonheath": {
-  "title": "John Johnson and Mary Heath — parish research",
-  "type": "Compiled genealogy citing scholarly record research",
-  "url": "https://www.mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_274.html",
-  "description": "Identifies the 1613 Ware, Hertfordshire marriage of John Johnson and Mary Heath, and their daughter Mary Johnson. Further confirmation against Great Migration and parish originals is warranted.",
-  "person": "maryjohnson"
- },
- "mowrytavern": {
-  "title": "Roger Mowry’s Providence tavern",
-  "type": "Local historical research",
-  "url": "https://sowamsearlyhistory.org/roger-mowry-tavern-a-17th-century-providence-landmark/",
-  "description": "Records and historical illustrations locate the tavern near North Main and Abbott Streets. It served civic, social and religious purposes before the historic building was demolished in 1900.",
-  "person": "rogermowry"
- },
- "mowryfamily": {
-  "title": "Roger Mowry, tavernkeeper and public servant",
-  "type": "Historical association biographical research",
-  "url": "https://flagonandtrencher.org/wp-content/uploads/2025/11/mowry-roger.pdf#page=2",
-  "description": "Summarizes Mowry’s public service, tavern, and marriage to Mary Johnson, daughter of John Johnson and Mary Heath. After his death, Mary married John Kingsley.",
-  "person": "rogermowry"
- },
- "hebronlutheran": {
-  "title": "History of Hebron Lutheran Church",
-  "type": "Church preservation foundation",
-  "url": "https://hebronlutheranchurchfoundation.com/history/",
-  "description": "The 1717 Second Germanna Colony was Lutheran. Its congregation established a German chapel in what became Madison County; the surviving church dates to 1740. No individual baptism or membership for a particular Broyles relative is asserted solely from this history.",
-  "person": "johannes"
- },
- "plymouthwitch": {
-  "title": "Plymouth witchcraft accusations, 1661",
-  "type": "Town historical publication",
-  "url": "https://www.plymouth-ma.gov/DocumentCenter/View/6887/Issue-1---Plymouth-On-The-Move#page=26",
-  "description": "The Town of Plymouth recounts the 1661 accusation against Goodwife Holmes, and the libel finding against her accuser Dinah Sylvester. This occurred under Prence’s administration; it was not the Salem trials of 1692. His individual participation is not established here.",
-  "person": "thomasprence"
- },
- "pennland": {
-  "title": "Christian Penn’s arrival and first marriage",
-  "type": "General Society of Mayflower Descendants",
-  "url": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-eaton-family/",
-  "description": "The Eaton family profile records Christian Penn’s arrival in 1623 aboard the Anne, and her first marriage to Francis Eaton. No connection to William Penn is established by the source.",
-  "person": "christianpenn"
- }
+  "kirby": {
+    "title": "Kirby Kingsley — obituary",
+    "type": "Published obituary",
+    "url": "https://www.tributearchive.com/obituaries/733531/Dr-Kirby-Kingsley",
+    "description": "Confirms his parents, wife, Navy service, dental career and interment in Sarcoxie.",
+    "person": "kirby"
+  },
+  "betty": {
+    "title": "Betty Jean Kingsley — obituary",
+    "type": "Published obituary",
+    "url": "https://stjosephpost.com/posts/bdbbc5b8-8980-42ab-9309-e1fe7fcbe8e4",
+    "description": "Confirms her parents, marriage, dates of life and family and community activities.",
+    "person": "betty"
+  },
+  "roy": {
+    "title": "Roy C. Kingsley — death certificate",
+    "type": "Original record · 1939",
+    "url": "https://www.sos.mo.gov/images/archives/deathcerts/1939/1939_00011362.PDF",
+    "description": "Born March 13, 1883 in Greeneville, Tennessee; died February 24, 1939 in Lawrence County, Missouri. His father is recorded as Worley Roswell Kingsley and mother as Lou Craig.",
+    "person": "roy"
+  },
+  "rosa": {
+    "title": "Rosa Nell Kingsley — death certificate",
+    "type": "Original record · 1971",
+    "url": "https://www.sos.mo.gov/images/archives/deathcerts/1971/1971_00036447.PDF",
+    "description": "Born December 25, 1884 in Missouri; died September 10, 1971 in Jasper County. Her parents are recorded as C. C. Cantwell and Martha Smith.",
+    "person": "rosa"
+  },
+  "worley": {
+    "title": "Worley Roswell Kingsley — death certificate",
+    "type": "Original record · 1932",
+    "url": "https://www.sos.mo.gov/images/archives/deathcerts/1932/1932_00037058.PDF",
+    "description": "Born March 9, 1862 in Greeneville, Tennessee; died November 17, 1932 in Lawrence County, Missouri. His parents are recorded as Roswell Kingsley and Nannie Worley. His wife is listed as Lou Kingsley.",
+    "person": "worley"
+  },
+  "love": {
+    "title": "A Civil War love letter",
+    "type": "Tennessee State Library & Archives",
+    "url": "https://tslablog.blogspot.com/2013/02/love-letters-from-tsla.html",
+    "description": "The archive describes eight letters written by Roswell to Nannie and reproduces one. His pension file also contains marriage and military documents.",
+    "person": "roswell"
+  },
+  "pension": {
+    "title": "Nannie Kingsley — pension application no. 5576",
+    "type": "Archival collection · 1914 application",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GGYD-9FHL?i=2427&cc=1874474",
+    "description": "The file has been located and inspected. It contains the couple’s marriage certificate, several 1863 letters, Nannie’s 1914 account, a War Department service report and her son’s 1915 correspondence.",
+    "person": "nannie"
+  },
+  "marriage": {
+    "title": "Roswell and Nannie — marriage certificate",
+    "type": "Certified copy · July 29, 1914",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GGYD-9X5N?i=2430&cc=1874474",
+    "description": "Jefferson County, Tennessee marriage record, book 2, page 158: Roswell E. Kingsley and Nannie Worley were married October 24, 1857. This certified copy was submitted with the pension application.",
+    "person": "nannie"
+  },
+  "war": {
+    "title": "Roswell E. Kingsley — War Department response",
+    "type": "Official service record · September 11, 1914",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9GYD-9XB2?i=2446&cc=1874474",
+    "description": "The Adjutant General’s Office identifies R. E. Kingsley as a captain in Company G, 12th Georgia Cavalry, also recorded as 4th Georgia Cavalry and Avery’s Georgia Cavalry Regiment, Confederate States Army. It notes his 1862 enlistment and later departure from the rolls.",
+    "person": "roswell"
+  },
+  "nannieletter": {
+    "title": "Nannie's letter to the pension board",
+    "type": "Personal statement · September 1, 1914",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GGYD-9FHL?i=2427&cc=1874474",
+    "description": "Nannie describes her family’s move from Greeneville in 1860, Roswell’s service, pneumonia and lingering illness, and her own poor health. Her account explains why she submitted his letters and requested assistance.",
+    "person": "nannie"
+  },
+  "worleypension": {
+    "title": "Rev. Worley R. Kingsley — letter defending his mother's claim",
+    "type": "Personal correspondence · January 18, 1915",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9GYD-9FQ8?i=2451&cc=1874474",
+    "description": "Writing from Leesburg, Florida, Worley describes the difficulty of finding surviving witnesses to his father’s service and asks for prompt help for his elderly, infirm mother. The next page is signed Rev. W. R. Kingsley.",
+    "person": "worley"
+  },
+  "ut": {
+    "title": "Roswell Kingsley Collection — University of Tennessee",
+    "type": "Archival finding aid · MS-0003",
+    "url": "https://scout.lib.utk.edu/repositories/2/resources/150",
+    "description": "25 letters, 1850–1885, in four folders. The biographical note names Chester and Emeline Kingsley as Roswell’s parents and gives birth and death dates; original manuscripts still to obtain.",
+    "person": "roswell"
+  },
+  "blanton": {
+    "title": "Blanton/Phipps family tree lead",
+    "type": "Secondary genealogy · needs verification",
+    "url": "https://ancestors.familysearch.org/en/K63Y-LCM",
+    "description": "A shared genealogy profile identifies William Benjamin Blanton, Inness Phipps and Warnie Hager Blanton. Original records are needed to establish the connection.",
+    "person": "warnie"
+  },
+  "phipps": {
+    "title": "John M. Phipps of Magoffin County",
+    "type": "Secondary research · record leads",
+    "url": "https://phippsgenealogy.wordpress.com/2014/07/24/john-m-phipps-magoffin-co-kentucky/",
+    "description": "Genealogical research points to census entries, Inness's death certificate and John's Civil War pension index. Verify the originals.",
+    "person": "john"
+  },
+  "dawes": {
+    "title": "Dawes card 3212 — different Amanda Jenkins",
+    "type": "Official enrollment index · identity excluded",
+    "url": "https://www.okhistory.org/research/dawesresults?cardgroup=by+Blood&cardnum=3212&tribe=Cherokee",
+    "description": "This Cherokee-by-blood household lists Amanda Jenkins, age 30 around the time of the Dawes enrollment, alongside David E. Jenkins and children. Our Kentucky Amanda was already 29 in 1880, married to John M. Phipps. Dates and household do not match. The card does not support a Cherokee connection for this family.",
+    "person": "amanda"
+  },
+  "roswellparents": {
+    "title": "Roswell Kingsley — compiled biography",
+    "url": "https://greenpickup.us/getperson.php?personID=I1142&tree=Pickel_Bartlett",
+    "description": "Identifies Chester Kingsley and Frances Emeline Broyles as parents; cites an 1850 census household of Cain and Lucinda Broyles. The 1850 census does not state relationships.",
+    "person": "roswell",
+    "type": "Compiled genealogy · verify originals"
+  },
+  "chester": {
+    "title": "Chester B. Kingsley — compiled profile",
+    "url": "https://greenpickup.us/getperson.php?personID=I1141&tree=Pickel_Bartlett",
+    "description": "Lists Wareham Kingsley and Urania Terrell as Chester’s parents; verify underlying sources.",
+    "person": "chester",
+    "type": "Compiled genealogy · verify originals"
+  },
+  "frances": {
+    "title": "Frances Emeline Broyles — family records",
+    "url": "https://greenpickup.us/getperson.php?personID=I1134&tree=Pickel_Bartlett",
+    "description": "Identifies Cain Broyles and Lucinda Nash as her parents and Chester Kingsley as her husband.",
+    "person": "emeline",
+    "type": "Compiled genealogy · verify originals"
+  },
+  "cain": {
+    "title": "Cain Broyles — Broyles/Briles genealogy",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/130.htm",
+    "description": "Cites marriage notices, census records and published family histories; identifies Aaron Broyles and Frances Reed and their granddaughter Emeline Frances.",
+    "person": "cain",
+    "type": "Compiled genealogy · verify originals"
+  },
+  "aaron": {
+    "title": "Aaron Broyles — census and estate record extracts",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/47.htm",
+    "description": "Compiled research reports 3 enslaved people in 1800, 9 in 1810, 24 in 1820, 22 in 1830 and 33 in 1840; his December 1845 estate included about 36 enslaved people. Cites Anderson County estates and inventories. Original records should be examined.",
+    "person": "aaron",
+    "type": "Published research citing original records"
+  },
+  "adam": {
+    "title": "Adam Broyles — wills, deeds and genealogy",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/16.htm",
+    "description": "Identifies Hans Jacob Broyle and Maria Catharina Fleischmann; Aaron is named among Adam’s children. The wife Mary’s maiden surname is unresolved.",
+    "person": "adam",
+    "type": "Published research citing original records"
+  },
+  "adamwill": {
+    "title": "Adam Broyles — 1782 will abstract",
+    "url": "https://tngenweb.org/washington/records-data/index-to-wills-and-inventories/will-books-1-2/",
+    "description": "Washington County will book 1, pp. 4–5; names sons Aron and Joshua.",
+    "person": "adam",
+    "type": "Abstract of original will"
+  },
+  "jacob": {
+    "title": "Hans Jacob Broyle — German and Virginia records",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/3.htm",
+    "description": "Cites German church registers and the 1763 Virginia will naming children, including Adam.",
+    "person": "jacob",
+    "type": "Published research citing original records"
+  },
+  "johannes": {
+    "title": "Johannes Broyle — 1717 emigration",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/1.htm",
+    "description": "Cites church records from Dußlingen and Ötisheim and Virginia land and probate records. Johannes and Ursula migrated to Virginia in 1717.",
+    "person": "johannes",
+    "type": "Published research citing original records"
+  },
+  "conrad": {
+    "title": "Conrad Breyel — Dußlingen church registers",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/5529.htm",
+    "description": "Names Martin Breyel and Anna Dürr as parents, Margaretha Schelling as wife, and Johannes as son.",
+    "person": "conrad",
+    "type": "Compiled transcription of parish registers"
+  },
+  "martin": {
+    "title": "Martin Breyel — Dußlingen church registers",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/5542.htm",
+    "description": "Gives Martin’s 1646 marriage to Anna Dürr and son Conrad’s 1652 birth; names Hans Breyel as father.",
+    "person": "martin",
+    "type": "Compiled transcription of parish registers"
+  },
+  "hans": {
+    "title": "Hans Breyel — earliest family record",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/5551.htm",
+    "description": "Marriage entries reportedly confirm Hans as father of Martin. His widow Anna may not have been Martin’s mother.",
+    "person": "hans",
+    "type": "Compiled transcription of parish registers"
+  },
+  "nash": {
+    "title": "Lucinda Nash — compiled pedigree",
+    "url": "https://gw.geneanet.org/tdowling?lang=en&n=nash&oc=1&p=lucinda",
+    "description": "Proposes John Nash and Mary Harrison Long as parents. This is a contributed tree, not proof.",
+    "person": "lucinda",
+    "type": "Compiled genealogy · verify originals"
+  },
+  "census1940": {
+    "title": "1940 federal census — Warnie H. Blanton household",
+    "type": "Indexed census record",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:KWFM-GZM",
+    "description": "Warnie, age 40, born Kentucky, lived in Fairfield Township, Highland County, Ohio, with his wife Bertha. Their Ohio-born daughter Betty Jean, age 10, is explicitly recorded. Prior residence in 1935: Mount Sterling, Kentucky.",
+    "person": "warnie"
+  },
+  "williamtree": {
+    "title": "William Benjamin Blanton — compiled profile",
+    "url": "https://www.ancestry.com/genealogy/records/william-benjamin-blanton-24-1vqvtv",
+    "description": "Names James H. Blanton and Lear Hensley as parents; gives conflicting birth year relative to other trees.",
+    "person": "william",
+    "type": "Compiled genealogy · verify originals"
+  },
+  "marthatree": {
+    "title": "Martha A. Blanton — sibling profile",
+    "url": "https://ancestors.familysearch.org/en/L1J2-XFL/martha-a.-blanton-1878-1927",
+    "description": "Lists the same parents and brother William Benjamin Blanton; references 1880 and 1900 census records.",
+    "person": "william",
+    "type": "Compiled genealogy · verify originals"
+  },
+  "jamesbl": {
+    "title": "James H. Blanton — compiled profile",
+    "url": "https://www.ancestry.com/genealogy/records/james-h-blanton-24-hlzdt",
+    "description": "Proposes John Newton Blanton and Sarah Sally Simpson as his parents.",
+    "person": "jamesbl",
+    "type": "Compiled genealogy · verify originals"
+  },
+  "newton": {
+    "title": "John Newton Blanton — compiled profile",
+    "url": "https://www.ancestry.com.au/genealogy/records/john-newton-blanton-24-8s8vh",
+    "description": "Lists James D. Blanton and Margaret Trimm as parents; reports birth 1817 Tennessee.",
+    "person": "newton",
+    "type": "Compiled genealogy · verify originals"
+  },
+  "hensley": {
+    "title": "Stephen Hensley — compiled profile",
+    "url": "https://ancestors.familysearch.org/en/GMNJ-LNT/stephen-hensley-1826-1893",
+    "description": "Lists Stephen and Mary Ann Howard’s daughter Lear, and Stephen’s parents Isaac Hensley and Rebecca Crum. References 1850 census and 1846 marriage.",
+    "person": "stephen",
+    "type": "Compiled genealogy · verify originals"
+  },
+  "phippsparents": {
+    "title": "John and Cynthia Phipps — compiled family tree",
+    "url": "https://www.wikitree.com/wiki/Phipps-365",
+    "description": "Lists John and Cynthia Howard Phipps, married 1825, as parents of John Martin Phipps. The original records need verification.",
+    "person": "johnsr",
+    "type": "Compiled genealogy · verify originals"
+  },
+  "bourbon": {
+    "title": "Albert Bacon Blanton — biographical research",
+    "url": "https://sippinghistory.wordpress.com/2022/01/30/colonel-albert-bacon-blanton-biography/",
+    "description": "Identifies Albert’s parents as Benjamin Harrison Blanton and Alice Elizabeth Bacon Blanton. No demonstrated link to Betty’s proposed line.",
+    "person": "betty",
+    "type": "Secondary biography"
+  },
+  "aaronhistory": {
+    "title": "Horton family history — historical account",
+    "url": "https://www.seekingmyroots.com/members/files/G003488.pdf#page=183",
+    "description": "Describes Aaron Broyles as a planter and enslaver; independently corroborates the historical context, but is not itself a slave schedule.",
+    "person": "aaron",
+    "type": "Published family history"
+  },
+  "cainslave": {
+    "title": "1850 Greene County, Tennessee — slave schedule",
+    "url": "https://tngenweb.org/tncolor/1850-greene-county-slave-census/",
+    "type": "Transcription of federal census",
+    "description": "Page 877, right-hand lines 33–38, lists six enslaved Black people under Cain Broyles: a woman aged 50, men aged 23 and 22, a woman aged 21, and boys aged 3 and 1. Their names were not recorded in this schedule. The original image should be checked against the transcription.",
+    "person": "cain"
+  },
+  "ut1": {
+    "title": "UT Kingsley correspondence — 1850–1858",
+    "url": "https://scout.lib.utk.edu/repositories/2/archival_objects/13629",
+    "description": "Nine cataloged letters totaling 27 pages; courtship, marriage request, education and travel.",
+    "person": "roswell",
+    "type": "Finding aid · folder 1"
+  },
+  "ut2": {
+    "title": "UT Kingsley correspondence — 1860–1868",
+    "url": "https://scout.lib.utk.edu/repositories/2/archival_objects/13632",
+    "description": "Twelve cataloged letters totaling 21 pages; Civil War, return of Union government, family and business.",
+    "person": "roswell",
+    "type": "Finding aid · folder 2"
+  },
+  "ut3": {
+    "title": "UT Kingsley correspondence — 1871–1885",
+    "url": "https://scout.lib.utk.edu/repositories/2/archival_objects/13636",
+    "description": "Three cataloged letters totaling seven pages, including Nannie’s own 1871 letter.",
+    "person": "nannie",
+    "type": "Finding aid · folder 3"
+  },
+  "ut4": {
+    "title": "UT Kingsley letters and envelopes",
+    "url": "https://scout.lib.utk.edu/repositories/2/archival_objects/13639",
+    "description": "A three-page letter from Nannie to Ellis and four envelopes.",
+    "person": "nannie",
+    "type": "Finding aid · folder 4"
+  },
+  "broylesapp": {
+    "title": "Aaron Broyles estate appraisal · December 12, 1845",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:939L-FFSZ-ZR?view=fullText&lang=en",
+    "description": "Original Anderson District probate ledger, volume 2, pp. 84–85, film image 77. It names enslaved people and assigns values to them. The DGS is 004752977.",
+    "person": "aaron",
+    "type": "Original court record · FamilySearch"
+  },
+  "broyles87": {
+    "title": "Aaron Broyles sale bill · pp. 86–87",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:939L-FFSC-VB?view=fullText&lang=en",
+    "description": "Appraisal of notes due and the first page of the December 17–19 sale. The sale lists Manuel and Eliza and an unnamed girl.",
+    "person": "aaron",
+    "type": "Original court record · FamilySearch"
+  },
+  "broyles89": {
+    "title": "Aaron Broyles sale bill · pp. 88–89",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:939L-FFSZ-G2?view=fullText&lang=en",
+    "description": "Original sale entries giving purchasers, names or family groups, and prices; includes Dr. James Broyles and Major J. T. Broyles.",
+    "person": "aaron",
+    "type": "Original court record · FamilySearch"
+  },
+  "broyles90": {
+    "title": "Cain Broyles purchased Sam, his wife and child · p. 90",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:939L-FFSC-VY?view=fullText&lang=en",
+    "description": "Cain Broyles’s sale entry prices Sam, wife and child at $500. The ledger certifies the three-day estate sale and reports $15,026.39 total receipts including other property.",
+    "person": "cain",
+    "type": "Original court record · FamilySearch"
+  },
+  "aaronequity": {
+    "title": "Aaron Broyles estate equity accounts · 1854–1857",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-KS5D-B?view=fullText&lang=en",
+    "description": "Additional estate account record includes distributions of real-estate proceeds to related heirs. The machine transcription needs review against the manuscript.",
+    "person": "aaron",
+    "type": "Original court record · research lead"
+  },
+  "emelinegrave": {
+    "title": "Broyles and Kingsley family cemetery",
+    "url": "https://greenpickup.us/showmap.php?cemeteryID=19",
+    "description": "Shady Grove Baptist Church Cemetery includes graves associated with Cain, Aaron, Chester and Emeline; contributor’s relationship descriptions provide corroborating leads.",
+    "person": "emeline",
+    "type": "Cemetery record lead"
+  },
+  "chesterhistory": {
+    "title": "Traditions and History of Anderson County · 1928",
+    "url": "https://www.seekingmyroots.com/members/files/H010968.pdf#page=201",
+    "description": "Local history describes Chester as a cabinetmaker who married a Broyles woman, and describes their family residence and reburial at Shady Grove.",
+    "person": "chester",
+    "type": "Published local history · secondary"
+  },
+  "warnie1910": {
+    "title": "1910 federal census — Warnie Blanton",
+    "type": "Indexed census record",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:M2DQ-69S",
+    "description": "Warnie, 7, is in the household of William, 40, and Anice, 30, in Hunnewell, Greenup County, Kentucky. Birth year is inconsistent with his later reported birth in 1900.",
+    "person": "warnie"
+  },
+  "warnie1920": {
+    "title": "1920 federal census — Warnie Blanton",
+    "type": "Indexed census record",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:MH21-MLZ",
+    "description": "Warnie, 18, is recorded with W. B. Blanton, 47, and Ines, 38. Together with the 1910 household this strongly supports his proposed parents.",
+    "person": "warnie"
+  },
+  "warnieobit": {
+    "title": "Warnie H. Blanton — obituary index",
+    "type": "Indexed obituary",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:7B5H-M3N2",
+    "description": "Arizona obituary indexed June 30, 1966, age 66. The shared profile reports burial at Greenwood Memory Lawn Cemetery, Phoenix.",
+    "person": "warnie"
+  },
+  "warnieprofile": {
+    "title": "Warnie Hager Blanton — compiled profile",
+    "type": "Contributed family tree",
+    "url": "https://www.familysearch.org/en/tree/person/details/LRF7-4BB",
+    "description": "Reports March 6, 1900 birth in Magoffin County, June 28, 1966 death and marriage to Bertha in 1924; exact dates require originals.",
+    "person": "warnie"
+  },
+  "bertha1940": {
+    "title": "1940 census — Bertha Blanton",
+    "type": "Indexed census record",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:KWFM-5NL",
+    "description": "Bertha, 36, born Kentucky, recorded as wife of Warnie in Fairfield Township, Highland County, Ohio.",
+    "person": "bertha"
+  },
+  "berthabirth": {
+    "title": "Kentucky birth register — maiden name Adkins",
+    "type": "Indexed birth record",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QKH5-R7DF",
+    "description": "A child’s Kentucky birth registration in 1928 identifies the mother as Bertha Adkins, corroborating the maiden name reported in the shared tree.",
+    "person": "bertha"
+  },
+  "berthaprofile": {
+    "title": "Bertha M. Adkins — compiled profile",
+    "type": "Contributed family tree",
+    "url": "https://www.familysearch.org/en/tree/person/details/LRF7-46H",
+    "description": "Reports birth August 5, 1905 in Kentucky, marriage May 29, 1924, death December 19, 1988 and burial in Phoenix. Parentage not established.",
+    "person": "bertha"
+  },
+  "iness1880": {
+    "title": "1880 census — Phipps household",
+    "type": "Indexed census record",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:MCZ6-XBB",
+    "description": "Inna Phipps, about seven months old, was recorded as daughter of John M. Phipps, 44, and Amanda, 29, in State Road Fork, Magoffin County, Kentucky.",
+    "person": "iness"
+  },
+  "william1893": {
+    "title": "1893 Blanton–Phipps marriage",
+    "type": "Indexed marriage record",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:V65S-4QG",
+    "description": "Willie Blanton and Innis Phipps married December 23, 1893 in Magoffin County, Kentucky.",
+    "person": "iness"
+  },
+  "inessdeath": {
+    "title": "Inness Blanton — Kentucky death index",
+    "type": "Indexed death record",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QKCM-3HVP",
+    "description": "Death recorded in Boyd County, Kentucky in 1925, age 45. The complete certificate and maternal maiden name still need verification.",
+    "person": "iness"
+  },
+  "inessprofile": {
+    "title": "Inness Phipps — compiled profile",
+    "type": "Contributed family tree",
+    "url": "https://www.familysearch.org/en/tree/person/details/K4Y7-BV4",
+    "description": "Reports birth November 8, 1879, death June 3, 1925 in Ashland, and burial at Argillite. Names John Martin Phipps and Amanda S. Jenkins as parents.",
+    "person": "iness"
+  },
+  "claudecert": {
+    "title": "William Claude Blanton — death certificate, 1961",
+    "type": "Original state record (image inspected)",
+    "url": "https://familysearch.org/ark:/61903/3:1:3QS7-89DL-4LFK?cc=1417491",
+    "description": "Kentucky certificate names Willie Blanton as father and Ennis Phipps as mother; corroborates the couple. William Claude is a different person from his father. Original access may require a free account.",
+    "person": "william"
+  },
+  "bradford": {
+    "title": "David Craft, History of Bradford County (1878) — Kingsley family",
+    "type": "Published county history",
+    "url": "https://ldsgenealogy.com/PA/books/History-of-Bradford-County-Pennsylvania-with-Illustrations-and-biographical-sketches-part-112.htm",
+    "description": "Names Nathan’s wife Roccelana, his son Wareham, Wareham’s wife Urania Turrell and six children including Chester B., who moved south. Especially useful because it predates modern family-tree submissions.",
+    "person": "chester"
+  },
+  "nathanhistory": {
+    "title": "History of Bradford County — early settlements and Nathan Kingsley",
+    "type": "Published 1878 county history",
+    "url": "https://joycetice.com/craft/c03.htm",
+    "description": "Historical account of early settlements, land and Nathan’s public life; his resignation letter explains the difficulty of traveling to court while managing a farm.",
+    "person": "nathan"
+  },
+  "nathanbench": {
+    "title": "Families of the Wyoming Valley — Nathan Kingsley",
+    "type": "Published 1884 biographical history",
+    "url": "https://ldsgenealogy.com/PA/books/Families-of-the-Wyoming-Valley-biographical-genealogical-and-historical-Sketches-of-the-bench-and-bar-of-Luzerne-County-Pennsylvania-vol-III-part-2.htm",
+    "description": "A biographical account of Nathan’s family, Revolutionary-era experience and appointment as a judge. Names his father Salmon.",
+    "person": "nathan"
+  },
+  "warehamtree": {
+    "title": "Wareham Kingsley — compiled genealogy",
+    "type": "Compiled genealogy",
+    "url": "https://greenpickup.us/getperson.php?personID=I9251&tree=Pickel_Bartlett",
+    "description": "Reports birth in Connecticut, marriage to Urania, death at son Nathan’s home and interment in Upper Merryall. Verify exact dates against town and cemetery records.",
+    "person": "wareham"
+  },
+  "uraniatree": {
+    "title": "Urania Turrell — compiled genealogy",
+    "type": "Compiled genealogy",
+    "url": "https://greenpickup.us/getperson.php?personID=I9252&tree=Pickel_Bartlett",
+    "description": "Compiled birth, marriage and death details for Urania.",
+    "person": "urania"
+  },
+  "storeledger": {
+    "title": "Hollenback’s store ledger, 1787–1788",
+    "type": "Historical ledger transcription",
+    "url": "https://joycetice.com/business/hollstor.htm",
+    "description": "A published historical transcription lists Nathan and Wareham Kingsley in the Wyalusing area’s early commercial records.",
+    "person": "wareham"
+  },
+  "kingsleygenealogy": {
+    "title": "Kingsley Geneology — generations three through five",
+    "type": "Published family genealogy citing town registers",
+    "url": "https://www.seekingmyroots.com/members/files/G003830.pdf#page=13",
+    "description": "Identifies Ezra as the son of John Kingsley and Sarah Sabin, Salmon as Ezra and Elizabeth’s son, and Nathan as Salmon and Lydia’s child. Some dates conflict with other compilations; examine original town registers.",
+    "person": "salmon"
+  },
+  "panejoyce": {
+    "title": "Pane-Joyce genealogy — John Kingsley and Sarah Sabin",
+    "type": "Compiled genealogy citing vital records",
+    "url": "https://www.mathcs.clarku.edu/~djoyce/gen/report/rr07/rr07_141.html",
+    "description": "Identifies John as son of Eldad Kingsley and Mehitable Mowry; his wife Sarah as daughter of Samuel Sabin and Mary Billington. Lists their son Ezra.",
+    "person": "johnk"
+  },
+  "salmonprofile": {
+    "title": "Salmon Kingsley — genealogical profile",
+    "type": "Contributed family tree",
+    "url": "https://ancestors.familysearch.org/en/LHHB-GCS/minuteman-salmon-kingsley-1723-1813",
+    "description": "Reports Windham birth and death in Urbana, New York; marriage to Lydia Burgess.",
+    "person": "salmon"
+  },
+  "billington": {
+    "title": "The Billington family — General Society of Mayflower Descendants",
+    "type": "Official Mayflower Society genealogy",
+    "url": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-billington-family/",
+    "description": "Identifies John and Elinor Billington, son Francis, his wife Christian Penn, and their daughter Mary, who married Samuel Sabin and had a daughter Sarah. The historic passenger family is established; the full Kingsley descent is not yet certified.",
+    "person": "francis"
+  },
+  "shadygrove": {
+    "title": "Shady Grove Baptist Church Cemetery — family plot",
+    "type": "Cemetery listing and coordinates",
+    "url": "https://greenpickup.us/showmap.php?cemeteryID=19",
+    "description": "Reports the Broyles–Horton–Kingsley family plot near Belton, South Carolina, including Aaron, Frances, Cain and Emeline. A cemetery is not proof of the plantation’s location.",
+    "person": "aaron"
+  },
+  "shadytopo": {
+    "title": "Shady Grove Cemetery — USGS-based topographic listing",
+    "type": "Geographic reference",
+    "url": "https://topoquest.com/place/south-carolina/cemetery/shady-grove-cemetery/1236884",
+    "description": "Cemetery coordinates 34.537050, −82.437899; the adjacent church has separately mapped coordinates.",
+    "person": "aaron"
+  },
+  "creekhistory": {
+    "title": "Anderson Record — 1928 township history reprint",
+    "type": "Historical society publication",
+    "url": "https://www.andersoncounty.scgen.org/library/pdf-newsletters/2022/2022-07.pdf#page=6",
+    "description": "Places the Chester Kingsley residence at the fork of Hencoop and Cherokee creeks, says his wife was from the Calhoun area, and reports their reburial at Shady Grove.",
+    "person": "chester"
+  },
+  "creekgeog": {
+    "title": "South Carolina waterbody classification — Cherokee Creek",
+    "type": "Official geographic reference",
+    "url": "https://des.sc.gov/sites/des/files/media/document/BOW_2022TriennialReviewSubmission.pdf#page=200",
+    "description": "Identifies Anderson County’s Cherokee Creek as a tributary of Hencoop Creek; confirms the names in the historic account.",
+    "person": "chester"
+  },
+  "cherokee": {
+    "title": "Cherokee Creek topographic feature",
+    "type": "Geographic reference",
+    "url": "https://www.anyplaceamerica.com/directory/sc/anderson-county-45007/streams/cherokee-creek-1221536/",
+    "description": "Mapped creek feature; the map point is a geographic clue, not a surveyed location of the house.",
+    "person": "chester"
+  },
+  "aaronland": {
+    "title": "Aaron Broyles — land, family and local history",
+    "type": "Specialist genealogy citing historical accounts",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/47.htm",
+    "description": "Reports birth June 7, 1767 in Culpeper, early life at Little Limestone Creek, Tennessee, settlement near old Calhoun, South Carolina, tobacco production and a reported 7,000 acres at death. The acreage and parcel boundaries require deeds/estate records.",
+    "person": "aaron"
+  },
+  "germanna": {
+    "title": "Historic Germanna — The Broyles Family, Germanna Record 22",
+    "type": "Historical foundation publication notice",
+    "url": "https://germanna.org/2022/02/08/new-germanna-record-22-published-the-broyles-family/",
+    "description": "The specialist publication traces the Broyles family of the 1717 migration from Germany to Virginia and covers their early American generations.",
+    "person": "johannes"
+  },
+  "dusslingen": {
+    "title": "Dußlingen municipality — official website",
+    "type": "Municipal website",
+    "url": "https://www.dusslingen.de/Rathaus",
+    "description": "Modern municipality near Tübingen in Baden-Württemberg, the place named in Breyel parish-register extracts.",
+    "person": "conrad"
+  },
+  "worleyparent": {
+    "title": "Amanda Jane Worley — family-tree profile",
+    "type": "Contributed genealogy",
+    "url": "https://ancestors.familysearch.org/en/K1DK-CXK/amanda-jane-worley-1830-1889",
+    "description": "A proposed sibling’s contributed tree names Joseph Worley and Jane Kirkpatrick as parents. The UT correspondence supports the Worley family names but does not itself prove Jane’s maiden name or Nannie’s parentage.",
+    "person": "nannie"
+  },
+  "sabin1882": {
+    "title": "The Sabin Family of America — Samuel and Mary’s daughter Sarah",
+    "type": "Published genealogy · 1882",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/The_Sabin_family_of_America_-_the_four_earliest_generations_%28IA_sabinfamilyofame00titurich%29.pdf#page=10",
+    "description": "Names Sarah, born August 10, 1667, as a daughter of Samuel Sabin and Mary Billington, and gives her July 1, 1686 marriage to John Kingsly. Lists a different Sarah in the family of William Sabin.",
+    "person": "sarahsabin"
+  },
+  "sarah1686": {
+    "title": "Rehoboth marriage register — John Kingsley and Sarah Saben",
+    "type": "Town vital record index · 1686",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QG1V-RMTX",
+    "description": "The index records their July 1, 1686 marriage in Rehoboth, Massachusetts. The register image is accessible via the index.",
+    "person": "sarahsabin"
+  },
+  "ezra1698": {
+    "title": "Ezra Kingsley — Rehoboth birth register",
+    "type": "Town vital record index · 1698",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:FC7V-5BW",
+    "description": "Born December 10, 1698 in Rehoboth, Massachusetts, to John Kingsley and Sarah. This establishes the parent-child link.",
+    "person": "ezra"
+  },
+  "salmon1723": {
+    "title": "Salmon Kingsley — Windham birth register",
+    "type": "Connecticut town vital record index · 1723",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QP7Z-LQM1",
+    "description": "Records Salmon’s September 27, 1723 birth, father Ezra and mother Elizabeth.",
+    "person": "salmon"
+  },
+  "salmon1743": {
+    "title": "Salmon Kingsley and Lydia Burgee — Windham marriage",
+    "type": "Connecticut town vital record index · 1743",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QP7Z-LQ9S",
+    "description": "The indexed marriage is dated January 24, 1743. Lydia’s surname appears as Burgee in the index; Burgess in other sources.",
+    "person": "salmon"
+  },
+  "nathan1744": {
+    "title": "Nathan Kingsley — Windham birth register",
+    "type": "Connecticut town vital record index · 1744/45",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QPSF-7TL4",
+    "description": "Records Nathan’s January 23 birth, naming Salmon and Lydia. Old Style double-year dating accounts for 1744/45; county histories differ slightly.",
+    "person": "nathan"
+  },
+  "heverly1913": {
+    "title": "Pioneer and Patriot Families of Bradford County — Kingsleys",
+    "type": "County history · 1913",
+    "url": "https://www.seekingmyroots.com/members/files/H010539.pdf#page=108",
+    "description": "Clement F. Heverly identifies Wareham as Nathan’s son, names Urania Turrell as his wife, lists Chester B. among their children and notes that Chester moved south. This supports the 1878 account, but may draw on it.",
+    "person": "wareham"
+  },
+  "billingtonmuseum": {
+    "title": "John Billington — Pilgrim Hall Museum biography",
+    "type": "Museum biography",
+    "url": "https://www.pilgrimhall.org/john-and-eleanor-billington/",
+    "description": "The family sailed in 1620. John was not a member of the Leiden Separatist community; describes his disputes with colonial leaders, the 1630 murder trial and hanging.",
+    "person": "johnbillington"
+  },
+  "billingtonrecords": {
+    "title": "Billingtons in seventeenth-century documents — Pilgrim Hall Museum",
+    "type": "Historical source excerpts",
+    "url": "https://www.pilgrimhall.org/jeb-in-17th-century-documents/",
+    "description": "Includes Bradford’s account of Billington’s murder trial and the opposing account by Thomas Morton, plus land, cattle and other early records.",
+    "person": "johnbillington"
+  },
+  "billingtonamerican": {
+    "title": "John Billington — The Pilgrim Migration",
+    "type": "Expert genealogical biography",
+    "url": "https://mayflower.americanancestors.org/john-billington-biography",
+    "description": "New England Historic Genealogical Society biography, with references to Plymouth records, Bradford, and a 1650 Lincolnshire lease survey identifying Francis as John’s son.",
+    "person": "johnbillington"
+  },
+  "broylespartition": {
+    "title": "Aaron Broyles estate — petition for division of real estate",
+    "type": "Original equity petition · Anderson District, 1847–48, image 403",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J9HV-5?view=fullText&lang=en",
+    "description": "O. R. and John T. Broyles petition for division of Aaron’s land. The case names Cain in Tennessee as a child of Aaron and describes three tracts totaling 1,080 acres: Home 493, Gambrell/Calhoun 175, Campbell 412.",
+    "person": "aaron"
+  },
+  "broyleshomeplat": {
+    "title": "Aaron Broyles residence — 493-acre survey",
+    "type": "Original survey plat · February 12, 1846, image 420",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J94Q-T?view=fullText&lang=en",
+    "description": "Deputy surveyor Joseph Cox mapped the residence tract. Landmarks include the Hamburg road, Baptist meeting house, academy, streams and neighboring land. The survey provides historic boundary courses but no modern parcel identification.",
+    "person": "aaron"
+  },
+  "broylescalhounplat": {
+    "title": "Gambrell or Calhoun tract — 175-acre survey",
+    "type": "Original survey plat · February 1846, image 418",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J9CY-4?view=fullText&lang=en",
+    "description": "Maps the adjacent 175-acre tract with roads, neighbors and buildings, including store and dwelling labels. Identifies it as the Calhoun tract.",
+    "person": "aaron"
+  },
+  "broylesdivision": {
+    "title": "Aaron Broyles estate — allocation of land",
+    "type": "Original equity order · Anderson District, image 416",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J942-V?view=fullText&lang=en",
+    "description": "The home tract was valued at $2,200 and Gambrell/Calhoun tract at $650; the two were allocated to O. R. Broyles. The order discusses payments due January 1852.",
+    "person": "aaron"
+  },
+  "broylesgambrellbond": {
+    "title": "Home Place sale bond — James Madison Gambrell",
+    "type": "Original bond · January 8, 1850, image 422",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J9WC-6?view=fullText&lang=en",
+    "description": "O. R. Broyles, administrator, agrees to convey the late Major Aaron’s home place of about 490 acres after James Madison Gambrell pays $2,500. The bond cites Joseph Cox’s survey; final deed is still sought.",
+    "person": "aaron"
+  },
+  "calhounroad": {
+    "title": "Belton street names — historic town of Calhoun",
+    "type": "Anderson County Genealogical Society local history",
+    "url": "https://www.andersoncounty.scgen.org/street_names_project/municipalities/Belton%20Streets.pdf#page=1",
+    "description": "Identifies Calhoun Road as the route to the former town of Calhoun, now the Shady Grove area.",
+    "person": "aaron"
+  },
+  "shadychurch": {
+    "title": "Shady Grove Baptist Church — present location",
+    "type": "Saluda Baptist Association church directory",
+    "url": "https://www.saludabaptist.net/church/ShadyGrove",
+    "description": "The present church is at 1201 Shady Grove Road, Belton, South Carolina. It is a geographic anchor, not a proved plantation boundary.",
+    "person": "aaron"
+  },
+  "shady1833": {
+    "title": "Shady Grove Baptist (1833) — cemetery directory",
+    "type": "Anderson County Genealogical Society cemetery index",
+    "url": "https://www.andersoncounty.scgen.org/library/holdings.html",
+    "description": "Lists Shady Grove Baptist, founded in 1833, about four miles east of Belton. Consistent with the 1846 survey’s Baptist meeting house; identity not conclusively proved.",
+    "person": "aaron"
+  },
+  "reedcalhoun": {
+    "title": "Reed family papers — Calhoun and the Broadmouth Creek settlement",
+    "type": "Historical family narrative · Anderson County Genealogical Society",
+    "url": "https://www.andersoncounty.scgen.org/library/family%20collections/fc-004.pdf#page=11",
+    "description": "Places Jacob Pinckney Reed’s home Red Hill on Broadmouth Creek near old Shady Grove Church and describes historic Calhoun as a trading settlement. Red Hill was Reed’s home, not established as Aaron’s house.",
+    "person": "aaron"
+  },
+  "william1880": {
+    "title": "William A. Blanton in James H. and Lear’s household",
+    "type": "Federal census · 1880, Magoffin County",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:MCZ6-JKP",
+    "description": "Age nine, born in Kentucky, recorded as son of James H. and Lear with siblings. The index gives middle initial A, not B, so confirmation of his identity as William Benjamin remains needed.",
+    "person": "william"
+  },
+  "jamescert": {
+    "title": "James H. Blanton — death certificate no. 26136",
+    "type": "Original Kentucky death certificate · 1919",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-LSTH-8?view=index&lang=en",
+    "description": "Image 3044 identifies a widowed farmer who died September 4, 1919 in Magoffin County; father John Blanton and mother Sally Simpson. Birth given as December 25, 1844; age calculation slightly inconsistent.",
+    "person": "jamesbl"
+  },
+  "james1850": {
+    "title": "James Blanton in John N. and Sarah’s household",
+    "type": "Federal census index · 1850",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:M658-M3Y",
+    "description": "James is five, Kentucky-born; John N. Blanton is 29, Tennessee-born; Sarah is 26, Kentucky-born. Their matching ages and names corroborate James’s death certificate.",
+    "person": "jamesbl"
+  },
+  "james1860": {
+    "title": "James Blanton in John N. Blanton’s household",
+    "type": "Federal census index · 1860",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:MZ19-6HS",
+    "description": "James is fifteen, Kentucky-born; John N. is 40, Tennessee-born. A woman named Patsey is in the household instead of Sarah. The reason needs documentation.",
+    "person": "jamesbl"
+  },
+  "williamgrave": {
+    "title": "William Benjamin Blanton — cemetery index",
+    "type": "Find a Grave index · 1922",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QVLN-XCTT",
+    "description": "An indexed memorial for William Benjamin “Willie” Blanton gives 1870–1922; full original adult death certificate still sought.",
+    "person": "william"
+  },
+  "chesterheirs": {
+    "title": "Chester Kingsley — 1846 equity conveyances naming his minor heirs",
+    "type": "Original deed · November 5, 1846; recorded December 1849, pp. 48–49, image 36",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-V3Z7-J?view=fullText&lang=en",
+    "description": "The estate conveyances refer to a partition suit filed on behalf of Erasmus R. Kingsley, Eugene Kingsley and Frances E. Kingsley, named minor heirs at law of deceased Chester Kingsley. A 32-acre Trussell tract was partly Chester’s; George Mattison bought it. The second conveyance concerns Burrell Magee. This independently verifies Roswell Erasmus’s paternal relationship when read with the archival biography and later records.",
+    "person": "roswell"
+  },
+  "chesterbrock": {
+    "title": "Chester Kingsley estate — Brock tract conveyance",
+    "type": "Original deed · November 4, 1846; recorded December 1849, pp. 46–47, image 35",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-V3ZW-M?view=fullText&lang=en",
+    "description": "Joshua S. Acker purchased the 281-acre Brock tract for $662, on the waters of Cherokee Creek, a tributary of the Rocky River. Names the same three minor heirs and their representative Dr. O. R. Broyles.",
+    "person": "chester"
+  },
+  "chesterpayments": {
+    "title": "Estate of Chester Kingsley — guardianship payments",
+    "type": "Original equity accounts · 1848–1851, image 58",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-KSRY-R?view=fullText&lang=en",
+    "description": "Signed receipts by O. R. Broyles on behalf of his wards E. R., E. T. and F. E. Kingsley from the real estate of their deceased father Chester. The accounts carry a cumulative sum of $5,079.04.",
+    "person": "roswell"
+  },
+  "chesterpayments2": {
+    "title": "Estate of Chester Kingsley — guardianship payments continued",
+    "type": "Original equity accounts · 1852–1855, image 129",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-KS24-8?view=fullText&lang=en",
+    "description": "Continuation of receipts from the real estate of Chester, father of the same three wards. The ledger closes with a cumulative total of $7,613.71. Final receipt appears dated April 20, 1855.",
+    "person": "chester"
+  },
+  "mowry1900": {
+    "title": "Supplement to the Descendants of Nathaniel Mowry (1900), pp. 4–6",
+    "type": "Published historical genealogy · cites Salem church and Essex court records",
+    "url": "https://www.seekingmyroots.com/members/files/G004703.pdf#page=6",
+    "description": "Church baptisms name Roger and Mary Mowry; a 1700 deposition recalls Roger’s former land near Salem, identified by the author as in what is now Danvers. The author notes conflicting evidence for the exact date the family moved away; Roger died in Providence in January 1666/67.",
+    "person": "rogermowry"
+  },
+  "mowry1685": {
+    "title": "Mehitable Mowry’s 1685 land conveyance",
+    "type": "Genealogical compilation citing Providence Early Records, vol. XIV, pp. 129–131 and 188",
+    "url": "https://www.math.clarku.edu/~djoyce/gen/report/rr03/rr03_442.html",
+    "description": "The cited June 3, 1685 deed names Roger Mowry as Mehitable’s father and identifies her previous husband Eldad Kingsley. Original deed image not yet inspected.",
+    "person": "mehitable"
+  },
+  "mowrymigration": {
+    "title": "Roger Mowry — biographical sketch",
+    "type": "Historical society compilation · cites Robert Charles Anderson, The Great Migration Begins, vol. 2",
+    "url": "https://flagonandtrencher.org/wp-content/uploads/2025/11/mowry-roger.pdf",
+    "description": "Identifies his wife Mary Johnson and daughter Mehitable, her marriage to Eldad Kingsley, and their relatives; includes depiction of his Providence house.",
+    "person": "rogermowry"
+  },
+  "john1665": {
+    "title": "John Kingsley, born 6 May 1665 — Rehoboth vital record citation",
+    "type": "Compiled genealogy citing published town record",
+    "url": "https://www.werelate.org/wiki/Person:John_Kingsley_(5)",
+    "description": "Cites the Rehoboth vital record of John’s birth to Eldad and Mehittabell Kingsley. Original image still sought; corroborates the published Kingsley genealogy.",
+    "person": "johnk"
+  },
+  "mayflowerpatriots": {
+    "title": "Mayflower Society — Patriots to Passengers, 2025, printed p. 255",
+    "type": "Expert lineage compilation · Billington Silver Book 21:2:401 and Hopkins 6:143",
+    "url": "https://themayflowersociety.org/wp-content/uploads/2025/10/Patriots-to-Passengerst-9-Oct.-2025-26-sept.pdf#page=255",
+    "description": "Identifies Nathan Kingsley (DAR A065077), son of Salmon Kingsley and Lydia Burgess, with two distinct ancestral routes to John Billington and Stephen Hopkins. The pedigree is supported through Nathan; later family links still require documentation. The listed 1772 second marriage to Mary Thacher is inconsistent with local histories placing Roccelana with Nathan after the Revolution and may refer to a different Nathan; not asserted here.",
+    "person": "nathan"
+  },
+  "sarnathan": {
+    "title": "SAR Patriot Database — Nathan Kingsley P-330991",
+    "type": "Lineage society research index",
+    "url": "https://sarpatriots.sar.org/patriot/display/330991",
+    "description": "Names Roccelana Wareham as wife and Wareham as child; records a 2010 approved lineage through Wareham. The underlying SAR application and proof documents have not been purchased or inspected. Identifies militia service and biography; the database itself is a research aid, not primary proof.",
+    "person": "nathan"
+  },
+  "warehampension": {
+    "title": "Wareham Kingsley’s sworn declaration, 3 July 1835",
+    "type": "Original federal pension file R5971 · image 77 of 86",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-87MP-8B4J?view=fullText&lang=en",
+    "description": "New Milford, Litchfield County, Connecticut. Wareham, aged 69 on May 7, 1835, swore that his father Nathan Kingsley was a lieutenant in the military company in which Wareham served as his attendant. Direct firsthand evidence of paternity.",
+    "person": "wareham"
+  },
+  "warehampension2": {
+    "title": "Wareham’s declaration continued",
+    "type": "Original federal pension file R5971 · image 78 of 86",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-C7MP-8S4S-4?view=fullText&lang=en",
+    "description": "States he was born at East Windsor, Connecticut, later moved to the Wyoming region of Pennsylvania, then to Oblong, New York, and subsequently to New Milford, Connecticut. This correlates the Pennsylvania resident with his Connecticut death and burial.",
+    "person": "wareham"
+  },
+  "warehamwitness": {
+    "title": "Affidavits of William Huyck and H. Brown, 1835",
+    "type": "Original federal pension file R5971 · image 79 of 86",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-D7MP-DZSK?view=fullText&lang=en",
+    "description": "Two witnesses attest that Wareham attended his father Nathan, a lieutenant serving under Captain Simon Spalding, during the Revolution; they corroborate the July 3 declaration. Some date details in automated transcription are corrupt.",
+    "person": "wareham"
+  },
+  "warehamreview": {
+    "title": "Federal pension administrator’s retrospective case summary",
+    "type": "Federal pension file R5971 · later administrative correspondence",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-D7MP-DZSJ?view=fullText&lang=en",
+    "description": "Summarizes Wareham’s Revolutionary service as his father’s attendant, his moves and his War of 1812 military service. Pension eligibility was refused under the 1832 law for the attendant service; he also filed a disability claim for an injury to his left hand and wrist in the later war.",
+    "person": "wareham"
+  },
+  "warehambil": {
+    "title": "Proposed compensation for Wareham Kingsley, 1842",
+    "type": "27th Congress, 3rd session, Senate bill 53 · image 27",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-D7MP-DZ9T?view=fullText&lang=en",
+    "description": "Senate bill reported December 28, 1842 proposing a $4 monthly pension, effective March 4, 1842. The page establishes that the legislation was proposed, not that it was finally enacted or paid.",
+    "person": "wareham"
+  },
+  "warehamgrave1882": {
+    "title": "New Milford and Bridgewater town history (1882), p. 357",
+    "type": "Printed cemetery inscription",
+    "url": "https://www.cga.ct.gov/hco/books/History_of_the_Towns_of_New_Milford.pdf#page=371",
+    "description": "Upper Merryall burial-ground inscription places Wareham’s death on December 31, 1845, aged 80, near the graves of Nathan and Aurilla Kingsley. The age on the inscription differs slightly from his 1835 sworn birth age.",
+    "person": "wareham"
+  },
+  "hopkins": {
+    "title": "Mayflower Society — The Hopkins Family",
+    "type": "Official society passenger profile",
+    "url": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-hopkins-family/",
+    "description": "Identifies Stephen Hopkins, daughter Constance, their 1620 voyage, his earlier Bermuda shipwreck and Virginia experience, Constance’s marriage to Nicholas Snow and their son Mark. Stephen’s baptism in Upper Clatford and Constance’s baptism in Hursley are recorded.",
+    "person": "stephenhopkins"
+  },
+  "hopkins3": {
+    "title": "Pilgrim Hopkins Heritage Society — generation 3",
+    "type": "Expert family genealogy",
+    "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-third-generation/",
+    "description": "Mark Snow, son of Constance Hopkins, born 1628, married Jane Prence, daughter of Thomas Prence and Mary Collier. Lists their child Nicholas Snow.",
+    "person": "marksnow"
+  },
+  "hopkins4": {
+    "title": "Pilgrim Hopkins Heritage Society — generation 4",
+    "type": "Expert family genealogy",
+    "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-fourth-generation/",
+    "description": "Nicholas Snow, born 6 December 1663 at Eastham, married Lydia Shaw on 4 April 1689; daughter Thankful belongs to this family.",
+    "person": "nicholassnowjr"
+  },
+  "hopkins5": {
+    "title": "Pilgrim Hopkins Heritage Society — generation 5",
+    "type": "Expert family genealogy",
+    "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-fifth-generation-01/",
+    "description": "Thankful Snow, daughter of Nicholas and Lydia, married Joseph Burgess in 1723. Their children include Lydia Burges, wife of Salmon Kingsley.",
+    "person": "thankfulsnow"
+  },
+  "folgerhopkins": {
+    "title": "Folger Shakespeare Library — Stephen Hopkins and Stephano",
+    "type": "Historical discussion · qualified literary hypothesis",
+    "url": "https://www.folger.edu/podcasts/shakespeare-unlimited/stephen-hopkins-stephano-buckley/",
+    "description": "Discusses the theory that Hopkins and the Sea Venture wreck influenced Shakespeare’s The Tempest. It is a scholarly hypothesis rather than a proven identification.",
+    "person": "stephenhopkins"
+  },
+  "blanton1922": {
+    "title": "Big Sandy News, December 15, 1922 — Paul Herron case",
+    "type": "Historical local newspaper transcription",
+    "url": "https://lckghs.com/index.php/en/obituaries/2-uncategorised/371-obit-1922",
+    "description": "Reports William Blanton’s July death, Paul Herron’s acquittal, Harrison Blanton’s killing of Herron on December 9, and arrests of brothers Warnie and Erna on accessory allegations. It does not establish their convictions. Names, familial relationships, and locations correlate with the Blanton family.",
+    "person": "warnie"
+  },
+  "blanton1922scan": {
+    "title": "Yorkville Enquirer, December 12, 1922, p. 4",
+    "type": "Original digitized historical newspaper",
+    "url": "https://historicnewspapers.sc.edu/lccn/sn84026925/1922-12-12/ed-1/seq-4/",
+    "description": "Reports the Grayson killing and July 15 death of William Blanton at Wilson Creek; spells deputy Warnie’s name as Warner. The accounts disagree on some details but agree about the verdict and subsequent death.",
+    "person": "william"
+  },
+  "blanton1960": {
+    "title": "State v. Blanton, 111 Ohio App. 111 (1960), 170 N.E.2d 754",
+    "type": "Published judicial opinion · identity very strongly supported",
+    "url": "https://openjurist.org/111/ohioapp/111/state-v-blanton",
+    "description": "Ohio appellate opinion affirms a first-degree manslaughter conviction in the 1958 death of William Kenneth Hall. The defendant was Warnie Blanton, age 59, formerly an Ashland police officer, living in Phoenix and father of eight. These details match the family and 1966 Arizona Republic death-notice index. The actual time served and prison records remain unknown.",
+    "person": "warnie"
+  },
+  "utclosure": {
+    "title": "UT Special Collections research services — access schedule",
+    "type": "Official archival access notice",
+    "url": "https://lib.utk.edu/services/special-collections-research-services",
+    "description": "Due to collection relocation, most reference and copying services are unavailable through 2026. Full manuscript access is scheduled for January 19, 2027. Requests require a research account.",
+    "person": "roswell"
+  },
+  "utcopy": {
+    "title": "UT Special Collections reproduction services",
+    "type": "Official archive reproduction terms and pricing",
+    "url": "https://lib.utk.edu/services/reproduction-services",
+    "description": "Lists $10 processing plus $3 per page for low-resolution scans or $10 per page for high-resolution scans; quote and availability must be confirmed. Archive asks users to determine copyright and credit the collection.",
+    "person": "roswell"
+  },
+  "tslaorder": {
+    "title": "Tennessee State Library & Archives — military record request form SS-2236",
+    "type": "Official order form",
+    "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-2236.pdf",
+    "description": "Lists Confederate widow pension copies at $10 for non-Tennessee residents; applicant name and pension number required. Request a separate confirmation on transcription and image publication.",
+    "person": "nannie"
+  },
+  "amanda1880": {
+    "title": "1880 census — Amanda Phipps",
+    "type": "Original census image; indexed fields",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBM-9BCT?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMCZ6-XBP&action=view&cc=1417683&lang=en",
+    "description": "Amanda Phipps, 29, wife of John, has a recorded birthplace of Kentucky, father born Virginia, mother born Kentucky. Recorded as white. The couple’s infant Inna appears in the same household. Census racial classifications are not proof of the absence of distant Native ancestry.",
+    "person": "amanda"
+  },
+  "amanda1860": {
+    "title": "1860 census — Samuel and America Jenkins household",
+    "type": "Original census image · Morgan County",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB9J-9VH7?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMZBX-BYP&action=view&cc=1473181&lang=en",
+    "description": "July 23, 1860, District 1, West Liberty post office, p. 89: Samuel Jenkins, 37, farmer born Virginia; America Jenkins, 33, born Kentucky; Amanda S. Jenkins, 7, born Kentucky; Maranda S., Benjamin F., William and Pietta Whitt also in household. The 1860 census does not specify family relationships. Amanda’s name, middle initial, age and parental birthplaces are consistent with John Phipps’s later wife.",
+    "person": "amanda"
+  },
+  "amanda1874": {
+    "title": "1874 birth record — Phipps daughter",
+    "type": "Indexed historical birth registration",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:FWKV-JX6",
+    "description": "January 1, 1874, Elliott County, Kentucky: indexed birth entry for Lillian Phipps identifies father John M. Phipps and mother Amanda S. Jenkins. The index also gives a January 1874 death; the original register must be checked to resolve that and spelling differences.",
+    "person": "amanda"
+  },
+  "amanda1875": {
+    "title": "1875 birth record — Mollie Phipps",
+    "type": "Indexed historical birth registration",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:FWNZ-2FN",
+    "description": "June 5, 1875, Elliott County, Kentucky: Mollie Phipps’s indexed birth names John M. Phipps and Amanda S. Jenkins as parents. Independently corroborates the maternal maiden name and middle initial.",
+    "person": "amanda"
+  },
+  "maretta1915": {
+    "title": "1915 death certificate — Loretta (Maretta) Tackett",
+    "type": "Original Kentucky death certificate · no. 27831",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-GS7K-V?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3ANSSL-WRQ&action=view&cc=1417491&lang=en",
+    "description": "The original certificate names John M. Phipps and Amanda Jenkins as parents, both recorded as born Kentucky. Loretta Tackett, apparently the Maretta in the 1880 family, was born January 16, 1876 and died November 1, 1915 in Magoffin County. Cause recorded as childbirth; occupation housewife.",
+    "person": "amanda"
+  },
+  "deewhite1948": {
+    "title": "1948 death index — Dee White Phipps",
+    "type": "Indexed Ohio death record",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:X6K6-NB2",
+    "description": "This son’s Ohio death index records birth in Morgan County, Kentucky and mother Amanda Jenkins. Original image still to be checked.",
+    "person": "john"
+  },
+  "amandatree": {
+    "title": "Amanda Jenkins — proposed parents",
+    "type": "Contributed family tree · research lead",
+    "url": "https://www.familysearch.org/en/tree/person/details/GNT9-MVQ",
+    "description": "Shared genealogy proposes Samuel Henry Jenkins and America V. Adkins and reports Amanda died in 1886. Their 1848 original marriage and the three census household records independently substantiate their names, but Amanda’s reported death year needs an original. The May 31 marriage date previously shown in the tree conflicts with the original certification of August 31.",
+    "person": "amanda"
+  },
+  "guionmiller": {
+    "title": "Guion Miller Eastern Cherokee applications",
+    "type": "National Archives · research pathway",
+    "url": "https://www.archives.gov/research/native-americans/rolls/guion-miller-rolls",
+    "description": "Digitized applications, including unsuccessful claims, can document family histories and sometimes Indigenous names. These are distinct from Dawes enrollment. Search the children and relatives of Amanda as well as Jenkins, Adkins, Phipps and Blanton. No matching application established yet.",
+    "person": "amanda"
+  },
+  "johnva": {
+    "title": "John M. Phipps — Veterans Administration master index card",
+    "type": "Original federal military/pension index card",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3MS-43QF-5?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3A7BLH-ZRZM&action=view&cc=2968245&lang=en",
+    "description": "Private, Co. D, 45th Kentucky Infantry; McCombs, Kentucky; birth January 15, 1835, died April 7, 1907; enrollment September 2, 1863, discharge December 24, 1864. Pension identifiers XC 2678543 and WC 646831 appear on the card. These identifiers may help NARA locate the consolidated file.",
+    "person": "john"
+  },
+  "john1890": {
+    "title": "1890 veterans census — John M. Phipps",
+    "type": "Historical veterans schedule",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:939V-55Z4-F?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AK8S6-H3H&action=view&cc=1877095&lang=en",
+    "description": "Elk Fork, Morgan County: Private John M. Phipps, Company D, 45th Kentucky Infantry. Corroborates the Union service of the Kentucky ancestor.",
+    "person": "john"
+  },
+  "williamjr1922": {
+    "title": "1922 death certificate — William Blanton, age 15",
+    "type": "Original Kentucky death certificate · no. 21433",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-V9RJ-P?cc=1417491&lang=en",
+    "description": "Grayson, Carter County: a 15-year-old William Blanton died October 9, 1922 of typhoid fever. Parents recorded as William Blanton and Ennis Phiffs. Informant Warnie Blanton; burial listed as Hunnewell. This is the younger William, not the adult father who died in July.",
+    "person": "warnie"
+  },
+  "ctprobateindex": {
+    "title": "Connecticut probate index — Kingsley surname cards",
+    "type": "Original archival index · negative search",
+    "url": "https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=7626847",
+    "description": "Statewide probate index film 007626847 (3,855 images) has alphabetized Kingsley cards. Manual inspection of the sequence at images 1958–1963 showed Thomas J., Timothy, Walter G., Willet W., and William L.; no Wareham card occurs between Walter and Willet. Exact-name full-text searches yielded no result. It does not prove there was no estate or other record; variant names, other jurisdictions and unindexed records remain possible.",
+    "person": "wareham"
+  },
+  "ctprobatemilford": {
+    "title": "New Milford probate files — Kingsley surname range",
+    "type": "Archival collection · research pathway",
+    "url": "https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=7628919",
+    "description": "New Milford probate file series, DGS 007628919, surnames Keeler through Loveridge, 1787–1880. Next search includes probate packets and local land or church records, as well as deeds in Pennsylvania where Wareham lived in the 1790s. No direct Chester relationship has been located here.",
+    "person": "chester"
+  },
+  "jenkinsmarriage1848": {
+    "title": "1848 marriage register — Samuel H. Jenkins and America Adkins",
+    "type": "Original Morgan County marriage register · p. 92, image 80",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C91S-FQVF-B?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AQ2D4-262C&action=view&cc=1804888&lang=en",
+    "description": "The handwritten register names Samuel H. Jenkins and America Adkins. The officiant certifies the marriage on August 31, 1848. The left-hand column appears to record an August 5 license or fee entry. This explains the competing August 5 index; May 31 in the contributed tree is not supported by this original.",
+    "person": "samueljenkins"
+  },
+  "jenkins1850": {
+    "title": "1850 census — Jenkins and Adkins neighbors",
+    "type": "Original census · Morgan County, p. 275, image 316",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-68DS-STG?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AM65F-1F6&action=view&lang=en",
+    "description": "September 8, 1850: Samuel H. Jenkins, 23, farmer with real estate valued at $300, and America, 21, are household 696. Household 697, immediately following, is John M. Adkins, 44, Virginia-born farmer with $1,500 real estate, and Sarah, 43, Kentucky-born, with younger household members. Samuel is oddly recorded as Kentucky-born here, unlike later censuses. Neighboring Adkins households and an older woman Olivia (name reading approximate), 70, suggest further research. The enumeration does not explicitly state kinship.",
+    "person": "americajenkins"
+  },
+  "jenkins1870": {
+    "title": "1870 census — Amanda Jenkins at age 19",
+    "type": "Original census · Elliott County, p. 28, image 38",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6953-3QC?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMX7B-1Y1&action=view&cc=1438024&lang=en",
+    "description": "Samuel Jenkins, 47, Virginia-born farmer with $600 real estate and $200 personal estate; apparent wife indexed as Emerine, 40; Amanda, 19, keeping house; Maranda S., 17; Benjamin, 14, farm work; Julia, 9; Elizabeth, 8; John, 5; Jane, 2. All younger household members and apparent wife born Kentucky; all recorded white. The matching sibling names across 1860 and 1870, and Amanda’s 19 and 29 ages in 1870/1880, strongly support the identification.",
+    "person": "amanda"
+  },
+  "jenkins1880": {
+    "title": "1880 census — Samuel H. and America V. Jenkins",
+    "type": "Indexed census",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:MCCX-9RN",
+    "description": "Samuel H., 58, Virginia-born farmer, reports father born North Carolina, mother Virginia; America V., 53, Kentucky-born wife, both parents born Kentucky. Children include Julia, John L. and Penola. Both spouses recorded as white. This matches the earlier couple and helps distinguish same-name families.",
+    "person": "samueljenkins"
+  },
+  "johnjenkins1928": {
+    "title": "1928 death certificate — John Jinkins",
+    "type": "Original Kentucky death certificate · no. 26053",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-D93Z-L?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3ANS99-Z16&action=view&cc=1417491&lang=en",
+    "description": "Morgan County, died April 17, 1928, age 63; postmaster (handwritten occupation; exact wording uncertain); parents Samuel Jinkins, born Virginia, and America Adkins, born Elliott County, Kentucky per informant. Wife Nancy M. Jinkins. Cause recorded as liver trouble. His age and parents match John in the 1870 household and John L. in 1880.",
+    "person": "americajenkins"
+  },
+  "johnadkins1823": {
+    "title": "1823 Pike County marriage return — John and Sary Adkins",
+    "type": "Original marriage record · image 45",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S7-7WFH?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AFWBM-SVW&action=view&cc=1674849&lang=en",
+    "description": "A Pike County marriage return states that John Adkins and Sary Adkins were married August 14, 1823. Both surnames are Adkins. The record matches the proposed couple by names and timing; it does not identify their daughter America.",
+    "person": "johnmadkins"
+  },
+  "johnadkinstree": {
+    "title": "John Morgan Adkins — compiled family research",
+    "type": "Secondary genealogy · research lead",
+    "url": "https://adkinsmetcalffamily.wordpress.com/2009/01/19/john-morgan-adkins-1806-1865/",
+    "description": "This family history lists America V. Adkins as the daughter of John Morgan Adkins and Sarah Adkins. Gives John’s parents as Thomas Adkins and Olivia Morgan; death February 1865, second marriage in 1853. These are leads; verify relationships with estate, deed and other contemporary records. The location for the 1823 marriage is misstated in this account; original record is Pike County.",
+    "person": "johnmadkins"
+  },
+  "henryjenkinslead": {
+    "title": "Samuel Henry Jenkins — earlier ancestry hypothesis",
+    "type": "Contributed tree · unproved",
+    "url": "https://www.familysearch.org/en/tree/person/details/KCZJ-Z9V",
+    "description": "Shared genealogy proposes Henry B. Jenkins Jr. and Sarah “Sally” Peters as Samuel’s parents. His 1880 census states his father was born North Carolina and mother Virginia; an original record connecting Samuel to these proposed parents has not been located. Do not rely on unrelated Virginia Samuel Jenkins census records.",
+    "person": "samueljenkins"
+  },
+  "luzernegrantor46": {
+    "title": "Luzerne County grantor deed index, Kingsley entries (1780–1907)",
+    "type": "Original county index · land research",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSX1-6QST-F?cat=228810&view=explore&lang=en&groupId=TH-909-67483-106709-63",
+    "description": "Digital film 008036867, image 250, printed page 46. Lists early Nathan Kingsley conveyances recorded in the 1790s and 1800s; several identify Springfield, a valuable lead for original deeds. Chester and Wareham were not seen on this page. This is a grantor index only, not a complete search of all property or probate records. Identity of each Nathan must be checked against the deeds.",
+    "person": "nathan"
+  },
+  "luzernedeedcatalog": {
+    "title": "Luzerne County deeds and indexes, 1780–1907",
+    "type": "Archive finding aid",
+    "url": "https://www.familysearch.org/en/search/catalog/228810",
+    "description": "Catalog of Luzerne County deeds and indexes; grantor I–L film 008036867, grantee K–L film 008085805. Identify early Kingsley transactions, then inspect original deeds for relatives and geographic descriptions, including land later transferred to Bradford County.",
+    "person": "chester"
+  },
+  "darcriteria": {
+    "title": "DAR membership and proof requirements",
+    "type": "Official lineage society guidance",
+    "url": "https://www.dar.org/discover/become-member/how-join",
+    "description": "Women 18 and older may apply on the basis of documented biological descent from a qualifying Revolutionary patriot. Vital events, parent-child relationships and service require evidence; membership is not automatic.",
+    "person": "nathan"
+  },
+  "darchapterkingsley": {
+    "title": "Ponte Vedra DAR chapter — recognized patriot ancestors",
+    "type": "DAR chapter listing",
+    "url": "https://darpontevedra.org/our-chapter/our-patriots/",
+    "description": "The chapter names Nathan Kingsley (lieutenant) and Salmon Kingsley Sr. (soldier and patriotic service) under Connecticut. The Mayflower Society compilation supplies their DAR ancestor numbers. The DAR live application database returned HTTP 522 on December 18, 2026, so the particular approved lines remain to be inspected.",
+    "person": "nathan"
+  },
+  "darnathan70498": {
+    "title": "Nathan Kingsley — published DAR lineage reference",
+    "type": "Ohio History Connection patriot register, updated 2024",
+    "url": "https://www.ohiohistory.org/wp-content/uploads/2025/06/Revolutionary-War-Patriots-Buried-in-Ohio_opt.pdf#page=1247",
+    "description": "Identifies Nathan Kingsley, born Connecticut c. 1743, died 1822 Chillicothe, Ohio, husband of Roccelan Wareham, as a lieutenant. Cites DAR national membership number 70498, Lineage Book vol. 71, pp. 180–181. Original application and its branch have not been examined.",
+    "person": "nathan"
+  },
+  "dargrs": {
+    "title": "DAR Genealogical Research System",
+    "type": "Official research portal and guidance",
+    "url": "https://www.dar.org/research/genealogy-resources/using-genealogical-research-system-grs",
+    "description": "Search ancestor A065077 for Nathan and A065211 for Salmon Sr.; then use the descendants search for Chester, Roswell, or a proven collateral line. DAR applications and their supporting documents can help, but old approvals are not a guarantee for a new applicant.",
+    "person": "nathan"
+  },
+  "nashmetts": {
+    "title": "Metts family history — Nash family and Revolutionary records",
+    "type": "Compiled genealogy citing original records and Bible",
+    "url": "https://www.thebrownlows.com/PDF/Metts%20Family%20in%20America.pdf#page=64",
+    "description": "Printed pp. 57–59: cites Abner Nash’s Bible for his sister Lusinda’s 10 August 1790 birth, and an 1876 Nash genealogy for her marriage to Major Cain Broyles. Reproduces military record cards attributed to John and discusses an approved DAR line through John’s son Reuben. The text is inconsistent about the second regiment, and the modern DAR patriot entry has not yet been verified. Reports 1783 and 1790 slaveholding and transcribes the 1794 will.",
+    "person": "johnnash"
+  },
+  "nashwill1794": {
+    "title": "John Nash’s signed last will — October 20, 1794",
+    "type": "Original Abbeville County probate packet · box 70, package 1720, image 85",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-T41Z?view=fullText&searchForm=advanced&lang=en",
+    "description": "Visually examined signed will in film 007705265. Names wife Polly Harrison, four sons Reuben, Abner, Ezekiel and Nimrod, and five daughters including Lusinda. He left his estate to Polly during her life or widowhood with provisions for the children afterward. His three younger sons were to divide his home tract (appears to read 401 acres). Remaining estate to all nine children. Original confirms father–daughter relationship for Lusinda; identification with Cain’s wife is supported by the Nash family history.",
+    "person": "johnnash"
+  },
+  "nashinventory1795": {
+    "title": "John Nash estate inventory — July 1795",
+    "type": "Original Abbeville County probate packet · box 70, package 1720, image 86",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-T4YJ?view=fullText&searchForm=advanced&lang=en",
+    "description": "Visually examined inventory. The first four entries identify enslaved Edmond (30), a woman whose name appears to read Palliss (age appears 20), Carroline (21), and Hannah (14). They were listed among property with monetary appraisals. Spellings and one age are provisional paleographic readings. The inventory is dated July 1795; their lives and subsequent disposition are unknown.",
+    "person": "johnnash"
+  },
+  "nashappraise1795": {
+    "title": "John Nash estate — warrant to appraise",
+    "type": "Original Abbeville County probate packet · image 89",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-T4TB?view=fullText&searchForm=advanced&lang=en",
+    "description": "Names Polly Harrison Nash executrix and Reuben and Abner Nash executors; authorizes five freeholders, including Nicholas Long, to appraise the estate. The 1795 date and identities are independently corroborated by the probate packet.",
+    "person": "marylong"
+  },
+  "longhistory": {
+    "title": "Long family genealogy — Reuben Long and Polly Harrison",
+    "type": "Compiled genealogy · printed p. 14",
+    "url": "https://publiclibrary.cc/digitalcollections/files/original/12/13647/Longs-Davises-Thompsons-Cratins-and-Slatons.pdf#page=32",
+    "description": "Names Mary Harrison as wife of Reuben Long and Polly Harrison Long as daughter married to John Nash; cites DAR national member 154379 and supporting source for straw supplied to the Culpeper Battalion. The original record should be obtained before application.",
+    "person": "reubenlong"
+  },
+  "longwillabstract": {
+    "title": "Reuben Long’s 1791 will — published abstract reference",
+    "type": "Secondary abstract reference · primary still needed",
+    "url": "https://www.werelate.org/wiki/Person%3AReuben_Long_%284%29",
+    "description": "Cites 1900 Genealogical and Historical Notes on Culpeper County, Virginia, part 2 p. 52, for a will dated 29 Dec. 1791 and proved 18 June 1792 naming wife Mary and daughter Polly married to John Nash. Verify original; do not confuse this older Culpeper planter with a younger same-named Continental officer.",
+    "person": "reubenlong"
+  },
+  "broylesdescendant1993": {
+    "title": "1993 Old Pendleton Genealogical Society newsletter — Kingsley/Broyles inquiry",
+    "type": "Published family testimony · secondary",
+    "url": "https://www.oldpendleton.scgen.org/newsletters/1993/1993-05.pdf#page=2",
+    "description": "A descendant of Chester Kingsley and Emeline identified Emeline as Major Cain Broyles’s daughter. This is useful independent family testimony, though not a contemporary parentage record.",
+    "person": "emeline"
+  },
+  "cainlucindahistory": {
+    "title": "Cain and Lucinda Broyles — household chronology",
+    "type": "Compiled census and cemetery research",
+    "url": "https://greenpickup.us/getperson.php?personID=I254&tree=Pickel_Bartlett",
+    "description": "Lists Frances Emeline as a daughter and reconstructs Cain’s early census household. The 1860 census places Cain in Varnells Station, Whitfield County, Georgia, suggesting Georgia probate records as an additional avenue.",
+    "person": "cain"
+  },
+  "dusslingenarchion": {
+    "title": "Dußlingen parish register — mixed volume 1608–1748",
+    "type": "Original register catalog (images require access)",
+    "url": "https://www.archion.de/en/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-wuerttemberg/dekanat-tuebingen/dusslingen/104277",
+    "description": "Official Protestant church archive catalog. Volume 1 contains marriages 1639–1748, baptisms 1638–1712 plus earlier retrospective entries 1608–1655, and burials 1638–1748. Covers the reported Martin/Anna marriage, Conrad birth and death, Johannes baptism, and the 1703 marriage notice. Images have not been viewed independently; Archion requires access. Specialist genealogy cites FamilySearch film 1457448.",
+    "person": "martin"
+  },
+  "otisheimarchion": {
+    "title": "Ötisheim parish register — mixed volume 1691–1733",
+    "type": "Original register catalog (images require access)",
+    "url": "https://www.archion.de/en/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-wuerttemberg/dekanat-muehlacker/oetisheim/85857",
+    "description": "Official church archive catalog identifies volume 1, covering the reported 1703 marriage and child baptisms 1705–1716. Specialist genealogy cites FamilySearch film 1184989. The images have not yet been independently read.",
+    "person": "johannes"
+  },
+  "germannanote70": {
+    "title": "Historic Germanna — research on the Breyel family in two German villages",
+    "type": "Specialist research summary of German parish records",
+    "url": "https://germanna.org/wp-content/uploads/history/note0070.html",
+    "description": "Summarizes Stephen H. Broyles’s 1991 study: reported baptism of Johannes 1 May 1679, marriage to Ursula Ruop 6 Nov 1703 also noted in Dußlingen, twin baptism of Hans Jacob and Conrad 26 Mar 1705, and last documented German baptism (Maria Elisabetha, 5 Jul 1716). The cross-parish marriage notice provides key identity evidence.",
+    "person": "johannes"
+  },
+  "germannahistory": {
+    "title": "Historic Germanna — history of the German colonies in Virginia",
+    "type": "Historical institution",
+    "url": "https://germanna.org/about/history/",
+    "description": "Provides historical context for the two Germanna colonies, including the 1717 migration from southwestern Germany. Arrival date and voyage particulars are not fully settled.",
+    "person": "johannes"
+  },
+  "eldadwill1679": {
+    "title": "Eldad Kingsley’s 1679 will and inventory",
+    "type": "Primary record · manuscript inspected",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-997D-V3DL?cc=2018320",
+    "description": "Plymouth Colony probate, vol. 4, part 1, pp. 42–43, film image 500. Eldad’s will names wife Mehitable, son John (not of age), other sons and daughters. He leaves land and housing to his wife, with remainder to John; he mentions property received from his father. John Myles witnessed the will. The manuscript was inspected directly; summary is a working reading, not a complete transcription.",
+    "person": "eldad"
+  },
+  "johnwill1677": {
+    "title": "John Kingsley’s 1677 will",
+    "type": "Primary record · manuscript inspected",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G97D-V3L9?cc=2018320",
+    "description": "Plymouth Colony probate, vol. 4, part 1, p. 4, film image 479. Written in Rehoboth, John’s will names wife Mary and son Eldad, naming Eldad executor after Mary’s death. John provides for his wife during her life and discusses what should happen to his property. The original manuscript was inspected; no scan is republished here.",
+    "person": "johnkimmigrant"
+  },
+  "swanseabaptist": {
+    "title": "First Baptist Church, Swansea — historic registration",
+    "type": "National Register nomination",
+    "url": "https://npgallery.nps.gov/GetAsset/b5ef3fb3-93fb-43ae-b11d-a8933ec4393b#page=5",
+    "description": "National Park Service historic church documentation identifies Eldad Kingsley among the seven original members of the church founded in 1663 by John Myles.",
+    "person": "eldad"
+  },
+  "baptist1667": {
+    "title": "Plymouth court order concerning Baptist worship, 1667",
+    "type": "Published court record transcript",
+    "url": "https://biblicalstudies.org.uk/pdf/bq/05-8_382.pdf#page=2",
+    "description": "The July 2, 1667 proceedings name Governor Thomas Prence and assistants. Myles and Brown were each fined £5; Tanner also received a fine. Everyone concerned was ordered to stop the meetings in Rehoboth. The church moved to Swansea. Eldad’s individual fine is not documented in this order.",
+    "person": "eldad"
+  },
+  "dorchester1636": {
+    "title": "Dorchester church covenant, 1636",
+    "type": "Historical register transcript",
+    "url": "https://www.dorchesteratheneum.org/wp-content/uploads/2024/10/PDF1207-Dorchester-Old-North-Burying-Ground-Inscriptions-from-the-Old-Burial-Ground-Dorchester-in-The-New-England-Historical-and-Genealogical-Register.pdf#page=2",
+    "description": "John Kingsley appears among seven original signatories of the Dorchester church covenant associated with minister Richard Mather in 1636.",
+    "person": "johnkimmigrant"
+  },
+  "johnletter1676": {
+    "title": "John Kingsley’s appeal for food, 1676",
+    "type": "Historical publication · facsimile and transcript",
+    "url": "https://ldsgenealogy.com/books/earlyrehobothdoc03bowe.pdf#page=38",
+    "description": "Richard LeBaron Bowen, Early Rehoboth, vol. 3, pp. 20–22, prints the letter and reproduces the manuscript. Kingsley describes hunger, displacement, illness and the loss of property during King Philip’s War, condemns colonists who exploit shortages, and appeals to Connecticut for food relief. His use of dehumanizing religious language about Indigenous people is also evidence of colonial attitudes.",
+    "person": "johnkimmigrant"
+  },
+  "connecticutrelief": {
+    "title": "Connecticut response to Rehoboth’s distress, 1676",
+    "type": "Published historical records",
+    "url": "https://ldsgenealogy.com/books/earlyrehobothdoc03bowe.pdf#page=41",
+    "description": "Connecticut authorities issued an appeal to towns to assist the distressed settlements in May 1676. This establishes a public relief response; it does not establish how much food John personally received.",
+    "person": "johnkimmigrant"
+  },
+  "kingsleyhouse": {
+    "title": "Kingsley House, Rehoboth",
+    "type": "National Register of Historic Places",
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/83000688",
+    "description": "Historic house at 96 Davis Street, Rehoboth, Massachusetts. The registration associates the property with John and Eldad, and dates the surviving early house approximately to the late seventeenth century. Private property; no access implied.",
+    "person": "johnkimmigrant"
+  },
+  "kingsleyhousenom": {
+    "title": "Kingsley House nomination — family and rebuilding",
+    "type": "Historic property documentation",
+    "url": "https://s3-us-west-2.amazonaws.com/gohistoric-docs/065.pdf#page=2",
+    "description": "The nomination describes John’s rebuilding after the destruction of his earlier house during King Philip’s War and the transfer of property through Eldad. The building date is approximate, not an exact verified construction day.",
+    "person": "eldad"
+  },
+  "janeprenceparents": {
+    "title": "Hopkins descendant lineage, third generation",
+    "type": "Lineage society reference",
+    "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-third-generation/",
+    "description": "The lineage identifies Jane Prence’s parents as Thomas Prence and Mary Collier, her husband as Mark Snow and their son Nicholas. The downstream family connection remains subject to the Chester–Wareham identification.",
+    "person": "janeprence"
+  },
+  "prenceodnb": {
+    "title": "Thomas Prence — Oxford Dictionary of National Biography",
+    "type": "Scholarly biographical reference",
+    "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581797268",
+    "description": "Jenny Hale Pulsipher identifies Prence as son of a Lechlade carriage maker, a 1621 Fortune immigrant, and one of the undertakers with exclusive colonial rights to trade with Indigenous peoples. He was an assistant or governor from 1632 to his death in 1673.",
+    "person": "thomasprence"
+  },
+  "prencequakers": {
+    "title": "Plymouth Colony: Quaker persecution",
+    "type": "National Park Service historical study",
+    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-I29-PURL-gpo235837/pdf/GOVPUB-I29-PURL-gpo235837.pdf#page=76",
+    "description": "Documents restrictions, punishments, and property consequences imposed on Quakers in Plymouth Colony and royal intervention in 1661. The governor’s administration enforced these discriminatory policies.",
+    "person": "thomasprence"
+  },
+  "collier1658": {
+    "title": "Plymouth Court of Assistants, 1658",
+    "type": "Published primary court records",
+    "url": "https://sail1620.starchapter.com/images/downloads/Early_Records_of_Plymouth_Colony_and_Massachusetts_Bay/records_of_the_colony_of_new_plymouth_in_new_england_vols._3___4___new_plymouth_colony__1855_.pdf#page=161",
+    "description": "William Collier was listed as a court assistant on August 4, 1658 when fines relating to Quaker gatherings were ordered. This is institutional participation, not evidence he personally administered a punishment.",
+    "person": "williamcollier"
+  },
+  "collier1658dec": {
+    "title": "Plymouth Court of Assistants, December 1658",
+    "type": "Published primary court records",
+    "url": "https://sail1620.starchapter.com/images/downloads/Early_Records_of_Plymouth_Colony_and_Massachusetts_Bay/records_of_the_colony_of_new_plymouth_in_new_england_vols._3___4___new_plymouth_colony__1855_.pdf#page=168",
+    "description": "Court orders of 1658 document punitive responses to Quakers, including an order involving Quakers arriving by sea. Collier is listed among the assistants at the December 3 sitting.",
+    "person": "williamcollier"
+  },
+  "marycolliereng": {
+    "title": "Mary Collier — Southwark parish and marriage research",
+    "type": "Compiled genealogy citing records",
+    "url": "https://aleph0.clarku.edu/~djoyce/gen/report/rr01/rr01_455.html",
+    "description": "Cites Mary’s baptism at St. Olave, Southwark, 18 February 1612, her marriage to Prence in 1635, and her father William Collier. Parish scan not independently inspected.",
+    "person": "marycollier"
+  },
+  "colliermerchant": {
+    "title": "William Collier and Jane Clark — English origins",
+    "type": "Compiled research citing English records",
+    "url": "https://www.gdcooke.org/ss/org2-o/p10805.htm",
+    "description": "Cites London grocers’ guild records, marriage at St. Olave, Southwark in 1611, and Great Migration research on Collier as merchant and magistrate. English register and guild images still need independent inspection.",
+    "person": "williamcollier"
+  },
+  "awashonks1671": {
+    "title": "Awashonks’s 1671 letter to Governor Prence",
+    "type": "Primary-source teaching edition · Massachusetts Historical Society",
+    "url": "https://www.historysource.org/history-source-sets/dawnland-war",
+    "description": "The Sakonnet Wampanoag leader Awashonks addressed Prence to assert authority over her own community and negotiate the limits of Plymouth’s jurisdiction. The museum places the letter in the context of coercive colonial treaties and subsequent war.",
+    "person": "thomasprence"
+  },
+  "plymouthgovernance": {
+    "title": "Plymouth leadership and colonial government",
+    "type": "Pilgrim Hall Museum",
+    "url": "https://www.pilgrimhall.org/leadership-governance-in-plymouth-colony/",
+    "description": "Historical overview of colonial governance, including worsening relations with Indigenous communities and land pressures during Prence’s tenure.",
+    "person": "thomasprence"
+  },
+  "wabanaki": {
+    "title": "Wabanaki history and colonial trade",
+    "type": "National Park Service historical resource",
+    "url": "https://www.nps.gov/parkhistory/online_books/acad/wabanaki_peoples_vol1.pdf#page=152",
+    "description": "Provides context for the Kennebec River trading system and Wabanaki communities who negotiated with European traders. It is not evidence of a particular personal act of mistreatment by Prence.",
+    "person": "thomasprence"
+  },
+  "hopkinsindigenous": {
+    "title": "Indigenous leadership and governance",
+    "type": "Pilgrim Hall Museum",
+    "url": "https://www.pilgrimhall.org/indigenous-leadership-governance/",
+    "description": "Explains Wampanoag leadership on its own terms and early diplomacy at Plymouth, including the mission involving Edward Winslow, Stephen Hopkins and Tisquantum.",
+    "person": "stephenhopkins"
+  },
+  "hopkinsengarchives": {
+    "title": "Hampshire Archives — Hopkins parish and farm records",
+    "type": "County archive exhibit · original record images",
+    "url": "https://hampshirearchivesandlocalstudies681882241.wordpress.com/the-hopkins-family/",
+    "description": "Shows the 1581 Stephen baptism (HRO 11M69/PR1) and Hursley children’s baptisms (39M69/PR1). An inquisition, 29M82/371, identifies Norman Court, Upper Clatford, a farm associated with both the Hopkins and Williams families. No specific modern property boundary claimed.",
+    "person": "stephenhopkins"
+  },
+  "hopkinsengstudy": {
+    "title": "The English origins of Stephen Hopkins",
+    "type": "Lineage society summary of scholarly genealogical research",
+    "url": "https://pilgrimhopkins.com/the-english-origins-of-stephen-hopkins/",
+    "description": "Summarizes Ernest Martin Christensen’s 2004 and Caleb Johnson’s 1998 American Genealogist research. John Hopkins and Elizabeth Williams are identified as Stephen’s parents; Mary’s 1613 estate inventory supports the conclusion that the younger couple were shopkeepers.",
+    "person": "stephenhopkins"
+  },
+  "hopkinsprofileofficial": {
+    "title": "Stephen Hopkins and his family",
+    "type": "General Society of Mayflower Descendants",
+    "url": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-hopkins-family/",
+    "description": "Biographical profile identifies parents, children, travels, two indentured servants on the Mayflower, early diplomacy, public office, and later court fines for violence and liquor and pricing offenses.",
+    "person": "stephenhopkins"
+  },
+  "johnsonheath": {
+    "title": "John Johnson and Mary Heath — parish research",
+    "type": "Compiled genealogy citing scholarly record research",
+    "url": "https://www.mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_274.html",
+    "description": "Identifies the 1613 Ware, Hertfordshire marriage of John Johnson and Mary Heath, and their daughter Mary Johnson. Further confirmation against Great Migration and parish originals is warranted.",
+    "person": "maryjohnson"
+  },
+  "mowrytavern": {
+    "title": "Roger Mowry’s Providence tavern",
+    "type": "Local historical research",
+    "url": "https://sowamsearlyhistory.org/roger-mowry-tavern-a-17th-century-providence-landmark/",
+    "description": "Records and historical illustrations locate the tavern near North Main and Abbott Streets. It served civic, social and religious purposes before the historic building was demolished in 1900.",
+    "person": "rogermowry"
+  },
+  "mowryfamily": {
+    "title": "Roger Mowry, tavernkeeper and public servant",
+    "type": "Historical association biographical research",
+    "url": "https://flagonandtrencher.org/wp-content/uploads/2025/11/mowry-roger.pdf#page=2",
+    "description": "Summarizes Mowry’s public service, tavern, and marriage to Mary Johnson, daughter of John Johnson and Mary Heath. After his death, Mary married John Kingsley.",
+    "person": "rogermowry"
+  },
+  "hebronlutheran": {
+    "title": "History of Hebron Lutheran Church",
+    "type": "Church preservation foundation",
+    "url": "https://hebronlutheranchurchfoundation.com/history/",
+    "description": "The 1717 Second Germanna Colony was Lutheran. Its congregation established a German chapel in what became Madison County; the surviving church dates to 1740. No individual baptism or membership for a particular Broyles relative is asserted solely from this history.",
+    "person": "johannes"
+  },
+  "plymouthwitch": {
+    "title": "Plymouth witchcraft accusations, 1661",
+    "type": "Town historical publication",
+    "url": "https://www.plymouth-ma.gov/DocumentCenter/View/6887/Issue-1---Plymouth-On-The-Move#page=26",
+    "description": "The Town of Plymouth recounts the 1661 accusation against Goodwife Holmes, and the libel finding against her accuser Dinah Sylvester. This occurred under Prence’s administration; it was not the Salem trials of 1692. His individual participation is not established here.",
+    "person": "thomasprence"
+  },
+  "pennland": {
+    "title": "Christian Penn’s arrival and first marriage",
+    "type": "General Society of Mayflower Descendants",
+    "url": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-eaton-family/",
+    "description": "The Eaton family profile records Christian Penn’s arrival in 1623 aboard the Anne, and her first marriage to Francis Eaton. No connection to William Penn is established by the source.",
+    "person": "christianpenn"
+  },
+  "warnie1966notice": {
+    "title": "Phoenix Arizona Republic, 30 June 1966 — Warnie H. Blanton death notice",
+    "type": "Newspaper death notice index (original scan not yet read)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:X4TJ-PM1S",
+    "description": "Indexed newspaper notice names Betty Kingsley as his daughter, Bertha as his wife, and eight children. It identifies Phoenix, Arizona, and birthplace Grayson, Kentucky (compare other birth reports). The underlying page is held by NewspaperArchive; the index was inspected on 18 Dec 2026.",
+    "person": "warnie"
+  },
+  "betty1966notice": {
+    "title": "Phoenix Arizona Republic, 30 June 1966 — Betty Kingsley named as daughter",
+    "type": "Newspaper death notice index",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:X4TJ-PM1Q",
+    "description": "Betty’s entry in Warnie H. Blanton’s death notice. The notice directly links the Phoenix man to Betty, Bertha and the eight children; the original newspaper scan has not yet been read.",
+    "person": "betty"
+  },
+  "warnie1966scan": {
+    "title": "Arizona Republic newspaper page — archive access",
+    "type": "Newspaper archive image link (may require subscription)",
+    "url": "https://newspaperarchive.com/newspaper-search/view-record/?imageid=151079846_6&view=public",
+    "description": "Underlying image link exposed by the FamilySearch index. The scan did not load during this review; the indexed information is useful but not a transcription of the article.",
+    "person": "warnie"
+  },
+  "susquehanna344": {
+    "title": "Pennsylvania State Archives MG-344 — Susquehanna Company Records, 1754–1803",
+    "type": "Official manuscript finding aid",
+    "url": "https://www.phmc.state.pa.us/bah/dam/mg/mg344.htm",
+    "description": "Contains copied original deeds and conveyances 1794–1803 and abstracts covering 1754–1798, including Connecticut-title grants. The historic grantor index already examined did not necessarily contain these transfers. No Wareham deed found within this collection yet.",
+    "person": "wareham"
+  },
+  "susquehannaLibers": {
+    "title": "Following Connecticut Ancestors to Pennsylvania — Susquehanna Company record books",
+    "type": "Official archive research guide",
+    "url": "https://www.phmc.state.pa.us/bah/DAM/mg/ys/m52ys1.pdf#page=6",
+    "description": "Table I lists the original grant books: Liber C, 1778–1795; Liber I, 1786–1796; and other deed books. The guide describes copies at the Pennsylvania archives and Connecticut Historical Society (now Connecticut Museum of Culture and History).",
+    "person": "wareham"
+  },
+  "warehamKeeler": {
+    "title": "History of Bradford County (1878) — Wareham’s Connecticut-title sale in Pike",
+    "type": "Published county history",
+    "url": "https://www.joycetice.com/craft/pikedc.htm",
+    "description": "Pike Township account describes Elisha Keeler buying 330 acres from Wareham Kingsley under Connecticut title, and John Bradshaw also acquiring land. The Keelers settled in the area in 1793. The original conveyance has not been located.",
+    "person": "wareham"
+  },
+  "nathanSpringfield": {
+    "title": "History of Bradford County (1878) — Springfield grant and survey",
+    "type": "Published historical transcription",
+    "url": "https://ldsgenealogy.com/PA/books/History-of-Bradford-County-Pennsylvania-with-Illustrations-and-biographical-sketches-part-111.htm",
+    "description": "Transcribes the confirmation of the 1777 grant and survey for the proprietors including Nathan Kingsley; a 16,000-acre township, not land solely owned by Nathan. The grant itself predates the Chester connection.",
+    "person": "nathan"
+  },
+  "susquehannaEdition": {
+    "title": "The Susquehannah Company Papers — National Archives edition",
+    "type": "Official documentary-edition guide",
+    "url": "https://www.archives.gov/nhprc/projects/catalog/susquehannah-company",
+    "description": "The archival edition of documents concerning Connecticut-title lands in northeastern Pennsylvania is a research route for the family’s early transactions.",
+    "person": "wareham"
+  },
+  "germanBaptism1679": {
+    "title": "Dußlingen, 1679 baptism of Johannes — reproduced parish image",
+    "type": "Original parish-register excerpt reproduced in Stephen H. Broyles, 1992, PDF p. 8",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/GermanOrigins.pdf#page=8",
+    "description": "Image inspected 18 December 2026. The entry shows 1679, feast of Philip and James (May 1), child Johannes, parents Conrad Briel and Margaretha. The researcher also transcribes sponsors. This is the reproduced excerpt, not a new scan of the full original register.",
+    "person": "johannes"
+  },
+  "germanBurial1703": {
+    "title": "Dußlingen, 8 October 1703 — Conrad Breyel burial",
+    "type": "Original parish-register excerpt reproduced in Stephen H. Broyles, 1992, PDF p. 9",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/GermanOrigins.pdf#page=9",
+    "description": "Image inspected. The accompanying transcription identifies Conrad as a local citizen and farmer, nearly 51 years old. He suffered a fall involving a crabapple tree, broke his back and survived five days; the exact translation of the fall is uncertain.",
+    "person": "conrad"
+  },
+  "germanMarriage1703": {
+    "title": "Ötisheim, 6 November 1703 — Johannes and Ursula marriage",
+    "type": "Original parish-register excerpt reproduced in Stephen H. Broyles, 1992, PDF p. 10",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/GermanOrigins.pdf#page=10",
+    "description": "Image inspected. The marriage entry identifies Johannes as the son of deceased Conrad of Dußlingen and Ursula as the daughter of deceased Jacob Ruop, a local citizen and gravedigger. The researcher notes a reciprocal marriage entry in the Dußlingen register identifying Johannes as a weaver.",
+    "person": "johannes"
+  },
+  "germanTwins1705": {
+    "title": "Ötisheim, 26 March 1705 — Hans Jacob and Conrad baptism",
+    "type": "Original parish-register excerpts reproduced in Stephen H. Broyles, 1992, PDF pp. 11–12",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/GermanOrigins.pdf#page=11",
+    "description": "Image inspected: twin names Hans Jacob and Conrad are visible, with parents Johannes and Ursula. The publication then shows the baptisms of Mattheus, another Conrad, Jerg Martin and Maria Elisabetha through 1716, with a typed register transcript on page 12.",
+    "person": "jacob"
+  },
+  "germanEarlyBaptism1652": {
+    "title": "Dußlingen baptism extracts — Conrad, 12 December 1652",
+    "type": "Researcher’s transcription/extract, not original image",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/GermanChurchRecords.pdf#page=3",
+    "description": "Extract of parish entries lists Conrad (12 Dec 1652), child of Martin Breyal and Anna. Other siblings are listed. The full register image for this earlier event has not been read.",
+    "person": "conrad"
+  },
+  "germanEarlyMarriage": {
+    "title": "Dußlingen marriage extracts — 1646 and 1678",
+    "type": "Researcher’s transcription/extract, not original image",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/GermanChurchRecords.pdf#page=11",
+    "description": "Extract lists Martin, son of Hans, and Anna Dürr, daughter of Conrad, marrying October 27, 1646. It also lists Conrad, son of Martin, and Margaretha Schelling, daughter of Hans, marrying August 16, 1678. No full parish image of these two entries has been verified.",
+    "person": "martin"
+  },
+  "germanSchelling": {
+    "title": "Broyles German origins: compiled Schelling/Dürr pedigree, PDF p. 15",
+    "type": "Researcher’s compilation with parish citations",
+    "url": "https://www.directlinesoftware.com/BroylesBriles/GermanOrigins.pdf#page=15",
+    "description": "Research compilation identifies Margaretha as baptized 18 January 1658, daughter of Johannes (Hans) Schelling and Agnes Dürr. The marriage extract separately identifies her father Hans. Agnes’s maternity still needs the original baptismal record.",
+    "person": "margaretha"
+  },
+  "hopkins1579": {
+    "title": "Upper Clatford — John Hopkins and Elizabeth Williams marriage",
+    "type": "Official local heritage article referring to Hampshire parish register",
+    "url": "https://www.visitwinchester.co.uk/blog/mayflower-400",
+    "description": "Identifies John and Elizabeth’s marriage on 28 July 1579, Stephen’s baptism at All Saints on 30 April 1581, and Susannah’s in 1584. Also notes a 1553 tithe dispute involving the Hopkins and Williams farming families at Norman Court. The 1579 entry itself has not been independently inspected.",
+    "person": "johnhopkinseng"
+  },
+  "johnshopkinsname": {
+    "title": "Johns Hopkins Medicine — who was Johns Hopkins?",
+    "type": "Official institutional history",
+    "url": "https://www.hopkinsmedicine.org/about/history/johns-hopkins",
+    "description": "The hospital founder was born in 1795, named for great-grandmother Margaret Johns who married Gerard Hopkins in 1700. No documentary link to John Hopkins of Hampshire or Stephen Hopkins of the Mayflower is established.",
+    "person": "johnhopkinseng"
+  },
+  "prence1632": {
+    "title": "Bradford and Thomas Prence to Winthrop, 6 February 1631/32",
+    "type": "Original letter, published transcription and facsimile in Mayflower Descendant, vol. IX, 1907",
+    "url": "https://sail1620.org/images/downloads/The_Mayflower_Descendant_Quarterly_Magazine_of_Pilgrim_History_and_Genealogy___Massachusetts_Society_of_Mayflower_Descendants/the_mayflower_descendant___a_quarterly_magazine_of_pilgrim_genealogy_and_history_vol._9___massachusetts_society_of_mayflower_descendants__1907_.pdf#page=25",
+    "description": "Governor Bradford’s letter was co-signed by Thomas Prence, Myles Standish, Samuel Fuller and John Alden. Original held by Boston Public Library, Chamberlain Collection. The letter concerns travel, indentured service, settlement, mobility, mutual rights and assistance between the colonies. The 1907 journal reproduces a facsimile and transcription.",
+    "person": "thomasprence"
+  },
+  "prence1632read": {
+    "title": "Bradford–Winthrop letters — modern-spelling reading text",
+    "type": "Published transcript of primary letters",
+    "url": "https://mayflowerhistory.com/s/LettersofBradfordToWinthrop.pdf#page=2",
+    "description": "A readable version of the 6 February 1631/32 letter and other correspondence. Prence is listed among the signers; the original manuscript facsimile and older transcription are separately linked.",
+    "person": "thomasprence"
+  },
+  "prence1646": {
+    "title": "6 April 1646 — letter to John Winthrop concerning Shawomet",
+    "type": "Original manuscript described by archive; transcription in folder",
+    "url": "https://www.riamco.org/render?eadid=US-RPJCB-MSAmer&view=inventory",
+    "description": "John Carter Brown Library Collection of American Manuscripts, Box 1, Folder 2. Signed by William Bradford, Edward Winslow, Thomas Prence and John Browne. Catalog confirms manuscript and transcription; the letter text and image have not yet been obtained.",
+    "person": "thomasprence"
+  },
+  "prence1663deed": {
+    "title": "3 December 1663 — Sachemas land conveyance to Bradford and Prence",
+    "type": "Library digital manuscript: later copy of 1663 deed",
+    "url": "https://www.sturgislibrary.org/deeds/ssdeeds-1-4-1663/",
+    "description": "Sturgis Library, Stanley Smith Deed Collection SSDeeds.1.4.1663. Identifies Sachemas, Indigenous grantor, and William Bradford and Thomas Prence as grantees; Prence additionally received 30 acres. No monetary consideration is recorded in the library description. The manuscript is a handwritten copy, not the 1663 original.",
+    "person": "thomasprence"
+  },
+  "awashonksfacsimile": {
+    "title": "Awashonks to Governor Prence, 11 August 1671 — original manuscript",
+    "type": "Massachusetts Historical Society, John Davis Papers, item 7879",
+    "url": "https://www.masshist.org/database/7879",
+    "description": "Letter from Sakonnet leader Awashonks, dictated through an interpreter. The MHS exhibit supplies image and transcript context; the direct item link is cited by the exhibit. The letter addresses diplomatic negotiation under pressure from Plymouth.",
+    "person": "thomasprence"
+  }
 };
 const certificateImages={
  "worley": "assets/worley.jpg",
@@ -1483,5329 +1637,5779 @@ const letters=[
  }
 ];
 const people=[
- {
-  "id": "kirby",
-  "name": "Dr. Kirby Kingsley",
-  "dates": "1925–2009",
-  "branch": "k",
-  "x": 480,
-  "y": 690,
-  "root": true,
-  "status": "Documented",
-  "parents": [
-   "roy",
-   "rosa"
-  ],
-  "spouse": "betty",
-  "bio": "A St. Joseph, Missouri dentist who served as a dental technician in the U.S. Navy during the Second World War. He studied dentistry at UMKC and practiced for 33 years. His interests included gardening, fishing and family gatherings.",
-  "facts": [
-   [
-    "Born",
-    "April 2, 1925 · Bowers Mill, Missouri"
-   ],
-   [
-    "Died",
-    "May 26, 2009 · St. Joseph, Missouri"
-   ],
-   [
-    "Burial",
-    "Sarcoxie Cemetery, Missouri"
-   ],
-   [
-    "Occupation",
-    "Dentist · U.S. Navy veteran"
-   ]
-  ],
-  "sources": [
-   "kirby"
-  ],
-  "places": [
-   "bowers-mill",
-   "sarcoxie",
-   "st-joseph",
-   "umkc"
-  ]
- },
- {
-  "id": "betty",
-  "name": "Betty Jean Blanton Kingsley",
-  "short": "Betty Jean Kingsley",
-  "dates": "1930–2025",
-  "branch": "b",
-  "x": 700,
-  "y": 690,
-  "root": true,
-  "status": "Documented",
-  "parents": [
-   "warnie",
-   "bertha"
-  ],
-  "spouse": "kirby",
-  "bio": "Born in New Boston, Ohio, Betty was the daughter of Warnie and Bertha Blanton. Her faith, family and community service were central to her life. She served the dental auxiliary and school PTA, and performed with a lively local musical group.",
-  "facts": [
-   [
-    "Born",
-    "October 29, 1930 · New Boston, Ohio"
-   ],
-   [
-    "Died",
-    "November 16, 2025"
-   ],
-   [
-    "Burial",
-    "Sarcoxie Cemetery · November 24, 2025 (obituary announced interment)"
-   ],
-   [
-    "Maiden name",
-    "Blanton"
-   ]
-  ],
-  "sources": [
-   "betty",
-   "kirby",
-   "census1940"
-  ],
-  "stories": [
-   {
-    "title": "Community life in St. Joseph",
-    "text": "Betty’s obituary remembers her as a leader in the dental auxiliary and Eugene Field school PTA. She sang with the Moila Moppettes kitchen band, performing as Minnie Pearl and playing a kazoo and washtub. She was active in Family Worship Center and Women’s Aglow.",
+  {
+    "id": "kirby",
+    "name": "Dr. Kirby Kingsley",
+    "dates": "1925–2009",
+    "branch": "k",
+    "x": 480,
+    "y": 690,
+    "root": true,
+    "status": "Documented",
+    "parents": [
+      "roy",
+      "rosa"
+    ],
+    "spouse": "betty",
+    "bio": "A St. Joseph, Missouri dentist who served as a dental technician in the U.S. Navy during the Second World War. He studied dentistry at UMKC and practiced for 33 years. His interests included gardening, fishing and family gatherings.",
+    "facts": [
+      [
+        "Born",
+        "April 2, 1925 · Bowers Mill, Missouri"
+      ],
+      [
+        "Died",
+        "May 26, 2009 · St. Joseph, Missouri"
+      ],
+      [
+        "Burial",
+        "Sarcoxie Cemetery, Missouri"
+      ],
+      [
+        "Occupation",
+        "Dentist · U.S. Navy veteran"
+      ]
+    ],
     "sources": [
-     "betty"
+      "kirby"
+    ],
+    "places": [
+      "bowers-mill",
+      "sarcoxie",
+      "st-joseph",
+      "umkc"
     ]
-   },
-   {
-    "title": "Faith and volunteer service",
-    "text": "Betty’s obituary describes religious participation, leadership in the dental auxiliary and the school PTA, and musical performances for the community. Her faith included prayer groups, Family Worship Center and Women’s Aglow. These are documented activities, not an inference about the whole family’s beliefs.",
+  },
+  {
+    "id": "betty",
+    "name": "Betty Jean Blanton Kingsley",
+    "short": "Betty Jean Kingsley",
+    "dates": "1930–2025",
+    "branch": "b",
+    "x": 700,
+    "y": 690,
+    "root": true,
+    "status": "Documented",
+    "parents": [
+      "warnie",
+      "bertha"
+    ],
+    "spouse": "kirby",
+    "bio": "Born in New Boston, Ohio, Betty was the daughter of Warnie and Bertha Blanton. Her faith, family and community service were central to her life. She served the dental auxiliary and school PTA, and performed with a lively local musical group.",
+    "facts": [
+      [
+        "Born",
+        "October 29, 1930 · New Boston, Ohio"
+      ],
+      [
+        "Died",
+        "November 16, 2025"
+      ],
+      [
+        "Burial",
+        "Sarcoxie Cemetery · November 24, 2025 (obituary announced interment)"
+      ],
+      [
+        "Maiden name",
+        "Blanton"
+      ],
+      [
+        "Arizona residence",
+        "Confirmed by family recollection; dates still to be determined"
+      ]
+    ],
     "sources": [
-     "betty"
+      "betty",
+      "kirby",
+      "census1940",
+      "betty1966notice",
+      "warnie1966notice",
+      "blanton1960"
+    ],
+    "stories": [
+      {
+        "title": "Community life in St. Joseph",
+        "text": "Betty’s obituary remembers her as a leader in the dental auxiliary and Eugene Field school PTA. She sang with the Moila Moppettes kitchen band, performing as Minnie Pearl and playing a kazoo and washtub. She was active in Family Worship Center and Women’s Aglow.",
+        "sources": [
+          "betty"
+        ]
+      },
+      {
+        "title": "Faith and volunteer service",
+        "text": "Betty’s obituary describes religious participation, leadership in the dental auxiliary and the school PTA, and musical performances for the community. Her faith included prayer groups, Family Worship Center and Women’s Aglow. These are documented activities, not an inference about the whole family’s beliefs.",
+        "sources": [
+          "betty"
+        ]
+      },
+      {
+        "title": "The Arizona years",
+        "text": "Family oral history confirms that Betty lived in Arizona. Her father’s 1966 Arizona Republic death notice names her as his daughter and identifies his wife Bertha and eight children. The precise dates of Betty’s Arizona residence are still unknown; the court opinion places Warnie in Phoenix by 1958.",
+        "sources": [
+          "betty1966notice",
+          "warnie1966notice",
+          "blanton1960"
+        ]
+      }
+    ],
+    "places": [
+      "mount-sterling",
+      "new-boston",
+      "fairfield",
+      "sarcoxie",
+      "st-joseph",
+      "phoenix-area"
     ]
-   }
-  ],
-  "places": [
-   "mount-sterling",
-   "new-boston",
-   "fairfield",
-   "sarcoxie",
-   "st-joseph"
-  ]
- },
- {
-  "id": "roy",
-  "name": "Roy Craig Kingsley",
-  "dates": "1883–1939",
-  "branch": "k",
-  "x": 210,
-  "y": 510,
-  "status": "Documented",
-  "parents": [
-   "worley",
-   "lou"
-  ],
-  "spouse": "rosa",
-  "bio": "Father of Kirby Kingsley. His Missouri death certificate names his parents as Worley Roswell Kingsley and Lou Craig, connecting this generation to the older Kingsley line.",
-  "facts": [
-   [
-    "Home region",
-    "Southwestern Missouri"
-   ],
-   [
-    "Relationship",
-    "Kirby's father"
-   ]
-  ],
-  "sources": [
-   "roy",
-   "kirby"
-  ],
-  "stories": [
-   {
-    "title": "From Tennessee to southwestern Missouri",
-    "text": "The Missouri death certificate reports he was born in Greeneville, Tennessee on March 13, 1883, and died in 1939. It records his work as a farmer. His parents’ names provide the crucial link to the Tennessee Kingsley family.",
+  },
+  {
+    "id": "roy",
+    "name": "Roy Craig Kingsley",
+    "dates": "1883–1939",
+    "branch": "k",
+    "x": 210,
+    "y": 510,
+    "status": "Documented",
+    "parents": [
+      "worley",
+      "lou"
+    ],
+    "spouse": "rosa",
+    "bio": "Father of Kirby Kingsley. His Missouri death certificate names his parents as Worley Roswell Kingsley and Lou Craig, connecting this generation to the older Kingsley line.",
+    "facts": [
+      [
+        "Home region",
+        "Southwestern Missouri"
+      ],
+      [
+        "Relationship",
+        "Kirby's father"
+      ]
+    ],
     "sources": [
-     "roy"
+      "roy",
+      "kirby"
+    ],
+    "stories": [
+      {
+        "title": "From Tennessee to southwestern Missouri",
+        "text": "The Missouri death certificate reports he was born in Greeneville, Tennessee on March 13, 1883, and died in 1939. It records his work as a farmer. His parents’ names provide the crucial link to the Tennessee Kingsley family.",
+        "sources": [
+          "roy"
+        ]
+      }
+    ],
+    "places": [
+      "greeneville"
     ]
-   }
-  ],
-  "places": [
-   "greeneville"
-  ]
- },
- {
-  "id": "rosa",
-  "name": "Rosa Nell Cantwell Kingsley",
-  "short": "Rosa Nell Cantwell",
-  "dates": "1884–1971",
-  "branch": "k",
-  "x": 450,
-  "y": 510,
-  "parents": [
-   "cantwell",
-   "marthasmith"
-  ],
-  "status": "Documented",
-  "spouse": "roy",
-  "bio": "Kirby’s mother. Her 1971 Missouri death certificate identifies her father as C. C. Cantwell and her mother as Martha Smith; they are included in the tree on the strength of that certificate.",
-  "facts": [
-   [
-    "Relationship",
-    "Kirby's mother"
-   ],
-   [
-    "Maiden name",
-    "Cantwell"
-   ],
-   [
-    "Father",
-    "C. C. Cantwell"
-   ],
-   [
-    "Mother",
-    "Martha Smith"
-   ]
-  ],
-  "sources": [
-   "rosa",
-   "kirby"
-  ]
- },
- {
-  "id": "warnie",
-  "name": "Warnie Hager Blanton",
-  "dates": "c. 1900–1966",
-  "branch": "b",
-  "x": 730,
-  "y": 510,
-  "status": "Strongly supported",
-  "parents": [
-   "william",
-   "iness"
-  ],
-  "parentLead": false,
-  "spouse": "bertha",
-  "bio": "Betty’s father. Three indexed censuses connect the family: in 1910 and 1920, Warnie lived with William and Inness in Kentucky; in 1940, he lived with wife Bertha and their daughter Betty Jean in Ohio. Birth estimates differ across sources, but the family relationships correspond closely. A 1922 local newspaper reports that Warnie was a deputy sheriff involved in events surrounding his father’s death; the report explicitly names him as Harrison’s brother and Will Blanton’s son. A 1960 Ohio appellate decision concerns a same-name defendant with matching age, Ashland-area police background and Phoenix residence. The identity is strongly indicated but not independently confirmed by full name or prison records.",
-  "facts": [
-   [
-    "Relationship",
-    "Betty’s father"
-   ],
-   [
-    "Birth",
-    "March 6, 1900 · Magoffin County, Kentucky (compiled; census birth estimates differ)"
-   ],
-   [
-    "Death",
-    "June 28, 1966 · Arizona (reported date; obituary indexed June 30)"
-   ],
-   [
-    "Marriage",
-    "May 29, 1924 (compiled profile)"
-   ],
-   [
-    "Migration",
-    "Kentucky → Ohio → Arizona; 1935 Mount Sterling, Kentucky"
-   ],
-   [
-    "1922 occupation",
-    "Deputy sheriff, according to contemporary news reports"
-   ],
-   [
-    "1958–60 court record",
-    "Likely same-name individual; conviction of first-degree manslaughter affirmed in 1960"
-   ]
-  ],
-  "sources": [
-   "betty",
-   "blanton",
-   "census1940",
-   "warnie1910",
-   "warnie1920",
-   "warnieobit",
-   "warnieprofile",
-   "blanton1922",
-   "blanton1922scan",
-   "blanton1960",
-   "williamjr1922"
-  ],
-  "places": [
-   "magoffin",
-   "hunnewell",
-   "mount-sterling",
-   "fairfield",
-   "phoenix",
-   "grayson"
-  ],
-  "stories": [
-   {
-    "title": "1922: the death of his father and the Herron case",
-    "text": "Contemporary reports describe a dispute in Carter County connected with an arrest attempted by Deputy Warnie Blanton. His father William was killed on July 15. Paul Herron was acquitted in December after a self-defense claim. On December 9, Harrison Blanton killed Herron and was charged with murder. Warnie and brother Erna were subsequently arrested on allegations of being accessories. The reported charges are not convictions; the later outcomes are not yet located. Newspapers disagree on several minor particulars.",
+  },
+  {
+    "id": "rosa",
+    "name": "Rosa Nell Cantwell Kingsley",
+    "short": "Rosa Nell Cantwell",
+    "dates": "1884–1971",
+    "branch": "k",
+    "x": 450,
+    "y": 510,
+    "parents": [
+      "cantwell",
+      "marthasmith"
+    ],
+    "status": "Documented",
+    "spouse": "roy",
+    "bio": "Kirby’s mother. Her 1971 Missouri death certificate identifies her father as C. C. Cantwell and her mother as Martha Smith; they are included in the tree on the strength of that certificate.",
+    "facts": [
+      [
+        "Relationship",
+        "Kirby's mother"
+      ],
+      [
+        "Maiden name",
+        "Cantwell"
+      ],
+      [
+        "Father",
+        "C. C. Cantwell"
+      ],
+      [
+        "Mother",
+        "Martha Smith"
+      ]
+    ],
     "sources": [
-     "blanton1922",
-     "blanton1922scan"
+      "rosa",
+      "kirby"
     ]
-   },
-   {
-    "title": "1958–1960: Ohio court case — likely but unconfirmed identification",
-    "text": "In State v. Blanton (1960), a defendant of this unusual name was described as a former Ashland police officer, married father of eight and Phoenix resident involved in real estate, auctions and livestock. A dispute involving business associates culminated in the December 8, 1958 death of William Kenneth Hall. Blanton was indicted for second-degree murder, pleaded not guilty and asserted self-defense. A three-judge panel convicted him of the lesser offense of first-degree manslaughter, sentencing him to one to twenty years. The appeal was unsuccessful on February 11, 1960. The court emphasized conflicting testimony; this is a judicial outcome, not a claim that every allegation is true. A prison/death or other record tying the case to Warnie Hager Blanton is still sought.",
+  },
+  {
+    "id": "warnie",
+    "name": "Warnie Hager Blanton",
+    "dates": "c. 1900–1966",
+    "branch": "b",
+    "x": 730,
+    "y": 510,
+    "status": "Strongly supported",
+    "parents": [
+      "william",
+      "iness"
+    ],
+    "parentLead": false,
+    "spouse": "bertha",
+    "bio": "Betty’s father. Three indexed censuses connect the family: in 1910 and 1920, Warnie lived with William and Inness in Kentucky; in 1940, he lived with wife Bertha and their daughter Betty Jean in Ohio. Birth estimates differ across sources, but the family relationships correspond closely. A 1922 local newspaper reports that Warnie was a deputy sheriff involved in events surrounding his father’s death; the report explicitly names him as Harrison’s brother and Will Blanton’s son. A 1960 Ohio appellate decision concerns a same-name defendant with matching age, Ashland-area police background and Phoenix residence. A June 1966 Arizona Republic death-notice index explicitly identifies Betty Kingsley as his daughter and Bertha as his wife, and lists all eight children. The court defendant’s unusual name, age, earlier police work, Phoenix residence and eight children match. The identification is very strongly supported; no prison record has yet been obtained.",
+    "facts": [
+      [
+        "Relationship",
+        "Betty’s father"
+      ],
+      [
+        "Birth",
+        "March 6, 1900 · Magoffin County, Kentucky (compiled; census birth estimates differ)"
+      ],
+      [
+        "Death",
+        "June 28, 1966 · Arizona (reported date; obituary indexed June 30)"
+      ],
+      [
+        "Marriage",
+        "May 29, 1924 (compiled profile)"
+      ],
+      [
+        "Migration",
+        "Kentucky → Ohio → Arizona; 1935 Mount Sterling, Kentucky"
+      ],
+      [
+        "1922 occupation",
+        "Deputy sheriff, according to contemporary news reports"
+      ],
+      [
+        "1958–60 court record",
+        "Very strongly supported identity; conviction of first-degree manslaughter affirmed in 1960"
+      ],
+      [
+        "Arizona",
+        "Phoenix resident by December 1958; death notice published there June 30, 1966"
+      ]
+    ],
     "sources": [
-     "blanton1960",
-     "warnieobit"
+      "betty",
+      "blanton",
+      "census1940",
+      "warnie1910",
+      "warnie1920",
+      "warnieobit",
+      "warnieprofile",
+      "blanton1922",
+      "blanton1922scan",
+      "blanton1960",
+      "williamjr1922",
+      "warnie1966notice",
+      "warnie1966scan"
+    ],
+    "places": [
+      "magoffin",
+      "hunnewell",
+      "mount-sterling",
+      "fairfield",
+      "phoenix",
+      "grayson",
+      "phoenix-area"
+    ],
+    "stories": [
+      {
+        "title": "1922: the death of his father and the Herron case",
+        "text": "Contemporary reports describe a dispute in Carter County connected with an arrest attempted by Deputy Warnie Blanton. His father William was killed on July 15. Paul Herron was acquitted in December after a self-defense claim. On December 9, Harrison Blanton killed Herron and was charged with murder. Warnie and brother Erna were subsequently arrested on allegations of being accessories. The reported charges are not convictions; the later outcomes are not yet located. Newspapers disagree on several minor particulars.",
+        "sources": [
+          "blanton1922",
+          "blanton1922scan"
+        ]
+      },
+      {
+        "title": "1958–1960: Ohio court case — very strongly supported identification",
+        "text": "In State v. Blanton (1960), a defendant of this unusual name was described as a former Ashland police officer, married father of eight and Phoenix resident involved in real estate, auctions and livestock. A dispute involving business associates culminated in the December 8, 1958 death of William Kenneth Hall. Blanton was indicted for second-degree murder, pleaded not guilty and asserted self-defense. A three-judge panel convicted him of the lesser offense of first-degree manslaughter, sentencing him to one to twenty years. The appeal was unsuccessful on February 11, 1960. The court emphasized conflicting testimony; this is a judicial outcome, not a claim that every allegation is true. The independently indexed 1966 Arizona Republic death notice names his wife Bertha, Betty Kingsley and the other seven children; the court likewise describes a married father of eight living in Phoenix. This is a very strong identity correlation, but the original notice and prison records remain to be checked.",
+        "sources": [
+          "blanton1960",
+          "warnieobit",
+          "warnie1966notice"
+        ]
+      },
+      {
+        "title": "Another family tragedy in 1922",
+        "text": "Only months after their father’s reported death, a 15-year-old William Blanton died of typhoid fever in Grayson on October 9. His death certificate records William Blanton and Ennis Phiffs as parents and Warnie Blanton as informant. This contemporary record independently links Warnie and the Blanton–Phipps household.",
+        "sources": [
+          "williamjr1922"
+        ]
+      },
+      {
+        "title": "Kentucky, Ohio and Arizona: a family migration question",
+        "text": "The family remembers Betty living in Arizona and recalls frequent, sometimes abrupt moves. The 1940 census locates the family in Fairfield County, Ohio, and records a 1935 residence in Mount Sterling, Kentucky. The 1960 opinion states that Warnie was already living in Phoenix when the 1958 homicide occurred; he was still conducting business in the Ashland/Ironton tri-state area. His 1966 death notice was published in Phoenix. This chronology does not establish why anyone moved, when Betty arrived in Arizona, or whether earlier moves reflected legal trouble. No fugitive status has been documented.",
+        "sources": [
+          "census1940",
+          "blanton1960",
+          "warnie1966notice",
+          "warnie1966scan"
+        ]
+      }
     ]
-   },
-   {
-    "title": "Another family tragedy in 1922",
-    "text": "Only months after their father’s reported death, a 15-year-old William Blanton died of typhoid fever in Grayson on October 9. His death certificate records William Blanton and Ennis Phiffs as parents and Warnie Blanton as informant. This contemporary record independently links Warnie and the Blanton–Phipps household.",
+  },
+  {
+    "id": "bertha",
+    "name": "Bertha M. Adkins Blanton",
+    "dates": "1905–1988 (reported)",
+    "branch": "b",
+    "x": 970,
+    "y": 510,
+    "status": "Strongly supported",
+    "spouse": "warnie",
+    "bio": "Betty’s mother. The 1940 census identifies Bertha as Warnie’s wife; a 1928 Kentucky birth registration supports the maiden name Adkins. Her reported birth, marriage and death dates are from a shared family tree, not yet verified from original vital records.",
+    "facts": [
+      [
+        "Birth",
+        "August 5, 1905 · Kentucky (reported)"
+      ],
+      [
+        "Marriage",
+        "May 29, 1924 (reported)"
+      ],
+      [
+        "Death",
+        "December 19, 1988 (reported)"
+      ],
+      [
+        "Burial",
+        "Greenwood Memory Lawn Cemetery, Phoenix (reported)"
+      ],
+      [
+        "Parents",
+        "Not yet identified"
+      ]
+    ],
     "sources": [
-     "williamjr1922"
+      "betty",
+      "bertha1940",
+      "berthabirth",
+      "berthaprofile",
+      "census1940",
+      "warnie1966notice"
+    ],
+    "places": [
+      "mount-sterling",
+      "fairfield",
+      "phoenix",
+      "phoenix-area"
     ]
-   }
-  ]
- },
- {
-  "id": "bertha",
-  "name": "Bertha M. Adkins Blanton",
-  "dates": "1905–1988 (reported)",
-  "branch": "b",
-  "x": 970,
-  "y": 510,
-  "status": "Strongly supported",
-  "spouse": "warnie",
-  "bio": "Betty’s mother. The 1940 census identifies Bertha as Warnie’s wife; a 1928 Kentucky birth registration supports the maiden name Adkins. Her reported birth, marriage and death dates are from a shared family tree, not yet verified from original vital records.",
-  "facts": [
-   [
-    "Birth",
-    "August 5, 1905 · Kentucky (reported)"
-   ],
-   [
-    "Marriage",
-    "May 29, 1924 (reported)"
-   ],
-   [
-    "Death",
-    "December 19, 1988 (reported)"
-   ],
-   [
-    "Burial",
-    "Greenwood Memory Lawn Cemetery, Phoenix (reported)"
-   ],
-   [
-    "Parents",
-    "Not yet identified"
-   ]
-  ],
-  "sources": [
-   "betty",
-   "bertha1940",
-   "berthabirth",
-   "berthaprofile",
-   "census1940"
-  ],
-  "places": [
-   "mount-sterling",
-   "fairfield",
-   "phoenix"
-  ]
- },
- {
-  "id": "worley",
-  "name": "Worley Roswell Kingsley",
-  "dates": "1862–1932",
-  "branch": "k",
-  "x": 210,
-  "y": 330,
-  "status": "Documented",
-  "parents": [
-   "roswell",
-   "nannie"
-  ],
-  "spouse": "lou",
-  "bio": "A retired merchant in southwestern Missouri. His original death certificate is a breakthrough: it identifies his father as Roswell Kingsley and his mother as Nannie Worley, providing a direct documentary link to the Civil War letters.",
-  "facts": [
-   [
-    "Born",
-    "March 9, 1862"
-   ],
-   [
-    "Died",
-    "November 17, 1932 · Lawrence County, Missouri"
-   ],
-   [
-    "Relationship",
-    "Kirby's paternal grandfather"
-   ],
-   [
-    "Occupation",
-    "Retired merchant"
-   ]
-  ],
-  "sources": [
-   "worley",
-   "roy",
-   "worleypension"
-  ],
-  "note": "The certificate gives his birthplace as Greenville, Tennessee; some genealogical accounts differ. The original parent names are clear."
- },
- {
-  "id": "lou",
-  "name": "Lou Craig Kingsley",
-  "short": "Lou Craig",
-  "dates": "1856–1952",
-  "branch": "k",
-  "x": 450,
-  "y": 330,
-  "status": "Documented",
-  "spouse": "worley",
-  "bio": "Wife of Worley Roswell Kingsley and mother of Roy Craig Kingsley. Her maiden name appears on Roy's death certificate. Her own family history remains to be explored.",
-  "facts": [
-   [
-    "Relationship",
-    "Kirby's paternal grandmother"
-   ],
-   [
-    "Maiden name",
-    "Craig"
-   ]
-  ],
-  "sources": [
-   "roy",
-   "worley"
-  ],
-  "note": "Lifespan drawn from prior genealogy research; confirm her own vital records."
- },
- {
-  "id": "william",
-  "name": "William Benjamin Blanton",
-  "dates": "c. 1870–1875 · died 1922 (strongly supported)",
-  "branch": "b",
-  "x": 730,
-  "y": 330,
-  "parents": [
-   "jamesbl",
-   "lear"
-  ],
-  "parentLead": true,
-  "status": "Strongly supported",
-  "spouse": "iness",
-  "bio": "The 1910 and 1920 census indexes identify William and Inness as Warnie’s parents. Their 1893 marriage and a son’s 1961 death certificate corroborate the couple. An 1880 Magoffin County census lists a nine-year-old William A. Blanton, son of James H. and Lear, which supports the proposed parentage but has a conflicting middle initial. A cemetery index for William Benjamin “Willie” Blanton records 1870–1922; his own original adult death certificate is still sought. Newspapers report that William Blanton died July 15, 1922 in a violent altercation near Wilson Creek, Carter County; the local article explicitly identifies his son Warnie as a deputy sheriff. The relationship and death year agree with the census and cemetery evidence.",
-  "facts": [
-   [
-    "Relationship",
-    "Betty’s paternal grandfather (strongly supported)"
-   ],
-   [
-    "Marriage",
-    "December 23, 1893 · Magoffin County"
-   ],
-   [
-    "Recorded home",
-    "Hunnewell, Greenup County, Kentucky, 1910"
-   ],
-   [
-    "Death",
-    "July 15, 1922 · near Wilson Creek, Carter County (newspaper reports)"
-   ],
-   [
-    "Possible parents",
-    "James H. Blanton and Lear Hensley — verify William A. vs William Benjamin"
-   ]
-  ],
-  "sources": [
-   "blanton",
-   "phipps",
-   "williamtree",
-   "marthatree",
-   "warnie1910",
-   "warnie1920",
-   "william1893",
-   "claudecert",
-   "william1880",
-   "williamgrave",
-   "blanton1922",
-   "blanton1922scan",
-   "williamjr1922"
-  ],
-  "note": "The 1880 census is excellent evidence of this household but not conclusive of the identity of the adult William Benjamin. Do not confuse an attached death certificate for another William with the father.",
-  "places": [
-   "magoffin",
-   "hunnewell",
-   "ashland",
-   "grayson"
-  ],
-  "stories": [
-   {
-    "title": "The 1922 Carter County tragedy",
-    "text": "William died in July following a disturbance and attempted arrest involving his son, Deputy Warnie. Paul Herron was tried for the killing and acquitted after claiming self-defense. In December, William’s son Harrison killed Herron and was indicted. No later verdict for Harrison or the separately accused brothers has been found. Newspaper reports are not an independent death certificate.",
+  },
+  {
+    "id": "worley",
+    "name": "Worley Roswell Kingsley",
+    "dates": "1862–1932",
+    "branch": "k",
+    "x": 210,
+    "y": 330,
+    "status": "Documented",
+    "parents": [
+      "roswell",
+      "nannie"
+    ],
+    "spouse": "lou",
+    "bio": "A retired merchant in southwestern Missouri. His original death certificate is a breakthrough: it identifies his father as Roswell Kingsley and his mother as Nannie Worley, providing a direct documentary link to the Civil War letters.",
+    "facts": [
+      [
+        "Born",
+        "March 9, 1862"
+      ],
+      [
+        "Died",
+        "November 17, 1932 · Lawrence County, Missouri"
+      ],
+      [
+        "Relationship",
+        "Kirby's paternal grandfather"
+      ],
+      [
+        "Occupation",
+        "Retired merchant"
+      ]
+    ],
     "sources": [
-     "blanton1922",
-     "blanton1922scan"
-    ]
-   },
-   {
-    "title": "The other William Blanton death certificate",
-    "text": "Kentucky certificate 21433 is for the teenage son, not the adult father who reportedly died in July 1922. It corroborates the parents William Blanton and Ennis Phipps and names Warnie as informant. The adult William’s own certificate remains a priority.",
+      "worley",
+      "roy",
+      "worleypension"
+    ],
+    "note": "The certificate gives his birthplace as Greenville, Tennessee; some genealogical accounts differ. The original parent names are clear."
+  },
+  {
+    "id": "lou",
+    "name": "Lou Craig Kingsley",
+    "short": "Lou Craig",
+    "dates": "1856–1952",
+    "branch": "k",
+    "x": 450,
+    "y": 330,
+    "status": "Documented",
+    "spouse": "worley",
+    "bio": "Wife of Worley Roswell Kingsley and mother of Roy Craig Kingsley. Her maiden name appears on Roy's death certificate. Her own family history remains to be explored.",
+    "facts": [
+      [
+        "Relationship",
+        "Kirby's paternal grandmother"
+      ],
+      [
+        "Maiden name",
+        "Craig"
+      ]
+    ],
     "sources": [
-     "williamjr1922"
-    ]
-   }
-  ]
- },
- {
-  "id": "iness",
-  "name": "Inness “Annie” Phipps",
-  "dates": "1879–1925",
-  "branch": "b",
-  "x": 970,
-  "y": 330,
-  "status": "Strongly supported",
-  "parents": [
-   "john",
-   "amanda"
-  ],
-  "parentLead": false,
-  "spouse": "william",
-  "bio": "The 1880 census records an infant daughter Inna Phipps, age seven months, living with John M. and Amanda in Magoffin County. Innis married Willie Blanton in 1893. Census records in 1910 and 1920 connect Inness (also recorded as Anice and Ines) to Warnie. A 1925 Kentucky death index records Inness Blanton in Boyd County. Her mother’s maiden name, Amanda S. Jenkins, is now independently corroborated by two birth indexes and the original death certificate of her sister Loretta (Maretta) Tackett. The Flying Feather nickname is still unverified.",
-  "facts": [
-   [
-    "Birth",
-    "November 8, 1879 · Magoffin County (reported)"
-   ],
-   [
-    "Death",
-    "June 3, 1925 · Boyd County, Kentucky (indexed)"
-   ],
-   [
-    "Marriage",
-    "December 23, 1893 · Magoffin County"
-   ],
-   [
-    "Burial",
-    "Argillite, Greenup County (reported)"
-   ],
-   [
-    "Parents",
-    "John M. Phipps and Amanda S. Jenkins · 1880 household and sibling records"
-   ]
-  ],
-  "sources": [
-   "phipps",
-   "blanton",
-   "iness1880",
-   "william1893",
-   "warnie1910",
-   "warnie1920",
-   "inessdeath",
-   "inessprofile",
-   "claudecert",
-   "amanda1880",
-   "amanda1874",
-   "amanda1875",
-   "maretta1915",
-   "williamjr1922"
-  ],
-  "note": "The 1880 census places Inna with the couple; the 1893 marriage and later censuses support the family identity. Her own 1925 death certificate is still sought. Other independent records directly document Amanda’s maiden name.",
-  "places": [
-   "magoffin",
-   "hunnewell",
-   "ashland",
-   "argillite"
-  ]
- },
- {
-  "id": "roswell",
-  "name": "Roswell Erasmus Kingsley",
-  "dates": "1837–1876",
-  "branch": "k",
-  "x": 210,
-  "y": 148,
-  "parents": [
-   "chester",
-   "emeline"
-  ],
-  "parentLead": false,
-  "status": "Documented",
-  "spouse": "nannie",
-  "bio": "The father named in Worley's 1932 death certificate. Tennessee's archives identify Roswell E. Kingsley as a Confederate captain in Company G, 4th Georgia Cavalry, and preserve his letters to his wife during the Civil War. An original War Department report confirms his rank and regiment. A certified marriage record gives his wedding date as October 24, 1857. The University of Tennessee finding aid identifies Chester and Emeline Kingsley as Roswell’s parents and gives birth June 8, 1837, South Carolina, and death October 21, 1876. Two independent sets of original Anderson District documents now establish his paternal connection: an 1846 conveyance names Erasmus R. Kingsley with siblings Eugene and Frances as Chester’s minor heirs, and guardian payment accounts repeatedly identify E. R. Kingsley and the other two wards as children of deceased Chester. Combined with the UT archival biography and his later recorded name, this is compelling identity evidence.",
-  "facts": [
-   [
-    "Relationship",
-    "Kirby's paternal great-grandfather"
-   ],
-   [
-    "Military service",
-    "Confederate Army · Captain"
-   ],
-   [
-    "Married",
-    "October 24, 1857 · Jefferson County, Tennessee"
-   ],
-   [
-    "Historical document",
-    "Civil War correspondence, 1863"
-   ],
-   [
-    "Father",
-    "Chester Kingsley — documented in 1846 partition conveyance and guardianship receipts"
-   ],
-   [
-    "Orphaned",
-    "Both parents died by 1846; Dr. O. R. Broyles represented the three minor heirs"
-   ],
-   [
-    "Heirs named",
-    "Erasmus R., Eugene, and Frances E. Kingsley"
-   ]
-  ],
-  "sources": [
-   "worley",
-   "marriage",
-   "war",
-   "love",
-   "pension",
-   "ut",
-   "ut1",
-   "ut2",
-   "roswellparents",
-   "chesterheirs",
-   "chesterbrock",
-   "chesterpayments",
-   "chesterpayments2",
-   "utclosure",
-   "utcopy"
-  ],
-  "note": "The 1846 land conveyances explicitly name Erasmus R. Kingsley as a minor heir of Chester; subsequent receipts identify his deceased father. UT’s biographical note identifies him as Roswell Erasmus and names his mother Emeline. The paternal link is now supported by direct contemporary evidence; the maternal identity still rests on correlated archival and family evidence.",
-  "stories": [
-   {
-    "title": "Courtship, travel and trade",
-    "text": "The UT catalog contains his letter seeking permission to marry a Worley daughter in 1857, travel correspondence in 1858, Civil War letters and correspondence about his Dallas business in 1868. These offer a fuller picture than his military service alone; manuscripts still need to be obtained.",
+      "roy",
+      "worley"
+    ],
+    "note": "Lifespan drawn from prior genealogy research; confirm her own vital records."
+  },
+  {
+    "id": "william",
+    "name": "William Benjamin Blanton",
+    "dates": "c. 1870–1875 · died 1922 (strongly supported)",
+    "branch": "b",
+    "x": 730,
+    "y": 330,
+    "parents": [
+      "jamesbl",
+      "lear"
+    ],
+    "parentLead": true,
+    "status": "Strongly supported",
+    "spouse": "iness",
+    "bio": "The 1910 and 1920 census indexes identify William and Inness as Warnie’s parents. Their 1893 marriage and a son’s 1961 death certificate corroborate the couple. An 1880 Magoffin County census lists a nine-year-old William A. Blanton, son of James H. and Lear, which supports the proposed parentage but has a conflicting middle initial. A cemetery index for William Benjamin “Willie” Blanton records 1870–1922; his own original adult death certificate is still sought. Newspapers report that William Blanton died July 15, 1922 in a violent altercation near Wilson Creek, Carter County; the local article explicitly identifies his son Warnie as a deputy sheriff. The relationship and death year agree with the census and cemetery evidence.",
+    "facts": [
+      [
+        "Relationship",
+        "Betty’s paternal grandfather (strongly supported)"
+      ],
+      [
+        "Marriage",
+        "December 23, 1893 · Magoffin County"
+      ],
+      [
+        "Recorded home",
+        "Hunnewell, Greenup County, Kentucky, 1910"
+      ],
+      [
+        "Death",
+        "July 15, 1922 · near Wilson Creek, Carter County (newspaper reports)"
+      ],
+      [
+        "Possible parents",
+        "James H. Blanton and Lear Hensley — verify William A. vs William Benjamin"
+      ]
+    ],
     "sources": [
-     "ut1",
-     "ut2"
+      "blanton",
+      "phipps",
+      "williamtree",
+      "marthatree",
+      "warnie1910",
+      "warnie1920",
+      "william1893",
+      "claudecert",
+      "william1880",
+      "williamgrave",
+      "blanton1922",
+      "blanton1922scan",
+      "williamjr1922"
+    ],
+    "note": "The 1880 census is excellent evidence of this household but not conclusive of the identity of the adult William Benjamin. Do not confuse an attached death certificate for another William with the father.",
+    "places": [
+      "magoffin",
+      "hunnewell",
+      "ashland",
+      "grayson"
+    ],
+    "stories": [
+      {
+        "title": "The 1922 Carter County tragedy",
+        "text": "William died in July following a disturbance and attempted arrest involving his son, Deputy Warnie. Paul Herron was tried for the killing and acquitted after claiming self-defense. In December, William’s son Harrison killed Herron and was indicted. No later verdict for Harrison or the separately accused brothers has been found. Newspaper reports are not an independent death certificate.",
+        "sources": [
+          "blanton1922",
+          "blanton1922scan"
+        ]
+      },
+      {
+        "title": "The other William Blanton death certificate",
+        "text": "Kentucky certificate 21433 is for the teenage son, not the adult father who reportedly died in July 1922. It corroborates the parents William Blanton and Ennis Phipps and names Warnie as informant. The adult William’s own certificate remains a priority.",
+        "sources": [
+          "williamjr1922"
+        ]
+      }
     ]
-   },
-   {
-    "title": "Orphaned heir: the 1846 court case",
-    "text": "When Chester died in 1846, his three children were named as minors in a real-estate division proceeding. The sale deeds specify the 32-acre Trussell tract (half belonged to Chester) and 281-acre Brock tract, among others. Dr. O. R. Broyles represented the children and signed receipts for their inheritance from 1848 through 1855. The cumulative sum in the later equity ledger is $7,613.71 for the three wards together — not Roswell’s individual share. In the records Roswell appears as Erasmus R. or E. R. Kingsley, consistent with the name Erasmus in his childhood household and Roswell Erasmus in later archival records.",
+  },
+  {
+    "id": "iness",
+    "name": "Inness “Annie” Phipps",
+    "dates": "1879–1925",
+    "branch": "b",
+    "x": 970,
+    "y": 330,
+    "status": "Strongly supported",
+    "parents": [
+      "john",
+      "amanda"
+    ],
+    "parentLead": false,
+    "spouse": "william",
+    "bio": "The 1880 census records an infant daughter Inna Phipps, age seven months, living with John M. and Amanda in Magoffin County. Innis married Willie Blanton in 1893. Census records in 1910 and 1920 connect Inness (also recorded as Anice and Ines) to Warnie. A 1925 Kentucky death index records Inness Blanton in Boyd County. Her mother’s maiden name, Amanda S. Jenkins, is now independently corroborated by two birth indexes and the original death certificate of her sister Loretta (Maretta) Tackett. The Flying Feather nickname is still unverified.",
+    "facts": [
+      [
+        "Birth",
+        "November 8, 1879 · Magoffin County (reported)"
+      ],
+      [
+        "Death",
+        "June 3, 1925 · Boyd County, Kentucky (indexed)"
+      ],
+      [
+        "Marriage",
+        "December 23, 1893 · Magoffin County"
+      ],
+      [
+        "Burial",
+        "Argillite, Greenup County (reported)"
+      ],
+      [
+        "Parents",
+        "John M. Phipps and Amanda S. Jenkins · 1880 household and sibling records"
+      ]
+    ],
     "sources": [
-     "chesterheirs",
-     "chesterbrock",
-     "chesterpayments",
-     "chesterpayments2"
+      "phipps",
+      "blanton",
+      "iness1880",
+      "william1893",
+      "warnie1910",
+      "warnie1920",
+      "inessdeath",
+      "inessprofile",
+      "claudecert",
+      "amanda1880",
+      "amanda1874",
+      "amanda1875",
+      "maretta1915",
+      "williamjr1922"
+    ],
+    "note": "The 1880 census places Inna with the couple; the 1893 marriage and later censuses support the family identity. Her own 1925 death certificate is still sought. Other independent records directly document Amanda’s maiden name.",
+    "places": [
+      "magoffin",
+      "hunnewell",
+      "ashland",
+      "argillite"
     ]
-   }
-  ],
-  "places": [
-   "creek-fork",
-   "greeneville",
-   "jefferson"
-  ]
- },
- {
-  "id": "nannie",
-  "name": "Nancy Josephine “Nannie” Worley",
-  "short": "Nannie Worley Kingsley",
-  "dates": "1842–1916",
-  "branch": "k",
-  "x": 450,
-  "y": 148,
-  "status": "Strongly supported",
-  "spouse": "roswell",
-  "bio": "Nannie was the wife of Roswell Kingsley and the mother identified on Worley's death certificate. In 1914 she applied for a Confederate widow's pension in Greene County, Tennessee, providing her husband's wartime letters and other documents as evidence. UT’s separate family-letter collection includes her own correspondence and gives her birth as March 19, 1842, and death as June 14, 1916.",
-  "facts": [
-   [
-    "Relationship",
-    "Kirby's paternal great-grandmother"
-   ],
-   [
-    "Married",
-    "October 24, 1857 · Jefferson County, Tennessee"
-   ],
-   [
-    "Pension application",
-    "No. 5576 · Greene County, Tennessee · 1914"
-   ]
-  ],
-  "sources": [
-   "worley",
-   "marriage",
-   "nannieletter",
-   "worleypension",
-   "love",
-   "pension",
-   "ut",
-   "ut3",
-   "ut4",
-   "ut1",
-   "ut2",
-   "worleyparent",
-   "tslaorder"
-  ],
-  "note": "UT’s biographical note corroborates her name and lifespan; original vital records should still be checked.",
-  "stories": [
-   {
-    "title": "Family correspondence and widowhood",
-    "text": "Her own surviving letters include a 1871 account of family responsibilities and church activities at Mars Hill. In 1914, decades after Roswell’s death, she assembled family letters and documents for a widow’s pension. Her persistence preserved the written voices of this family.",
+  },
+  {
+    "id": "roswell",
+    "name": "Roswell Erasmus Kingsley",
+    "dates": "1837–1876",
+    "branch": "k",
+    "x": 210,
+    "y": 148,
+    "parents": [
+      "chester",
+      "emeline"
+    ],
+    "parentLead": false,
+    "status": "Documented",
+    "spouse": "nannie",
+    "bio": "The father named in Worley's 1932 death certificate. Tennessee's archives identify Roswell E. Kingsley as a Confederate captain in Company G, 4th Georgia Cavalry, and preserve his letters to his wife during the Civil War. An original War Department report confirms his rank and regiment. A certified marriage record gives his wedding date as October 24, 1857. The University of Tennessee finding aid identifies Chester and Emeline Kingsley as Roswell’s parents and gives birth June 8, 1837, South Carolina, and death October 21, 1876. Two independent sets of original Anderson District documents now establish his paternal connection: an 1846 conveyance names Erasmus R. Kingsley with siblings Eugene and Frances as Chester’s minor heirs, and guardian payment accounts repeatedly identify E. R. Kingsley and the other two wards as children of deceased Chester. Combined with the UT archival biography and his later recorded name, this is compelling identity evidence.",
+    "facts": [
+      [
+        "Relationship",
+        "Kirby's paternal great-grandfather"
+      ],
+      [
+        "Military service",
+        "Confederate Army · Captain"
+      ],
+      [
+        "Married",
+        "October 24, 1857 · Jefferson County, Tennessee"
+      ],
+      [
+        "Historical document",
+        "Civil War correspondence, 1863"
+      ],
+      [
+        "Father",
+        "Chester Kingsley — documented in 1846 partition conveyance and guardianship receipts"
+      ],
+      [
+        "Orphaned",
+        "Both parents died by 1846; Dr. O. R. Broyles represented the three minor heirs"
+      ],
+      [
+        "Heirs named",
+        "Erasmus R., Eugene, and Frances E. Kingsley"
+      ]
+    ],
     "sources": [
-     "ut3",
-     "pension"
+      "worley",
+      "marriage",
+      "war",
+      "love",
+      "pension",
+      "ut",
+      "ut1",
+      "ut2",
+      "roswellparents",
+      "chesterheirs",
+      "chesterbrock",
+      "chesterpayments",
+      "chesterpayments2",
+      "utclosure",
+      "utcopy"
+    ],
+    "note": "The 1846 land conveyances explicitly name Erasmus R. Kingsley as a minor heir of Chester; subsequent receipts identify his deceased father. UT’s biographical note identifies him as Roswell Erasmus and names his mother Emeline. The paternal link is now supported by direct contemporary evidence; the maternal identity still rests on correlated archival and family evidence.",
+    "stories": [
+      {
+        "title": "Courtship, travel and trade",
+        "text": "The UT catalog contains his letter seeking permission to marry a Worley daughter in 1857, travel correspondence in 1858, Civil War letters and correspondence about his Dallas business in 1868. These offer a fuller picture than his military service alone; manuscripts still need to be obtained.",
+        "sources": [
+          "ut1",
+          "ut2"
+        ]
+      },
+      {
+        "title": "Orphaned heir: the 1846 court case",
+        "text": "When Chester died in 1846, his three children were named as minors in a real-estate division proceeding. The sale deeds specify the 32-acre Trussell tract (half belonged to Chester) and 281-acre Brock tract, among others. Dr. O. R. Broyles represented the children and signed receipts for their inheritance from 1848 through 1855. The cumulative sum in the later equity ledger is $7,613.71 for the three wards together — not Roswell’s individual share. In the records Roswell appears as Erasmus R. or E. R. Kingsley, consistent with the name Erasmus in his childhood household and Roswell Erasmus in later archival records.",
+        "sources": [
+          "chesterheirs",
+          "chesterbrock",
+          "chesterpayments",
+          "chesterpayments2"
+        ]
+      }
+    ],
+    "places": [
+      "creek-fork",
+      "greeneville",
+      "jefferson"
     ]
-   },
-   {
-    "title": "Possible parents",
-    "text": "The UT collection includes letters associated with Joseph and Jane Worley and a letter addressed to Mr. and Mrs. Worley before Roswell’s marriage. A compiled profile for a proposed sister gives Joseph Worley and Jane Kirkpatrick as parents. This is a useful lead, not a verified parent-child connection.",
+  },
+  {
+    "id": "nannie",
+    "name": "Nancy Josephine “Nannie” Worley",
+    "short": "Nannie Worley Kingsley",
+    "dates": "1842–1916",
+    "branch": "k",
+    "x": 450,
+    "y": 148,
+    "status": "Strongly supported",
+    "spouse": "roswell",
+    "bio": "Nannie was the wife of Roswell Kingsley and the mother identified on Worley's death certificate. In 1914 she applied for a Confederate widow's pension in Greene County, Tennessee, providing her husband's wartime letters and other documents as evidence. UT’s separate family-letter collection includes her own correspondence and gives her birth as March 19, 1842, and death as June 14, 1916.",
+    "facts": [
+      [
+        "Relationship",
+        "Kirby's paternal great-grandmother"
+      ],
+      [
+        "Married",
+        "October 24, 1857 · Jefferson County, Tennessee"
+      ],
+      [
+        "Pension application",
+        "No. 5576 · Greene County, Tennessee · 1914"
+      ]
+    ],
     "sources": [
-     "ut1",
-     "ut2",
-     "worleyparent"
+      "worley",
+      "marriage",
+      "nannieletter",
+      "worleypension",
+      "love",
+      "pension",
+      "ut",
+      "ut3",
+      "ut4",
+      "ut1",
+      "ut2",
+      "worleyparent",
+      "tslaorder"
+    ],
+    "note": "UT’s biographical note corroborates her name and lifespan; original vital records should still be checked.",
+    "stories": [
+      {
+        "title": "Family correspondence and widowhood",
+        "text": "Her own surviving letters include a 1871 account of family responsibilities and church activities at Mars Hill. In 1914, decades after Roswell’s death, she assembled family letters and documents for a widow’s pension. Her persistence preserved the written voices of this family.",
+        "sources": [
+          "ut3",
+          "pension"
+        ]
+      },
+      {
+        "title": "Possible parents",
+        "text": "The UT collection includes letters associated with Joseph and Jane Worley and a letter addressed to Mr. and Mrs. Worley before Roswell’s marriage. A compiled profile for a proposed sister gives Joseph Worley and Jane Kirkpatrick as parents. This is a useful lead, not a verified parent-child connection.",
+        "sources": [
+          "ut1",
+          "ut2",
+          "worleyparent"
+        ]
+      }
+    ],
+    "places": [
+      "greeneville",
+      "jefferson"
     ]
-   }
-  ],
-  "places": [
-   "greeneville",
-   "jefferson"
-  ]
- },
- {
-  "id": "john",
-  "name": "John Martin Phipps",
-  "dates": "c. 1834–1907",
-  "branch": "b",
-  "x": 730,
-  "y": 148,
-  "parents": [
-   "johnsr",
-   "cynthia"
-  ],
-  "parentLead": true,
-  "status": "Strongly supported · earlier ancestry lead",
-  "spouse": "amanda",
-  "bio": "The 1880 census records John M. Phipps, age 44, with wife Amanda and their infant daughter Inna in Magoffin County. Kentucky genealogical research identifies him as a Union veteran of Company D, 45th Kentucky Mounted Infantry; a pension application reportedly dates to September 1872. His marriage to Amanda is independently preserved in family knowledge. His earlier parents and the original pension file remain to be verified. Two federal records now independently confirm his Union Army service: the 1890 veterans schedule and the original Veterans Administration master index card. The latter records birth January 15, 1835, enrollment September 2, 1863, discharge December 24, 1864, and death April 7, 1907.",
-  "facts": [
-   [
-    "Proposed relationship",
-    "Betty's paternal great-grandfather"
-   ],
-   [
-    "Military service",
-    "Union Army · Private, Co. D, 45th Kentucky Infantry (September 1863 – December 1864)"
-   ],
-   [
-    "Research lead",
-    "Civil War pension application"
-   ],
-   [
-    "Birth and death",
-    "January 15, 1835 – April 7, 1907 (VA card; earlier compiled birth date varies)"
-   ],
-   [
-    "Pension identifiers",
-    "XC 2678543; WC 646831, from original VA card"
-   ]
-  ],
-  "sources": [
-   "phipps",
-   "phippsparents",
-   "iness1880",
-   "johnva",
-   "john1890",
-   "amanda1880",
-   "amanda1874",
-   "amanda1875",
-   "maretta1915",
-   "deewhite1948"
-  ],
-  "note": "The original pension index supplies case identifiers XC 2678543 and WC 646831. The full pension file may contain marital declarations, affidavits, children’s names and records of prior spouses; it has not yet been obtained. The 1835 birth date on the card differs a little from compiled dates.",
-  "places": [
-   "magoffin",
-   "morgan-county",
-   "elliott-county"
-  ],
-  "stories": [
-   {
-    "title": "Union veteran — primary record found",
-    "text": "The VA master index card records his rank, unit, Kentucky residence, enrollment and discharge dates, birth and death. The 1890 veterans schedule places him in Morgan County and names the same company and regiment. The full pension application is the next target.",
+  },
+  {
+    "id": "john",
+    "name": "John Martin Phipps",
+    "dates": "c. 1834–1907",
+    "branch": "b",
+    "x": 730,
+    "y": 148,
+    "parents": [
+      "johnsr",
+      "cynthia"
+    ],
+    "parentLead": true,
+    "status": "Strongly supported · earlier ancestry lead",
+    "spouse": "amanda",
+    "bio": "The 1880 census records John M. Phipps, age 44, with wife Amanda and their infant daughter Inna in Magoffin County. Kentucky genealogical research identifies him as a Union veteran of Company D, 45th Kentucky Mounted Infantry; a pension application reportedly dates to September 1872. His marriage to Amanda is independently preserved in family knowledge. His earlier parents and the original pension file remain to be verified. Two federal records now independently confirm his Union Army service: the 1890 veterans schedule and the original Veterans Administration master index card. The latter records birth January 15, 1835, enrollment September 2, 1863, discharge December 24, 1864, and death April 7, 1907.",
+    "facts": [
+      [
+        "Proposed relationship",
+        "Betty's paternal great-grandfather"
+      ],
+      [
+        "Military service",
+        "Union Army · Private, Co. D, 45th Kentucky Infantry (September 1863 – December 1864)"
+      ],
+      [
+        "Research lead",
+        "Civil War pension application"
+      ],
+      [
+        "Birth and death",
+        "January 15, 1835 – April 7, 1907 (VA card; earlier compiled birth date varies)"
+      ],
+      [
+        "Pension identifiers",
+        "XC 2678543; WC 646831, from original VA card"
+      ]
+    ],
     "sources": [
-     "johnva",
-     "john1890"
+      "phipps",
+      "phippsparents",
+      "iness1880",
+      "johnva",
+      "john1890",
+      "amanda1880",
+      "amanda1874",
+      "amanda1875",
+      "maretta1915",
+      "deewhite1948"
+    ],
+    "note": "The original pension index supplies case identifiers XC 2678543 and WC 646831. The full pension file may contain marital declarations, affidavits, children’s names and records of prior spouses; it has not yet been obtained. The 1835 birth date on the card differs a little from compiled dates.",
+    "places": [
+      "magoffin",
+      "morgan-county",
+      "elliott-county"
+    ],
+    "stories": [
+      {
+        "title": "Union veteran — primary record found",
+        "text": "The VA master index card records his rank, unit, Kentucky residence, enrollment and discharge dates, birth and death. The 1890 veterans schedule places him in Morgan County and names the same company and regiment. The full pension application is the next target.",
+        "sources": [
+          "johnva",
+          "john1890"
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "id": "amanda",
-  "name": "Amanda S. “Mandy” Jenkins",
-  "dates": "Born c. 1851",
-  "branch": "b",
-  "x": 970,
-  "y": 148,
-  "status": "Strongly supported",
-  "spouse": "john",
-  "bio": "Amanda S. Jenkins was 19 in the 1870 Elliott County census in the household of Samuel Jenkins and his wife, indexed as Emerine, with her siblings. The same family appears in Morgan County in 1860. Ten years later she was 29, wife of John M. Phipps and mother of infant Inna. Elliott County birth registrations for two daughters and a 1915 death certificate corroborate her maiden name. The 1848 marriage register proves Samuel H. Jenkins married America Adkins, confirming the couple’s identity, and their son John’s 1928 death certificate names both. The census series strongly supports Amanda’s parentage, though no explicit birth or death record naming her parents has yet been found. Family tradition remembers Amanda as Flying Feather, but the nickname and Native ancestry remain unverified.",
-  "facts": [
-   [
-    "Birth",
-    "c. 1851 · Kentucky; age 19 in 1870 and 29 in 1880"
-   ],
-   [
-    "Spouse",
-    "John Martin Phipps"
-   ],
-   [
-    "Daughter",
-    "Inna Phipps, recorded age seven months in 1880"
-   ],
-   [
-    "Maiden name",
-    "Amanda S. Jenkins · 1874 and 1875 birth indexes and daughter’s 1915 original death certificate"
-   ],
-   [
-    "Oral history",
-    "“Flying Feather” — not yet independently verified"
-   ],
-   [
-    "Possible parents",
-    "Samuel H. Jenkins and America V. Adkins — strongly supported by correlated census and family records"
-   ],
-   [
-    "Dawes card 3212",
-    "Different woman; age and household are inconsistent"
-   ],
-   [
-    "1880 census classification",
-    "White; does not establish or exclude distant Native ancestry"
-   ],
-   [
-    "Occupation in 1870",
-    "Keeping house in her parents’ Elliott County household"
-   ]
-  ],
-  "sources": [
-   "phipps",
-   "dawes",
-   "iness1880",
-   "inessprofile",
-   "amanda1880",
-   "amanda1860",
-   "amanda1874",
-   "amanda1875",
-   "maretta1915",
-   "deewhite1948",
-   "amandatree",
-   "guionmiller",
-   "jenkins1850",
-   "jenkins1870",
-   "jenkinsmarriage1848",
-   "johnjenkins1928",
-   "jenkins1880"
-  ],
-  "note": "The 1860 and 1870 censuses place Amanda in the same family, and her 1870 and 1880 ages match exactly. This is strong correlated evidence of her parentage, not an explicit vital record of Amanda’s birth. Dawes card 3212 refers to a different Amanda Jenkins. No Native ancestry or tribal citizenship has yet been established.",
-  "places": [
-   "magoffin",
-   "morgan-county",
-   "elliott-county"
-  ],
-  "parents": [
-   "samueljenkins",
-   "americajenkins"
-  ],
-  "parentLead": true,
-  "stories": [
-   {
-    "title": "A daughter’s death certificate preserves her name",
-    "text": "Loretta Tackett, born January 16, 1876, died from childbirth in Magoffin County on November 1, 1915. Her original certificate names both parents, John M. Phipps and Amanda Jenkins. The 1880 household includes a daughter Maretta of approximately the same age; the spelling variation is consistent with other recorded family names.",
+  },
+  {
+    "id": "amanda",
+    "name": "Amanda S. “Mandy” Jenkins",
+    "dates": "Born c. 1851",
+    "branch": "b",
+    "x": 970,
+    "y": 148,
+    "status": "Strongly supported",
+    "spouse": "john",
+    "bio": "Amanda S. Jenkins was 19 in the 1870 Elliott County census in the household of Samuel Jenkins and his wife, indexed as Emerine, with her siblings. The same family appears in Morgan County in 1860. Ten years later she was 29, wife of John M. Phipps and mother of infant Inna. Elliott County birth registrations for two daughters and a 1915 death certificate corroborate her maiden name. The 1848 marriage register proves Samuel H. Jenkins married America Adkins, confirming the couple’s identity, and their son John’s 1928 death certificate names both. The census series strongly supports Amanda’s parentage, though no explicit birth or death record naming her parents has yet been found. Family tradition remembers Amanda as Flying Feather, but the nickname and Native ancestry remain unverified.",
+    "facts": [
+      [
+        "Birth",
+        "c. 1851 · Kentucky; age 19 in 1870 and 29 in 1880"
+      ],
+      [
+        "Spouse",
+        "John Martin Phipps"
+      ],
+      [
+        "Daughter",
+        "Inna Phipps, recorded age seven months in 1880"
+      ],
+      [
+        "Maiden name",
+        "Amanda S. Jenkins · 1874 and 1875 birth indexes and daughter’s 1915 original death certificate"
+      ],
+      [
+        "Oral history",
+        "“Flying Feather” — not yet independently verified"
+      ],
+      [
+        "Possible parents",
+        "Samuel H. Jenkins and America V. Adkins — strongly supported by correlated census and family records"
+      ],
+      [
+        "Dawes card 3212",
+        "Different woman; age and household are inconsistent"
+      ],
+      [
+        "1880 census classification",
+        "White; does not establish or exclude distant Native ancestry"
+      ],
+      [
+        "Occupation in 1870",
+        "Keeping house in her parents’ Elliott County household"
+      ]
+    ],
     "sources": [
-     "maretta1915",
-     "iness1880"
+      "phipps",
+      "dawes",
+      "iness1880",
+      "inessprofile",
+      "amanda1880",
+      "amanda1860",
+      "amanda1874",
+      "amanda1875",
+      "maretta1915",
+      "deewhite1948",
+      "amandatree",
+      "guionmiller",
+      "jenkins1850",
+      "jenkins1870",
+      "jenkinsmarriage1848",
+      "johnjenkins1928",
+      "jenkins1880"
+    ],
+    "note": "The 1860 and 1870 censuses place Amanda in the same family, and her 1870 and 1880 ages match exactly. This is strong correlated evidence of her parentage, not an explicit vital record of Amanda’s birth. Dawes card 3212 refers to a different Amanda Jenkins. No Native ancestry or tribal citizenship has yet been established.",
+    "places": [
+      "magoffin",
+      "morgan-county",
+      "elliott-county"
+    ],
+    "parents": [
+      "samueljenkins",
+      "americajenkins"
+    ],
+    "parentLead": true,
+    "stories": [
+      {
+        "title": "A daughter’s death certificate preserves her name",
+        "text": "Loretta Tackett, born January 16, 1876, died from childbirth in Magoffin County on November 1, 1915. Her original certificate names both parents, John M. Phipps and Amanda Jenkins. The 1880 household includes a daughter Maretta of approximately the same age; the spelling variation is consistent with other recorded family names.",
+        "sources": [
+          "maretta1915",
+          "iness1880"
+        ]
+      },
+      {
+        "title": "The Flying Feather investigation",
+        "text": "The oral history has been preserved across multiple generations. The particular Dawes family previously suggested does not match ours: its Amanda was about 30 when our Amanda would have been about 50. A different collection, the Eastern Cherokee applications of 1906–1909, may include useful family testimony, even in claims that were denied. No matching application or historical evidence for the nickname has been found yet.",
+        "sources": [
+          "dawes",
+          "guionmiller",
+          "amanda1880"
+        ]
+      },
+      {
+        "title": "Amanda in the summer of 1870",
+        "text": "At age 19 she was recorded keeping house. Her sister Maranda, 17, also kept house; Benjamin, 14, worked on the farm. Four younger children were at home. Samuel owned real estate valued at $600 and personal property at $200. This is a snapshot of the family about four years before Amanda’s first documented birth registration with John Phipps.",
+        "sources": [
+          "jenkins1870",
+          "amanda1874"
+        ]
+      }
     ]
-   },
-   {
-    "title": "The Flying Feather investigation",
-    "text": "The oral history has been preserved across multiple generations. The particular Dawes family previously suggested does not match ours: its Amanda was about 30 when our Amanda would have been about 50. A different collection, the Eastern Cherokee applications of 1906–1909, may include useful family testimony, even in claims that were denied. No matching application or historical evidence for the nickname has been found yet.",
+  },
+  {
+    "id": "cantwell",
+    "name": "C. C. Cantwell",
+    "dates": "Dates unknown",
+    "branch": "k",
+    "status": "Documented",
+    "bio": "Rosa Nell Cantwell’s father, as named on her Missouri death certificate. His full given names and lifespan are not yet verified.",
+    "facts": [
+      [
+        "Evidence",
+        "Named in daughter’s death certificate"
+      ]
+    ],
     "sources": [
-     "dawes",
-     "guionmiller",
-     "amanda1880"
-    ]
-   },
-   {
-    "title": "Amanda in the summer of 1870",
-    "text": "At age 19 she was recorded keeping house. Her sister Maranda, 17, also kept house; Benjamin, 14, worked on the farm. Four younger children were at home. Samuel owned real estate valued at $600 and personal property at $200. This is a snapshot of the family about four years before Amanda’s first documented birth registration with John Phipps.",
+      "rosa"
+    ],
+    "spouse": "marthasmith"
+  },
+  {
+    "id": "marthasmith",
+    "name": "Martha Smith",
+    "dates": "Dates unknown",
+    "branch": "k",
+    "status": "Documented",
+    "bio": "Rosa Nell Cantwell’s mother, as named on her death certificate. Further work is needed to identify her family.",
+    "facts": [
+      [
+        "Evidence",
+        "Named in daughter’s death certificate"
+      ]
+    ],
     "sources": [
-     "jenkins1870",
-     "amanda1874"
-    ]
-   }
-  ]
- },
- {
-  "id": "cantwell",
-  "name": "C. C. Cantwell",
-  "dates": "Dates unknown",
-  "branch": "k",
-  "status": "Documented",
-  "bio": "Rosa Nell Cantwell’s father, as named on her Missouri death certificate. His full given names and lifespan are not yet verified.",
-  "facts": [
-   [
-    "Evidence",
-    "Named in daughter’s death certificate"
-   ]
-  ],
-  "sources": [
-   "rosa"
-  ],
-  "spouse": "marthasmith"
- },
- {
-  "id": "marthasmith",
-  "name": "Martha Smith",
-  "dates": "Dates unknown",
-  "branch": "k",
-  "status": "Documented",
-  "bio": "Rosa Nell Cantwell’s mother, as named on her death certificate. Further work is needed to identify her family.",
-  "facts": [
-   [
-    "Evidence",
-    "Named in daughter’s death certificate"
-   ]
-  ],
-  "sources": [
-   "rosa"
-  ],
-  "spouse": "cantwell"
- },
- {
-  "id": "chester",
-  "name": "Chester B. Kingsley",
-  "dates": "1798–1846",
-  "branch": "k",
-  "status": "Strongly supported · ancestry lead",
-  "bio": "The 1878 Bradford County history identifies Wareham and Urania’s son Chester B. Kingsley, who moved south. That independently corroborates the compiled pedigree. The 1928 Anderson County history remembers him as a cabinetmaker from the Northeast, married to a Broyles woman, who built a house at the fork of Hencoop and Cherokee creeks. UT’s finding aid names Chester and Emeline as Roswell’s parents. The original birth and marriage records are still sought. A 1913 Bradford County history also lists Chester B. in Wareham’s family and states he moved south. The rare matching name, migration and 1928 South Carolina biography make this identification strong; a Pennsylvania probate or South Carolina deed would make it more definitive. His 1846 estate conveyances identify three minor heirs — Erasmus R., Eugene and Frances E. — with Dr. O. R. Broyles acting for them. The court authorized a land partition and public auction. The original records identify several numbered parcels and specifically describe the Brock tract (281 acres) and the Trussell tract (32 acres, half Chester’s).",
-  "facts": [
-   [
-    "Occupation",
-    "Cabinetmaker"
-   ],
-   [
-    "Home",
-    "Fork of Hencoop and Cherokee creeks, Anderson County, South Carolina (1928 account)"
-   ],
-   [
-    "Burial",
-    "Moved from the old Gurley burial ground to Shady Grove Cemetery, according to local history"
-   ],
-   [
-    "Parents",
-    "Wareham Kingsley and Urania Turrell (1878 county history; strongly supported)"
-   ],
-   [
-    "Children named by court",
-    "Erasmus R., Eugene, Frances E. Kingsley"
-   ],
-   [
-    "Brock tract",
-    "281 acres on Cherokee Creek; Joshua S. Acker purchase $662"
-   ],
-   [
-    "Trussell tract",
-    "32 acres, half owned by Chester; bought by George Mattison"
-   ],
-   [
-    "Inheritance",
-    "$7,613.71 cumulative ledger receipt for all three wards, 1855"
-   ]
-  ],
-  "sources": [
-   "ut",
-   "roswellparents",
-   "chester",
-   "chesterhistory",
-   "emelinegrave",
-   "bradford",
-   "creekhistory",
-   "creekgeog",
-   "cherokee",
-   "shadygrove",
-   "heverly1913",
-   "chesterheirs",
-   "chesterbrock",
-   "chesterpayments",
-   "chesterpayments2",
-   "ctprobateindex",
-   "ctprobatemilford",
-   "luzernedeedcatalog",
-   "luzernegrantor46",
-   "darcriteria",
-   "dargrs"
-  ],
-  "spouse": "emeline",
-  "parents": [
-   "wareham",
-   "urania"
-  ],
-  "parentLead": true,
-  "places": [
-   "shady-grove",
-   "creek-fork"
-  ],
-  "stories": [
-   {
-    "title": "The estate of Chester Kingsley, 1846–55",
-    "text": "The three children were minors when their father died. Their guardian’s signed receipts in Anderson’s equity ledger account for money distributed from their father’s real estate. Deeds identify the Brock tract on Cherokee Creek and the Trussell tract in Anderson and Abbeville districts. This is primary proof of the Roswell-to-Chester link, and a new route to locating Chester’s actual land, in addition to the 1928 history describing his home at the Hencoop and Cherokee creek fork.",
+      "rosa"
+    ],
+    "spouse": "cantwell"
+  },
+  {
+    "id": "chester",
+    "name": "Chester B. Kingsley",
+    "dates": "1798–1846",
+    "branch": "k",
+    "status": "Strongly supported · ancestry lead",
+    "bio": "The 1878 Bradford County history identifies Wareham and Urania’s son Chester B. Kingsley, who moved south. That independently corroborates the compiled pedigree. The 1928 Anderson County history remembers him as a cabinetmaker from the Northeast, married to a Broyles woman, who built a house at the fork of Hencoop and Cherokee creeks. UT’s finding aid names Chester and Emeline as Roswell’s parents. The original birth and marriage records are still sought. A 1913 Bradford County history also lists Chester B. in Wareham’s family and states he moved south. The rare matching name, migration and 1928 South Carolina biography make this identification strong; a Pennsylvania probate or South Carolina deed would make it more definitive. His 1846 estate conveyances identify three minor heirs — Erasmus R., Eugene and Frances E. — with Dr. O. R. Broyles acting for them. The court authorized a land partition and public auction. The original records identify several numbered parcels and specifically describe the Brock tract (281 acres) and the Trussell tract (32 acres, half Chester’s).",
+    "facts": [
+      [
+        "Occupation",
+        "Cabinetmaker"
+      ],
+      [
+        "Home",
+        "Fork of Hencoop and Cherokee creeks, Anderson County, South Carolina (1928 account)"
+      ],
+      [
+        "Burial",
+        "Moved from the old Gurley burial ground to Shady Grove Cemetery, according to local history"
+      ],
+      [
+        "Parents",
+        "Wareham Kingsley and Urania Turrell (1878 county history; strongly supported)"
+      ],
+      [
+        "Children named by court",
+        "Erasmus R., Eugene, Frances E. Kingsley"
+      ],
+      [
+        "Brock tract",
+        "281 acres on Cherokee Creek; Joshua S. Acker purchase $662"
+      ],
+      [
+        "Trussell tract",
+        "32 acres, half owned by Chester; bought by George Mattison"
+      ],
+      [
+        "Inheritance",
+        "$7,613.71 cumulative ledger receipt for all three wards, 1855"
+      ]
+    ],
     "sources": [
-     "chesterheirs",
-     "chesterbrock",
-     "chesterpayments",
-     "chesterpayments2"
-    ]
-   },
-   {
-    "title": "The missing Mayflower link",
-    "text": "The two Bradford histories identify Wareham’s son Chester B., who moved south; South Carolina history recalls a northeastern cabinetmaker of that name. A direct contemporary record connecting them is still missing. The Connecticut archive index did not list Wareham under that spelling. Future searches should include Luzerne/Bradford, Pennsylvania deeds and deeds or church records in Connecticut. A visual search of the early Luzerne grantor index found Nathan Kingsley entries (printed p. 46), but no Chester or Wareham entry on that page; this limited search does not establish their absence from county records.",
+      "ut",
+      "roswellparents",
+      "chester",
+      "chesterhistory",
+      "emelinegrave",
+      "bradford",
+      "creekhistory",
+      "creekgeog",
+      "cherokee",
+      "shadygrove",
+      "heverly1913",
+      "chesterheirs",
+      "chesterbrock",
+      "chesterpayments",
+      "chesterpayments2",
+      "ctprobateindex",
+      "ctprobatemilford",
+      "luzernedeedcatalog",
+      "luzernegrantor46",
+      "darcriteria",
+      "dargrs",
+      "warehamKeeler",
+      "susquehanna344"
+    ],
+    "spouse": "emeline",
+    "parents": [
+      "wareham",
+      "urania"
+    ],
+    "parentLead": true,
+    "places": [
+      "shady-grove",
+      "creek-fork"
+    ],
+    "stories": [
+      {
+        "title": "The estate of Chester Kingsley, 1846–55",
+        "text": "The three children were minors when their father died. Their guardian’s signed receipts in Anderson’s equity ledger account for money distributed from their father’s real estate. Deeds identify the Brock tract on Cherokee Creek and the Trussell tract in Anderson and Abbeville districts. This is primary proof of the Roswell-to-Chester link, and a new route to locating Chester’s actual land, in addition to the 1928 history describing his home at the Hencoop and Cherokee creek fork.",
+        "sources": [
+          "chesterheirs",
+          "chesterbrock",
+          "chesterpayments",
+          "chesterpayments2"
+        ]
+      },
+      {
+        "title": "The missing Mayflower link",
+        "text": "The two Bradford histories identify Wareham’s son Chester B., who moved south; South Carolina history recalls a northeastern cabinetmaker of that name. A direct contemporary record connecting them is still missing. The Connecticut archive index did not list Wareham under that spelling. Future searches should include Luzerne/Bradford, Pennsylvania deeds and deeds or church records in Connecticut. A visual search of the early Luzerne grantor index found Nathan Kingsley entries (printed p. 46), but no Chester or Wareham entry on that page; this limited search does not establish their absence from county records.",
+        "sources": [
+          "bradford",
+          "heverly1913",
+          "chesterhistory",
+          "ctprobateindex",
+          "luzernegrantor46",
+          "luzernedeedcatalog"
+        ]
+      },
+      {
+        "title": "New route to a contemporary record",
+        "text": "The 1878 Wyalusing account also identifies Wareham’s daughter Lydia, wife of Jabez Brown, a carpenter who lived in Oswego, and brother Roswell (later Standing Stone). The Carolina history describes Chester traveling south as a cabinetmaker. Search Wareham’s Connecticut-title transactions, collateral family estates, and the 1798–1820 period in Pennsylvania and New York. The family connection is strong but still unproved by a contemporaneous parent–child record.",
+        "sources": [
+          "bradford",
+          "heverly1913",
+          "chesterhistory",
+          "warehamKeeler",
+          "susquehanna344"
+        ]
+      }
+    ],
+    "note": "The Chester-to-Wareham link is supported by correlated historical accounts but is not established by a contemporary record. The diagram marks this relationship as proposed; the links above and below it have different evidentiary strengths."
+  },
+  {
+    "id": "emeline",
+    "name": "Frances Emeline Broyles",
+    "dates": "1812–1845",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "UT’s finding aid names Emeline Kingsley as Roswell’s mother. Compiled records identify her as Frances Emeline Broyles, daughter of Cain Broyles and Lucinda Nash. The Shady Grove cemetery record and 1928 local history corroborate the Kingsley–Broyles marriage. The direct primary link to Cain has not yet been established. The 1846 Chester estate deeds name her husband’s three minor children. Although the deeds do not name their mother, the UT archival biography identifies Emeline as Roswell’s mother. The connection to Cain is still under review. A descendant’s 1993 research inquiry in the Old Pendleton Genealogical Society newsletter likewise identifies Emeline as Cain’s daughter. This is corroborating family testimony, not an original parentage record. Her proposed mother’s father John Nash is a separate Revolutionary patriot candidate; his 1794 will has now been found.",
+    "facts": [
+      [
+        "Evidence",
+        "UT archival biography, cemetery and local history; Cain parentage pending"
+      ]
+    ],
     "sources": [
-     "bradford",
-     "heverly1913",
-     "chesterhistory",
-     "ctprobateindex",
-     "luzernegrantor46",
-     "luzernedeedcatalog"
+      "ut",
+      "frances",
+      "cain",
+      "emelinegrave",
+      "chesterhistory",
+      "chesterheirs",
+      "chesterpayments",
+      "broylesdescendant1993",
+      "nashwill1794",
+      "nashmetts"
+    ],
+    "spouse": "chester",
+    "parents": [
+      "cain",
+      "lucinda"
+    ],
+    "parentLead": true,
+    "places": [
+      "shady-grove",
+      "calhoun",
+      "creek-fork"
     ]
-   }
-  ],
-  "note": "The Chester-to-Wareham link is supported by correlated historical accounts but is not established by a contemporary record. The diagram marks this relationship as proposed; the links above and below it have different evidentiary strengths."
- },
- {
-  "id": "emeline",
-  "name": "Frances Emeline Broyles",
-  "dates": "1812–1845",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "UT’s finding aid names Emeline Kingsley as Roswell’s mother. Compiled records identify her as Frances Emeline Broyles, daughter of Cain Broyles and Lucinda Nash. The Shady Grove cemetery record and 1928 local history corroborate the Kingsley–Broyles marriage. The direct primary link to Cain has not yet been established. The 1846 Chester estate deeds name her husband’s three minor children. Although the deeds do not name their mother, the UT archival biography identifies Emeline as Roswell’s mother. The connection to Cain is still under review. A descendant’s 1993 research inquiry in the Old Pendleton Genealogical Society newsletter likewise identifies Emeline as Cain’s daughter. This is corroborating family testimony, not an original parentage record. Her proposed mother’s father John Nash is a separate Revolutionary patriot candidate; his 1794 will has now been found.",
-  "facts": [
-   [
-    "Evidence",
-    "UT archival biography, cemetery and local history; Cain parentage pending"
-   ]
-  ],
-  "sources": [
-   "ut",
-   "frances",
-   "cain",
-   "emelinegrave",
-   "chesterhistory",
-   "chesterheirs",
-   "chesterpayments",
-   "broylesdescendant1993",
-   "nashwill1794",
-   "nashmetts"
-  ],
-  "spouse": "chester",
-  "parents": [
-   "cain",
-   "lucinda"
-  ],
-  "parentLead": true,
-  "places": [
-   "shady-grove",
-   "calhoun",
-   "creek-fork"
-  ]
- },
- {
-  "id": "wareham",
-  "name": "Wareham Kingsley",
-  "dates": "1766–1845",
-  "branch": "k",
-  "status": "Documented · paternal link",
-  "bio": "The 1878 Bradford County history names Wareham as Nathan and Roccelana’s son, husband of Urania Turrell, and father of Chester B. Kingsley. His own sworn July 3, 1835 pension declaration now directly identifies his father as Lieutenant Nathan Kingsley and says he was 69 years old on May 7, consistent with a 1766 birth. Two 1835 affidavits by people who knew the men corroborate his declaration. He served as his father’s attendant during the Revolution and subsequently served in the War of 1812. He was injured in his left hand and wrist during that later service. His application for pension based on attendant duties was rejected; a later Senate bill proposed relief. He was born in East Windsor, lived in Wyoming, Pennsylvania, then Oblong, New York, and finally New Milford, Connecticut. A county history identifies his six children; Chester’s identity still rests on correlated secondary sources.",
-  "facts": [
-   [
-    "Birth",
-    "7 May 1766 · East Windsor, Connecticut (sworn 1835 age and birthplace)"
-   ],
-   [
-    "Marriage",
-    "February 7, 1789 · reported"
-   ],
-   [
-    "Death",
-    "December 31, 1845 · Upper Merryall cemetery inscription"
-   ],
-   [
-    "Children",
-    "Lydia, Roswell, Nathan, Chester B., Abigail, Roccelana (1878 history)"
-   ],
-   [
-    "Military service",
-    "Revolutionary War (attendant to father); War of 1812 veteran"
-   ],
-   [
-    "Pension claim",
-    "File R5971; attendant service was deemed ineligible under 1832 law"
-   ],
-   [
-    "Father",
-    "Lieutenant Nathan Kingsley · explicitly named in sworn declaration"
-   ]
-  ],
-  "sources": [
-   "chester",
-   "bradford",
-   "warehamtree",
-   "storeledger",
-   "heverly1913",
-   "warehampension",
-   "warehampension2",
-   "warehamwitness",
-   "warehamreview",
-   "warehambil",
-   "warehamgrave1882",
-   "sarnathan",
-   "ctprobateindex",
-   "ctprobatemilford",
-   "luzernegrantor46"
-  ],
-  "spouse": "urania",
-  "parents": [
-   "nathan",
-   "roccelana"
-  ],
-  "parentLead": false,
-  "places": [
-   "wyalusing",
-   "merryall"
-  ],
-  "stories": [
-   {
-    "title": "His own voice in federal records",
-    "text": "At New Milford in 1835, Wareham testified under oath about his Revolutionary War service and family. He described following his father in military service, his birthplace and later residences. Witnesses in Bradford County corroborated the father-son relationship. A subsequent federal review describes his War of 1812 service, disability claim and the reasons his claims were not allowed. A bill presented in the Senate in late 1842 sought $4 per month in relief. It is not yet established if the bill was enacted.",
+  },
+  {
+    "id": "wareham",
+    "name": "Wareham Kingsley",
+    "dates": "1766–1845",
+    "branch": "k",
+    "status": "Documented · paternal link",
+    "bio": "The 1878 Bradford County history names Wareham as Nathan and Roccelana’s son, husband of Urania Turrell, and father of Chester B. Kingsley. His own sworn July 3, 1835 pension declaration now directly identifies his father as Lieutenant Nathan Kingsley and says he was 69 years old on May 7, consistent with a 1766 birth. Two 1835 affidavits by people who knew the men corroborate his declaration. He served as his father’s attendant during the Revolution and subsequently served in the War of 1812. He was injured in his left hand and wrist during that later service. His application for pension based on attendant duties was rejected; a later Senate bill proposed relief. He was born in East Windsor, lived in Wyoming, Pennsylvania, then Oblong, New York, and finally New Milford, Connecticut. A county history identifies his six children; Chester’s identity still rests on correlated secondary sources.",
+    "facts": [
+      [
+        "Birth",
+        "7 May 1766 · East Windsor, Connecticut (sworn 1835 age and birthplace)"
+      ],
+      [
+        "Marriage",
+        "February 7, 1789 · reported"
+      ],
+      [
+        "Death",
+        "December 31, 1845 · Upper Merryall cemetery inscription"
+      ],
+      [
+        "Children",
+        "Lydia, Roswell, Nathan, Chester B., Abigail, Roccelana (1878 history)"
+      ],
+      [
+        "Military service",
+        "Revolutionary War (attendant to father); War of 1812 veteran"
+      ],
+      [
+        "Pension claim",
+        "File R5971; attendant service was deemed ineligible under 1832 law"
+      ],
+      [
+        "Father",
+        "Lieutenant Nathan Kingsley · explicitly named in sworn declaration"
+      ]
+    ],
     "sources": [
-     "warehampension",
-     "warehampension2",
-     "warehamwitness",
-     "warehamreview",
-     "warehambil"
+      "chester",
+      "bradford",
+      "warehamtree",
+      "storeledger",
+      "heverly1913",
+      "warehampension",
+      "warehampension2",
+      "warehamwitness",
+      "warehamreview",
+      "warehambil",
+      "warehamgrave1882",
+      "sarnathan",
+      "ctprobateindex",
+      "ctprobatemilford",
+      "luzernegrantor46",
+      "warehamKeeler",
+      "susquehanna344",
+      "susquehannaLibers",
+      "susquehannaEdition"
+    ],
+    "spouse": "urania",
+    "parents": [
+      "nathan",
+      "roccelana"
+    ],
+    "parentLead": false,
+    "places": [
+      "wyalusing",
+      "merryall",
+      "stevensville-pike"
+    ],
+    "stories": [
+      {
+        "title": "His own voice in federal records",
+        "text": "At New Milford in 1835, Wareham testified under oath about his Revolutionary War service and family. He described following his father in military service, his birthplace and later residences. Witnesses in Bradford County corroborated the father-son relationship. A subsequent federal review describes his War of 1812 service, disability claim and the reasons his claims were not allowed. A bill presented in the Senate in late 1842 sought $4 per month in relief. It is not yet established if the bill was enacted.",
+        "sources": [
+          "warehampension",
+          "warehampension2",
+          "warehamwitness",
+          "warehamreview",
+          "warehambil"
+        ]
+      },
+      {
+        "title": "Probate search: no exact-name index entry",
+        "text": "December 2026: The Connecticut State Library probate index (digitized film 007626847) was searched, including the alphabetical W entries. The cards go from Walter G. to Willet W. Kingsley without a Wareham entry between. This is useful negative evidence, not a finding that no probate or estate existed. Pennsylvania land deeds, church or family records, and New Milford land records remain promising.",
+        "sources": [
+          "ctprobateindex",
+          "ctprobatemilford"
+        ]
+      },
+      {
+        "title": "A different land jurisdiction: Wareham’s land in Pennsylvania",
+        "text": "A 1878 county history describes a 330-acre sale to Elisha Keeler and another sale to John Bradshaw. The title was Connecticut’s, not Pennsylvania’s. That offers a concrete alternative to the county grantor index that failed to turn up his deeds. Pennsylvania State Archives MG-344 preserves copied deeds and abstracts. The original land conveyance remains unlocated; it might establish his location but is not itself proof of Chester’s parentage.",
+        "sources": [
+          "warehamKeeler",
+          "susquehanna344",
+          "susquehannaLibers",
+          "susquehannaEdition"
+        ]
+      }
     ]
-   },
-   {
-    "title": "Probate search: no exact-name index entry",
-    "text": "December 2026: The Connecticut State Library probate index (digitized film 007626847) was searched, including the alphabetical W entries. The cards go from Walter G. to Willet W. Kingsley without a Wareham entry between. This is useful negative evidence, not a finding that no probate or estate existed. Pennsylvania land deeds, church or family records, and New Milford land records remain promising.",
+  },
+  {
+    "id": "urania",
+    "name": "Urania Turrell (Terrell)",
+    "dates": "1769–1839",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Named as Wareham Kingsley’s wife in the 1878 Bradford County history. They had three sons and three daughters, including Chester B. Her own parents have not yet been established by primary records.",
+    "facts": [
+      [
+        "Birth",
+        "1769 (reported)"
+      ],
+      [
+        "Marriage",
+        "February 7, 1789 (reported)"
+      ],
+      [
+        "Death",
+        "1839 (reported)"
+      ],
+      [
+        "Surname variants",
+        "Turrell, Terrell"
+      ]
+    ],
     "sources": [
-     "ctprobateindex",
-     "ctprobatemilford"
+      "chester",
+      "bradford",
+      "uraniatree"
+    ],
+    "spouse": "wareham",
+    "places": [
+      "wyalusing"
     ]
-   }
-  ]
- },
- {
-  "id": "urania",
-  "name": "Urania Turrell (Terrell)",
-  "dates": "1769–1839",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Named as Wareham Kingsley’s wife in the 1878 Bradford County history. They had three sons and three daughters, including Chester B. Her own parents have not yet been established by primary records.",
-  "facts": [
-   [
-    "Birth",
-    "1769 (reported)"
-   ],
-   [
-    "Marriage",
-    "February 7, 1789 (reported)"
-   ],
-   [
-    "Death",
-    "1839 (reported)"
-   ],
-   [
-    "Surname variants",
-    "Turrell, Terrell"
-   ]
-  ],
-  "sources": [
-   "chester",
-   "bradford",
-   "uraniatree"
-  ],
-  "spouse": "wareham",
-  "places": [
-   "wyalusing"
-  ]
- },
- {
-  "id": "cain",
-  "name": "Major Cain Broyles",
-  "dates": "1788–1864",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "Proposed grandfather of Roswell. The original 1845 estate-sale ledger of Aaron Broyles explicitly lists Cain Broyles as the purchaser of Sam, his wife and their child for $500, as well as household items. A transcription of the 1850 federal slave schedule in Greene County, Tennessee lists six enslaved Black people under Cain: a woman of 50, two men aged 23 and 22, a woman of 21, and boys aged 3 and 1. The contemporary population census places young Erasmus Kingsley in Cain’s household. The identities of those six people and fate of Sam’s family remain unverified. The real-estate division petition names Cain, a Tennessee resident, as a child of Aaron. This directly establishes his paternal relationship independently of the estate sale. The 1846 estate case identifies Dr. O. R. Broyles, not Cain, as the representative of Chester’s minor heirs; Cain subsequently housed young Erasmus. These facts should not be conflated. A compiled Nash genealogy referencing an 1876 family record identifies Lucinda as the wife of Major Cain Broyles. A later documented household in Whitfield County, Georgia suggests a new avenue for Cain’s probate search.",
-  "facts": [
-   [
-    "Evidence of enslaving",
-    "Original probate sale bill, p. 90, December 1845; $500 for Sam, wife and child"
-   ],
-   [
-    "1850 slave schedule",
-    "Six people recorded, unnamed"
-   ],
-   [
-    "Kinship",
-    "Proposed grandfather of Roswell; verify Emeline’s parentage"
-   ],
-   [
-    "Father",
-    "Aaron Broyles — named in original estate petition"
-   ]
-  ],
-  "sources": [
-   "cain",
-   "frances",
-   "aaron",
-   "broyles90",
-   "broylesapp",
-   "cainslave",
-   "emelinegrave",
-   "shadygrove",
-   "broylespartition",
-   "chesterheirs",
-   "cainlucindahistory",
-   "nashmetts",
-   "broylesdescendant1993"
-  ],
-  "spouse": "lucinda",
-  "parents": [
-   "aaron",
-   "fanny"
-  ],
-  "parentLead": true,
-  "note": "Aaron is documented as Cain’s father by the partition petition; Frances as his mother remains supported by compiled genealogy. Cain’s proposed relationship to Emeline and Roswell still needs a direct record. No link between Sam’s family and the six people in the 1850 slave schedule has been established.",
-  "stories": [
-   {
-    "title": "The Tennessee household and South Carolina family ties",
-    "text": "Cain appears in Greene County, Tennessee records, including the 1850 population and slave schedules, yet the family burial plot is in South Carolina. His documented purchase of Sam and Sam’s family in 1845 connects the two locations. The identities and subsequent lives of the people he enslaved need further research.",
+  },
+  {
+    "id": "cain",
+    "name": "Major Cain Broyles",
+    "dates": "1788–1864",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Proposed grandfather of Roswell. The original 1845 estate-sale ledger of Aaron Broyles explicitly lists Cain Broyles as the purchaser of Sam, his wife and their child for $500, as well as household items. A transcription of the 1850 federal slave schedule in Greene County, Tennessee lists six enslaved Black people under Cain: a woman of 50, two men aged 23 and 22, a woman of 21, and boys aged 3 and 1. The contemporary population census places young Erasmus Kingsley in Cain’s household. The identities of those six people and fate of Sam’s family remain unverified. The real-estate division petition names Cain, a Tennessee resident, as a child of Aaron. This directly establishes his paternal relationship independently of the estate sale. The 1846 estate case identifies Dr. O. R. Broyles, not Cain, as the representative of Chester’s minor heirs; Cain subsequently housed young Erasmus. These facts should not be conflated. A compiled Nash genealogy referencing an 1876 family record identifies Lucinda as the wife of Major Cain Broyles. A later documented household in Whitfield County, Georgia suggests a new avenue for Cain’s probate search.",
+    "facts": [
+      [
+        "Evidence of enslaving",
+        "Original probate sale bill, p. 90, December 1845; $500 for Sam, wife and child"
+      ],
+      [
+        "1850 slave schedule",
+        "Six people recorded, unnamed"
+      ],
+      [
+        "Kinship",
+        "Proposed grandfather of Roswell; verify Emeline’s parentage"
+      ],
+      [
+        "Father",
+        "Aaron Broyles — named in original estate petition"
+      ]
+    ],
     "sources": [
-     "cainslave",
-     "broyles90",
-     "shadygrove"
+      "cain",
+      "frances",
+      "aaron",
+      "broyles90",
+      "broylesapp",
+      "cainslave",
+      "emelinegrave",
+      "shadygrove",
+      "broylespartition",
+      "chesterheirs",
+      "cainlucindahistory",
+      "nashmetts",
+      "broylesdescendant1993"
+    ],
+    "spouse": "lucinda",
+    "parents": [
+      "aaron",
+      "fanny"
+    ],
+    "parentLead": true,
+    "note": "Aaron is documented as Cain’s father by the partition petition; Frances as his mother remains supported by compiled genealogy. Cain’s proposed relationship to Emeline and Roswell still needs a direct record. No link between Sam’s family and the six people in the 1850 slave schedule has been established.",
+    "stories": [
+      {
+        "title": "The Tennessee household and South Carolina family ties",
+        "text": "Cain appears in Greene County, Tennessee records, including the 1850 population and slave schedules, yet the family burial plot is in South Carolina. His documented purchase of Sam and Sam’s family in 1845 connects the two locations. The identities and subsequent lives of the people he enslaved need further research.",
+        "sources": [
+          "cainslave",
+          "broyles90",
+          "shadygrove"
+        ]
+      }
+    ],
+    "places": [
+      "shady-grove",
+      "greeneville"
     ]
-   }
-  ],
-  "places": [
-   "shady-grove",
-   "greeneville"
-  ]
- },
- {
-  "id": "lucinda",
-  "name": "Lucinda Nash",
-  "dates": "1790–1868",
-  "branch": "k",
-  "status": "Strongly supported · father named in will",
-  "bio": "Proposed grandmother of Roswell. Her father John Nash’s original signed will of October 20, 1794 explicitly names his daughter Lusinda; it names his wife Polly Harrison. The Metts family history reports Lucinda’s birth on August 10, 1790 from Abner Nash’s Bible and marriage to Major Cain Broyles from an 1876 Nash family genealogy. The 1850 census includes young Erasmus Kingsley in the Broyles household; the exact relationship is not given. Lucinda and the daughter in the will are strongly correlated; her mother’s identity is supported by the will and family history. A direct record linking her daughter Emeline remains vital.",
-  "facts": [
-   [
-    "Birth",
-    "August 10, 1790 (reported family Bible)"
-   ],
-   [
-    "Father",
-    "John Nash — original 1794 will names daughter Lusinda"
-   ],
-   [
-    "Mother",
-    "Polly Harrison (Long) Nash, strongly supported"
-   ],
-   [
-    "Spouse",
-    "Major Cain Broyles (1876 family history as cited in later compilation)"
-   ],
-   [
-    "Death",
-    "1868 · Georgia (reported)"
-   ]
-  ],
-  "sources": [
-   "cain",
-   "nash",
-   "nashmetts",
-   "nashwill1794",
-   "nashappraise1795",
-   "cainlucindahistory"
-  ],
-  "spouse": "cain",
-  "parents": [
-   "johnnash",
-   "marylong"
-  ],
-  "parentLead": true,
-  "places": [
-   "greeneville",
-   "abbeville"
-  ]
- },
- {
-  "id": "johnnash",
-  "name": "John Nash",
-  "dates": "1747–1794 (birth reported; will 1794)",
-  "branch": "k",
-  "status": "Documented person · patriot lead",
-  "bio": "A Culpeper County, Virginia man who relocated to Abbeville County, South Carolina. His signed October 20, 1794 will names his wife Polly Harrison, four sons and five daughters, including Lusinda. A published family history reproduces military cards attributed to John, reports approved DAR/SAR lines through his son Reuben, and cites John’s service in Virginia Continental regiments. Verify the precise service and identity in the current DAR register. A July 1795 original inventory records four enslaved people by name; the separate patriot and slaveholding records are part of the same history.",
-  "facts": [
-   [
-    "Birth",
-    "May 16, 1747 · Culpeper County (reported Bible)"
-   ],
-   [
-    "Marriage",
-    "January 2, 1770 · Polly Harrison Long (reported Bible)"
-   ],
-   [
-    "Will",
-    "October 20, 1794 · Abbeville County, South Carolina"
-   ],
-   [
-    "Children named",
-    "Reuben, Abner, Ezekiel, Nimrod; Theodosia, Betty Evans, Melinda, Lusinda, Mertilday"
-   ],
-   [
-    "Revolutionary service",
-    "Virginia Continental Line (family history with service records; DAR entry pending)"
-   ],
-   [
-    "Property",
-    "Home tract described as approximately 401 acres (manuscript reading provisional)"
-   ],
-   [
-    "Enslavement",
-    "July 1795 estate inventory names Edmond, Palliss (reading uncertain), Carroline, and Hannah"
-   ]
-  ],
-  "sources": [
-   "nash",
-   "nashmetts",
-   "nashwill1794",
-   "nashinventory1795",
-   "nashappraise1795"
-  ],
-  "spouse": "marylong",
-  "stories": [
-   {
-    "title": "A will establishes the Nash link",
-    "text": "John left his property to Polly Harrison during her life or widowhood. His home tract would later be divided among three sons; other property was to be distributed among all nine children, including Lusinda. The original will and 1795 appraisal warrant verify the family relationships and the executor names. The exact modern parcel is not yet identified.",
+  },
+  {
+    "id": "lucinda",
+    "name": "Lucinda Nash",
+    "dates": "1790–1868",
+    "branch": "k",
+    "status": "Strongly supported · father named in will",
+    "bio": "Proposed grandmother of Roswell. Her father John Nash’s original signed will of October 20, 1794 explicitly names his daughter Lusinda; it names his wife Polly Harrison. The Metts family history reports Lucinda’s birth on August 10, 1790 from Abner Nash’s Bible and marriage to Major Cain Broyles from an 1876 Nash family genealogy. The 1850 census includes young Erasmus Kingsley in the Broyles household; the exact relationship is not given. Lucinda and the daughter in the will are strongly correlated; her mother’s identity is supported by the will and family history. A direct record linking her daughter Emeline remains vital.",
+    "facts": [
+      [
+        "Birth",
+        "August 10, 1790 (reported family Bible)"
+      ],
+      [
+        "Father",
+        "John Nash — original 1794 will names daughter Lusinda"
+      ],
+      [
+        "Mother",
+        "Polly Harrison (Long) Nash, strongly supported"
+      ],
+      [
+        "Spouse",
+        "Major Cain Broyles (1876 family history as cited in later compilation)"
+      ],
+      [
+        "Death",
+        "1868 · Georgia (reported)"
+      ]
+    ],
     "sources": [
-     "nashwill1794",
-     "nashappraise1795",
-     "nashmetts"
+      "cain",
+      "nash",
+      "nashmetts",
+      "nashwill1794",
+      "nashappraise1795",
+      "cainlucindahistory"
+    ],
+    "spouse": "cain",
+    "parents": [
+      "johnnash",
+      "marylong"
+    ],
+    "parentLead": true,
+    "places": [
+      "greeneville",
+      "abbeville"
     ]
-   },
-   {
-    "title": "Four people enslaved by John Nash",
-    "text": "The July 1795 probate inventory lists Edmond, about 30; a woman whose name appears to be Palliss, about 20; Carroline, 21; and Hannah, 14. It appraises them as property. These are names recovered directly from the manuscript rather than invented from a census count. Spelling and the second age are uncertain, and their later lives and any family relationships are not yet known. A later genealogy also reports four enslaved people in the 1783 tax list and 1790 census, not yet independently inspected.",
+  },
+  {
+    "id": "johnnash",
+    "name": "John Nash",
+    "dates": "1747–1794 (birth reported; will 1794)",
+    "branch": "k",
+    "status": "Documented person · patriot lead",
+    "bio": "A Culpeper County, Virginia man who relocated to Abbeville County, South Carolina. His signed October 20, 1794 will names his wife Polly Harrison, four sons and five daughters, including Lusinda. A published family history reproduces military cards attributed to John, reports approved DAR/SAR lines through his son Reuben, and cites John’s service in Virginia Continental regiments. Verify the precise service and identity in the current DAR register. A July 1795 original inventory records four enslaved people by name; the separate patriot and slaveholding records are part of the same history.",
+    "facts": [
+      [
+        "Birth",
+        "May 16, 1747 · Culpeper County (reported Bible)"
+      ],
+      [
+        "Marriage",
+        "January 2, 1770 · Polly Harrison Long (reported Bible)"
+      ],
+      [
+        "Will",
+        "October 20, 1794 · Abbeville County, South Carolina"
+      ],
+      [
+        "Children named",
+        "Reuben, Abner, Ezekiel, Nimrod; Theodosia, Betty Evans, Melinda, Lusinda, Mertilday"
+      ],
+      [
+        "Revolutionary service",
+        "Virginia Continental Line (family history with service records; DAR entry pending)"
+      ],
+      [
+        "Property",
+        "Home tract described as approximately 401 acres (manuscript reading provisional)"
+      ],
+      [
+        "Enslavement",
+        "July 1795 estate inventory names Edmond, Palliss (reading uncertain), Carroline, and Hannah"
+      ]
+    ],
     "sources": [
-     "nashinventory1795",
-     "nashmetts"
+      "nash",
+      "nashmetts",
+      "nashwill1794",
+      "nashinventory1795",
+      "nashappraise1795"
+    ],
+    "spouse": "marylong",
+    "stories": [
+      {
+        "title": "A will establishes the Nash link",
+        "text": "John left his property to Polly Harrison during her life or widowhood. His home tract would later be divided among three sons; other property was to be distributed among all nine children, including Lusinda. The original will and 1795 appraisal warrant verify the family relationships and the executor names. The exact modern parcel is not yet identified.",
+        "sources": [
+          "nashwill1794",
+          "nashappraise1795",
+          "nashmetts"
+        ]
+      },
+      {
+        "title": "Four people enslaved by John Nash",
+        "text": "The July 1795 probate inventory lists Edmond, about 30; a woman whose name appears to be Palliss, about 20; Carroline, 21; and Hannah, 14. It appraises them as property. These are names recovered directly from the manuscript rather than invented from a census count. Spelling and the second age are uncertain, and their later lives and any family relationships are not yet known. A later genealogy also reports four enslaved people in the 1783 tax list and 1790 census, not yet independently inspected.",
+        "sources": [
+          "nashinventory1795",
+          "nashmetts"
+        ]
+      }
+    ],
+    "places": [
+      "abbeville",
+      "culpeper"
     ]
-   }
-  ],
-  "places": [
-   "abbeville",
-   "culpeper"
-  ]
- },
- {
-  "id": "marylong",
-  "name": "Mary “Polly” Harrison Long Nash",
-  "dates": "1753–1821 (lead)",
-  "branch": "k",
-  "status": "Documented spouse · earlier ancestry lead",
-  "bio": "John Nash’s original 1794 will names his wife Polly Harrison and appoints her an executor. The 1795 appraisal warrant explicitly calls her Polly Harrison Nash. Compiled Long and Nash histories identify her as the daughter of Reuben Long and Mary Harrison, citing Reuben’s 1791 will naming Polly married to John Nash. The original Virginia will is still sought.",
-  "facts": [
-   [
-    "Spouse",
-    "John Nash — his 1794 original will and 1795 probate warrant"
-   ],
-   [
-    "Parents",
-    "Reuben Long and Mary Harrison (1791 will abstract; primary pending)"
-   ],
-   [
-    "Birth",
-    "c. 1754 (reported)"
-   ]
-  ],
-  "sources": [
-   "nash",
-   "nashwill1794",
-   "nashappraise1795",
-   "nashmetts",
-   "longhistory",
-   "longwillabstract"
-  ],
-  "spouse": "johnnash",
-  "parents": [
-   "reubenlong",
-   "maryharrison"
-  ],
-  "parentLead": true,
-  "places": [
-   "abbeville",
-   "culpeper"
-  ]
- },
- {
-  "id": "aaron",
-  "name": "Major Aaron Broyles",
-  "dates": "1767–1845",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "Proposed ancestor on the Kingsley maternal line and documented South Carolina enslaver. Original county probate records contain his December 12, 1845 appraisal and the December 17–19 sale of personal property and people. A working reading counts 34 people in groups and individually. The sale bill includes names such as Sam, Ezekiel, Polly, Emeline, Martha, Manuel, Eliza, Violet, Baylis and Abram. The full working index is in the Archive. Earlier compiled census evidence lists 3 enslaved people in 1800, 9 in 1810, 24 in 1820, 22 in 1830 and 33 in 1840. A subsequent equity petition identifies the three land tracts held by his estate and explicitly names Cain as one of his children. The 1846 maps of the home and Calhoun properties are now located.",
-  "facts": [
-   [
-    "Original document",
-    "Anderson District, Appraisements and Sales, vol. 2, pp. 84–90"
-   ],
-   [
-    "Appraisal",
-    "Dec. 12, 1845; 34 counted, $10,650 assigned to enslaved people (working reading)"
-   ],
-   [
-    "Sale",
-    "Dec. 17–19, 1845; $15,026.39 total, including other property"
-   ],
-   [
-    "Home Place",
-    "493 acres, surveyed February 12, 1846"
-   ],
-   [
-    "Other land",
-    "Gambrell / Calhoun (175 acres) and Campbell (412 acres)"
-   ],
-   [
-    "Estate acreage",
-    "1,080 acres described in partition petition"
-   ],
-   [
-    "Location",
-    "Former Calhoun, now Shady Grove area east of Belton; survey mapped, modern boundaries unverified"
-   ]
-  ],
-  "sources": [
-   "broylesapp",
-   "broyles87",
-   "broyles89",
-   "broyles90",
-   "aaron",
-   "aaronhistory",
-   "aaronequity",
-   "adamwill",
-   "emelinegrave",
-   "aaronland",
-   "broylespartition",
-   "broyleshomeplat",
-   "broylescalhounplat",
-   "broylesdivision",
-   "broylesgambrellbond",
-   "calhounroad",
-   "shadychurch",
-   "shady1833",
-   "reedcalhoun"
-  ],
-  "spouse": "fanny",
-  "parents": [
-   "adam",
-   "maryunknown"
-  ],
-  "parentLead": true,
-  "note": "The probate images document enslavement and sale; some names and the exact count need a second reader. The 1847–48 land petition is primary evidence of Cain’s relationship to Aaron and specifies 1,080 acres across three tracts; it does not substantiate the older 7,000-acre claim. The maternal link between Cain and Emeline still requires a direct record.",
-  "stories": [
-   {
-    "title": "The actual plantation survey — 493-acre Home Place",
-    "text": "An equity case filed by his sons O. R. and John T. Broyles after Aaron’s death identifies the Home Place (493 acres), the Gambrell or Calhoun tract (175 acres), and the Campbell tract (412 acres) at the fork of the Middle and North forks of Broadmouth Creek. The home survey dated February 12, 1846 by Joseph Cox maps the main residence, branches of local creeks, road to Hamburg, Baptist meeting house (A), academy (B), and adjacent land of families including Horton and Mattison. The separate 175-acre plat identifies buildings and neighboring owners. The original plats are linked; they are not georeferenced to modern parcels.",
+  },
+  {
+    "id": "marylong",
+    "name": "Mary “Polly” Harrison Long Nash",
+    "dates": "1753–1821 (lead)",
+    "branch": "k",
+    "status": "Documented spouse · earlier ancestry lead",
+    "bio": "John Nash’s original 1794 will names his wife Polly Harrison and appoints her an executor. The 1795 appraisal warrant explicitly calls her Polly Harrison Nash. Compiled Long and Nash histories identify her as the daughter of Reuben Long and Mary Harrison, citing Reuben’s 1791 will naming Polly married to John Nash. The original Virginia will is still sought.",
+    "facts": [
+      [
+        "Spouse",
+        "John Nash — his 1794 original will and 1795 probate warrant"
+      ],
+      [
+        "Parents",
+        "Reuben Long and Mary Harrison (1791 will abstract; primary pending)"
+      ],
+      [
+        "Birth",
+        "c. 1754 (reported)"
+      ]
+    ],
     "sources": [
-     "broylespartition",
-     "broyleshomeplat",
-     "broylescalhounplat"
+      "nash",
+      "nashwill1794",
+      "nashappraise1795",
+      "nashmetts",
+      "longhistory",
+      "longwillabstract"
+    ],
+    "spouse": "johnnash",
+    "parents": [
+      "reubenlong",
+      "maryharrison"
+    ],
+    "parentLead": true,
+    "places": [
+      "abbeville",
+      "culpeper"
     ]
-   },
-   {
-    "title": "Where to visit today: old Calhoun, near Shady Grove",
-    "text": "Local histories identify the old Calhoun community with the Shady Grove area four miles east of Belton. Shady Grove Baptist Church dates to 1833 and the present church at 1201 Shady Grove Road is beside the family cemetery. A Reed family account places the historic settlement and Red Hill home near the church on Broadmouth Creek. These clues narrow the search dramatically, though whether the meeting house on the 1846 survey is the exact same site remains to be confirmed. The church is a visitable landmark, NOT a pin for the plantation house.",
+  },
+  {
+    "id": "aaron",
+    "name": "Major Aaron Broyles",
+    "dates": "1767–1845",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Proposed ancestor on the Kingsley maternal line and documented South Carolina enslaver. Original county probate records contain his December 12, 1845 appraisal and the December 17–19 sale of personal property and people. A working reading counts 34 people in groups and individually. The sale bill includes names such as Sam, Ezekiel, Polly, Emeline, Martha, Manuel, Eliza, Violet, Baylis and Abram. The full working index is in the Archive. Earlier compiled census evidence lists 3 enslaved people in 1800, 9 in 1810, 24 in 1820, 22 in 1830 and 33 in 1840. A subsequent equity petition identifies the three land tracts held by his estate and explicitly names Cain as one of his children. The 1846 maps of the home and Calhoun properties are now located.",
+    "facts": [
+      [
+        "Original document",
+        "Anderson District, Appraisements and Sales, vol. 2, pp. 84–90"
+      ],
+      [
+        "Appraisal",
+        "Dec. 12, 1845; 34 counted, $10,650 assigned to enslaved people (working reading)"
+      ],
+      [
+        "Sale",
+        "Dec. 17–19, 1845; $15,026.39 total, including other property"
+      ],
+      [
+        "Home Place",
+        "493 acres, surveyed February 12, 1846"
+      ],
+      [
+        "Other land",
+        "Gambrell / Calhoun (175 acres) and Campbell (412 acres)"
+      ],
+      [
+        "Estate acreage",
+        "1,080 acres described in partition petition"
+      ],
+      [
+        "Location",
+        "Former Calhoun, now Shady Grove area east of Belton; survey mapped, modern boundaries unverified"
+      ]
+    ],
     "sources": [
-     "calhounroad",
-     "shady1833",
-     "shadychurch",
-     "reedcalhoun",
-     "broyleshomeplat"
+      "broylesapp",
+      "broyles87",
+      "broyles89",
+      "broyles90",
+      "aaron",
+      "aaronhistory",
+      "aaronequity",
+      "adamwill",
+      "emelinegrave",
+      "aaronland",
+      "broylespartition",
+      "broyleshomeplat",
+      "broylescalhounplat",
+      "broylesdivision",
+      "broylesgambrellbond",
+      "calhounroad",
+      "shadychurch",
+      "shady1833",
+      "reedcalhoun"
+    ],
+    "spouse": "fanny",
+    "parents": [
+      "adam",
+      "maryunknown"
+    ],
+    "parentLead": true,
+    "note": "The probate images document enslavement and sale; some names and the exact count need a second reader. The 1847–48 land petition is primary evidence of Cain’s relationship to Aaron and specifies 1,080 acres across three tracts; it does not substantiate the older 7,000-acre claim. The maternal link between Cain and Emeline still requires a direct record.",
+    "stories": [
+      {
+        "title": "The actual plantation survey — 493-acre Home Place",
+        "text": "An equity case filed by his sons O. R. and John T. Broyles after Aaron’s death identifies the Home Place (493 acres), the Gambrell or Calhoun tract (175 acres), and the Campbell tract (412 acres) at the fork of the Middle and North forks of Broadmouth Creek. The home survey dated February 12, 1846 by Joseph Cox maps the main residence, branches of local creeks, road to Hamburg, Baptist meeting house (A), academy (B), and adjacent land of families including Horton and Mattison. The separate 175-acre plat identifies buildings and neighboring owners. The original plats are linked; they are not georeferenced to modern parcels.",
+        "sources": [
+          "broylespartition",
+          "broyleshomeplat",
+          "broylescalhounplat"
+        ]
+      },
+      {
+        "title": "Where to visit today: old Calhoun, near Shady Grove",
+        "text": "Local histories identify the old Calhoun community with the Shady Grove area four miles east of Belton. Shady Grove Baptist Church dates to 1833 and the present church at 1201 Shady Grove Road is beside the family cemetery. A Reed family account places the historic settlement and Red Hill home near the church on Broadmouth Creek. These clues narrow the search dramatically, though whether the meeting house on the 1846 survey is the exact same site remains to be confirmed. The church is a visitable landmark, NOT a pin for the plantation house.",
+        "sources": [
+          "calhounroad",
+          "shady1833",
+          "shadychurch",
+          "reedcalhoun",
+          "broyleshomeplat"
+        ]
+      },
+      {
+        "title": "The estate land and its sale",
+        "text": "The partition papers describe 1,080 acres in three tracts. An allocation document values the home tract at $2,200 and Calhoun at $650; a January 8, 1850 bond describes James Madison Gambrell’s $2,500 agreement to buy the Home Place, then estimated at about 490 acres, referring to Cox’s survey. The final title deed and later chain of ownership are the next targets. A compiled history reports about 7,000 acres, but the land described in the actual partition does not support that number at death. The plantation wealth was inseparable from the enslaved people documented in the 1845 appraisal and sale.",
+        "sources": [
+          "broylespartition",
+          "broylesdivision",
+          "broylesgambrellbond",
+          "broylesapp",
+          "aaronland"
+        ]
+      }
+    ],
+    "places": [
+      "shady-grove",
+      "calhoun",
+      "culpeper",
+      "limestone",
+      "campbell-broyles"
     ]
-   },
-   {
-    "title": "The estate land and its sale",
-    "text": "The partition papers describe 1,080 acres in three tracts. An allocation document values the home tract at $2,200 and Calhoun at $650; a January 8, 1850 bond describes James Madison Gambrell’s $2,500 agreement to buy the Home Place, then estimated at about 490 acres, referring to Cox’s survey. The final title deed and later chain of ownership are the next targets. A compiled history reports about 7,000 acres, but the land described in the actual partition does not support that number at death. The plantation wealth was inseparable from the enslaved people documented in the 1845 appraisal and sale.",
+  },
+  {
+    "id": "fanny",
+    "name": "Frances “Fanny” Reed",
+    "dates": "1769–1841",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Proposed wife of Aaron and mother of Cain. Lived in the household recorded as enslaving people; separate ownership or actions are not established.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ]
+    ],
     "sources": [
-     "broylespartition",
-     "broylesdivision",
-     "broylesgambrellbond",
-     "broylesapp",
-     "aaronland"
+      "aaron",
+      "cain",
+      "broyleshomeplat",
+      "calhounroad"
+    ],
+    "spouse": "aaron",
+    "places": [
+      "shady-grove",
+      "calhoun"
     ]
-   }
-  ],
-  "places": [
-   "shady-grove",
-   "calhoun",
-   "culpeper",
-   "limestone",
-   "campbell-broyles"
-  ]
- },
- {
-  "id": "fanny",
-  "name": "Frances “Fanny” Reed",
-  "dates": "1769–1841",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "Proposed wife of Aaron and mother of Cain. Lived in the household recorded as enslaving people; separate ownership or actions are not established.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "aaron",
-   "cain",
-   "broyleshomeplat",
-   "calhounroad"
-  ],
-  "spouse": "aaron",
-  "places": [
-   "shady-grove",
-   "calhoun"
-  ]
- },
- {
-  "id": "adam",
-  "name": "Adam Broyles",
-  "dates": "c. 1728–1782",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "The 1782 will abstract names Aaron and Joshua. Adam moved from Virginia to what became Tennessee.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "adam",
-   "adamwill"
-  ],
-  "spouse": "maryunknown",
-  "parents": [
-   "jacob",
-   "catharina"
-  ],
-  "parentLead": true,
-  "places": [
-   "culpeper",
-   "limestone"
-  ]
- },
- {
-  "id": "maryunknown",
-  "name": "Mary (surname unknown)",
-  "dates": "18th century",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "Wife of Adam and proposed mother of Aaron. A once-popular identification as Mary Wilhoit is disputed by the specialist genealogy; no maiden name is assigned.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "adam"
-  ],
-  "spouse": "adam",
-  "places": [
-   "limestone"
-  ]
- },
- {
-  "id": "jacob",
-  "name": "Hans Jacob Broyle",
-  "dates": "1705–1763",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "Born in Ötisheim in present-day Germany. Reportedly emigrated as a child in 1717. His Virginia will lists his sons including Adam. German church-record research identifies Jacob as one of twins baptized 26 March 1705 in Ötisheim. The 1691–1733 register is now located; independent image verification remains outstanding.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "jacob",
-   "otisheimarchion",
-   "germannanote70"
-  ],
-  "spouse": "catharina",
-  "parents": [
-   "johannes",
-   "ursula"
-  ],
-  "parentLead": true,
-  "places": [
-   "oetisheim",
-   "germanna",
-   "culpeper"
-  ]
- },
- {
-  "id": "catharina",
-  "name": "Maria Catharina Fleischmann",
-  "dates": "1704–after 1776",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "Born in Neuenbürg, Germany; identified in parish and Virginia land records as Jacob’s wife.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "jacob"
-  ],
-  "spouse": "jacob",
-  "places": [
-   "neuenburg",
-   "germanna",
-   "culpeper"
-  ]
- },
- {
-  "id": "johannes",
-  "name": "Johannes Broyle (Breyel)",
-  "dates": "1679–1733",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "A weaver from Württemberg who emigrated to Virginia in 1717 with his family. The specialist compilation cites German parish registers and Virginia importation and probate records. Specialist research identifies his baptism on 1 May 1679 and marriage to Ursula Ruop in Ötisheim on 6 November 1703, independently noted in Dußlingen’s marriage register. The last identified child baptism before departure is Maria Elisabetha in July 1716. These parish entries are reported, not independently inspected.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ],
-   [
-    "Work",
-    "Weaver, per German parish research"
-   ]
-  ],
-  "sources": [
-   "johannes",
-   "germanna",
-   "dusslingenarchion",
-   "otisheimarchion",
-   "germannanote70",
-   "germannahistory",
-   "hebronlutheran"
-  ],
-  "spouse": "ursula",
-  "parents": [
-   "conrad",
-   "margaretha"
-  ],
-  "parentLead": true,
-  "stories": [
-   {
-    "title": "From Württemberg to colonial Virginia",
-    "text": "In 1717 the family joined the second Germanna migration. Historic Germanna has published a dedicated study of the Broyles family, and modern readers can visit its historic sites and research library. The German baptismal and marriage registers and colonial land documents are the critical evidence for this proposed line.",
+  },
+  {
+    "id": "adam",
+    "name": "Adam Broyles",
+    "dates": "c. 1728–1782",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "The 1782 will abstract names Aaron and Joshua. Adam moved from Virginia to what became Tennessee.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ]
+    ],
     "sources": [
-     "germanna",
-     "johannes"
+      "adam",
+      "adamwill"
+    ],
+    "spouse": "maryunknown",
+    "parents": [
+      "jacob",
+      "catharina"
+    ],
+    "parentLead": true,
+    "places": [
+      "culpeper",
+      "limestone"
     ]
-   },
-   {
-    "title": "Lutheran migration and church building",
-    "text": "The 1717 Second Germanna migration included German Lutherans. Their Virginia community formed a congregation which eventually erected the 1740 Hebron church in present-day Madison County. The church’s history provides the cultural setting of the proposed Breyel branch; individual Broyles entries in church registers remain the next evidence target.",
+  },
+  {
+    "id": "maryunknown",
+    "name": "Mary (surname unknown)",
+    "dates": "18th century",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Wife of Adam and proposed mother of Aaron. A once-popular identification as Mary Wilhoit is disputed by the specialist genealogy; no maiden name is assigned.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ]
+    ],
     "sources": [
-     "hebronlutheran",
-     "germannanote70"
+      "adam"
+    ],
+    "spouse": "adam",
+    "places": [
+      "limestone"
     ]
-   }
-  ],
-  "places": [
-   "dusslingen",
-   "oetisheim",
-   "germanna",
-   "hebron-church"
-  ]
- },
- {
-  "id": "ursula",
-  "name": "Ursula Ruop",
-  "dates": "c. 1680–c. 1744",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "Married Johannes in Ötisheim in 1703; traveled with the family to Virginia in 1717. Research identifies Ursula as daughter of Hans Jacob Ruop, a gravedigger, and places her marriage in Ötisheim in 1703, with a separate notice in Dußlingen. The original volumes are located.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "johannes",
-   "otisheimarchion",
-   "dusslingenarchion",
-   "germannanote70"
-  ],
-  "spouse": "johannes",
-  "places": [
-   "oetisheim",
-   "germanna",
-   "hebron-church"
-  ],
-  "parents": [
-   "hansjacobruop"
-  ],
-  "parentLead": true
- },
- {
-  "id": "conrad",
-  "name": "Conrad Breyel",
-  "dates": "1652–1703",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "A Dußlingen resident described in Historic Germanna’s research as the miller. Another compiled account identifies him as a farmer; the original entries should resolve whether he held both roles. The specialist genealogy transcribes his death register and identifies him as the father of Johannes. A transcribed 1703 burial entry describes a fall involving a crabapple tree, a broken back and five days of survival. The precise nature of the fall depends on interpretation of the German wording.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ],
-   [
-    "Work",
-    "Miller (Historic Germanna research); also reported as farmer, original record to be checked"
-   ]
-  ],
-  "sources": [
-   "conrad",
-   "dusslingenarchion",
-   "germannanote70"
-  ],
-  "spouse": "margaretha",
-  "parents": [
-   "martin",
-   "annadurr"
-  ],
-  "parentLead": true,
-  "places": [
-   "dusslingen"
-  ]
- },
- {
-  "id": "margaretha",
-  "name": "Margaretha Schelling",
-  "dates": "1658–unknown",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "Married Conrad in 1678 in Dußlingen; proposed mother of Johannes.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "conrad"
-  ],
-  "spouse": "conrad",
-  "places": [
-   "dusslingen"
-  ]
- },
- {
-  "id": "martin",
-  "name": "Martin Breyel",
-  "dates": "1622–1691",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "A miller in Dußlingen, Württemberg, whose marriage and death are reported in parish records. The earliest proposed ancestral connection is his father Hans. His reported death register calls him the upstream miller. The parish book is now identified by archive volume and film number; the original handwriting still needs checking.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ],
-   [
-    "Work",
-    "Miller (reported parish research)"
-   ]
-  ],
-  "sources": [
-   "martin",
-   "hans",
-   "dusslingenarchion"
-  ],
-  "spouse": "annadurr",
-  "parents": [
-   "hans"
-  ],
-  "parentLead": true,
-  "places": [
-   "dusslingen"
-  ]
- },
- {
-  "id": "annadurr",
-  "name": "Anna Dürr",
-  "dates": "1617–1682",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "Married Martin in 1646; mother of Conrad according to parish register extracts.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "martin"
-  ],
-  "spouse": "martin",
-  "places": [
-   "dusslingen"
-  ]
- },
- {
-  "id": "hans",
-  "name": "Hans Breyel",
-  "dates": "Died c. 1635",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "The oldest identified member of this proposed line. His children’s marriage records reportedly name him. His own birth date and the identity of Martin’s mother are not established. The earliest Dußlingen volume includes retrospective baptism entries; the marriage entries of his children are an avenue for confirmation.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "hans",
-   "dusslingenarchion"
-  ],
-  "places": [
-   "dusslingen"
-  ]
- },
- {
-  "id": "jamesbl",
-  "name": "James H. Blanton",
-  "dates": "1844–1919",
-  "branch": "b",
-  "status": "Strongly supported",
-  "bio": "His original 1919 death certificate, no. 26136, identifies John Blanton and Sally Simpson as his parents. The 1850 census lists Kentucky-born James, 5, in the household of Tennessee-born John N. Blanton, 29, and Sarah Blanton, 26. In 1860 James is 15 with John N., 40, and siblings of matching names and ages. A woman named Patsey appears instead of Sarah; the reason is not known. The 1880 census names his wife Lear and son William A., who may be William Benjamin.",
-  "facts": [
-   [
-    "Birth",
-    "December 25, 1844 · Kentucky (certificate; age slightly inconsistent)"
-   ],
-   [
-    "Death",
-    "September 4, 1919 · Magoffin County, Kentucky"
-   ],
-   [
-    "Occupation",
-    "Farmer"
-   ],
-   [
-    "Parents",
-    "John Blanton and Sally Simpson — original death certificate"
-   ],
-   [
-    "1880 household",
-    "James H., Lear, and son William A. (nine years old)"
-   ]
-  ],
-  "sources": [
-   "williamtree",
-   "marthatree",
-   "jamesbl",
-   "jamescert",
-   "james1850",
-   "james1860",
-   "william1880"
-  ],
-  "spouse": "lear",
-  "parents": [
-   "newton",
-   "sarahsimpson"
-  ],
-  "parentLead": false,
-  "note": "The census gives John N. a Tennessee birthplace, while the death certificate reports Kentucky for James’s father; independently verify John’s earlier records and middle name. The link from James to William Benjamin remains provisional."
- },
- {
-  "id": "lear",
-  "name": "Lear Anna Hensley",
-  "dates": "1846–1907",
-  "branch": "b",
-  "status": "Strongly supported",
-  "bio": "The 1880 census identifies Lear Blanton, age 33, as a member of James H. Blanton’s household and mother of William A. Blanton, age nine. Her maiden name Hensley and her proposed parents need original marriage or vital record documentation.",
-  "facts": [
-   [
-    "1880 residence",
-    "Magoffin County, Kentucky"
-   ],
-   [
-    "Age in 1880",
-    "33"
-   ],
-   [
-    "Recorded son",
-    "William A. Blanton (age nine; possible William Benjamin)"
-   ]
-  ],
-  "sources": [
-   "marthatree",
-   "hensley",
-   "william1880"
-  ],
-  "spouse": "jamesbl",
-  "parents": [
-   "stephen",
-   "maryhoward"
-  ],
-  "parentLead": true
- },
- {
-  "id": "newton",
-  "name": "John Newton Blanton",
-  "dates": "1817–1900 (lead)",
-  "branch": "b",
-  "status": "Strongly supported",
-  "bio": "John N. Blanton appears in the 1850 and 1860 census indexes, born in Tennessee, with James in his household. James’s 1919 death certificate names John Blanton as his father. The middle name Newton, proposed parents James D. Blanton and Margaret Trimm, and precise dates still need independent proof.",
-  "facts": [
-   [
-    "1850 census",
-    "Age 29 · Tennessee-born"
-   ],
-   [
-    "1860 census",
-    "Age 40 · Tennessee-born"
-   ],
-   [
-    "Son",
-    "James H. Blanton — corroborated by census and death certificate"
-   ]
-  ],
-  "sources": [
-   "jamesbl",
-   "newton",
-   "james1850",
-   "james1860",
-   "jamescert"
-  ],
-  "spouse": "sarahsimpson",
-  "parents": [
-   "jamesd",
-   "margarettrimm"
-  ],
-  "parentLead": true
- },
- {
-  "id": "sarahsimpson",
-  "name": "Sarah “Sally” Simpson",
-  "dates": "Born c. 1827",
-  "branch": "b",
-  "status": "Strongly supported",
-  "bio": "James H. Blanton’s 1919 death certificate names his mother as Sally Simpson. The 1850 census records Sarah Blanton, age 26, in John N. Blanton’s household with James, age five. The 1860 household lists Patsey instead of Sarah; no assumption is made about death or remarriage.",
-  "facts": [
-   [
-    "1850 census",
-    "Age 26, born in Kentucky"
-   ],
-   [
-    "Son",
-    "James H. Blanton — death certificate names Sally Simpson"
-   ]
-  ],
-  "sources": [
-   "jamesbl",
-   "newton",
-   "james1850",
-   "jamescert"
-  ],
-  "spouse": "newton"
- },
- {
-  "id": "jamesd",
-  "name": "James D. Blanton",
-  "dates": "Early 1800s",
-  "branch": "b",
-  "status": "Research lead",
-  "bio": "Proposed father of John Newton Blanton, based on a contributed tree. No established link to the bourbon family.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "newton"
-  ],
-  "spouse": "margarettrimm"
- },
- {
-  "id": "margarettrimm",
-  "name": "Margaret Trimm",
-  "dates": "Early 1800s",
-  "branch": "b",
-  "status": "Research lead",
-  "bio": "Proposed mother of John Newton Blanton. Surname variants and original records need review.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "newton"
-  ],
-  "spouse": "jamesd"
- },
- {
-  "id": "stephen",
-  "name": "Stephen Hensley",
-  "dates": "1826–1893",
-  "branch": "b",
-  "status": "Research lead",
-  "bio": "Proposed father of Lear Anna Hensley. A compiled profile cites the 1850 census and 1846 Morgan County marriage.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "hensley"
-  ],
-  "spouse": "maryhoward",
-  "parents": [
-   "isaac",
-   "rebecca"
-  ],
-  "parentLead": true
- },
- {
-  "id": "maryhoward",
-  "name": "Mary Ann Howard",
-  "dates": "1829–1870",
-  "branch": "b",
-  "status": "Research lead",
-  "bio": "Proposed mother of Lear, married Stephen Hensley in 1846 according to the indexed record.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "hensley"
-  ],
-  "spouse": "stephen"
- },
- {
-  "id": "isaac",
-  "name": "Isaac Hensley",
-  "dates": "Born c. 1795",
-  "branch": "b",
-  "status": "Research lead",
-  "bio": "Proposed father of Stephen according to a contributed genealogy.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "hensley"
-  ],
-  "spouse": "rebecca"
- },
- {
-  "id": "rebecca",
-  "name": "Rebecca Crum",
-  "dates": "Born c. 1801",
-  "branch": "b",
-  "status": "Research lead",
-  "bio": "Proposed mother of Stephen according to a contributed genealogy.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "hensley"
-  ],
-  "spouse": "isaac"
- },
- {
-  "id": "johnsr",
-  "name": "John Phipps",
-  "dates": "Born c. 1802",
-  "branch": "b",
-  "status": "Research lead",
-  "bio": "Proposed father of John Martin Phipps. Reportedly married Cynthia Howard in Morgan County on January 24, 1825; check original marriage and census records.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "phippsparents",
-   "phipps"
-  ],
-  "spouse": "cynthia"
- },
- {
-  "id": "cynthia",
-  "name": "Cynthia Howard",
-  "dates": "19th century",
-  "branch": "b",
-  "status": "Research lead",
-  "bio": "Proposed mother of John Martin Phipps. The earlier lineage must be verified through primary sources.",
-  "facts": [
-   [
-    "Evidence",
-    "Original records cited but not yet independently verified"
-   ]
-  ],
-  "sources": [
-   "phippsparents",
-   "phipps"
-  ],
-  "spouse": "johnsr"
- },
- {
-  "id": "nathan",
-  "name": "Nathan Kingsley",
-  "dates": "c. 1743–1822",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "A Connecticut-born settler of Wyalusing, Pennsylvania, and Revolutionary-era militia lieutenant. Historical accounts describe wartime family displacement and captivity; he eventually returned to his property. In 1787 he became one of Luzerne County’s early judges. His 1790 resignation explained the travel hardships, insufficient compensation and need to care for his farm. The Windham birth register names Salmon and Lydia. An 1884 biography of the Pennsylvania judge identifies Salmon as his father, supporting the identification of the Connecticut child with the later judge. The old records’ double-year date is January 23, 1744/45; some histories give 1743. The Mayflower Society’s October 2025 patriot genealogy names him as a descendant of both John Billington and Stephen Hopkins, and the SAR research index independently identifies Wareham as his child. Wareham’s own 1835 sworn declaration identifies Nathan as his father and two witness affidavits corroborate it.",
-  "facts": [
-   [
-    "Birth",
-    "January 23, 1744/45 · Windham, Connecticut (old-style dating; later history gives 1743)"
-   ],
-   [
-    "Public service",
-    "Luzerne County judge, commissioned 1787; resigned 1790"
-   ],
-   [
-    "Residence",
-    "Wyalusing, Pennsylvania; later Ohio"
-   ],
-   [
-    "Death",
-    "1822 (reported)"
-   ],
-   [
-    "Mayflower lines",
-    "John Billington and Stephen Hopkins — Mayflower Society published genealogy"
-   ],
-   [
-    "SAR patriot ID",
-    "P-330991 · DAR A065077"
-   ],
-   [
-    "DAR ancestor number",
-    "A065077 · published Mayflower Society patriot list"
-   ],
-   [
-    "Historic DAR application",
-    "National no. 70498, Lineage Book 71:180–181 (Ohio History Connection reference)"
-   ]
-  ],
-  "sources": [
-   "bradford",
-   "nathanhistory",
-   "nathanbench",
-   "kingsleygenealogy",
-   "nathan1744",
-   "heverly1913",
-   "mayflowerpatriots",
-   "sarnathan",
-   "warehampension",
-   "warehamwitness",
-   "luzernegrantor46",
-   "darcriteria",
-   "darchapterkingsley",
-   "darnathan70498",
-   "dargrs"
-  ],
-  "parents": [
-   "salmon",
-   "lydiaburgess"
-  ],
-  "parentLead": false,
-  "spouse": "roccelana",
-  "stories": [
-   {
-    "title": "Farm, land and public service",
-    "text": "County histories describe Nathan’s early property in the Susquehanna valley and his postwar return to Wyalusing, where he held town lots 34 and 35 and operated a distillery. The account mentions a historic house that survived into 1878. The precise modern parcel and present-day condition are unresolved. The early county deed index records Nathan Kingsley transactions, including Springfield parcels. The original deeds still need examination to distinguish namesakes and locate the property.",
+  },
+  {
+    "id": "jacob",
+    "name": "Hans Jacob Broyle",
+    "dates": "1705–1763",
+    "branch": "k",
+    "status": "Strongly supported · parish excerpt",
+    "bio": "The Ötisheim parish christening excerpt for 26 March 1705 identifies twin boys Hans Jacob and Conrad and their parents Johannes and Ursula. The reproduced image was inspected. Specialist research identifies Hans Jacob with the emigrant who later made a Virginia will naming Adam; the full Virginia probate record remains to be independently checked.",
+    "facts": [
+      [
+        "Baptism",
+        "26 March 1705 · Ötisheim, twin brother Conrad"
+      ],
+      [
+        "Evidence",
+        "Reproduced original baptism entry inspected; later Virginia identification supported by published research"
+      ]
+    ],
     "sources": [
-     "bradford",
-     "nathanhistory",
-     "nathanbench",
-     "luzernegrantor46"
+      "jacob",
+      "otisheimarchion",
+      "germannanote70",
+      "germanTwins1705"
+    ],
+    "spouse": "catharina",
+    "parents": [
+      "johannes",
+      "ursula"
+    ],
+    "parentLead": false,
+    "places": [
+      "oetisheim",
+      "germanna",
+      "culpeper"
     ]
-   },
-   {
-    "title": "Captivity and the return to Wyalusing",
-    "text": "During the Revolutionary War, Nathan was captured and taken to Fort Niagara. His family took refuge with the Slocums near Wilkes-Barre. A later raid killed his older son Nathan and carried away young Wareham and Frances Slocum. Nathan escaped captivity and eventually reunited with his wife and surviving son; Frances remained with the Indigenous community and later became known as Maconaquah. The historical accounts record the experiences of a family in a violent frontier conflict, while the exact chronology varies by source.",
+  },
+  {
+    "id": "catharina",
+    "name": "Maria Catharina Fleischmann",
+    "dates": "1704–after 1776",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Born in Neuenbürg, Germany; identified in parish and Virginia land records as Jacob’s wife.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ]
+    ],
     "sources": [
-     "sarnathan",
-     "bradford"
+      "jacob"
+    ],
+    "spouse": "jacob",
+    "places": [
+      "neuenburg",
+      "germanna",
+      "culpeper"
     ]
-   },
-   {
-    "title": "Daughters of the American Revolution",
-    "text": "Nathan and his father Salmon Sr. are established patriot leads; both are named by a DAR chapter and have published DAR ancestor numbers. A current membership applicant must document each parent–child relationship, including Chester’s link to Wareham. Service itself has strong evidence; proof of this particular descendant line is not yet complete. The DAR database was temporarily unavailable when searched.",
+  },
+  {
+    "id": "johannes",
+    "name": "Johannes Broyle (Breyel)",
+    "dates": "1679–1733",
+    "branch": "k",
+    "status": "Strongly supported · parish excerpt",
+    "bio": "A weaver from Württemberg who emigrated to Virginia in 1717 with his family. Photographed parish excerpts show his baptism in Dußlingen in 1679; his marriage to Ursula Ruop in Ötisheim in 1703 names deceased Conrad of Dußlingen. In the same parish, the 1705 twins’ baptism names Johannes and Ursula. Published research correlates these German records with the Virginia family. The original full-register folios and Virginia probate images remain to be checked.",
+    "facts": [
+      [
+        "Work",
+        "Weaver, per German parish research"
+      ],
+      [
+        "Baptism",
+        "1 May 1679 · Dußlingen, original excerpt viewed"
+      ],
+      [
+        "Marriage",
+        "6 November 1703 · Ötisheim, original excerpt viewed"
+      ],
+      [
+        "Evidence",
+        "Reproduced original parish images inspected; Virginia identity supported by published research"
+      ]
+    ],
     "sources": [
-     "darcriteria",
-     "darchapterkingsley",
-     "darnathan70498",
-     "dargrs",
-     "mayflowerpatriots",
-     "warehamwitness"
+      "johannes",
+      "germanna",
+      "dusslingenarchion",
+      "otisheimarchion",
+      "germannanote70",
+      "germannahistory",
+      "hebronlutheran",
+      "germanBaptism1679",
+      "germanMarriage1703",
+      "germanTwins1705"
+    ],
+    "spouse": "ursula",
+    "parents": [
+      "conrad",
+      "margaretha"
+    ],
+    "parentLead": false,
+    "stories": [
+      {
+        "title": "From Württemberg to colonial Virginia",
+        "text": "In 1717 the family joined the second Germanna migration. Historic Germanna has published a dedicated study of the Broyles family, and modern readers can visit its historic sites and research library. The German baptismal and marriage registers and colonial land documents are the critical evidence for this proposed line.",
+        "sources": [
+          "germanna",
+          "johannes"
+        ]
+      },
+      {
+        "title": "Lutheran migration and church building",
+        "text": "The 1717 Second Germanna migration included German Lutherans. Their Virginia community formed a congregation which eventually erected the 1740 Hebron church in present-day Madison County. The church’s history provides the cultural setting of the proposed Breyel branch; individual Broyles entries in church registers remain the next evidence target.",
+        "sources": [
+          "hebronlutheran",
+          "germannanote70"
+        ]
+      },
+      {
+        "title": "The original parish entry — May 1, 1679",
+        "text": "The image reproduced on page 8 of Stephen H. Broyles’s 1992 study contains the child Johannes and parents Conrad Briel and Margaretha. The date is recorded by the festival of Saints Philip and James. The November 1703 marriage register identifies his father again and explicitly locates the family in Dußlingen. This is direct evidence of the German family relationship from reproduced original entries.",
+        "sources": [
+          "germanBaptism1679",
+          "germanMarriage1703",
+          "germanTwins1705"
+        ]
+      }
+    ],
+    "places": [
+      "dusslingen",
+      "oetisheim",
+      "germanna",
+      "hebron-church"
     ]
-   }
-  ],
-  "places": [
-   "wyalusing",
-   "windham"
-  ],
-  "note": "The 2025 Mayflower patriot compilation also lists a 1772 marriage to Mary Thacher, but this may be a same-name conflation: the county histories report Roccelana alive through the late Revolutionary period. That second marriage is unresolved."
- },
- {
-  "id": "roccelana",
-  "name": "Roccelana Wareham Kingsley",
-  "dates": "18th century",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Nathan Kingsley’s wife and Wareham’s mother, named in the county history. The Revolutionary period separated and displaced members of her family. She ultimately returned to Wyalusing, where the county history says she died; the date was already unknown in 1878.",
-  "facts": [
-   [
-    "Spouse",
-    "Nathan Kingsley"
-   ],
-   [
-    "Home",
-    "Wyalusing, Bradford County, Pennsylvania"
-   ],
-   [
-    "Death",
-    "Date unknown"
-   ]
-  ],
-  "sources": [
-   "bradford",
-   "nathanhistory"
-  ],
-  "spouse": "nathan",
-  "places": [
-   "wyalusing"
-  ]
- },
- {
-  "id": "salmon",
-  "name": "Salmon Kingsley",
-  "dates": "1723–1813 (reported)",
-  "branch": "k",
-  "status": "Documented",
-  "bio": "Windham’s vital record index names Ezra and Elizabeth as parents of Salmon, born September 27, 1723. The marriage register records Salmon and Lydia Burgee (also written Burgess) on January 24, 1743. Their son Nathan’s birth is recorded January 23, 1744/45. An 1884 biography of Judge Nathan Kingsley independently names Salmon as his father. The DAR chapter patriot list names him as a Connecticut soldier and provider of patriotic service; the Mayflower Society lists A065211 and cites Connecticut military records. Nathan’s own service offers a shorter proposed application line.",
-  "facts": [
-   [
-    "Birth",
-    "September 27, 1723 · Windham, Connecticut"
-   ],
-   [
-    "Marriage",
-    "January 24, 1743 · Lydia Burgee/Burgess"
-   ],
-   [
-    "Son",
-    "Nathan Kingsley, January 23, 1744/45"
-   ],
-   [
-    "Death",
-    "February 17, 1813 · Urbana, New York (reported)"
-   ],
-   [
-    "Revolutionary service",
-    "DAR A065211; Connecticut patriot in Mayflower Society genealogy"
-   ]
-  ],
-  "sources": [
-   "kingsleygenealogy",
-   "nathanbench",
-   "salmonprofile",
-   "salmon1723",
-   "salmon1743",
-   "nathan1744",
-   "mayflowerpatriots",
-   "darchapterkingsley",
-   "darcriteria",
-   "dargrs"
-  ],
-  "parents": [
-   "ezra",
-   "elizabethwright"
-  ],
-  "parentLead": false,
-  "spouse": "lydiaburgess",
-  "places": [
-   "windham"
-  ]
- },
- {
-  "id": "lydiaburgess",
-  "name": "Lydia Burgess Kingsley",
-  "dates": "c. 1724–1811 (reported)",
-  "branch": "k",
-  "status": "Documented",
-  "bio": "The Windham marriage register records Lydia Burgee and Salmon Kingsley in 1743. Nathan’s 1744/45 birth record names Lydia and Salmon as his parents. Her maiden surname is written as Burgess in many compiled genealogies. The Mayflower Society specifically identifies her parents as Joseph Burgess and Thankful Snow and traces her through the Snow family to Constance and Stephen Hopkins, both passengers in 1620.",
-  "facts": [
-   [
-    "Marriage",
-    "January 24, 1743 · Windham"
-   ],
-   [
-    "Son",
-    "Nathan Kingsley, January 23, 1744/45"
-   ],
-   [
-    "Birth",
-    "18 April 1724 · Yarmouth, Massachusetts (society genealogy)"
-   ],
-   [
-    "Parents",
-    "Joseph Burgess and Thankful Snow"
-   ],
-   [
-    "Mayflower ancestry",
-    "Constance Hopkins and Stephen Hopkins"
-   ]
-  ],
-  "sources": [
-   "kingsleygenealogy",
-   "salmonprofile",
-   "salmon1743",
-   "nathan1744",
-   "mayflowerpatriots",
-   "hopkins5"
-  ],
-  "spouse": "salmon",
-  "places": [
-   "windham",
-   "cape-cod"
-  ],
-  "parents": [
-   "josephburgess",
-   "thankfulsnow"
-  ],
-  "parentLead": false
- },
- {
-  "id": "ezra",
-  "name": "Ezra Kingsley",
-  "dates": "1698–1759 (death reported)",
-  "branch": "k",
-  "status": "Documented",
-  "bio": "The Rehoboth vital record gives his birth on December 10, 1698 to John Kingsley and Sarah. The Windham register records his son Salmon’s birth on September 27, 1723, naming Ezra and Elizabeth as parents. The two records provide independent links between generations. Published sources give April 8, 1759 as Ezra’s death; the reported 1733 death may relate to another Ezra and needs direct verification.",
-  "facts": [
-   [
-    "Birth",
-    "December 10, 1698 · Rehoboth, Massachusetts"
-   ],
-   [
-    "Marriage",
-    "December 31, 1719 (reported)"
-   ],
-   [
-    "Son",
-    "Salmon, born September 27, 1723 · Windham"
-   ],
-   [
-    "Death",
-    "April 8, 1759 (reported; original needed)"
-   ]
-  ],
-  "sources": [
-   "kingsleygenealogy",
-   "panejoyce",
-   "ezra1698",
-   "salmon1723",
-   "sarah1686"
-  ],
-  "parents": [
-   "johnk",
-   "sarahsabin"
-  ],
-  "parentLead": false,
-  "spouse": "elizabethwright",
-  "places": [
-   "windham",
-   "rehoboth"
-  ]
- },
- {
-  "id": "elizabethwright",
-  "name": "Elizabeth Wight / Wright Kingsley",
-  "dates": "c. 1700–1735 (reported)",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "The Windham record of Salmon’s 1723 birth identifies his mother as Elizabeth and his father as Ezra Kingsley. The maiden name appears as Wight, Wright or White in different compiled genealogies; the marriage record remains needed.",
-  "facts": [
-   [
-    "Marriage",
-    "December 31, 1719 (reported)"
-   ],
-   [
-    "Death",
-    "March 19, 1735 · Windham (reported)"
-   ]
-  ],
-  "sources": [
-   "kingsleygenealogy",
-   "salmon1723"
-  ],
-  "spouse": "ezra",
-  "places": [
-   "windham"
-  ]
- },
- {
-  "id": "johnk",
-  "name": "John Kingsley",
-  "dates": "1665–1732/33",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "His marriage to Sarah Saben on July 1, 1686 is recorded in Rehoboth town records, and the 1698 birth record of Ezra names John and Sarah as parents. The 1882 Sabin genealogy links Sarah to Samuel Sabin and Mary Billington. A published genealogy citing the Rehoboth birth record identifies Eldad and Mehitable as John’s parents; the original birth image still needs verification.",
-  "facts": [
-   [
-    "Birth",
-    "May 6, 1665 · Rehoboth, Massachusetts"
-   ],
-   [
-    "Marriage",
-    "July 1, 1686 · Sarah Sabin"
-   ],
-   [
-    "Death",
-    "Windham, Connecticut · date varies in compilations"
-   ],
-   [
-    "Father and mother",
-    "Eldad and Mehitable, supported by reported 1665 birth and original 1679 probate"
-   ]
-  ],
-  "sources": [
-   "panejoyce",
-   "kingsleygenealogy",
-   "sarah1686",
-   "ezra1698",
-   "sabin1882",
-   "john1665",
-   "eldadwill1679"
-  ],
-  "parents": [
-   "eldad",
-   "mehitable"
-  ],
-  "parentLead": false,
-  "spouse": "sarahsabin",
-  "places": [
-   "windham",
-   "rehoboth"
-  ],
-  "stories": [
-   {
-    "title": "The 1679 probate breakthrough",
-    "text": "Eldad’s original will names his wife Mehitable and son John, who was still under age, fitting the reported 1665 Rehoboth birth entry (the original birth image has not yet been independently inspected). It directs property to Mehitable and then to John. The record directly supports the father-son link; further corroboration with the later Windham records remains useful.",
+  },
+  {
+    "id": "ursula",
+    "name": "Ursula Ruop",
+    "dates": "c. 1680–c. 1744",
+    "branch": "k",
+    "status": "Strongly supported · parish excerpt",
+    "bio": "The photographed Ötisheim marriage register of 6 November 1703 names Ursula, daughter of the deceased local citizen and gravedigger Jacob Ruop, and Johannes, son of deceased Conrad of Dußlingen. Their 1705 twins’ baptism names both parents. Specialist research links the family to the 1717 emigrants to Virginia.",
+    "facts": [
+      [
+        "Marriage",
+        "6 November 1703 · reproduced original register"
+      ],
+      [
+        "Father",
+        "Jacob Ruop · named in reproduced marriage record"
+      ]
+    ],
     "sources": [
-     "eldadwill1679",
-     "john1665"
-    ]
-   }
-  ]
- },
- {
-  "id": "sarahsabin",
-  "name": "Sarah Sabin Kingsley",
-  "dates": "1667–1708/09 (reported)",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "The 1882 Sabin genealogy explicitly identifies Sarah, born August 10, 1667, as the daughter of Samuel Sabin and Mary Billington and records her marriage to John Kingsley. The Mayflower Society independently lists Sarah among this couple’s children. The Rehoboth town marriage index confirms July 1, 1686, and the recorded birth of Ezra in 1698 names father John and mother Sarah. These sources distinguish Sarah from another woman with the same name and support the Kingsley–Billington connection.",
-  "facts": [
-   [
-    "Birth",
-    "August 10, 1667 · Rehoboth"
-   ],
-   [
-    "Marriage",
-    "July 1, 1686"
-   ],
-   [
-    "Death",
-    "March 9, 1708/09 · Windham (reported)"
-   ]
-  ],
-  "sources": [
-   "panejoyce",
-   "kingsleygenealogy",
-   "billington",
-   "sabin1882",
-   "sarah1686",
-   "ezra1698"
-  ],
-  "parents": [
-   "samuelsabin",
-   "marybillington"
-  ],
-  "parentLead": false,
-  "spouse": "johnk",
-  "places": [
-   "windham",
-   "rehoboth"
-  ],
-  "note": "The early lineage is well supported; the complete descent to the modern Kingsleys still needs documentary review at the nineteenth-century generation. The official Silver Books should be checked for formal certification."
- },
- {
-  "id": "eldad",
-  "name": "Eldad Kingsley",
-  "dates": "c. 1638–1679",
-  "branch": "k",
-  "status": "Documented person · paternal link",
-  "bio": "Founding member of the Baptist church organized at Rehoboth in 1663. In 1667 the colonial court under Governor Thomas Prence ordered the group to stop meeting there, and it moved to Swansea. His father John’s 1677 will identifies him explicitly. Eldad’s own 1679 will names his wife Mehitable and son John, directly reinforcing the early Kingsley genealogy.",
-  "facts": [
-   [
-    "Home",
-    "Rehoboth, Massachusetts (compiled records)"
-   ],
-   [
-    "Religion",
-    "Baptist · founding church member, 1663"
-   ],
-   [
-    "Probate",
-    "1679 will names wife Mehitable and son John"
-   ]
-  ],
-  "sources": [
-   "panejoyce",
-   "johnwill1677",
-   "eldadwill1679",
-   "swanseabaptist",
-   "baptist1667",
-   "kingsleyhousenom",
-   "janeprenceparents"
-  ],
-  "spouse": "mehitable",
-  "places": [
-   "rehoboth",
-   "kingsley-house",
-   "swansea-baptist"
-  ],
-  "parents": [
-   "johnkimmigrant"
-  ],
-  "parentLead": false,
-  "stories": [
-   {
-    "title": "Religious freedom and colonial enforcement",
-    "text": "The Plymouth court fined three church leaders and ordered everyone connected with the Rehoboth Baptist meeting to stop. Eldad was associated with this congregation as an original member, but the court order does not identify him individually as fined. Governor Thomas Prence, on a different proposed ancestral branch, presided.",
+      "johannes",
+      "otisheimarchion",
+      "dusslingenarchion",
+      "germannanote70",
+      "germanMarriage1703",
+      "germanTwins1705"
+    ],
+    "spouse": "johannes",
+    "places": [
+      "oetisheim",
+      "germanna",
+      "hebron-church"
+    ],
+    "parents": [
+      "hansjacobruop"
+    ],
+    "parentLead": false
+  },
+  {
+    "id": "conrad",
+    "name": "Conrad Breyel",
+    "dates": "1652–1703",
+    "branch": "k",
+    "status": "Strongly supported · parish excerpt",
+    "bio": "The Dußlingen burial entry dated October 8, 1703, reproduced in a 1992 parish-record study, describes Conrad as a citizen and farmer, not explicitly a miller. He suffered a broken back after a fall involving a crabapple tree and survived five days. Johannes’s 1679 baptism names Conrad and Margaretha. A 1652 baptism extract identifies his parents Martin and Anna, and the 1678 marriage extract names his father Martin. The earlier entries still need original image verification.",
+    "facts": [
+      [
+        "Work",
+        "Citizen and farmer — 1703 burial record; family mill association reported separately"
+      ],
+      [
+        "Baptism",
+        "12 December 1652 · derivative parish extract"
+      ],
+      [
+        "Marriage",
+        "16 August 1678 · parish extract"
+      ],
+      [
+        "Burial",
+        "8 October 1703 · reproduced parish excerpt"
+      ]
+    ],
     "sources": [
-     "swanseabaptist",
-     "baptist1667",
-     "janeprenceparents"
+      "conrad",
+      "dusslingenarchion",
+      "germannanote70",
+      "germanBurial1703",
+      "germanBaptism1679",
+      "germanEarlyBaptism1652",
+      "germanEarlyMarriage"
+    ],
+    "spouse": "margaretha",
+    "parents": [
+      "martin",
+      "annadurr"
+    ],
+    "parentLead": true,
+    "places": [
+      "dusslingen"
+    ],
+    "stories": [
+      {
+        "title": "An unusually descriptive burial entry",
+        "text": "The manuscript excerpt names Conrad Breyel and describes a fall involving a crabapple tree and a broken back. It records that he survived five days and was eight weeks short of 51. His son Johannes married 29 days after this entry. The 1992 publication shows the handwriting and discusses the translation.",
+        "sources": [
+          "germanBurial1703",
+          "germanBaptism1679",
+          "germanEarlyBaptism1652",
+          "germanEarlyMarriage"
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "id": "mehitable",
-  "name": "Mehitable Mowry Kingsley",
-  "dates": "c. 1644–after 1685",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "Mehitable married Eldad Kingsley in 1662 and later married Timothy Brooks. A 1685 Providence deed, as cited in published genealogies, identifies Roger Mowry as her father and Eldad as her previous husband. Her parents lived in Salem before the witch trials and later in Rhode Island. Compiled records identify her as the mother of John Kingsley; an original birth image is still sought.",
-  "facts": [
-   [
-    "Home region",
-    "New England"
-   ],
-   [
-    "First marriage",
-    "9 May 1662 · Providence, Rhode Island"
-   ],
-   [
-    "Second marriage",
-    "Timothy Brooks, by 1680/81"
-   ]
-  ],
-  "sources": [
-   "panejoyce",
-   "mowry1685",
-   "mowry1900",
-   "mowrymigration",
-   "john1665",
-   "eldadwill1679",
-   "johnwill1677"
-  ],
-  "spouse": "eldad",
-  "places": [
-   "rehoboth"
-  ],
-  "parents": [
-   "rogermowry",
-   "maryjohnson"
-  ],
-  "parentLead": true
- },
- {
-  "id": "samuelsabin",
-  "name": "Samuel Sabin",
-  "dates": "c. 1640–1699",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Samuel married Mary Billington in Rehoboth. The Mayflower Society lists six children, including Sarah. The 1882 Sabin genealogy identifies their Sarah as the wife of John Kingsly, with an exact marriage date matching the town register.",
-  "facts": [
-   [
-    "Marriage",
-    "January 20, 1663/64 · Rehoboth"
-   ],
-   [
-    "Death",
-    "September 23, 1699 (compiled)"
-   ]
-  ],
-  "sources": [
-   "billington",
-   "panejoyce",
-   "sabin1882",
-   "sarah1686"
-  ],
-  "spouse": "marybillington",
-  "places": [
-   "rehoboth"
-  ]
- },
- {
-  "id": "marybillington",
-  "name": "Mary Billington Sabin",
-  "dates": "c. 1640–after 1717",
-  "branch": "k",
-  "status": "Documented",
-  "bio": "A second-generation resident of Plymouth Colony, and daughter of Mayflower passenger Francis Billington and Christian Penn. Her marriage to Samuel Sabin and their daughter Sarah are included in the Mayflower Society’s passenger genealogy. The 1882 Sabin genealogy specifically connects their daughter Sarah to John Kingsley, allowing the later Kingsley lineage to be followed through recorded births.",
-  "facts": [
-   [
-    "Birth",
-    "Probably Plymouth, c. 1640"
-   ],
-   [
-    "Marriage",
-    "January 20, 1663/64 · Rehoboth"
-   ],
-   [
-    "Death",
-    "After June 28, 1717"
-   ]
-  ],
-  "sources": [
-   "billington",
-   "panejoyce",
-   "sabin1882",
-   "sarah1686"
-  ],
-  "parents": [
-   "francis",
-   "christianpenn"
-  ],
-  "parentLead": false,
-  "spouse": "samuelsabin",
-  "places": [
-   "rehoboth",
-   "plymouth"
-  ]
- },
- {
-  "id": "francis",
-  "name": "Francis Billington",
-  "dates": "c. 1606–1684",
-  "branch": "k",
-  "status": "Documented",
-  "bio": "Francis sailed on the Mayflower in 1620 with his parents and elder brother. An English manor survey of 1650 identifies him as the son of John Billington and living in New England, providing independent evidence of the relationship. He married Christian Penn Eaton, widow of Mayflower passenger Francis Eaton, in Plymouth in July 1634. Their daughter Mary married Samuel Sabin. The nearby freshwater pond Billington Sea preserves the family name.",
-  "facts": [
-   [
-    "Birth",
-    "c. 1606–1609 · England"
-   ],
-   [
-    "Voyage",
-    "Mayflower, 1620"
-   ],
-   [
-    "Marriage",
-    "July 1634 · Plymouth"
-   ],
-   [
-    "Death",
-    "December 3, 1684 · Middleborough, Massachusetts"
-   ]
-  ],
-  "sources": [
-   "billington",
-   "billingtonamerican",
-   "billingtonmuseum",
-   "billingtonrecords"
-  ],
-  "parents": [
-   "johnbillington",
-   "elinor"
-  ],
-  "parentLead": false,
-  "spouse": "christianpenn",
-  "places": [
-   "plymouth",
-   "billington-sea",
-   "middleboro"
-  ],
-  "note": "The Mayflower passenger and early family relationships are documented. Descent through the later Kingsley generations is strongly supported, not a completed lineage society application."
- },
- {
-  "id": "christianpenn",
-  "name": "Christian Penn Eaton Billington",
-  "dates": "17th century",
-  "branch": "k",
-  "status": "Documented",
-  "bio": "Christian married Francis Billington in 1634 after the death of her first husband Francis Eaton, a Mayflower passenger. The Mayflower Society names Mary as a child of this marriage.",
-  "facts": [
-   [
-    "Marriage",
-    "June 1634 · Plymouth"
-   ],
-   [
-    "Daughter",
-    "Mary Billington Sabin"
-   ]
-  ],
-  "sources": [
-   "billington",
-   "billingtonamerican",
-   "billingtonmuseum",
-   "pennland"
-  ],
-  "spouse": "francis",
-  "places": [
-   "plymouth"
-  ],
-  "stories": [
-   {
-    "title": "Land and an independent identity",
-    "text": "Christian arrived aboard the Anne in 1623. She married Francis Eaton before marrying Francis Billington after Eaton died. Her own history is supported by Mayflower scholarship; there is no established kinship with William Penn, founder of Pennsylvania, and the shared surname alone cannot prove it.",
+  },
+  {
+    "id": "margaretha",
+    "name": "Margaretha Schelling",
+    "dates": "1658–unknown",
+    "branch": "k",
+    "status": "Strongly supported · parish excerpt",
+    "bio": "The 1679 baptism facsimile names Margaretha as Johannes’s mother. A derivative marriage entry identifies Conrad’s bride Margaretha Shelling as the daughter of Hans. A published parish-based genealogy identifies her parents as Johannes Schelling and Agnes Dürr and reports baptism 18 January 1658. The earlier original image remains to be checked.",
+    "facts": [
+      [
+        "Baptism",
+        "18 January 1658 · publication reports parish entry"
+      ],
+      [
+        "Marriage",
+        "16 August 1678 · register extract"
+      ]
+    ],
     "sources": [
-     "pennland",
-     "billington"
-    ]
-   }
-  ]
- },
- {
-  "id": "johnbillington",
-  "name": "John Billington",
-  "dates": "c. 1580–1630",
-  "branch": "k",
-  "status": "Documented",
-  "bio": "John Billington sailed to Plymouth in 1620 with his wife Elinor and sons John and Francis and signed the Mayflower Compact. Possibly from Lincolnshire, England, he was not one of the Leiden Separatists. In 1630 he killed fellow colonist John Newcomen after an earlier dispute, was convicted of intentional murder and hanged at Plymouth — the colony’s first execution.",
-  "facts": [
-   [
-    "Voyage",
-    "Mayflower, 1620 · Compact signer"
-   ],
-   [
-    "Spouse",
-    "Elinor / Ellen"
-   ],
-   [
-    "Land",
-    "Three acres in the 1623 division"
-   ],
-   [
-    "Victim",
-    "John Newcomen"
-   ],
-   [
-    "Execution",
-    "Hanging, September 1630 · Plymouth"
-   ]
-  ],
-  "sources": [
-   "billington",
-   "billingtonamerican",
-   "billingtonmuseum",
-   "billingtonrecords"
-  ],
-  "spouse": "elinor",
-  "places": [
-   "plymouth"
-  ],
-  "stories": [
-   {
-    "title": "An outsider in early Plymouth",
-    "text": "Billington repeatedly clashed with colonial leaders. In March 1621 he was disciplined for disobeying the captain; he apologized and was released. He supported a challenge to Governor William Bradford’s leadership in 1624. Bradford’s correspondence records a strongly unfavorable opinion of him by 1625. The Billingtons received land in 1623 and shared in the 1627 cattle division.",
+      "conrad",
+      "germanBaptism1679",
+      "germanEarlyMarriage",
+      "germanSchelling"
+    ],
+    "spouse": "conrad",
+    "places": [
+      "dusslingen"
+    ],
+    "parents": [
+      "hansschelling",
+      "agnesdurr"
+    ],
+    "parentLead": true
+  },
+  {
+    "id": "martin",
+    "name": "Martin Breyel",
+    "dates": "1622–1691",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Named in the derivative marriage extract of 27 October 1646 as son of Hans, marrying Anna Dürr, daughter of Conrad. The derivative baptism extract for 12 December 1652 identifies Martin and Anna as Conrad’s parents; other entries associate Martin with milling. The full original German images for those events are not yet inspected.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ],
+      [
+        "Work",
+        "Miller (reported parish research)"
+      ],
+      [
+        "Marriage",
+        "27 October 1646 · derivative parish extract"
+      ]
+    ],
     "sources": [
-     "billingtonmuseum",
-     "billingtonrecords"
+      "martin",
+      "hans",
+      "dusslingenarchion",
+      "germanEarlyMarriage",
+      "germanEarlyBaptism1652"
+    ],
+    "spouse": "annadurr",
+    "parents": [
+      "hans"
+    ],
+    "parentLead": true,
+    "places": [
+      "dusslingen"
     ]
-   },
-   {
-    "title": "John Newcomen’s killing and the 1630 trial",
-    "text": "Bradford’s history identifies Newcomen, records an earlier quarrel and states that Newcomen died from a gunshot. A grand jury and trial jury found Billington guilty. Colony leaders consulted John Winthrop and others in Massachusetts Bay, who agreed on the death sentence. He was hanged in September 1630. The exact origin of the quarrel is not established: later accounts offer differing stories, and Thomas Morton, a critic of Plymouth’s leadership, portrayed Billington more sympathetically. The verdict and execution are documented, but the precise motive and details of the quarrel should not be treated as fact.",
+  },
+  {
+    "id": "annadurr",
+    "name": "Anna Dürr",
+    "dates": "1617–1682",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "The 1646 marriage-register extract identifies Anna Dürr as Conrad Dürr’s daughter and Martin Breyal’s bride. Their son Conrad is recorded in a 1652 baptism extract. The original images for these earlier dates are not yet inspected.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ],
+      [
+        "Marriage",
+        "27 October 1646 · recorded in parish extract"
+      ]
+    ],
     "sources": [
-     "billingtonrecords",
-     "billingtonmuseum",
-     "billingtonamerican"
-    ]
-   },
-   {
-    "title": "His surviving family",
-    "text": "His eldest son John died before him. Elinor and Francis survived; Elinor remarried in 1638. In 1651 Bradford recorded that Francis had married and had eight children. The proposed modern descent is through Francis, his daughter Mary and her daughter Sarah Sabin.",
+      "martin",
+      "germanEarlyMarriage",
+      "germanEarlyBaptism1652"
+    ],
+    "spouse": "martin",
+    "places": [
+      "dusslingen"
+    ],
+    "parents": [
+      "conraddurr"
+    ],
+    "parentLead": true
+  },
+  {
+    "id": "hans",
+    "name": "Hans Breyel",
+    "dates": "Died c. 1635",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "The derivative Dußlingen marriage extracts identify Martin Breigal as the son of Hans in 1646; other marriages name Hans as father. His own birth date and the identity of Martin’s mother have not been established. Further research requires the original parish folio.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ]
+    ],
     "sources": [
-     "billingtonamerican",
-     "billington",
-     "sabin1882"
+      "hans",
+      "dusslingenarchion",
+      "germanEarlyMarriage"
+    ],
+    "places": [
+      "dusslingen"
     ]
-   }
-  ]
- },
- {
-  "id": "elinor",
-  "name": "Elinor (Ellen) Billington",
-  "dates": "died after 1642/43",
-  "branch": "k",
-  "status": "Documented",
-  "bio": "Elinor sailed on the Mayflower with her husband John and their sons John and Francis. She later remarried Gregory Armstrong. Her birthplace and maiden name remain unknown; a Plymouth deed records her in 1642/43. The family remained in Plymouth after John’s execution. In 1638 she remarried Gregory Armstrong; a deed documents her in 1642/43.",
-  "facts": [
-   [
-    "Voyage",
-    "Mayflower, 1620"
-   ],
-   [
-    "Known residence",
-    "Plymouth Colony"
-   ],
-   [
-    "Maiden name",
-    "Unknown"
-   ]
-  ],
-  "sources": [
-   "billington",
-   "billingtonamerican",
-   "billingtonmuseum",
-   "billingtonrecords"
-  ],
-  "spouse": "johnbillington",
-  "places": [
-   "plymouth"
-  ]
- },
- {
-  "id": "rogermowry",
-  "name": "Roger Mowry",
-  "dates": "c. 1610–1666/67",
-  "branch": "k",
-  "status": "Documented person · ancestry lead",
-  "bio": "Early New England immigrant associated with Plymouth, Salem and Providence. Church baptisms record children of Roger and Mary in Salem in the 1630s and 1640s. A 1700 deposition recalls land he sold to Emanuel Downing west of Salem, in the vicinity of modern Danvers according to a 1900 genealogy. He died decades before the Salem witch trials. There is no evidence that he participated in them.",
-  "facts": [
-   [
-    "Salem connection",
-    "Church records and historic land testimony"
-   ],
-   [
-    "Later residence",
-    "Providence, Rhode Island"
-   ],
-   [
-    "Death",
-    "5 January 1666/67 · Providence"
-   ],
-   [
-    "Occupation and civic service",
-    "Tavernkeeper; constable and surveyor (published records)"
-   ]
-  ],
-  "sources": [
-   "mowry1900",
-   "mowry1685",
-   "mowrymigration",
-   "mowrytavern",
-   "mowryfamily"
-  ],
-  "spouse": "maryjohnson",
-  "places": [
-   "salem-mowry",
-   "mowry-tavern"
-  ],
-  "stories": [
-   {
-    "title": "A tavern at the center of Providence",
-    "text": "Mowry’s establishment served more than drink: it was a gathering place for civic, religious and judicial life. The building survived into the twentieth century before demolition in 1900. His English birthplace is unresolved.",
+  },
+  {
+    "id": "jamesbl",
+    "name": "James H. Blanton",
+    "dates": "1844–1919",
+    "branch": "b",
+    "status": "Strongly supported",
+    "bio": "His original 1919 death certificate, no. 26136, identifies John Blanton and Sally Simpson as his parents. The 1850 census lists Kentucky-born James, 5, in the household of Tennessee-born John N. Blanton, 29, and Sarah Blanton, 26. In 1860 James is 15 with John N., 40, and siblings of matching names and ages. A woman named Patsey appears instead of Sarah; the reason is not known. The 1880 census names his wife Lear and son William A., who may be William Benjamin.",
+    "facts": [
+      [
+        "Birth",
+        "December 25, 1844 · Kentucky (certificate; age slightly inconsistent)"
+      ],
+      [
+        "Death",
+        "September 4, 1919 · Magoffin County, Kentucky"
+      ],
+      [
+        "Occupation",
+        "Farmer"
+      ],
+      [
+        "Parents",
+        "John Blanton and Sally Simpson — original death certificate"
+      ],
+      [
+        "1880 household",
+        "James H., Lear, and son William A. (nine years old)"
+      ]
+    ],
     "sources": [
-     "mowrytavern",
-     "mowryfamily"
-    ]
-   }
-  ]
- },
- {
-  "id": "maryjohnson",
-  "name": "Mary Johnson Mowry",
-  "dates": "17th century–1679",
-  "branch": "k",
-  "status": "Documented person · ancestry lead",
-  "bio": "Wife of Roger Mowry, named alongside him in Salem church baptism records. After Roger’s death she married John Kingsley of Rehoboth, according to the 1900 Mowry genealogy. She was buried in January 1679 before the witch trials. The proposed descent is through daughter Mehitable.",
-  "facts": [
-   [
-    "First spouse",
-    "Roger Mowry"
-   ],
-   [
-    "Burial",
-    "29 January 1679 · Rehoboth"
-   ]
-  ],
-  "sources": [
-   "mowry1900",
-   "mowrymigration",
-   "mowry1685",
-   "johnsonheath",
-   "mowryfamily",
-   "johnwill1677",
-   "eldadwill1679"
-  ],
-  "spouse": "rogermowry",
-  "places": [
-   "salem-mowry",
-   "rehoboth",
-   "mowry-tavern"
-  ],
-  "parents": [
-   "johnjohnsoneng",
-   "maryheath"
-  ],
-  "parentLead": true,
-  "stories": [
-   {
-    "title": "The blended Kingsley and Mowry households",
-    "text": "After tavernkeeper Roger Mowry died, Mary married John Kingsley. Her daughter Mehitable was married to John’s son Eldad. John’s will names wife Mary and son Eldad, and Eldad’s names wife Mehitable. Mary was John’s later wife, not the biological mother of Eldad.",
+      "williamtree",
+      "marthatree",
+      "jamesbl",
+      "jamescert",
+      "james1850",
+      "james1860",
+      "william1880"
+    ],
+    "spouse": "lear",
+    "parents": [
+      "newton",
+      "sarahsimpson"
+    ],
+    "parentLead": false,
+    "note": "The census gives John N. a Tennessee birthplace, while the death certificate reports Kentucky for James’s father; independently verify John’s earlier records and middle name. The link from James to William Benjamin remains provisional."
+  },
+  {
+    "id": "lear",
+    "name": "Lear Anna Hensley",
+    "dates": "1846–1907",
+    "branch": "b",
+    "status": "Strongly supported",
+    "bio": "The 1880 census identifies Lear Blanton, age 33, as a member of James H. Blanton’s household and mother of William A. Blanton, age nine. Her maiden name Hensley and her proposed parents need original marriage or vital record documentation.",
+    "facts": [
+      [
+        "1880 residence",
+        "Magoffin County, Kentucky"
+      ],
+      [
+        "Age in 1880",
+        "33"
+      ],
+      [
+        "Recorded son",
+        "William A. Blanton (age nine; possible William Benjamin)"
+      ]
+    ],
     "sources": [
-     "mowryfamily",
-     "johnwill1677",
-     "eldadwill1679"
-    ]
-   }
-  ]
- },
- {
-  "id": "josephburgess",
-  "name": "Joseph Burgess",
-  "dates": "1701/02–after 1757",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Born in Yarmouth, Massachusetts, Joseph married Thankful Snow at Eastham on April 11, 1723. Their daughter Lydia married Salmon Kingsley.",
-  "facts": [
-   [
-    "Birth",
-    "26 February 1701/02 · Yarmouth"
-   ],
-   [
-    "Marriage",
-    "11 April 1723 · Eastham"
-   ],
-   [
-    "Parents",
-    "Joseph Burgess and Thomasine Bangs (heritage society)"
-   ]
-  ],
-  "sources": [
-   "hopkins5",
-   "mayflowerpatriots"
-  ],
-  "spouse": "thankfulsnow",
-  "places": [
-   "cape-cod"
-  ]
- },
- {
-  "id": "thankfulsnow",
-  "name": "Thankful Snow Burgess",
-  "dates": "1701/02–after 1755",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Daughter of Nicholas Snow and Lydia Shaw of Cape Cod. The published heritage genealogy identifies her as a fourth-generation descendant of Stephen Hopkins and the mother of Lydia Burgess.",
-  "facts": [
-   [
-    "Birth",
-    "7 February 1701/02 · Harwich"
-   ],
-   [
-    "Marriage",
-    "11 April 1723 · Joseph Burgess"
-   ],
-   [
-    "Parents",
-    "Nicholas Snow and Lydia Shaw"
-   ]
-  ],
-  "sources": [
-   "hopkins4",
-   "hopkins5",
-   "mayflowerpatriots"
-  ],
-  "parents": [
-   "nicholassnowjr",
-   "lydiashaw"
-  ],
-  "spouse": "josephburgess",
-  "places": [
-   "cape-cod"
-  ]
- },
- {
-  "id": "nicholassnowjr",
-  "name": "Nicholas Snow",
-  "dates": "1663–1751/54",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Son of Mark Snow and Jane Prence; born in Eastham, he married Lydia Shaw and was father of Thankful Snow. His family later lived in Rochester, Massachusetts.",
-  "facts": [
-   [
-    "Birth",
-    "6 December 1663 · Eastham"
-   ],
-   [
-    "Marriage",
-    "4 April 1689 · Lydia Shaw"
-   ],
-   [
-    "Death",
-    "1751–1754 · Rochester"
-   ]
-  ],
-  "sources": [
-   "hopkins3",
-   "hopkins4",
-   "hopkins5"
-  ],
-  "parents": [
-   "marksnow",
-   "janeprence"
-  ],
-  "spouse": "lydiashaw",
-  "places": [
-   "cape-cod"
-  ]
- },
- {
-  "id": "lydiashaw",
-  "name": "Lydia Shaw Snow",
-  "dates": "c. 1670–1712 (reported)",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Daughter of Jonathan Shaw and Phoebe Watson, she married Nicholas Snow in 1689; their daughter Thankful continued the Mayflower descendant line.",
-  "facts": [
-   [
-    "Marriage",
-    "4 April 1689"
-   ],
-   [
-    "Parents",
-    "Jonathan Shaw and Phoebe Watson (heritage genealogy)"
-   ]
-  ],
-  "sources": [
-   "hopkins4",
-   "hopkins5"
-  ],
-  "spouse": "nicholassnowjr",
-  "places": [
-   "cape-cod"
-  ]
- },
- {
-  "id": "marksnow",
-  "name": "Mark Snow",
-  "dates": "1628–1694",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Son of Constance Hopkins, a Mayflower passenger, and Nicholas Snow. Mark married first Ann Cooke and later Jane Prence. Their son Nicholas is the next generation in the proposed line.",
-  "facts": [
-   [
-    "Birth",
-    "9 May 1628 · Plymouth or Eastham"
-   ],
-   [
-    "Marriage",
-    "2 January 1660 · Jane Prence"
-   ],
-   [
-    "Death",
-    "November 1694 · Eastham"
-   ]
-  ],
-  "sources": [
-   "hopkins",
-   "hopkins3",
-   "hopkins4"
-  ],
-  "parents": [
-   "nicholassnowsr",
-   "constancehopkins"
-  ],
-  "spouse": "janeprence",
-  "places": [
-   "cape-cod"
-  ]
- },
- {
-  "id": "janeprence",
-  "name": "Jane Prence Snow",
-  "dates": "1637–1712",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Daughter of Plymouth Colony governor Thomas Prence and Mary Collier. Jane was Mark Snow’s second wife, and mother of Nicholas Snow. Thomas Prence’s earlier wife was a different woman; this does not by itself make Jane a Brewster descendant.",
-  "facts": [
-   [
-    "Birth",
-    "1 November 1637 · Duxbury"
-   ],
-   [
-    "Marriage",
-    "2 January 1660 · Mark Snow"
-   ],
-   [
-    "Death",
-    "28 May 1712 · Duxbury"
-   ]
-  ],
-  "sources": [
-   "hopkins3",
-   "hopkins4",
-   "janeprenceparents"
-  ],
-  "spouse": "marksnow",
-  "places": [
-   "cape-cod"
-  ],
-  "parents": [
-   "thomasprence",
-   "marycollier"
-  ],
-  "parentLead": false
- },
- {
-  "id": "nicholassnowsr",
-  "name": "Nicholas Snow",
-  "dates": "c. 1600–1676",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Early Plymouth colonist who married Mayflower passenger Constance Hopkins around 1626. The couple had twelve children, including Mark Snow. Nicholas arrived after the Mayflower, not aboard it.",
-  "facts": [
-   [
-    "Marriage",
-    "c. 1626 · Plymouth"
-   ],
-   [
-    "Son",
-    "Mark Snow"
-   ]
-  ],
-  "sources": [
-   "hopkins",
-   "hopkins3"
-  ],
-  "spouse": "constancehopkins",
-  "places": [
-   "plymouth",
-   "cape-cod"
-  ]
- },
- {
-  "id": "constancehopkins",
-  "name": "Constance Hopkins Snow",
-  "dates": "1606–1677",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Crossed the Atlantic on the Mayflower in 1620 with her father Stephen, stepmother Elizabeth and siblings. About 14 years old on the voyage, she later married Nicholas Snow and settled in Eastham. Her son Mark’s descendants include Lydia Burgess Kingsley.",
-  "facts": [
-   [
-    "Baptism",
-    "11 May 1606 · Hursley, Hampshire, England"
-   ],
-   [
-    "Voyage",
-    "Mayflower, 1620"
-   ],
-   [
-    "Marriage",
-    "c. 1626 · Nicholas Snow"
-   ],
-   [
-    "Death",
-    "October 1677 · Eastham"
-   ]
-  ],
-  "sources": [
-   "hopkins",
-   "hopkins3",
-   "mayflowerpatriots"
-  ],
-  "parents": [
-   "stephenhopkins",
-   "marykent"
-  ],
-  "spouse": "nicholassnowsr",
-  "places": [
-   "hopkins-hursley",
-   "plymouth",
-   "cape-cod"
-  ]
- },
- {
-  "id": "stephenhopkins",
-  "name": "Stephen Hopkins",
-  "dates": "1581–1644",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "One of the rare men with experience in both the first permanent English settlement in Virginia and the Plymouth Colony. In 1609, while traveling to Virginia on the Sea Venture, his ship was wrecked off Bermuda. He challenged the authority of the expedition’s leaders, was sentenced to death for mutiny and then pardoned. He survived the ordeal, reached Jamestown and later returned to England. In 1620 he sailed with his family on the Mayflower, signed its Compact, and helped the Plymouth colonists communicate with Indigenous people. His household received Samoset and Squanto. Later records also document legal disputes and fines. His daughter Constance is the next generation of this line.",
-  "facts": [
-   [
-    "Baptism",
-    "April 1581 · Upper Clatford, Hampshire"
-   ],
-   [
-    "Earlier voyage",
-    "Sea Venture, 1609 · Bermuda and Jamestown"
-   ],
-   [
-    "Voyage",
-    "Mayflower, 1620 · Compact signer"
-   ],
-   [
-    "First wife",
-    "Mary Kent"
-   ],
-   [
-    "Second wife",
-    "Elizabeth Fisher (not Constance’s mother)"
-   ],
-   [
-    "Death",
-    "Between June and July 1644 · Plymouth"
-   ],
-   [
-    "Occupation and service",
-    "Shopkeeper, minister’s clerk, tavernkeeper, colonial assistant"
-   ]
-  ],
-  "sources": [
-   "hopkins",
-   "folgerhopkins",
-   "mayflowerpatriots",
-   "hopkinsengarchives",
-   "hopkinsengstudy",
-   "hopkinsprofileofficial",
-   "hopkinsindigenous"
-  ],
-  "spouse": "marykent",
-  "places": [
-   "hopkins-clatford",
-   "bermuda-seaventure",
-   "jamestown",
-   "plymouth",
-   "norman-court",
-   "pokanoket"
-  ],
-  "stories": [
-   {
-    "title": "A shipwreck that may have inspired Shakespeare",
-    "text": "The wreck of the Sea Venture and the story of Stephen’s attempted rebellion have been linked by some scholars to The Tempest. The literary connection is plausible but not conclusively established. The shipwreck, his near-execution and pardon, and his later Mayflower passage are documented.",
+      "marthatree",
+      "hensley",
+      "william1880"
+    ],
+    "spouse": "jamesbl",
+    "parents": [
+      "stephen",
+      "maryhoward"
+    ],
+    "parentLead": true
+  },
+  {
+    "id": "newton",
+    "name": "John Newton Blanton",
+    "dates": "1817–1900 (lead)",
+    "branch": "b",
+    "status": "Strongly supported",
+    "bio": "John N. Blanton appears in the 1850 and 1860 census indexes, born in Tennessee, with James in his household. James’s 1919 death certificate names John Blanton as his father. The middle name Newton, proposed parents James D. Blanton and Margaret Trimm, and precise dates still need independent proof.",
+    "facts": [
+      [
+        "1850 census",
+        "Age 29 · Tennessee-born"
+      ],
+      [
+        "1860 census",
+        "Age 40 · Tennessee-born"
+      ],
+      [
+        "Son",
+        "James H. Blanton — corroborated by census and death certificate"
+      ]
+    ],
     "sources": [
-     "hopkins",
-     "folgerhopkins"
-    ]
-   },
-   {
-    "title": "Diplomacy and the Wampanoag alliance",
-    "text": "Stephen helped host Samoset and Tisquantum and joined Edward Winslow on a diplomatic journey to Ousamequin (Massasoit) with Indigenous assistance in 1621. This reflected mutual strategic interests, not European discovery of an empty country. Wampanoag communities had their own political structures.",
+      "jamesbl",
+      "newton",
+      "james1850",
+      "james1860",
+      "jamescert"
+    ],
+    "spouse": "sarahsimpson",
+    "parents": [
+      "jamesd",
+      "margarettrimm"
+    ],
+    "parentLead": true
+  },
+  {
+    "id": "sarahsimpson",
+    "name": "Sarah “Sally” Simpson",
+    "dates": "Born c. 1827",
+    "branch": "b",
+    "status": "Strongly supported",
+    "bio": "James H. Blanton’s 1919 death certificate names his mother as Sally Simpson. The 1850 census records Sarah Blanton, age 26, in John N. Blanton’s household with James, age five. The 1860 household lists Patsey instead of Sarah; no assumption is made about death or remarriage.",
+    "facts": [
+      [
+        "1850 census",
+        "Age 26, born in Kentucky"
+      ],
+      [
+        "Son",
+        "James H. Blanton — death certificate names Sally Simpson"
+      ]
+    ],
     "sources": [
-     "hopkinsprofileofficial",
-     "hopkinsindigenous"
-    ]
-   },
-   {
-    "title": "Public office, indenture and court convictions",
-    "text": "Two indentured servants, Edward Doty and Edward Leister, traveled with the Hopkins household. Indenture was a form of bound labor distinct from hereditary chattel slavery. Stephen held public office, yet court fines followed a violent dispute with John Tisdale and repeated violations involving drink and excessive charges. The evidence reveals a complex person beyond the Mayflower story.",
+      "jamesbl",
+      "newton",
+      "james1850",
+      "jamescert"
+    ],
+    "spouse": "newton"
+  },
+  {
+    "id": "jamesd",
+    "name": "James D. Blanton",
+    "dates": "Early 1800s",
+    "branch": "b",
+    "status": "Research lead",
+    "bio": "Proposed father of John Newton Blanton, based on a contributed tree. No established link to the bourbon family.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ]
+    ],
     "sources": [
-     "hopkinsprofileofficial"
-    ]
-   }
-  ],
-  "parents": [
-   "johnhopkinseng",
-   "elizabethwilliams"
-  ],
-  "parentLead": false
- },
- {
-  "id": "marykent",
-  "name": "Mary Kent Hopkins",
-  "dates": "c. 1580s–before 1616",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Stephen Hopkins’ first wife and mother of Constance. She remained in England with their children when Stephen sailed for Virginia in 1609 and died before his return. She did not travel on the Mayflower.",
-  "facts": [
-   [
-    "Marriage",
-    "Before May 1604"
-   ],
-   [
-    "Daughter",
-    "Constance Hopkins, baptized 1606"
-   ]
-  ],
-  "sources": [
-   "hopkins",
-   "hopkinsengstudy",
-   "hopkinsengarchives"
-  ],
-  "spouse": "stephenhopkins",
-  "places": [
-   "hopkins-hursley"
-  ],
-  "stories": [
-   {
-    "title": "A Hampshire shopkeeper",
-    "text": "Research on Mary’s 1613 probate inventory indicates that she and Stephen had operated a shop. He was away in Virginia, and the inventory described her as a widow; historians suggest he was presumed dead. Her own work and property records illuminate a life that otherwise often receives only a maiden name.",
+      "newton"
+    ],
+    "spouse": "margarettrimm"
+  },
+  {
+    "id": "margarettrimm",
+    "name": "Margaret Trimm",
+    "dates": "Early 1800s",
+    "branch": "b",
+    "status": "Research lead",
+    "bio": "Proposed mother of John Newton Blanton. Surname variants and original records need review.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ]
+    ],
     "sources": [
-     "hopkinsengstudy",
-     "hopkinsengarchives"
-    ]
-   }
-  ]
- },
- {
-  "id": "samueljenkins",
-  "name": "Samuel H. Jenkins",
-  "dates": "Born c. 1822–1827 · died c. 1890 (reported)",
-  "branch": "b",
-  "status": "Strongly supported · earlier ancestry lead",
-  "spouse": "americajenkins",
-  "bio": "An eastern Kentucky farmer, Samuel H. Jenkins married America Adkins in Morgan County on August 31, 1848. In 1850 they were enumerated next to John M. and Sarah Adkins. His real estate was valued at $300. The 1860 and 1870 censuses identify him in the same household as Amanda and her siblings; by 1870 his real estate was valued at $600, with $200 personal property. In 1880 he was 58, born Virginia, and reported his father was born North Carolina and mother Virginia. The 1850 census instead reports Kentucky and a younger age. Son John’s 1928 death certificate corroborates Samuel’s name and Virginia birthplace. The commonly reported full middle name Henry and birth/death dates remain to be confirmed.",
-  "facts": [
-   [
-    "Birth",
-    "c. 1822–1827 (ages vary); Virginia in 1860, 1870 and 1880; Kentucky in 1850"
-   ],
-   [
-    "Occupation",
-    "Farmer"
-   ],
-   [
-    "Household",
-    "Samuel, America, Amanda S., Maranda S., Benjamin F., William and Pietta Whitt"
-   ],
-   [
-    "Name",
-    "Samuel Henry is reported in a contributed tree; middle name unverified"
-   ],
-   [
-    "Marriage",
-    "August 31, 1848 · Morgan County, Kentucky (original register)"
-   ],
-   [
-    "Property",
-    "1850: $300 real estate; 1870: $600 real estate and $200 personal estate"
-   ],
-   [
-    "Parents’ birthplaces",
-    "Father North Carolina; mother Virginia (1880 census)"
-   ]
-  ],
-  "sources": [
-   "amanda1860",
-   "amanda1880",
-   "amandatree",
-   "jenkinsmarriage1848",
-   "jenkins1850",
-   "jenkins1870",
-   "jenkins1880",
-   "johnjenkins1928",
-   "henryjenkinslead"
-  ],
-  "note": "The 1848 marriage and census series establish this person’s identity and his strong relationship to Amanda. The earlier proposed parents Henry B. Jenkins Jr. and Sarah Peters are not linked by a verified record; leave that connection unproven.",
-  "places": [
-   "morgan-county",
-   "elliott-county"
-  ]
- },
- {
-  "id": "americajenkins",
-  "name": "America V. Adkins Jenkins",
-  "dates": "Born c. 1827 · after 1880",
-  "branch": "b",
-  "status": "Strongly supported · earlier ancestry lead",
-  "spouse": "samueljenkins",
-  "bio": "America Adkins married Samuel H. Jenkins in Morgan County on August 31, 1848, as certified in the original marriage register. In 1850 the young couple were next to John M. and Sarah Adkins, strongly supporting the proposal that these neighbors were America’s parents. She appears in the 1860 household with Amanda at age seven, and the 1870 household lists Amanda at nineteen (wife’s name indexed as Emerine). The 1880 census records America V., 53, born Kentucky, with both parents born Kentucky. Her son John’s 1928 death certificate independently confirms her maiden name. Her exact birthplace and death date are not verified.",
-  "facts": [
-   [
-    "Birth",
-    "c. 1827 · Kentucky (1860 census)"
-   ],
-   [
-    "Maiden name",
-    "Adkins — confirmed by 1848 original marriage and son’s 1928 death certificate"
-   ],
-   [
-    "Marriage",
-    "August 31, 1848 · Morgan County, Kentucky (confirmed)"
-   ],
-   [
-    "Parents’ birthplaces",
-    "Both Kentucky, according to 1880 census; John M. Adkins recorded Virginia-born in 1850, a discrepancy"
-   ]
-  ],
-  "sources": [
-   "amanda1860",
-   "amanda1880",
-   "amandatree",
-   "jenkinsmarriage1848",
-   "jenkins1850",
-   "jenkins1870",
-   "jenkins1880",
-   "johnjenkins1928",
-   "johnadkins1823",
-   "johnadkinstree"
-  ],
-  "note": "John and Sarah are compelling candidate parents because of the 1850 census proximity and compiled records, but the 1880 census says America’s father was born Kentucky, while John was recorded Virginia-born in 1850. This conflict and lack of explicit kinship mean the relationship remains proposed.",
-  "places": [
-   "morgan-county",
-   "elliott-county"
-  ],
-  "parents": [
-   "johnmadkins",
-   "sarahadkins"
-  ],
-  "parentLead": true,
-  "stories": [
-   {
-    "title": "A new marriage record solves a date conflict",
-    "text": "The original Morgan County register distinguishes the August license entry from the marriage certification on August 31, 1848. The 1850 census shows the couple next to John and Sarah Adkins, while the 1928 certificate of their son reaffirms America’s maiden name.",
+      "newton"
+    ],
+    "spouse": "jamesd"
+  },
+  {
+    "id": "stephen",
+    "name": "Stephen Hensley",
+    "dates": "1826–1893",
+    "branch": "b",
+    "status": "Research lead",
+    "bio": "Proposed father of Lear Anna Hensley. A compiled profile cites the 1850 census and 1846 Morgan County marriage.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ]
+    ],
     "sources": [
-     "jenkinsmarriage1848",
-     "jenkins1850",
-     "johnjenkins1928"
-    ]
-   }
-  ]
- },
- {
-  "id": "johnmadkins",
-  "name": "John M. Adkins",
-  "dates": "c. 1806–1865 (death reported)",
-  "branch": "b",
-  "status": "Research lead · candidate parent",
-  "spouse": "sarahadkins",
-  "bio": "Virginia-born farmer John M. Adkins, age 44, was recorded in 1850 with Sarah, 43, and a large family, immediately next to Samuel H. and America Jenkins. His property was valued at $1,500. A Pike County marriage return records John Adkins marrying Sary Adkins August 14, 1823. Compiled genealogy places America among their children and proposes Thomas Adkins and Olivia Morgan as John’s parents. An older woman whose name looks like Olivia Adkins, aged 70, appears in a nearby Adkins household in the 1850 census; that is a lead, not proven parentage.",
-  "facts": [
-   [
-    "Birth",
-    "c. 1806 · Virginia (1850 census)"
-   ],
-   [
-    "Occupation",
-    "Farmer"
-   ],
-   [
-    "Property",
-    "$1,500 real estate in 1850"
-   ],
-   [
-    "Possible marriage",
-    "August 14, 1823 · Pike County to Sary Adkins"
-   ],
-   [
-    "Possible parents",
-    "Thomas Adkins and Olivia Morgan (unverified compiled genealogy)"
-   ],
-   [
-    "Death",
-    "1865 in Morgan County (compiled; original pending)"
-   ]
-  ],
-  "note": "The relationship to America is strongly suggested by proximity and submitted family history, not an explicit record. America’s 1880 report of a Kentucky-born father conflicts with John’s Virginia birthplace.",
-  "places": [
-   "morgan-county",
-   "pike-county"
-  ],
-  "sources": [
-   "jenkins1850",
-   "johnadkins1823",
-   "johnadkinstree",
-   "jenkins1880"
-  ]
- },
- {
-  "id": "sarahadkins",
-  "name": "Sarah “Sary” Adkins",
-  "dates": "Born c. 1807 · died c. 1852 (reported)",
-  "branch": "b",
-  "status": "Research lead · candidate parent",
-  "spouse": "johnmadkins",
-  "bio": "Sarah Adkins, 43 and Kentucky-born, appears in the 1850 household of John M. Adkins, next to the young Jenkins couple. The original 1823 Pike County marriage return names John Adkins and Sary Adkins. The same maiden and married surname is explicitly recorded. A compiled Adkins genealogy proposes that America is their daughter.",
-  "facts": [
-   [
-    "Birth",
-    "c. 1807 · Kentucky (1850 census)"
-   ],
-   [
-    "Possible marriage",
-    "August 14, 1823 · Pike County, John Adkins and Sary Adkins"
-   ],
-   [
-    "Residence",
-    "Morgan County, Kentucky (1850)"
-   ],
-   [
-    "Death",
-    "c. 1852 reported; original not yet obtained"
-   ]
-  ],
-  "note": "The 1823 return corroborates the names and surname, but a direct record naming America as their daughter is still sought.",
-  "places": [
-   "morgan-county",
-   "pike-county"
-  ],
-  "sources": [
-   "jenkins1850",
-   "johnadkins1823",
-   "johnadkinstree"
-  ]
- },
- {
-  "id": "reubenlong",
-  "name": "Reuben Long",
-  "dates": "c. 1730–1791/92",
-  "branch": "k",
-  "status": "Research lead · patriot candidate",
-  "bio": "Culpeper County, Virginia landholder proposed as Mary “Polly” Harrison Long’s father. A published will abstract names his wife Mary and daughter Polly, wife of John Nash. Compiled histories cite patriotic material support for the Culpeper Battalion and DAR National Number 154379. The 1783 tax list is reported to list 16 enslaved people under Reuben; the original list and will remain to be inspected. He must not be confused with the younger Reuben Long who obtained a Continental service pension.",
-  "facts": [
-   [
-    "Residence",
-    "Culpeper County, Virginia"
-   ],
-   [
-    "Will",
-    "December 29, 1791; proved June 18, 1792 (published abstract)"
-   ],
-   [
-    "Patriotic service",
-    "Straw supplied to Culpeper Battalion, reported; DAR application reference 154379"
-   ],
-   [
-    "Slavery",
-    "16 enslaved people reported in 1783 tax list; original sought"
-   ]
-  ],
-  "sources": [
-   "longhistory",
-   "longwillabstract",
-   "nashmetts"
-  ],
-  "spouse": "maryharrison",
-  "places": [
-   "culpeper"
-  ],
-  "note": "Exact military service and current DAR patriot identification not independently verified."
- },
- {
-  "id": "maryharrison",
-  "name": "Mary Harrison Long",
-  "dates": "18th century",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "Proposed mother of Polly Harrison Long Nash and wife of Reuben Long, identified in the published 1791 will abstract and Long family history. Original probate records still needed.",
-  "facts": [
-   [
-    "Spouse",
-    "Reuben Long (published will abstract)"
-   ],
-   [
-    "Daughter",
-    "Polly Harrison Long Nash (proposed)"
-   ]
-  ],
-  "sources": [
-   "longhistory",
-   "longwillabstract"
-  ],
-  "spouse": "reubenlong",
-  "places": [
-   "culpeper"
-  ]
- },
- {
-  "id": "johnkimmigrant",
-  "name": "John Kingsley (immigrant)",
-  "dates": "17th century–1678",
-  "branch": "k",
-  "status": "Documented person",
-  "bio": "An early English immigrant, established at Dorchester and later at Rehoboth. He signed the Dorchester church covenant in 1636. In 1676 his appeal to Connecticut described suffering, hunger and exploitation during the colonial war. His 1677 will names wife Mary and son Eldad. His exact English birthplace remains unknown.",
-  "facts": [
-   [
-    "Faith",
-    "Dorchester church covenant signatory, 1636"
-   ],
-   [
-    "Document",
-    "1676 appeal for food relief"
-   ],
-   [
-    "Probate",
-    "1677 will names son Eldad"
-   ],
-   [
-    "English origin",
-    "Not established"
-   ]
-  ],
-  "sources": [
-   "dorchester1636",
-   "johnletter1676",
-   "connecticutrelief",
-   "johnwill1677",
-   "kingsleyhouse",
-   "kingsleyhousenom",
-   "awashonks1671"
-  ],
-  "spouse": "maryjohnson",
-  "places": [
-   "rehoboth",
-   "kingsley-house"
-  ],
-  "stories": [
-   {
-    "title": "In his own words: hunger and relief",
-    "text": "His 1676 letter denounces fellow colonists taking advantage of desperate people, asks for food and calls for organized distribution through a church deacon. It also calls Indigenous enemies “wolfish heathen,” language that reflected his religious worldview and dehumanized Native people. The letter records real civilian suffering, but must be read alongside Indigenous accounts of dispossession and resistance. His appeal includes the words “Now misery cales for mersey” and “O new ingle., when wilt thou leave opresing”. Spelling follows the published transcript.",
+      "hensley"
+    ],
+    "spouse": "maryhoward",
+    "parents": [
+      "isaac",
+      "rebecca"
+    ],
+    "parentLead": true
+  },
+  {
+    "id": "maryhoward",
+    "name": "Mary Ann Howard",
+    "dates": "1829–1870",
+    "branch": "b",
+    "status": "Research lead",
+    "bio": "Proposed mother of Lear, married Stephen Hensley in 1846 according to the indexed record.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ]
+    ],
     "sources": [
-     "johnletter1676",
-     "connecticutrelief",
-     "awashonks1671"
-    ]
-   }
-  ]
- },
- {
-  "id": "thomasprence",
-  "name": "Governor Thomas Prence",
-  "dates": "c. 1600–1673",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Immigrated aboard the Fortune in 1621 and rose from modest English origins to become a leading Plymouth official. He took part in a trade monopoly involving Indigenous peoples and a Kennebec River trading partnership. As governor, he presided over religious restrictions and increasingly coercive colonial policies toward Indigenous neighbors. He died before King Philip’s War.",
-  "facts": [
-   [
-    "English father",
-    "Thomas Prence, Lechlade carriage maker"
-   ],
-   [
-    "Migration",
-    "Fortune, 1621"
-   ],
-   [
-    "Public service",
-    "Assistant or governor, 1632–1673"
-   ],
-   [
-    "Trade",
-    "Colonial undertaker; Kennebec trade partnership"
-   ],
-   [
-    "Daughter",
-    "Jane Prence, with second wife Mary Collier"
-   ]
-  ],
-  "sources": [
-   "prenceodnb",
-   "janeprenceparents",
-   "prencequakers",
-   "baptist1667",
-   "awashonks1671",
-   "plymouthgovernance",
-   "wabanaki",
-   "plymouthwitch",
-   "swanseabaptist"
-  ],
-  "parents": [
-   "thomasprencesr"
-  ],
-  "parentLead": true,
-  "spouse": "marycollier",
-  "places": [
-   "plymouth",
-   "cape-cod",
-   "lechlade",
-   "kennebec-trade"
-  ],
-  "stories": [
-   {
-    "title": "Quaker persecution and the Baptist case",
-    "text": "Colonial officials imposed penalties on religious dissenters. Prence’s court ordered the suppression of the Rehoboth Baptist meetings in 1667, including the congregation Eldad Kingsley helped found. Quakers endured fines, physical punishment and confiscation; royal intervention in 1661 checked the persecution. Prence’s authority and the colony’s institutions both mattered.",
+      "hensley"
+    ],
+    "spouse": "stephen"
+  },
+  {
+    "id": "isaac",
+    "name": "Isaac Hensley",
+    "dates": "Born c. 1795",
+    "branch": "b",
+    "status": "Research lead",
+    "bio": "Proposed father of Stephen according to a contributed genealogy.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ]
+    ],
     "sources": [
-     "prencequakers",
-     "baptist1667",
-     "swanseabaptist"
-    ]
-   },
-   {
-    "title": "Awashonks speaks for her people",
-    "text": "In 1671 the Sakonnet Wampanoag leader Awashonks wrote to Prence. She sought to protect her community’s authority and negotiate Plymouth’s jurisdiction in the face of colonial pressure. The letter is a surviving Indigenous political voice, not simply a footnote to the governor’s biography. He died in 1673 before the war that followed.",
+      "hensley"
+    ],
+    "spouse": "rebecca"
+  },
+  {
+    "id": "rebecca",
+    "name": "Rebecca Crum",
+    "dates": "Born c. 1801",
+    "branch": "b",
+    "status": "Research lead",
+    "bio": "Proposed mother of Stephen according to a contributed genealogy.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ]
+    ],
     "sources": [
-     "awashonks1671",
-     "plymouthgovernance"
-    ]
-   },
-   {
-    "title": "A Plymouth witchcraft accusation — not Salem",
-    "text": "In 1661, during his administration, Goodwife Holmes was accused of witchcraft; the accuser was found liable for false allegations. The case did not establish a personal role for Prence, and was decades before the Salem trials.",
+      "hensley"
+    ],
+    "spouse": "isaac"
+  },
+  {
+    "id": "johnsr",
+    "name": "John Phipps",
+    "dates": "Born c. 1802",
+    "branch": "b",
+    "status": "Research lead",
+    "bio": "Proposed father of John Martin Phipps. Reportedly married Cynthia Howard in Morgan County on January 24, 1825; check original marriage and census records.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ]
+    ],
     "sources": [
-     "plymouthwitch"
-    ]
-   }
-  ]
- },
- {
-  "id": "marycollier",
-  "name": "Mary Collier Prence",
-  "dates": "Baptized 1612 · 17th century",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "English-born daughter of Plymouth merchant and assistant William Collier. She married Thomas Prence in 1635, after his first wife Patience Brewster died. Jane Prence, the mother of Nicholas Snow Jr., belonged to this second marriage; no descent from William Brewster follows through Jane.",
-  "facts": [
-   [
-    "Baptism",
-    "18 February 1612 · St. Olave, Southwark (reported register)"
-   ],
-   [
-    "Marriage",
-    "1 April 1635 · Thomas Prence"
-   ],
-   [
-    "Daughter",
-    "Jane Prence"
-   ]
-  ],
-  "sources": [
-   "janeprenceparents",
-   "marycolliereng",
-   "colliermerchant"
-  ],
-  "parents": [
-   "williamcollier",
-   "janeclark"
-  ],
-  "parentLead": true,
-  "spouse": "thomasprence",
-  "places": [
-   "st-olave-southwark"
-  ]
- },
- {
-  "id": "thomasprencesr",
-  "name": "Thomas Prence Sr.",
-  "dates": "Died c. 1630",
-  "branch": "k",
-  "status": "Strongly supported · English records lead",
-  "bio": "A carriage maker associated with Lechlade in Gloucestershire. Oxford Dictionary of National Biography identifies him as the father of the colonial governor. His own parents and precise life dates remain unresolved.",
-  "facts": [
-   [
-    "Trade",
-    "Carriage maker"
-   ],
-   [
-    "Location",
-    "Lechlade, Gloucestershire, England"
-   ]
-  ],
-  "sources": [
-   "prenceodnb"
-  ],
-  "places": [
-   "lechlade"
-  ]
- },
- {
-  "id": "williamcollier",
-  "name": "William Collier",
-  "dates": "c. 1585–c. 1671",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "An English merchant and Plymouth investor who emigrated to New England and served as a colonial magistrate. English guild and parish records are cited in research on his marriage and trade. As an assistant he participated in proceedings that punished Quakers in 1658.",
-  "facts": [
-   [
-    "Trade",
-    "Merchant; London grocers’ guild records cited"
-   ],
-   [
-    "Marriage",
-    "16 May 1611 · St. Olave, Southwark (reported)"
-   ],
-   [
-    "Civic office",
-    "Plymouth Colony assistant"
-   ],
-   [
-    "Religious repression",
-    "Named in 1658 court proceedings"
-   ]
-  ],
-  "sources": [
-   "colliermerchant",
-   "marycolliereng",
-   "collier1658",
-   "collier1658dec"
-  ],
-  "spouse": "janeclark",
-  "places": [
-   "plymouth",
-   "st-olave-southwark"
-  ],
-  "stories": [
-   {
-    "title": "Magistrate and religious restrictions",
-    "text": "The published 1658 proceedings place Collier among court assistants when punishments associated with Quaker gatherings were ordered. That demonstrates institutional participation; the records reviewed do not establish which particular penalties he advocated or administered.",
+      "phippsparents",
+      "phipps"
+    ],
+    "spouse": "cynthia"
+  },
+  {
+    "id": "cynthia",
+    "name": "Cynthia Howard",
+    "dates": "19th century",
+    "branch": "b",
+    "status": "Research lead",
+    "bio": "Proposed mother of John Martin Phipps. The earlier lineage must be verified through primary sources.",
+    "facts": [
+      [
+        "Evidence",
+        "Original records cited but not yet independently verified"
+      ]
+    ],
     "sources": [
-     "collier1658",
-     "collier1658dec"
+      "phippsparents",
+      "phipps"
+    ],
+    "spouse": "johnsr"
+  },
+  {
+    "id": "nathan",
+    "name": "Nathan Kingsley",
+    "dates": "c. 1743–1822",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "A Connecticut-born settler of Wyalusing, Pennsylvania, and Revolutionary-era militia lieutenant. Historical accounts describe wartime family displacement and captivity; he eventually returned to his property. In 1787 he became one of Luzerne County’s early judges. His 1790 resignation explained the travel hardships, insufficient compensation and need to care for his farm. The Windham birth register names Salmon and Lydia. An 1884 biography of the Pennsylvania judge identifies Salmon as his father, supporting the identification of the Connecticut child with the later judge. The old records’ double-year date is January 23, 1744/45; some histories give 1743. The Mayflower Society’s October 2025 patriot genealogy names him as a descendant of both John Billington and Stephen Hopkins, and the SAR research index independently identifies Wareham as his child. Wareham’s own 1835 sworn declaration identifies Nathan as his father and two witness affidavits corroborate it.",
+    "facts": [
+      [
+        "Birth",
+        "January 23, 1744/45 · Windham, Connecticut (old-style dating; later history gives 1743)"
+      ],
+      [
+        "Public service",
+        "Luzerne County judge, commissioned 1787; resigned 1790"
+      ],
+      [
+        "Residence",
+        "Wyalusing, Pennsylvania; later Ohio"
+      ],
+      [
+        "Death",
+        "1822 (reported)"
+      ],
+      [
+        "Mayflower lines",
+        "John Billington and Stephen Hopkins — Mayflower Society published genealogy"
+      ],
+      [
+        "SAR patriot ID",
+        "P-330991 · DAR A065077"
+      ],
+      [
+        "DAR ancestor number",
+        "A065077 · published Mayflower Society patriot list"
+      ],
+      [
+        "Historic DAR application",
+        "National no. 70498, Lineage Book 71:180–181 (Ohio History Connection reference)"
+      ]
+    ],
+    "sources": [
+      "bradford",
+      "nathanhistory",
+      "nathanbench",
+      "kingsleygenealogy",
+      "nathan1744",
+      "heverly1913",
+      "mayflowerpatriots",
+      "sarnathan",
+      "warehampension",
+      "warehamwitness",
+      "luzernegrantor46",
+      "darcriteria",
+      "darchapterkingsley",
+      "darnathan70498",
+      "dargrs",
+      "nathanSpringfield",
+      "susquehanna344"
+    ],
+    "parents": [
+      "salmon",
+      "lydiaburgess"
+    ],
+    "parentLead": false,
+    "spouse": "roccelana",
+    "stories": [
+      {
+        "title": "Farm, land and public service",
+        "text": "County histories describe Nathan’s early property in the Susquehanna valley and his postwar return to Wyalusing, where he held town lots 34 and 35 and operated a distillery. The account mentions a historic house that survived into 1878. The precise modern parcel and present-day condition are unresolved. The early county deed index records Nathan Kingsley transactions, including Springfield parcels. The original deeds still need examination to distinguish namesakes and locate the property.",
+        "sources": [
+          "bradford",
+          "nathanhistory",
+          "nathanbench",
+          "luzernegrantor46"
+        ]
+      },
+      {
+        "title": "Captivity and the return to Wyalusing",
+        "text": "During the Revolutionary War, Nathan was captured and taken to Fort Niagara. His family took refuge with the Slocums near Wilkes-Barre. A later raid killed his older son Nathan and carried away young Wareham and Frances Slocum. Nathan escaped captivity and eventually reunited with his wife and surviving son; Frances remained with the Indigenous community and later became known as Maconaquah. The historical accounts record the experiences of a family in a violent frontier conflict, while the exact chronology varies by source.",
+        "sources": [
+          "sarnathan",
+          "bradford"
+        ]
+      },
+      {
+        "title": "Daughters of the American Revolution",
+        "text": "Nathan and his father Salmon Sr. are established patriot leads; both are named by a DAR chapter and have published DAR ancestor numbers. A current membership applicant must document each parent–child relationship, including Chester’s link to Wareham. Service itself has strong evidence; proof of this particular descendant line is not yet complete. The DAR database was temporarily unavailable when searched.",
+        "sources": [
+          "darcriteria",
+          "darchapterkingsley",
+          "darnathan70498",
+          "dargrs",
+          "mayflowerpatriots",
+          "warehamwitness"
+        ]
+      },
+      {
+        "title": "A township grant under Connecticut title",
+        "text": "The published 1878 history transcribes a grant confirmation naming Nathan among several proprietors of Springfield, surveyed in 1777. The tract encompassed 16,000 acres in and around Wyalusing; the number refers to the entire township, not a personal estate. The Connecticut land claims overlapped Pennsylvania’s jurisdiction and displaced Indigenous peoples.",
+        "sources": [
+          "nathanSpringfield",
+          "susquehanna344"
+        ]
+      }
+    ],
+    "places": [
+      "wyalusing",
+      "windham"
+    ],
+    "note": "The 2025 Mayflower patriot compilation also lists a 1772 marriage to Mary Thacher, but this may be a same-name conflation: the county histories report Roccelana alive through the late Revolutionary period. That second marriage is unresolved."
+  },
+  {
+    "id": "roccelana",
+    "name": "Roccelana Wareham Kingsley",
+    "dates": "18th century",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Nathan Kingsley’s wife and Wareham’s mother, named in the county history. The Revolutionary period separated and displaced members of her family. She ultimately returned to Wyalusing, where the county history says she died; the date was already unknown in 1878.",
+    "facts": [
+      [
+        "Spouse",
+        "Nathan Kingsley"
+      ],
+      [
+        "Home",
+        "Wyalusing, Bradford County, Pennsylvania"
+      ],
+      [
+        "Death",
+        "Date unknown"
+      ]
+    ],
+    "sources": [
+      "bradford",
+      "nathanhistory"
+    ],
+    "spouse": "nathan",
+    "places": [
+      "wyalusing"
     ]
-   }
-  ]
- },
- {
-  "id": "janeclark",
-  "name": "Jane Clark Collier",
-  "dates": "17th century",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "Reported wife of William Collier and mother of Mary. Their 1611 marriage is cited in English parish research. Original parish entry and maiden-name linkage remain to be independently checked.",
-  "facts": [
-   [
-    "Marriage",
-    "16 May 1611 · St. Olave, Southwark (reported)"
-   ]
-  ],
-  "sources": [
-   "colliermerchant",
-   "marycolliereng"
-  ],
-  "spouse": "williamcollier",
-  "places": [
-   "st-olave-southwark"
-  ]
- },
- {
-  "id": "johnhopkinseng",
-  "name": "John Hopkins of Upper Clatford",
-  "dates": "16th century",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Father of Stephen Hopkins, identified in scholarly Hampshire parish research and the Mayflower Society profile. He had children by first wife Agnes Borrowe and second wife Elizabeth Williams. The Hampshire Archives identifies the Hopkins and Williams families with farming at Norman Court.",
-  "facts": [
-   [
-    "Son",
-    "Stephen, baptized 30 April 1581"
-   ],
-   [
-    "Work context",
-    "Farming families at Norman Court"
-   ]
-  ],
-  "sources": [
-   "hopkinsengarchives",
-   "hopkinsengstudy",
-   "hopkinsprofileofficial"
-  ],
-  "spouse": "elizabethwilliams",
-  "places": [
-   "norman-court",
-   "hopkins-clatford"
-  ]
- },
- {
-  "id": "elizabethwilliams",
-  "name": "Elizabeth Williams Hopkins",
-  "dates": "16th century",
-  "branch": "k",
-  "status": "Strongly supported",
-  "bio": "Stephen Hopkins’s mother according to Christensen’s English parish research and the General Society of Mayflower Descendants. The Williams and Hopkins families were associated with farming at Norman Court in Upper Clatford. Her parents have not yet been established here.",
-  "facts": [
-   [
-    "Son",
-    "Stephen Hopkins"
-   ],
-   [
-    "English location",
-    "Upper Clatford, Hampshire"
-   ]
-  ],
-  "sources": [
-   "hopkinsengarchives",
-   "hopkinsengstudy",
-   "hopkinsprofileofficial"
-  ],
-  "spouse": "johnhopkinseng",
-  "places": [
-   "norman-court",
-   "hopkins-clatford"
-  ]
- },
- {
-  "id": "johnjohnsoneng",
-  "name": "Capt. John Johnson",
-  "dates": "c. 1588–1659",
-  "branch": "k",
-  "status": "Strongly supported · English records lead",
-  "bio": "English emigrant and colonial quartermaster, associated with the 1613 marriage of John Johnson and Mary Heath in Ware, Hertfordshire. The Mowry family research identifies him as the father of Mary Johnson. More direct parish and probate evidence should be checked.",
-  "facts": [
-   [
-    "Marriage",
-    "1613 · Ware, Hertfordshire (reported)"
-   ],
-   [
-    "Occupation",
-    "Quartermaster / colonial service (reported)"
-   ]
-  ],
-  "sources": [
-   "johnsonheath",
-   "mowryfamily"
-  ],
-  "spouse": "maryheath",
-  "places": [
-   "ware-hertfordshire"
-  ]
- },
- {
-  "id": "maryheath",
-  "name": "Mary Heath Johnson",
-  "dates": "1590s–1629 (reported)",
-  "branch": "k",
-  "status": "Research lead",
-  "bio": "Reported first wife of John Johnson and mother of Mary Johnson Mowry. Their Ware marriage and English origins are supported by published research; original parish entries remain to be independently examined.",
-  "facts": [
-   [
-    "Marriage",
-    "1613 · Ware, Hertfordshire (reported)"
-   ]
-  ],
-  "sources": [
-   "johnsonheath",
-   "mowryfamily"
-  ],
-  "spouse": "johnjohnsoneng",
-  "places": [
-   "ware-hertfordshire"
-  ]
- },
- {
-  "id": "hansjacobruop",
-  "name": "Hans Jacob Ruop",
-  "dates": "17th century",
-  "branch": "k",
-  "status": "Research lead · German parish citation",
-  "bio": "Reported father of Ursula Ruop. Historic Germanna’s summary of Stephen Broyles’s German parish research identifies him as a gravedigger when Ursula married Johannes Breyel in Ötisheim in 1703. This unusual occupation provides a useful clue for the church books and local employment records. The original parish entry has not yet been independently inspected.",
-  "facts": [
-   [
-    "Occupation",
-    "Gravedigger"
-   ],
-   [
-    "Daughter",
-    "Ursula Ruop, married November 6, 1703"
-   ],
-   [
-    "Place",
-    "Ötisheim, Württemberg"
-   ]
-  ],
-  "sources": [
-   "germannanote70",
-   "otisheimarchion"
-  ],
-  "places": [
-   "oetisheim"
-  ]
- }
+  },
+  {
+    "id": "salmon",
+    "name": "Salmon Kingsley",
+    "dates": "1723–1813 (reported)",
+    "branch": "k",
+    "status": "Documented",
+    "bio": "Windham’s vital record index names Ezra and Elizabeth as parents of Salmon, born September 27, 1723. The marriage register records Salmon and Lydia Burgee (also written Burgess) on January 24, 1743. Their son Nathan’s birth is recorded January 23, 1744/45. An 1884 biography of Judge Nathan Kingsley independently names Salmon as his father. The DAR chapter patriot list names him as a Connecticut soldier and provider of patriotic service; the Mayflower Society lists A065211 and cites Connecticut military records. Nathan’s own service offers a shorter proposed application line.",
+    "facts": [
+      [
+        "Birth",
+        "September 27, 1723 · Windham, Connecticut"
+      ],
+      [
+        "Marriage",
+        "January 24, 1743 · Lydia Burgee/Burgess"
+      ],
+      [
+        "Son",
+        "Nathan Kingsley, January 23, 1744/45"
+      ],
+      [
+        "Death",
+        "February 17, 1813 · Urbana, New York (reported)"
+      ],
+      [
+        "Revolutionary service",
+        "DAR A065211; Connecticut patriot in Mayflower Society genealogy"
+      ]
+    ],
+    "sources": [
+      "kingsleygenealogy",
+      "nathanbench",
+      "salmonprofile",
+      "salmon1723",
+      "salmon1743",
+      "nathan1744",
+      "mayflowerpatriots",
+      "darchapterkingsley",
+      "darcriteria",
+      "dargrs"
+    ],
+    "parents": [
+      "ezra",
+      "elizabethwright"
+    ],
+    "parentLead": false,
+    "spouse": "lydiaburgess",
+    "places": [
+      "windham"
+    ]
+  },
+  {
+    "id": "lydiaburgess",
+    "name": "Lydia Burgess Kingsley",
+    "dates": "c. 1724–1811 (reported)",
+    "branch": "k",
+    "status": "Documented",
+    "bio": "The Windham marriage register records Lydia Burgee and Salmon Kingsley in 1743. Nathan’s 1744/45 birth record names Lydia and Salmon as his parents. Her maiden surname is written as Burgess in many compiled genealogies. The Mayflower Society specifically identifies her parents as Joseph Burgess and Thankful Snow and traces her through the Snow family to Constance and Stephen Hopkins, both passengers in 1620.",
+    "facts": [
+      [
+        "Marriage",
+        "January 24, 1743 · Windham"
+      ],
+      [
+        "Son",
+        "Nathan Kingsley, January 23, 1744/45"
+      ],
+      [
+        "Birth",
+        "18 April 1724 · Yarmouth, Massachusetts (society genealogy)"
+      ],
+      [
+        "Parents",
+        "Joseph Burgess and Thankful Snow"
+      ],
+      [
+        "Mayflower ancestry",
+        "Constance Hopkins and Stephen Hopkins"
+      ]
+    ],
+    "sources": [
+      "kingsleygenealogy",
+      "salmonprofile",
+      "salmon1743",
+      "nathan1744",
+      "mayflowerpatriots",
+      "hopkins5"
+    ],
+    "spouse": "salmon",
+    "places": [
+      "windham",
+      "cape-cod"
+    ],
+    "parents": [
+      "josephburgess",
+      "thankfulsnow"
+    ],
+    "parentLead": false
+  },
+  {
+    "id": "ezra",
+    "name": "Ezra Kingsley",
+    "dates": "1698–1759 (death reported)",
+    "branch": "k",
+    "status": "Documented",
+    "bio": "The Rehoboth vital record gives his birth on December 10, 1698 to John Kingsley and Sarah. The Windham register records his son Salmon’s birth on September 27, 1723, naming Ezra and Elizabeth as parents. The two records provide independent links between generations. Published sources give April 8, 1759 as Ezra’s death; the reported 1733 death may relate to another Ezra and needs direct verification.",
+    "facts": [
+      [
+        "Birth",
+        "December 10, 1698 · Rehoboth, Massachusetts"
+      ],
+      [
+        "Marriage",
+        "December 31, 1719 (reported)"
+      ],
+      [
+        "Son",
+        "Salmon, born September 27, 1723 · Windham"
+      ],
+      [
+        "Death",
+        "April 8, 1759 (reported; original needed)"
+      ]
+    ],
+    "sources": [
+      "kingsleygenealogy",
+      "panejoyce",
+      "ezra1698",
+      "salmon1723",
+      "sarah1686"
+    ],
+    "parents": [
+      "johnk",
+      "sarahsabin"
+    ],
+    "parentLead": false,
+    "spouse": "elizabethwright",
+    "places": [
+      "windham",
+      "rehoboth"
+    ]
+  },
+  {
+    "id": "elizabethwright",
+    "name": "Elizabeth Wight / Wright Kingsley",
+    "dates": "c. 1700–1735 (reported)",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "The Windham record of Salmon’s 1723 birth identifies his mother as Elizabeth and his father as Ezra Kingsley. The maiden name appears as Wight, Wright or White in different compiled genealogies; the marriage record remains needed.",
+    "facts": [
+      [
+        "Marriage",
+        "December 31, 1719 (reported)"
+      ],
+      [
+        "Death",
+        "March 19, 1735 · Windham (reported)"
+      ]
+    ],
+    "sources": [
+      "kingsleygenealogy",
+      "salmon1723"
+    ],
+    "spouse": "ezra",
+    "places": [
+      "windham"
+    ]
+  },
+  {
+    "id": "johnk",
+    "name": "John Kingsley",
+    "dates": "1665–1732/33",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "His marriage to Sarah Saben on July 1, 1686 is recorded in Rehoboth town records, and the 1698 birth record of Ezra names John and Sarah as parents. The 1882 Sabin genealogy links Sarah to Samuel Sabin and Mary Billington. A published genealogy citing the Rehoboth birth record identifies Eldad and Mehitable as John’s parents; the original birth image still needs verification.",
+    "facts": [
+      [
+        "Birth",
+        "May 6, 1665 · Rehoboth, Massachusetts"
+      ],
+      [
+        "Marriage",
+        "July 1, 1686 · Sarah Sabin"
+      ],
+      [
+        "Death",
+        "Windham, Connecticut · date varies in compilations"
+      ],
+      [
+        "Father and mother",
+        "Eldad and Mehitable, supported by reported 1665 birth and original 1679 probate"
+      ]
+    ],
+    "sources": [
+      "panejoyce",
+      "kingsleygenealogy",
+      "sarah1686",
+      "ezra1698",
+      "sabin1882",
+      "john1665",
+      "eldadwill1679"
+    ],
+    "parents": [
+      "eldad",
+      "mehitable"
+    ],
+    "parentLead": false,
+    "spouse": "sarahsabin",
+    "places": [
+      "windham",
+      "rehoboth"
+    ],
+    "stories": [
+      {
+        "title": "The 1679 probate breakthrough",
+        "text": "Eldad’s original will names his wife Mehitable and son John, who was still under age, fitting the reported 1665 Rehoboth birth entry (the original birth image has not yet been independently inspected). It directs property to Mehitable and then to John. The record directly supports the father-son link; further corroboration with the later Windham records remains useful.",
+        "sources": [
+          "eldadwill1679",
+          "john1665"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sarahsabin",
+    "name": "Sarah Sabin Kingsley",
+    "dates": "1667–1708/09 (reported)",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "The 1882 Sabin genealogy explicitly identifies Sarah, born August 10, 1667, as the daughter of Samuel Sabin and Mary Billington and records her marriage to John Kingsley. The Mayflower Society independently lists Sarah among this couple’s children. The Rehoboth town marriage index confirms July 1, 1686, and the recorded birth of Ezra in 1698 names father John and mother Sarah. These sources distinguish Sarah from another woman with the same name and support the Kingsley–Billington connection.",
+    "facts": [
+      [
+        "Birth",
+        "August 10, 1667 · Rehoboth"
+      ],
+      [
+        "Marriage",
+        "July 1, 1686"
+      ],
+      [
+        "Death",
+        "March 9, 1708/09 · Windham (reported)"
+      ]
+    ],
+    "sources": [
+      "panejoyce",
+      "kingsleygenealogy",
+      "billington",
+      "sabin1882",
+      "sarah1686",
+      "ezra1698"
+    ],
+    "parents": [
+      "samuelsabin",
+      "marybillington"
+    ],
+    "parentLead": false,
+    "spouse": "johnk",
+    "places": [
+      "windham",
+      "rehoboth"
+    ],
+    "note": "The early lineage is well supported; the complete descent to the modern Kingsleys still needs documentary review at the nineteenth-century generation. The official Silver Books should be checked for formal certification."
+  },
+  {
+    "id": "eldad",
+    "name": "Eldad Kingsley",
+    "dates": "c. 1638–1679",
+    "branch": "k",
+    "status": "Documented person · paternal link",
+    "bio": "Founding member of the Baptist church organized at Rehoboth in 1663. In 1667 the colonial court under Governor Thomas Prence ordered the group to stop meeting there, and it moved to Swansea. His father John’s 1677 will identifies him explicitly. Eldad’s own 1679 will names his wife Mehitable and son John, directly reinforcing the early Kingsley genealogy.",
+    "facts": [
+      [
+        "Home",
+        "Rehoboth, Massachusetts (compiled records)"
+      ],
+      [
+        "Religion",
+        "Baptist · founding church member, 1663"
+      ],
+      [
+        "Probate",
+        "1679 will names wife Mehitable and son John"
+      ]
+    ],
+    "sources": [
+      "panejoyce",
+      "johnwill1677",
+      "eldadwill1679",
+      "swanseabaptist",
+      "baptist1667",
+      "kingsleyhousenom",
+      "janeprenceparents"
+    ],
+    "spouse": "mehitable",
+    "places": [
+      "rehoboth",
+      "kingsley-house",
+      "swansea-baptist"
+    ],
+    "parents": [
+      "johnkimmigrant"
+    ],
+    "parentLead": false,
+    "stories": [
+      {
+        "title": "Religious freedom and colonial enforcement",
+        "text": "The Plymouth court fined three church leaders and ordered everyone connected with the Rehoboth Baptist meeting to stop. Eldad was associated with this congregation as an original member, but the court order does not identify him individually as fined. Governor Thomas Prence, on a different proposed ancestral branch, presided.",
+        "sources": [
+          "swanseabaptist",
+          "baptist1667",
+          "janeprenceparents"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mehitable",
+    "name": "Mehitable Mowry Kingsley",
+    "dates": "c. 1644–after 1685",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Mehitable married Eldad Kingsley in 1662 and later married Timothy Brooks. A 1685 Providence deed, as cited in published genealogies, identifies Roger Mowry as her father and Eldad as her previous husband. Her parents lived in Salem before the witch trials and later in Rhode Island. Compiled records identify her as the mother of John Kingsley; an original birth image is still sought.",
+    "facts": [
+      [
+        "Home region",
+        "New England"
+      ],
+      [
+        "First marriage",
+        "9 May 1662 · Providence, Rhode Island"
+      ],
+      [
+        "Second marriage",
+        "Timothy Brooks, by 1680/81"
+      ]
+    ],
+    "sources": [
+      "panejoyce",
+      "mowry1685",
+      "mowry1900",
+      "mowrymigration",
+      "john1665",
+      "eldadwill1679",
+      "johnwill1677"
+    ],
+    "spouse": "eldad",
+    "places": [
+      "rehoboth"
+    ],
+    "parents": [
+      "rogermowry",
+      "maryjohnson"
+    ],
+    "parentLead": true
+  },
+  {
+    "id": "samuelsabin",
+    "name": "Samuel Sabin",
+    "dates": "c. 1640–1699",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Samuel married Mary Billington in Rehoboth. The Mayflower Society lists six children, including Sarah. The 1882 Sabin genealogy identifies their Sarah as the wife of John Kingsly, with an exact marriage date matching the town register.",
+    "facts": [
+      [
+        "Marriage",
+        "January 20, 1663/64 · Rehoboth"
+      ],
+      [
+        "Death",
+        "September 23, 1699 (compiled)"
+      ]
+    ],
+    "sources": [
+      "billington",
+      "panejoyce",
+      "sabin1882",
+      "sarah1686"
+    ],
+    "spouse": "marybillington",
+    "places": [
+      "rehoboth"
+    ]
+  },
+  {
+    "id": "marybillington",
+    "name": "Mary Billington Sabin",
+    "dates": "c. 1640–after 1717",
+    "branch": "k",
+    "status": "Documented",
+    "bio": "A second-generation resident of Plymouth Colony, and daughter of Mayflower passenger Francis Billington and Christian Penn. Her marriage to Samuel Sabin and their daughter Sarah are included in the Mayflower Society’s passenger genealogy. The 1882 Sabin genealogy specifically connects their daughter Sarah to John Kingsley, allowing the later Kingsley lineage to be followed through recorded births.",
+    "facts": [
+      [
+        "Birth",
+        "Probably Plymouth, c. 1640"
+      ],
+      [
+        "Marriage",
+        "January 20, 1663/64 · Rehoboth"
+      ],
+      [
+        "Death",
+        "After June 28, 1717"
+      ]
+    ],
+    "sources": [
+      "billington",
+      "panejoyce",
+      "sabin1882",
+      "sarah1686"
+    ],
+    "parents": [
+      "francis",
+      "christianpenn"
+    ],
+    "parentLead": false,
+    "spouse": "samuelsabin",
+    "places": [
+      "rehoboth",
+      "plymouth"
+    ]
+  },
+  {
+    "id": "francis",
+    "name": "Francis Billington",
+    "dates": "c. 1606–1684",
+    "branch": "k",
+    "status": "Documented",
+    "bio": "Francis sailed on the Mayflower in 1620 with his parents and elder brother. An English manor survey of 1650 identifies him as the son of John Billington and living in New England, providing independent evidence of the relationship. He married Christian Penn Eaton, widow of Mayflower passenger Francis Eaton, in Plymouth in July 1634. Their daughter Mary married Samuel Sabin. The nearby freshwater pond Billington Sea preserves the family name.",
+    "facts": [
+      [
+        "Birth",
+        "c. 1606–1609 · England"
+      ],
+      [
+        "Voyage",
+        "Mayflower, 1620"
+      ],
+      [
+        "Marriage",
+        "July 1634 · Plymouth"
+      ],
+      [
+        "Death",
+        "December 3, 1684 · Middleborough, Massachusetts"
+      ]
+    ],
+    "sources": [
+      "billington",
+      "billingtonamerican",
+      "billingtonmuseum",
+      "billingtonrecords"
+    ],
+    "parents": [
+      "johnbillington",
+      "elinor"
+    ],
+    "parentLead": false,
+    "spouse": "christianpenn",
+    "places": [
+      "plymouth",
+      "billington-sea",
+      "middleboro"
+    ],
+    "note": "The Mayflower passenger and early family relationships are documented. Descent through the later Kingsley generations is strongly supported, not a completed lineage society application."
+  },
+  {
+    "id": "christianpenn",
+    "name": "Christian Penn Eaton Billington",
+    "dates": "17th century",
+    "branch": "k",
+    "status": "Documented",
+    "bio": "Christian married Francis Billington in 1634 after the death of her first husband Francis Eaton, a Mayflower passenger. The Mayflower Society names Mary as a child of this marriage.",
+    "facts": [
+      [
+        "Marriage",
+        "June 1634 · Plymouth"
+      ],
+      [
+        "Daughter",
+        "Mary Billington Sabin"
+      ]
+    ],
+    "sources": [
+      "billington",
+      "billingtonamerican",
+      "billingtonmuseum",
+      "pennland"
+    ],
+    "spouse": "francis",
+    "places": [
+      "plymouth"
+    ],
+    "stories": [
+      {
+        "title": "Land and an independent identity",
+        "text": "Christian arrived aboard the Anne in 1623. She married Francis Eaton before marrying Francis Billington after Eaton died. Her own history is supported by Mayflower scholarship; there is no established kinship with William Penn, founder of Pennsylvania, and the shared surname alone cannot prove it.",
+        "sources": [
+          "pennland",
+          "billington"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "johnbillington",
+    "name": "John Billington",
+    "dates": "c. 1580–1630",
+    "branch": "k",
+    "status": "Documented",
+    "bio": "John Billington sailed to Plymouth in 1620 with his wife Elinor and sons John and Francis and signed the Mayflower Compact. Possibly from Lincolnshire, England, he was not one of the Leiden Separatists. In 1630 he killed fellow colonist John Newcomen after an earlier dispute, was convicted of intentional murder and hanged at Plymouth — the colony’s first execution.",
+    "facts": [
+      [
+        "Voyage",
+        "Mayflower, 1620 · Compact signer"
+      ],
+      [
+        "Spouse",
+        "Elinor / Ellen"
+      ],
+      [
+        "Land",
+        "Three acres in the 1623 division"
+      ],
+      [
+        "Victim",
+        "John Newcomen"
+      ],
+      [
+        "Execution",
+        "Hanging, September 1630 · Plymouth"
+      ]
+    ],
+    "sources": [
+      "billington",
+      "billingtonamerican",
+      "billingtonmuseum",
+      "billingtonrecords"
+    ],
+    "spouse": "elinor",
+    "places": [
+      "plymouth"
+    ],
+    "stories": [
+      {
+        "title": "An outsider in early Plymouth",
+        "text": "Billington repeatedly clashed with colonial leaders. In March 1621 he was disciplined for disobeying the captain; he apologized and was released. He supported a challenge to Governor William Bradford’s leadership in 1624. Bradford’s correspondence records a strongly unfavorable opinion of him by 1625. The Billingtons received land in 1623 and shared in the 1627 cattle division.",
+        "sources": [
+          "billingtonmuseum",
+          "billingtonrecords"
+        ]
+      },
+      {
+        "title": "John Newcomen’s killing and the 1630 trial",
+        "text": "Bradford’s history identifies Newcomen, records an earlier quarrel and states that Newcomen died from a gunshot. A grand jury and trial jury found Billington guilty. Colony leaders consulted John Winthrop and others in Massachusetts Bay, who agreed on the death sentence. He was hanged in September 1630. The exact origin of the quarrel is not established: later accounts offer differing stories, and Thomas Morton, a critic of Plymouth’s leadership, portrayed Billington more sympathetically. The verdict and execution are documented, but the precise motive and details of the quarrel should not be treated as fact.",
+        "sources": [
+          "billingtonrecords",
+          "billingtonmuseum",
+          "billingtonamerican"
+        ]
+      },
+      {
+        "title": "His surviving family",
+        "text": "His eldest son John died before him. Elinor and Francis survived; Elinor remarried in 1638. In 1651 Bradford recorded that Francis had married and had eight children. The proposed modern descent is through Francis, his daughter Mary and her daughter Sarah Sabin.",
+        "sources": [
+          "billingtonamerican",
+          "billington",
+          "sabin1882"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elinor",
+    "name": "Elinor (Ellen) Billington",
+    "dates": "died after 1642/43",
+    "branch": "k",
+    "status": "Documented",
+    "bio": "Elinor sailed on the Mayflower with her husband John and their sons John and Francis. She later remarried Gregory Armstrong. Her birthplace and maiden name remain unknown; a Plymouth deed records her in 1642/43. The family remained in Plymouth after John’s execution. In 1638 she remarried Gregory Armstrong; a deed documents her in 1642/43.",
+    "facts": [
+      [
+        "Voyage",
+        "Mayflower, 1620"
+      ],
+      [
+        "Known residence",
+        "Plymouth Colony"
+      ],
+      [
+        "Maiden name",
+        "Unknown"
+      ]
+    ],
+    "sources": [
+      "billington",
+      "billingtonamerican",
+      "billingtonmuseum",
+      "billingtonrecords"
+    ],
+    "spouse": "johnbillington",
+    "places": [
+      "plymouth"
+    ]
+  },
+  {
+    "id": "rogermowry",
+    "name": "Roger Mowry",
+    "dates": "c. 1610–1666/67",
+    "branch": "k",
+    "status": "Documented person · ancestry lead",
+    "bio": "Early New England immigrant associated with Plymouth, Salem and Providence. Church baptisms record children of Roger and Mary in Salem in the 1630s and 1640s. A 1700 deposition recalls land he sold to Emanuel Downing west of Salem, in the vicinity of modern Danvers according to a 1900 genealogy. He died decades before the Salem witch trials. There is no evidence that he participated in them.",
+    "facts": [
+      [
+        "Salem connection",
+        "Church records and historic land testimony"
+      ],
+      [
+        "Later residence",
+        "Providence, Rhode Island"
+      ],
+      [
+        "Death",
+        "5 January 1666/67 · Providence"
+      ],
+      [
+        "Occupation and civic service",
+        "Tavernkeeper; constable and surveyor (published records)"
+      ]
+    ],
+    "sources": [
+      "mowry1900",
+      "mowry1685",
+      "mowrymigration",
+      "mowrytavern",
+      "mowryfamily"
+    ],
+    "spouse": "maryjohnson",
+    "places": [
+      "salem-mowry",
+      "mowry-tavern"
+    ],
+    "stories": [
+      {
+        "title": "A tavern at the center of Providence",
+        "text": "Mowry’s establishment served more than drink: it was a gathering place for civic, religious and judicial life. The building survived into the twentieth century before demolition in 1900. His English birthplace is unresolved.",
+        "sources": [
+          "mowrytavern",
+          "mowryfamily"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maryjohnson",
+    "name": "Mary Johnson Mowry",
+    "dates": "17th century–1679",
+    "branch": "k",
+    "status": "Documented person · ancestry lead",
+    "bio": "Wife of Roger Mowry, named alongside him in Salem church baptism records. After Roger’s death she married John Kingsley of Rehoboth, according to the 1900 Mowry genealogy. She was buried in January 1679 before the witch trials. The proposed descent is through daughter Mehitable.",
+    "facts": [
+      [
+        "First spouse",
+        "Roger Mowry"
+      ],
+      [
+        "Burial",
+        "29 January 1679 · Rehoboth"
+      ]
+    ],
+    "sources": [
+      "mowry1900",
+      "mowrymigration",
+      "mowry1685",
+      "johnsonheath",
+      "mowryfamily",
+      "johnwill1677",
+      "eldadwill1679"
+    ],
+    "spouse": "rogermowry",
+    "places": [
+      "salem-mowry",
+      "rehoboth",
+      "mowry-tavern"
+    ],
+    "parents": [
+      "johnjohnsoneng",
+      "maryheath"
+    ],
+    "parentLead": true,
+    "stories": [
+      {
+        "title": "The blended Kingsley and Mowry households",
+        "text": "After tavernkeeper Roger Mowry died, Mary married John Kingsley. Her daughter Mehitable was married to John’s son Eldad. John’s will names wife Mary and son Eldad, and Eldad’s names wife Mehitable. Mary was John’s later wife, not the biological mother of Eldad.",
+        "sources": [
+          "mowryfamily",
+          "johnwill1677",
+          "eldadwill1679"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "josephburgess",
+    "name": "Joseph Burgess",
+    "dates": "1701/02–after 1757",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Born in Yarmouth, Massachusetts, Joseph married Thankful Snow at Eastham on April 11, 1723. Their daughter Lydia married Salmon Kingsley.",
+    "facts": [
+      [
+        "Birth",
+        "26 February 1701/02 · Yarmouth"
+      ],
+      [
+        "Marriage",
+        "11 April 1723 · Eastham"
+      ],
+      [
+        "Parents",
+        "Joseph Burgess and Thomasine Bangs (heritage society)"
+      ]
+    ],
+    "sources": [
+      "hopkins5",
+      "mayflowerpatriots"
+    ],
+    "spouse": "thankfulsnow",
+    "places": [
+      "cape-cod"
+    ]
+  },
+  {
+    "id": "thankfulsnow",
+    "name": "Thankful Snow Burgess",
+    "dates": "1701/02–after 1755",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Daughter of Nicholas Snow and Lydia Shaw of Cape Cod. The published heritage genealogy identifies her as a fourth-generation descendant of Stephen Hopkins and the mother of Lydia Burgess.",
+    "facts": [
+      [
+        "Birth",
+        "7 February 1701/02 · Harwich"
+      ],
+      [
+        "Marriage",
+        "11 April 1723 · Joseph Burgess"
+      ],
+      [
+        "Parents",
+        "Nicholas Snow and Lydia Shaw"
+      ]
+    ],
+    "sources": [
+      "hopkins4",
+      "hopkins5",
+      "mayflowerpatriots"
+    ],
+    "parents": [
+      "nicholassnowjr",
+      "lydiashaw"
+    ],
+    "spouse": "josephburgess",
+    "places": [
+      "cape-cod"
+    ]
+  },
+  {
+    "id": "nicholassnowjr",
+    "name": "Nicholas Snow",
+    "dates": "1663–1751/54",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Son of Mark Snow and Jane Prence; born in Eastham, he married Lydia Shaw and was father of Thankful Snow. His family later lived in Rochester, Massachusetts.",
+    "facts": [
+      [
+        "Birth",
+        "6 December 1663 · Eastham"
+      ],
+      [
+        "Marriage",
+        "4 April 1689 · Lydia Shaw"
+      ],
+      [
+        "Death",
+        "1751–1754 · Rochester"
+      ]
+    ],
+    "sources": [
+      "hopkins3",
+      "hopkins4",
+      "hopkins5"
+    ],
+    "parents": [
+      "marksnow",
+      "janeprence"
+    ],
+    "spouse": "lydiashaw",
+    "places": [
+      "cape-cod"
+    ]
+  },
+  {
+    "id": "lydiashaw",
+    "name": "Lydia Shaw Snow",
+    "dates": "c. 1670–1712 (reported)",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Daughter of Jonathan Shaw and Phoebe Watson, she married Nicholas Snow in 1689; their daughter Thankful continued the Mayflower descendant line.",
+    "facts": [
+      [
+        "Marriage",
+        "4 April 1689"
+      ],
+      [
+        "Parents",
+        "Jonathan Shaw and Phoebe Watson (heritage genealogy)"
+      ]
+    ],
+    "sources": [
+      "hopkins4",
+      "hopkins5"
+    ],
+    "spouse": "nicholassnowjr",
+    "places": [
+      "cape-cod"
+    ]
+  },
+  {
+    "id": "marksnow",
+    "name": "Mark Snow",
+    "dates": "1628–1694",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Son of Constance Hopkins, a Mayflower passenger, and Nicholas Snow. Mark married first Ann Cooke and later Jane Prence. Their son Nicholas is the next generation in the proposed line.",
+    "facts": [
+      [
+        "Birth",
+        "9 May 1628 · Plymouth or Eastham"
+      ],
+      [
+        "Marriage",
+        "2 January 1660 · Jane Prence"
+      ],
+      [
+        "Death",
+        "November 1694 · Eastham"
+      ]
+    ],
+    "sources": [
+      "hopkins",
+      "hopkins3",
+      "hopkins4"
+    ],
+    "parents": [
+      "nicholassnowsr",
+      "constancehopkins"
+    ],
+    "spouse": "janeprence",
+    "places": [
+      "cape-cod"
+    ]
+  },
+  {
+    "id": "janeprence",
+    "name": "Jane Prence Snow",
+    "dates": "1637–1712",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Daughter of Plymouth Colony governor Thomas Prence and Mary Collier. Jane was Mark Snow’s second wife, and mother of Nicholas Snow. Thomas Prence’s earlier wife was a different woman; this does not by itself make Jane a Brewster descendant.",
+    "facts": [
+      [
+        "Birth",
+        "1 November 1637 · Duxbury"
+      ],
+      [
+        "Marriage",
+        "2 January 1660 · Mark Snow"
+      ],
+      [
+        "Death",
+        "28 May 1712 · Duxbury"
+      ]
+    ],
+    "sources": [
+      "hopkins3",
+      "hopkins4",
+      "janeprenceparents"
+    ],
+    "spouse": "marksnow",
+    "places": [
+      "cape-cod"
+    ],
+    "parents": [
+      "thomasprence",
+      "marycollier"
+    ],
+    "parentLead": false
+  },
+  {
+    "id": "nicholassnowsr",
+    "name": "Nicholas Snow",
+    "dates": "c. 1600–1676",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Early Plymouth colonist who married Mayflower passenger Constance Hopkins around 1626. The couple had twelve children, including Mark Snow. Nicholas arrived after the Mayflower, not aboard it.",
+    "facts": [
+      [
+        "Marriage",
+        "c. 1626 · Plymouth"
+      ],
+      [
+        "Son",
+        "Mark Snow"
+      ]
+    ],
+    "sources": [
+      "hopkins",
+      "hopkins3"
+    ],
+    "spouse": "constancehopkins",
+    "places": [
+      "plymouth",
+      "cape-cod"
+    ]
+  },
+  {
+    "id": "constancehopkins",
+    "name": "Constance Hopkins Snow",
+    "dates": "1606–1677",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Crossed the Atlantic on the Mayflower in 1620 with her father Stephen, stepmother Elizabeth and siblings. About 14 years old on the voyage, she later married Nicholas Snow and settled in Eastham. Her son Mark’s descendants include Lydia Burgess Kingsley.",
+    "facts": [
+      [
+        "Baptism",
+        "11 May 1606 · Hursley, Hampshire, England"
+      ],
+      [
+        "Voyage",
+        "Mayflower, 1620"
+      ],
+      [
+        "Marriage",
+        "c. 1626 · Nicholas Snow"
+      ],
+      [
+        "Death",
+        "October 1677 · Eastham"
+      ]
+    ],
+    "sources": [
+      "hopkins",
+      "hopkins3",
+      "mayflowerpatriots"
+    ],
+    "parents": [
+      "stephenhopkins",
+      "marykent"
+    ],
+    "spouse": "nicholassnowsr",
+    "places": [
+      "hopkins-hursley",
+      "plymouth",
+      "cape-cod"
+    ]
+  },
+  {
+    "id": "stephenhopkins",
+    "name": "Stephen Hopkins",
+    "dates": "1581–1644",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "One of the rare men with experience in both the first permanent English settlement in Virginia and the Plymouth Colony. In 1609, while traveling to Virginia on the Sea Venture, his ship was wrecked off Bermuda. He challenged the authority of the expedition’s leaders, was sentenced to death for mutiny and then pardoned. He survived the ordeal, reached Jamestown and later returned to England. In 1620 he sailed with his family on the Mayflower, signed its Compact, and helped the Plymouth colonists communicate with Indigenous people. His household received Samoset and Squanto. Later records also document legal disputes and fines. His daughter Constance is the next generation of this line.",
+    "facts": [
+      [
+        "Baptism",
+        "April 1581 · Upper Clatford, Hampshire"
+      ],
+      [
+        "Earlier voyage",
+        "Sea Venture, 1609 · Bermuda and Jamestown"
+      ],
+      [
+        "Voyage",
+        "Mayflower, 1620 · Compact signer"
+      ],
+      [
+        "First wife",
+        "Mary Kent"
+      ],
+      [
+        "Second wife",
+        "Elizabeth Fisher (not Constance’s mother)"
+      ],
+      [
+        "Death",
+        "Between June and July 1644 · Plymouth"
+      ],
+      [
+        "Occupation and service",
+        "Shopkeeper, minister’s clerk, tavernkeeper, colonial assistant"
+      ]
+    ],
+    "sources": [
+      "hopkins",
+      "folgerhopkins",
+      "mayflowerpatriots",
+      "hopkinsengarchives",
+      "hopkinsengstudy",
+      "hopkinsprofileofficial",
+      "hopkinsindigenous"
+    ],
+    "spouse": "marykent",
+    "places": [
+      "hopkins-clatford",
+      "bermuda-seaventure",
+      "jamestown",
+      "plymouth",
+      "norman-court",
+      "pokanoket"
+    ],
+    "stories": [
+      {
+        "title": "A shipwreck that may have inspired Shakespeare",
+        "text": "The wreck of the Sea Venture and the story of Stephen’s attempted rebellion have been linked by some scholars to The Tempest. The literary connection is plausible but not conclusively established. The shipwreck, his near-execution and pardon, and his later Mayflower passage are documented.",
+        "sources": [
+          "hopkins",
+          "folgerhopkins"
+        ]
+      },
+      {
+        "title": "Diplomacy and the Wampanoag alliance",
+        "text": "Stephen helped host Samoset and Tisquantum and joined Edward Winslow on a diplomatic journey to Ousamequin (Massasoit) with Indigenous assistance in 1621. This reflected mutual strategic interests, not European discovery of an empty country. Wampanoag communities had their own political structures.",
+        "sources": [
+          "hopkinsprofileofficial",
+          "hopkinsindigenous"
+        ]
+      },
+      {
+        "title": "Public office, indenture and court convictions",
+        "text": "Two indentured servants, Edward Doty and Edward Leister, traveled with the Hopkins household. Indenture was a form of bound labor distinct from hereditary chattel slavery. Stephen held public office, yet court fines followed a violent dispute with John Tisdale and repeated violations involving drink and excessive charges. The evidence reveals a complex person beyond the Mayflower story.",
+        "sources": [
+          "hopkinsprofileofficial"
+        ]
+      }
+    ],
+    "parents": [
+      "johnhopkinseng",
+      "elizabethwilliams"
+    ],
+    "parentLead": false
+  },
+  {
+    "id": "marykent",
+    "name": "Mary Kent Hopkins",
+    "dates": "c. 1580s–before 1616",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Stephen Hopkins’ first wife and mother of Constance. She remained in England with their children when Stephen sailed for Virginia in 1609 and died before his return. She did not travel on the Mayflower.",
+    "facts": [
+      [
+        "Marriage",
+        "Before May 1604"
+      ],
+      [
+        "Daughter",
+        "Constance Hopkins, baptized 1606"
+      ]
+    ],
+    "sources": [
+      "hopkins",
+      "hopkinsengstudy",
+      "hopkinsengarchives"
+    ],
+    "spouse": "stephenhopkins",
+    "places": [
+      "hopkins-hursley"
+    ],
+    "stories": [
+      {
+        "title": "A Hampshire shopkeeper",
+        "text": "Research on Mary’s 1613 probate inventory indicates that she and Stephen had operated a shop. He was away in Virginia, and the inventory described her as a widow; historians suggest he was presumed dead. Her own work and property records illuminate a life that otherwise often receives only a maiden name.",
+        "sources": [
+          "hopkinsengstudy",
+          "hopkinsengarchives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "samueljenkins",
+    "name": "Samuel H. Jenkins",
+    "dates": "Born c. 1822–1827 · died c. 1890 (reported)",
+    "branch": "b",
+    "status": "Strongly supported · earlier ancestry lead",
+    "spouse": "americajenkins",
+    "bio": "An eastern Kentucky farmer, Samuel H. Jenkins married America Adkins in Morgan County on August 31, 1848. In 1850 they were enumerated next to John M. and Sarah Adkins. His real estate was valued at $300. The 1860 and 1870 censuses identify him in the same household as Amanda and her siblings; by 1870 his real estate was valued at $600, with $200 personal property. In 1880 he was 58, born Virginia, and reported his father was born North Carolina and mother Virginia. The 1850 census instead reports Kentucky and a younger age. Son John’s 1928 death certificate corroborates Samuel’s name and Virginia birthplace. The commonly reported full middle name Henry and birth/death dates remain to be confirmed.",
+    "facts": [
+      [
+        "Birth",
+        "c. 1822–1827 (ages vary); Virginia in 1860, 1870 and 1880; Kentucky in 1850"
+      ],
+      [
+        "Occupation",
+        "Farmer"
+      ],
+      [
+        "Household",
+        "Samuel, America, Amanda S., Maranda S., Benjamin F., William and Pietta Whitt"
+      ],
+      [
+        "Name",
+        "Samuel Henry is reported in a contributed tree; middle name unverified"
+      ],
+      [
+        "Marriage",
+        "August 31, 1848 · Morgan County, Kentucky (original register)"
+      ],
+      [
+        "Property",
+        "1850: $300 real estate; 1870: $600 real estate and $200 personal estate"
+      ],
+      [
+        "Parents’ birthplaces",
+        "Father North Carolina; mother Virginia (1880 census)"
+      ]
+    ],
+    "sources": [
+      "amanda1860",
+      "amanda1880",
+      "amandatree",
+      "jenkinsmarriage1848",
+      "jenkins1850",
+      "jenkins1870",
+      "jenkins1880",
+      "johnjenkins1928",
+      "henryjenkinslead"
+    ],
+    "note": "The 1848 marriage and census series establish this person’s identity and his strong relationship to Amanda. The earlier proposed parents Henry B. Jenkins Jr. and Sarah Peters are not linked by a verified record; leave that connection unproven.",
+    "places": [
+      "morgan-county",
+      "elliott-county"
+    ]
+  },
+  {
+    "id": "americajenkins",
+    "name": "America V. Adkins Jenkins",
+    "dates": "Born c. 1827 · after 1880",
+    "branch": "b",
+    "status": "Strongly supported · earlier ancestry lead",
+    "spouse": "samueljenkins",
+    "bio": "America Adkins married Samuel H. Jenkins in Morgan County on August 31, 1848, as certified in the original marriage register. In 1850 the young couple were next to John M. and Sarah Adkins, strongly supporting the proposal that these neighbors were America’s parents. She appears in the 1860 household with Amanda at age seven, and the 1870 household lists Amanda at nineteen (wife’s name indexed as Emerine). The 1880 census records America V., 53, born Kentucky, with both parents born Kentucky. Her son John’s 1928 death certificate independently confirms her maiden name. Her exact birthplace and death date are not verified.",
+    "facts": [
+      [
+        "Birth",
+        "c. 1827 · Kentucky (1860 census)"
+      ],
+      [
+        "Maiden name",
+        "Adkins — confirmed by 1848 original marriage and son’s 1928 death certificate"
+      ],
+      [
+        "Marriage",
+        "August 31, 1848 · Morgan County, Kentucky (confirmed)"
+      ],
+      [
+        "Parents’ birthplaces",
+        "Both Kentucky, according to 1880 census; John M. Adkins recorded Virginia-born in 1850, a discrepancy"
+      ]
+    ],
+    "sources": [
+      "amanda1860",
+      "amanda1880",
+      "amandatree",
+      "jenkinsmarriage1848",
+      "jenkins1850",
+      "jenkins1870",
+      "jenkins1880",
+      "johnjenkins1928",
+      "johnadkins1823",
+      "johnadkinstree"
+    ],
+    "note": "John and Sarah are compelling candidate parents because of the 1850 census proximity and compiled records, but the 1880 census says America’s father was born Kentucky, while John was recorded Virginia-born in 1850. This conflict and lack of explicit kinship mean the relationship remains proposed.",
+    "places": [
+      "morgan-county",
+      "elliott-county"
+    ],
+    "parents": [
+      "johnmadkins",
+      "sarahadkins"
+    ],
+    "parentLead": true,
+    "stories": [
+      {
+        "title": "A new marriage record solves a date conflict",
+        "text": "The original Morgan County register distinguishes the August license entry from the marriage certification on August 31, 1848. The 1850 census shows the couple next to John and Sarah Adkins, while the 1928 certificate of their son reaffirms America’s maiden name.",
+        "sources": [
+          "jenkinsmarriage1848",
+          "jenkins1850",
+          "johnjenkins1928"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "johnmadkins",
+    "name": "John M. Adkins",
+    "dates": "c. 1806–1865 (death reported)",
+    "branch": "b",
+    "status": "Research lead · candidate parent",
+    "spouse": "sarahadkins",
+    "bio": "Virginia-born farmer John M. Adkins, age 44, was recorded in 1850 with Sarah, 43, and a large family, immediately next to Samuel H. and America Jenkins. His property was valued at $1,500. A Pike County marriage return records John Adkins marrying Sary Adkins August 14, 1823. Compiled genealogy places America among their children and proposes Thomas Adkins and Olivia Morgan as John’s parents. An older woman whose name looks like Olivia Adkins, aged 70, appears in a nearby Adkins household in the 1850 census; that is a lead, not proven parentage.",
+    "facts": [
+      [
+        "Birth",
+        "c. 1806 · Virginia (1850 census)"
+      ],
+      [
+        "Occupation",
+        "Farmer"
+      ],
+      [
+        "Property",
+        "$1,500 real estate in 1850"
+      ],
+      [
+        "Possible marriage",
+        "August 14, 1823 · Pike County to Sary Adkins"
+      ],
+      [
+        "Possible parents",
+        "Thomas Adkins and Olivia Morgan (unverified compiled genealogy)"
+      ],
+      [
+        "Death",
+        "1865 in Morgan County (compiled; original pending)"
+      ]
+    ],
+    "note": "The relationship to America is strongly suggested by proximity and submitted family history, not an explicit record. America’s 1880 report of a Kentucky-born father conflicts with John’s Virginia birthplace.",
+    "places": [
+      "morgan-county",
+      "pike-county"
+    ],
+    "sources": [
+      "jenkins1850",
+      "johnadkins1823",
+      "johnadkinstree",
+      "jenkins1880"
+    ]
+  },
+  {
+    "id": "sarahadkins",
+    "name": "Sarah “Sary” Adkins",
+    "dates": "Born c. 1807 · died c. 1852 (reported)",
+    "branch": "b",
+    "status": "Research lead · candidate parent",
+    "spouse": "johnmadkins",
+    "bio": "Sarah Adkins, 43 and Kentucky-born, appears in the 1850 household of John M. Adkins, next to the young Jenkins couple. The original 1823 Pike County marriage return names John Adkins and Sary Adkins. The same maiden and married surname is explicitly recorded. A compiled Adkins genealogy proposes that America is their daughter.",
+    "facts": [
+      [
+        "Birth",
+        "c. 1807 · Kentucky (1850 census)"
+      ],
+      [
+        "Possible marriage",
+        "August 14, 1823 · Pike County, John Adkins and Sary Adkins"
+      ],
+      [
+        "Residence",
+        "Morgan County, Kentucky (1850)"
+      ],
+      [
+        "Death",
+        "c. 1852 reported; original not yet obtained"
+      ]
+    ],
+    "note": "The 1823 return corroborates the names and surname, but a direct record naming America as their daughter is still sought.",
+    "places": [
+      "morgan-county",
+      "pike-county"
+    ],
+    "sources": [
+      "jenkins1850",
+      "johnadkins1823",
+      "johnadkinstree"
+    ]
+  },
+  {
+    "id": "reubenlong",
+    "name": "Reuben Long",
+    "dates": "c. 1730–1791/92",
+    "branch": "k",
+    "status": "Research lead · patriot candidate",
+    "bio": "Culpeper County, Virginia landholder proposed as Mary “Polly” Harrison Long’s father. A published will abstract names his wife Mary and daughter Polly, wife of John Nash. Compiled histories cite patriotic material support for the Culpeper Battalion and DAR National Number 154379. The 1783 tax list is reported to list 16 enslaved people under Reuben; the original list and will remain to be inspected. He must not be confused with the younger Reuben Long who obtained a Continental service pension.",
+    "facts": [
+      [
+        "Residence",
+        "Culpeper County, Virginia"
+      ],
+      [
+        "Will",
+        "December 29, 1791; proved June 18, 1792 (published abstract)"
+      ],
+      [
+        "Patriotic service",
+        "Straw supplied to Culpeper Battalion, reported; DAR application reference 154379"
+      ],
+      [
+        "Slavery",
+        "16 enslaved people reported in 1783 tax list; original sought"
+      ]
+    ],
+    "sources": [
+      "longhistory",
+      "longwillabstract",
+      "nashmetts"
+    ],
+    "spouse": "maryharrison",
+    "places": [
+      "culpeper"
+    ],
+    "note": "Exact military service and current DAR patriot identification not independently verified."
+  },
+  {
+    "id": "maryharrison",
+    "name": "Mary Harrison Long",
+    "dates": "18th century",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Proposed mother of Polly Harrison Long Nash and wife of Reuben Long, identified in the published 1791 will abstract and Long family history. Original probate records still needed.",
+    "facts": [
+      [
+        "Spouse",
+        "Reuben Long (published will abstract)"
+      ],
+      [
+        "Daughter",
+        "Polly Harrison Long Nash (proposed)"
+      ]
+    ],
+    "sources": [
+      "longhistory",
+      "longwillabstract"
+    ],
+    "spouse": "reubenlong",
+    "places": [
+      "culpeper"
+    ]
+  },
+  {
+    "id": "johnkimmigrant",
+    "name": "John Kingsley (immigrant)",
+    "dates": "17th century–1678",
+    "branch": "k",
+    "status": "Documented person",
+    "bio": "An early English immigrant, established at Dorchester and later at Rehoboth. He signed the Dorchester church covenant in 1636. In 1676 his appeal to Connecticut described suffering, hunger and exploitation during the colonial war. His 1677 will names wife Mary and son Eldad. His exact English birthplace remains unknown.",
+    "facts": [
+      [
+        "Faith",
+        "Dorchester church covenant signatory, 1636"
+      ],
+      [
+        "Document",
+        "1676 appeal for food relief"
+      ],
+      [
+        "Probate",
+        "1677 will names son Eldad"
+      ],
+      [
+        "English origin",
+        "Not established"
+      ]
+    ],
+    "sources": [
+      "dorchester1636",
+      "johnletter1676",
+      "connecticutrelief",
+      "johnwill1677",
+      "kingsleyhouse",
+      "kingsleyhousenom",
+      "awashonks1671"
+    ],
+    "spouse": "maryjohnson",
+    "places": [
+      "rehoboth",
+      "kingsley-house"
+    ],
+    "stories": [
+      {
+        "title": "In his own words: hunger and relief",
+        "text": "His 1676 letter denounces fellow colonists taking advantage of desperate people, asks for food and calls for organized distribution through a church deacon. It also calls Indigenous enemies “wolfish heathen,” language that reflected his religious worldview and dehumanized Native people. The letter records real civilian suffering, but must be read alongside Indigenous accounts of dispossession and resistance. His appeal includes the words “Now misery cales for mersey” and “O new ingle., when wilt thou leave opresing”. Spelling follows the published transcript.",
+        "sources": [
+          "johnletter1676",
+          "connecticutrelief",
+          "awashonks1671"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thomasprence",
+    "name": "Governor Thomas Prence",
+    "dates": "c. 1600–1673",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Immigrated aboard the Fortune in 1621 and rose from modest English origins to become a leading Plymouth official. He took part in a trade monopoly involving Indigenous peoples and a Kennebec River trading partnership. As governor, he presided over religious restrictions and increasingly coercive colonial policies toward Indigenous neighbors. He died before King Philip’s War.",
+    "facts": [
+      [
+        "English father",
+        "Thomas Prence, Lechlade carriage maker"
+      ],
+      [
+        "Migration",
+        "Fortune, 1621"
+      ],
+      [
+        "Public service",
+        "Assistant or governor, 1632–1673"
+      ],
+      [
+        "Trade",
+        "Colonial undertaker; Kennebec trade partnership"
+      ],
+      [
+        "Daughter",
+        "Jane Prence, with second wife Mary Collier"
+      ]
+    ],
+    "sources": [
+      "prenceodnb",
+      "janeprenceparents",
+      "prencequakers",
+      "baptist1667",
+      "awashonks1671",
+      "plymouthgovernance",
+      "wabanaki",
+      "plymouthwitch",
+      "swanseabaptist",
+      "prence1632",
+      "prence1632read",
+      "prence1646",
+      "prence1663deed",
+      "awashonksfacsimile"
+    ],
+    "parents": [
+      "thomasprencesr"
+    ],
+    "parentLead": true,
+    "spouse": "marycollier",
+    "places": [
+      "plymouth",
+      "cape-cod",
+      "lechlade",
+      "kennebec-trade"
+    ],
+    "stories": [
+      {
+        "title": "Quaker persecution and the Baptist case",
+        "text": "Colonial officials imposed penalties on religious dissenters. Prence’s court ordered the suppression of the Rehoboth Baptist meetings in 1667, including the congregation Eldad Kingsley helped found. Quakers endured fines, physical punishment and confiscation; royal intervention in 1661 checked the persecution. Prence’s authority and the colony’s institutions both mattered.",
+        "sources": [
+          "prencequakers",
+          "baptist1667",
+          "swanseabaptist"
+        ]
+      },
+      {
+        "title": "Awashonks speaks for her people",
+        "text": "In 1671 the Sakonnet Wampanoag leader Awashonks wrote to Prence. She sought to protect her community’s authority and negotiate Plymouth’s jurisdiction in the face of colonial pressure. The letter is a surviving Indigenous political voice, not simply a footnote to the governor’s biography. He died in 1673 before the war that followed.",
+        "sources": [
+          "awashonks1671",
+          "plymouthgovernance"
+        ]
+      },
+      {
+        "title": "A Plymouth witchcraft accusation — not Salem",
+        "text": "In 1661, during his administration, Goodwife Holmes was accused of witchcraft; the accuser was found liable for false allegations. The case did not establish a personal role for Prence, and was decades before the Salem trials.",
+        "sources": [
+          "plymouthwitch"
+        ]
+      },
+      {
+        "title": "His signature on an early colonial letter",
+        "text": "On 6 February 1631/32 Bradford, Prence, Standish, Fuller and Alden signed a letter to Governor John Winthrop concerning how people could travel or take employment between the colonies. The letter distinguishes temporary workers from permanent residents, including indentured servants. The Boston Public Library manuscript is reproduced and transcribed in the 1907 Mayflower Descendant.",
+        "sources": [
+          "prence1632",
+          "prence1632read"
+        ]
+      },
+      {
+        "title": "A letter about Shawomet and a land transfer",
+        "text": "The John Carter Brown Library catalogs a 6 April 1646 letter about Shawomet signed by Prence, Bradford, Winslow and John Browne; the folder contains a transcription. Its text has not yet been obtained. The Sturgis Library separately digitizes a handwritten copy of a December 1663 land conveyance from Sachemas to Bradford and Prence. These records illuminate the intersection of colonial government and Indigenous land rights.",
+        "sources": [
+          "prence1646",
+          "prence1663deed",
+          "awashonksfacsimile"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marycollier",
+    "name": "Mary Collier Prence",
+    "dates": "Baptized 1612 · 17th century",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "English-born daughter of Plymouth merchant and assistant William Collier. She married Thomas Prence in 1635, after his first wife Patience Brewster died. Jane Prence, the mother of Nicholas Snow Jr., belonged to this second marriage; no descent from William Brewster follows through Jane.",
+    "facts": [
+      [
+        "Baptism",
+        "18 February 1612 · St. Olave, Southwark (reported register)"
+      ],
+      [
+        "Marriage",
+        "1 April 1635 · Thomas Prence"
+      ],
+      [
+        "Daughter",
+        "Jane Prence"
+      ]
+    ],
+    "sources": [
+      "janeprenceparents",
+      "marycolliereng",
+      "colliermerchant"
+    ],
+    "parents": [
+      "williamcollier",
+      "janeclark"
+    ],
+    "parentLead": true,
+    "spouse": "thomasprence",
+    "places": [
+      "st-olave-southwark"
+    ]
+  },
+  {
+    "id": "thomasprencesr",
+    "name": "Thomas Prence Sr.",
+    "dates": "Died c. 1630",
+    "branch": "k",
+    "status": "Strongly supported · English records lead",
+    "bio": "A carriage maker associated with Lechlade in Gloucestershire. Oxford Dictionary of National Biography identifies him as the father of the colonial governor. His own parents and precise life dates remain unresolved.",
+    "facts": [
+      [
+        "Trade",
+        "Carriage maker"
+      ],
+      [
+        "Location",
+        "Lechlade, Gloucestershire, England"
+      ]
+    ],
+    "sources": [
+      "prenceodnb"
+    ],
+    "places": [
+      "lechlade"
+    ]
+  },
+  {
+    "id": "williamcollier",
+    "name": "William Collier",
+    "dates": "c. 1585–c. 1671",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "An English merchant and Plymouth investor who emigrated to New England and served as a colonial magistrate. English guild and parish records are cited in research on his marriage and trade. As an assistant he participated in proceedings that punished Quakers in 1658.",
+    "facts": [
+      [
+        "Trade",
+        "Merchant; London grocers’ guild records cited"
+      ],
+      [
+        "Marriage",
+        "16 May 1611 · St. Olave, Southwark (reported)"
+      ],
+      [
+        "Civic office",
+        "Plymouth Colony assistant"
+      ],
+      [
+        "Religious repression",
+        "Named in 1658 court proceedings"
+      ]
+    ],
+    "sources": [
+      "colliermerchant",
+      "marycolliereng",
+      "collier1658",
+      "collier1658dec"
+    ],
+    "spouse": "janeclark",
+    "places": [
+      "plymouth",
+      "st-olave-southwark"
+    ],
+    "stories": [
+      {
+        "title": "Magistrate and religious restrictions",
+        "text": "The published 1658 proceedings place Collier among court assistants when punishments associated with Quaker gatherings were ordered. That demonstrates institutional participation; the records reviewed do not establish which particular penalties he advocated or administered.",
+        "sources": [
+          "collier1658",
+          "collier1658dec"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "janeclark",
+    "name": "Jane Clark Collier",
+    "dates": "17th century",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Reported wife of William Collier and mother of Mary. Their 1611 marriage is cited in English parish research. Original parish entry and maiden-name linkage remain to be independently checked.",
+    "facts": [
+      [
+        "Marriage",
+        "16 May 1611 · St. Olave, Southwark (reported)"
+      ]
+    ],
+    "sources": [
+      "colliermerchant",
+      "marycolliereng"
+    ],
+    "spouse": "williamcollier",
+    "places": [
+      "st-olave-southwark"
+    ]
+  },
+  {
+    "id": "johnhopkinseng",
+    "name": "John Hopkins of Upper Clatford",
+    "dates": "16th century",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Father of Stephen Hopkins, identified in scholarly Hampshire parish research and the Mayflower Society profile. He had children by first wife Agnes Borrowe and second wife Elizabeth Williams. The Hampshire Archives identifies the Hopkins and Williams families with farming at Norman Court.",
+    "facts": [
+      [
+        "Son",
+        "Stephen, baptized 30 April 1581"
+      ],
+      [
+        "Work context",
+        "Farming families at Norman Court"
+      ],
+      [
+        "Marriage",
+        "28 July 1579 · All Saints, Upper Clatford (reported parish register)"
+      ]
+    ],
+    "sources": [
+      "hopkinsengarchives",
+      "hopkinsengstudy",
+      "hopkinsprofileofficial",
+      "johnshopkinsname",
+      "hopkins1579"
+    ],
+    "spouse": "elizabethwilliams",
+    "places": [
+      "norman-court",
+      "hopkins-clatford"
+    ],
+    "stories": [
+      {
+        "title": "Not the Johns Hopkins hospital family, as far as records show",
+        "text": "The founder of Johns Hopkins University and Hospital was born in 1795; his given name derives from his great-grandmother Margaret Johns, who married Gerard Hopkins in Maryland in 1700. The proposed family’s John Hopkins is the Hampshire father of Stephen, baptized in 1581. No connecting record links the two immigrant families; a distant common ancestor in England is possible but not demonstrated.",
+        "sources": [
+          "johnshopkinsname",
+          "hopkins1579",
+          "hopkinsengarchives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elizabethwilliams",
+    "name": "Elizabeth Williams Hopkins",
+    "dates": "16th century",
+    "branch": "k",
+    "status": "Strongly supported",
+    "bio": "Stephen Hopkins’s mother according to Christensen’s English parish research and the General Society of Mayflower Descendants. The Williams and Hopkins families were associated with farming at Norman Court in Upper Clatford. Her parents have not yet been established here.",
+    "facts": [
+      [
+        "Son",
+        "Stephen Hopkins"
+      ],
+      [
+        "English location",
+        "Upper Clatford, Hampshire"
+      ],
+      [
+        "Marriage",
+        "28 July 1579 · All Saints, Upper Clatford (reported parish register)"
+      ]
+    ],
+    "sources": [
+      "hopkinsengarchives",
+      "hopkinsengstudy",
+      "hopkinsprofileofficial",
+      "hopkins1579"
+    ],
+    "spouse": "johnhopkinseng",
+    "places": [
+      "norman-court",
+      "hopkins-clatford"
+    ],
+    "stories": [
+      {
+        "title": "The family at Norman Court",
+        "text": "Local heritage research reports that John and Elizabeth married at All Saints in Upper Clatford, July 28, 1579, following the death of John’s first wife Agnes Borrowe. Stephen’s sister Susannah was baptized there in 1584. A 1553 tithe dispute and archive inquisition connect the Hopkins and Williams surnames with Norman Court, but do not yet establish Elizabeth’s own parents.",
+        "sources": [
+          "hopkins1579",
+          "hopkinsengarchives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "johnjohnsoneng",
+    "name": "Capt. John Johnson",
+    "dates": "c. 1588–1659",
+    "branch": "k",
+    "status": "Strongly supported · English records lead",
+    "bio": "English emigrant and colonial quartermaster, associated with the 1613 marriage of John Johnson and Mary Heath in Ware, Hertfordshire. The Mowry family research identifies him as the father of Mary Johnson. More direct parish and probate evidence should be checked.",
+    "facts": [
+      [
+        "Marriage",
+        "1613 · Ware, Hertfordshire (reported)"
+      ],
+      [
+        "Occupation",
+        "Quartermaster / colonial service (reported)"
+      ]
+    ],
+    "sources": [
+      "johnsonheath",
+      "mowryfamily"
+    ],
+    "spouse": "maryheath",
+    "places": [
+      "ware-hertfordshire"
+    ]
+  },
+  {
+    "id": "maryheath",
+    "name": "Mary Heath Johnson",
+    "dates": "1590s–1629 (reported)",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Reported first wife of John Johnson and mother of Mary Johnson Mowry. Their Ware marriage and English origins are supported by published research; original parish entries remain to be independently examined.",
+    "facts": [
+      [
+        "Marriage",
+        "1613 · Ware, Hertfordshire (reported)"
+      ]
+    ],
+    "sources": [
+      "johnsonheath",
+      "mowryfamily"
+    ],
+    "spouse": "johnjohnsoneng",
+    "places": [
+      "ware-hertfordshire"
+    ]
+  },
+  {
+    "id": "hansjacobruop",
+    "name": "Hans Jacob Ruop",
+    "dates": "17th century–before Nov. 1703",
+    "branch": "k",
+    "status": "Strongly supported · parish excerpt",
+    "bio": "The reproduced 1703 Ötisheim parish marriage entry for daughter Ursula identifies her late father Jacob Ruop, a citizen and local gravedigger. The manuscript image and its printed transcription were inspected. His own baptism, marriage and burial entries have not yet been found.",
+    "facts": [
+      [
+        "Occupation",
+        "Gravedigger"
+      ],
+      [
+        "Daughter",
+        "Ursula Ruop, married November 6, 1703"
+      ],
+      [
+        "Place",
+        "Ötisheim, Württemberg"
+      ]
+    ],
+    "sources": [
+      "germannanote70",
+      "otisheimarchion",
+      "germanMarriage1703"
+    ],
+    "places": [
+      "oetisheim"
+    ]
+  },
+  {
+    "id": "conraddurr",
+    "name": "Conrad Dürr",
+    "dates": "17th century",
+    "branch": "k",
+    "status": "Research lead · parish-register extract",
+    "bio": "The 1646 Dußlingen marriage extract identifies Anna Dürr as Conrad’s daughter. His own baptism, spouse and precise dates are not established; he is a proposed new ancestor based on the published extract.",
+    "facts": [
+      [
+        "Daughter",
+        "Anna Dürr, married Martin Breyal in 1646"
+      ],
+      [
+        "Evidence",
+        "Derivative register extract; original image sought"
+      ]
+    ],
+    "sources": [
+      "germanEarlyMarriage",
+      "dusslingenarchion"
+    ],
+    "places": [
+      "dusslingen"
+    ]
+  },
+  {
+    "id": "hansschelling",
+    "name": "Hans (Johannes) Schelling",
+    "dates": "17th century",
+    "branch": "k",
+    "status": "Research lead · parish-register extract",
+    "bio": "The August 1678 Dußlingen marriage extract identifies Margaretha as daughter of Hans. A published pedigree gives his name as Johannes Schelling, a common equivalent of Hans, and his wife as Agnes Dürr. His own records are still sought.",
+    "facts": [
+      [
+        "Daughter",
+        "Margaretha, married Conrad Breyel in 1678"
+      ],
+      [
+        "Evidence",
+        "Derivative register extract"
+      ]
+    ],
+    "sources": [
+      "germanEarlyMarriage",
+      "germanSchelling"
+    ],
+    "places": [
+      "dusslingen"
+    ],
+    "spouse": "agnesdurr"
+  },
+  {
+    "id": "agnesdurr",
+    "name": "Agnes Dürr",
+    "dates": "17th century",
+    "branch": "k",
+    "status": "Research lead · parish-register extract",
+    "bio": "The 1992 parish-based Broyles compilation identifies Agnes as mother of Margaretha Schelling. Original baptism and marriage entries for this branch have not yet been independently reviewed; no relationship to Anna Dürr is assumed.",
+    "facts": [
+      [
+        "Daughter",
+        "Margaretha Schelling (reported)"
+      ],
+      [
+        "Evidence",
+        "Published pedigree; original record sought"
+      ]
+    ],
+    "sources": [
+      "germanSchelling",
+      "dusslingenarchion"
+    ],
+    "places": [
+      "dusslingen"
+    ],
+    "spouse": "hansschelling"
+  }
 ];
 const journal=[
- {
-  "title": "Eight wartime letters",
-  "text": "First-pass manual transcriptions exist for all seventeen located images, arranged into eight candidate 1863 letter groups (seven dated and one undated signed fragment). Expanded abstracts are available in the Archive, without needing a genealogy account. One torn March letter cannot be recovered in full from the copy; the undated fragment may belong to another letter.",
-  "next": "Request directly from the original Tennessee custodian a fresh pension 5576 copy and written permission for online transcriptions and any chosen images. Compare page sequence, check uncertain readings and include complete verified texts after permissions are clear.",
-  "link": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-2236.pdf",
-  "label": "Official pension-copy request form"
- },
- {
-  "title": "The Flying Feather tradition",
-  "text": "Two Elliott County birth indexes name Amanda S. Jenkins; a 1915 original death certificate of her daughter corroborates the maiden name. The 1860 and 1870 census series finds Amanda with Samuel and America Jenkins; Amanda is 19 in 1870, 29 in 1880. The original August 31, 1848 marriage register confirms Samuel H. Jenkins married America Adkins. Their son’s 1928 death certificate independently identifies both parents. John M. and Sarah Adkins are compelling candidate parents of America; they appear in the next 1850 household, although her 1880 recorded father’s birthplace conflicts with John’s. Dawes card 3212 names a different Amanda. Flying Feather and Cherokee ancestry remain unverified.",
-  "next": "Obtain John Phipps’s full Union pension and Inness’s death certificate; locate documents explicitly naming Amanda’s parents, the Adkins heirs, and Samuel’s parents. Explore Guion Miller Eastern Cherokee applications without assuming a match.",
-  "link": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6953-3QC?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMX7B-1Y1&action=view&cc=1438024&lang=en",
-  "label": "Original 1870 census — Amanda, age 19"
- },
- {
-  "title": "The Blanton bourbon question",
-  "text": "A significant advance: James H. Blanton’s original 1919 death certificate identifies John Blanton and Sally Simpson. In 1850 and 1860 James appears with John N. Blanton, born in Tennessee. An 1880 Kentucky census places a William A. Blanton, aged nine, with parents James and Lear; the middle initial conflicts with William Benjamin, so that final identification is not proved. The Kentucky–Tennessee line has grown stronger, but no documented common ancestor with Albert Bacon Blanton of Frankfort has been found.",
-  "next": "Find William Benjamin’s adult death certificate or another record naming his parents, verify John N.’s parents, and separately trace Albert Bacon Blanton through Benjamin Harrison and Harrison Blanton.",
-  "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-LSTH-8?view=index&lang=en",
-  "label": "Original 1919 James H. Blanton death certificate"
- },
- {
-  "title": "Additional family branches",
-  "text": "Rosa Nell’s death certificate names C. C. Cantwell and Martha Smith, giving us the first lead on her parents. The Cantwell and Craig branches have not yet been fully traced. The proposed Kingsley–Broyles line now reaches early seventeenth-century Württemberg in a specialist genealogy citing parish registers and wills. UT’s archival biography names Roswell’s parents, and the 1846 land deeds identify him as a minor heir of Chester; Emeline’s parentage and some earlier connections still require primary proof. The original estate petition establishes that Cain was a son of Aaron.",
-  "next": "Search census schedules, marriage registers, vital certificates, land records, and cemetery registers. Add people only when their identity is supported.",
-  "link": "https://www.sos.mo.gov/images/archives/deathcerts/1939/1939_00011362.PDF",
-  "label": "Start with Roy's death certificate"
- },
- {
-  "title": "Slavery and family history",
-  "text": "Original Anderson District probate records prove the 1845 appraisal and sale of enslaved people from Aaron Broyles’s estate. Our working reading counts 34 people and names many, including children. Page 90 explicitly records Cain’s purchase of Sam, his wife and child for $500. The 1850 Greene County slave schedule lists six unnamed enslaved people under Cain. There is no verified record of Roswell personally owning enslaved people. Aaron’s equity petition also directly identifies Cain as his son. Emeline’s parentage and the full Broyles-to-Kingsley connection still need direct evidence.",
-  "next": "Review ambiguous names with another reader; search Cain’s probate, tax and slave schedules, postwar records and Freedmen’s Bureau records for Sam and his family. Preserve and share the names responsibly; do not assume identities or fate.",
-  "link": "https://www.familysearch.org/ark:/61903/3:1:939L-FFSC-VY?view=fullText&lang=en",
-  "label": "Review original Cain purchase and certification"
- },
- {
-  "title": "25 Kingsley letters at the University of Tennessee",
-  "text": "The MS-0003 finding aid inventories all 25 letters across four folders, from 1850 to 1885. It names Roswell’s parents as Chester and Emeline. The originals are stored offsite; full manuscript services resume January 19, 2027. The catalog includes prewar, wartime and postwar family correspondence, including his marriage request.",
-  "next": "Ask the archive for scans, total page count, reuse terms, quote and availability (full services scheduled January 19, 2027). Compare with widow pension letters and transcribe the original manuscripts when obtained.",
-  "link": "https://scout.lib.utk.edu/repositories/2/resources/150",
-  "label": "Official collection finding aid"
- },
- {
-  "title": "Mayflower descent — evidence audit",
-  "text": "The Mayflower Society’s October 9, 2025 patriot compilation (printed p. 255) explicitly traces Nathan Kingsley to John Billington through Salmon, Ezra, Sarah Sabin, Mary Billington and Francis; and to Stephen Hopkins through Lydia Burgess, Thankful Snow, Nicholas Snow, Mark Snow and Constance. In 1835 Wareham swore that Lieutenant Nathan was his father; two affidavits independently corroborate the relationship. The SAR index records a separately approved application through Wareham. The 1878 and 1913 histories call Chester B. Wareham’s son and say he moved south, consistent with the 1928 Anderson biography. Chester’s 1846 court deeds name Erasmus R. among his minor heirs. Roy and Worley’s death certificates and Kirby’s obituary support the later generations. The remaining key linkage is the northern Chester B. to the South Carolina Chester; still strong but secondary evidence. No formal Mayflower membership application has been approved for this family. The statewide Connecticut probate index was manually checked: no Wareham appears between Walter and Willet Kingsley. This narrows the search but does not settle the relationship.",
-  "next": "Search Luzerne/Bradford County deeds, New Milford land and church records, family Bibles or correspondence for a contemporary Chester-to-Wareham relationship. Obtain the Society’s cited Silver Books; privately document living generations for formal application.",
-  "link": "https://themayflowersociety.org/wp-content/uploads/2025/10/Patriots-to-Passengerst-9-Oct.-2025-26-sept.pdf#page=255",
-  "label": "Mayflower Society patriot pedigree, p. 255"
- },
- {
-  "title": "Original plantation plats found",
-  "text": "The 1847–48 Anderson equity petition identifies three tracts totaling 1,080 acres, and original 1846 surveys of the 493-acre Home Place and 175-acre Calhoun tract have been located. The Home Place map depicts roads, creeks, a church and academy; a later bond names James Madison Gambrell as a buyer. Calhoun corresponds to modern Shady Grove, about four miles east of Belton. The plantation footprint remains unverified. See Aaron’s profile or Family Places for the details and links.",
-  "next": "Use the survey bearings, neighboring owners, the 1850 Gambrell bond and county deed grantor/grantee indices to trace later conveyances and match modern parcel boundaries. Seek historical church records and maps.",
-  "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J94Q-T?view=fullText&lang=en",
-  "label": "1846 Home Place survey"
- },
- {
-  "title": "Betty’s maternal Adkins branch",
-  "text": "The 1940 census names Bertha as Warnie’s wife, and a Kentucky birth index supports her maiden name Adkins. Her reported dates and Phoenix burial need corroboration; her parents are not yet identified.",
-  "next": "Find the 1924 marriage certificate, earlier Kentucky households, death record and burial register.",
-  "link": "https://www.familysearch.org/ark:/61903/1:1:QKH5-R7DF",
-  "label": "Kentucky birth record index"
- },
- {
-  "title": "Chester’s minor heirs and land inheritance",
-  "text": "A second landmark discovery: November 1846 Anderson District land conveyances name Erasmus R. Kingsley, Eugene, and Frances E. Kingsley as the minor heirs of Chester. Their guardian O. R. Broyles received payments from the estate through 1855. The separate 1846 Brock tract conveyance specifies 281 acres on Cherokee Creek; the Trussell tract was 32 acres, half owned by Chester. These records establish Roswell’s father and give direct geographic details of Chester’s land.",
-  "next": "Trace the original partition case for all numbered parcels, look for the 1835 Rhodam Trussell survey, and search for direct evidence identifying Emeline’s parents and Chester’s northern family.",
-  "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-V3Z7-J?view=fullText&lang=en",
-  "label": "1846 equity conveyance naming the minor heirs"
- },
- {
-  "title": "Salem, Massachusetts — early family connection",
-  "text": "The Mowry ancestors of the proposed Kingsley line lived in Salem before 1692. Roger and Mary both died before the witch trials. No direct participant has been identified; the geographic connection does not establish involvement.",
-  "next": "Locate the original 1685 Providence deed, Rehoboth birth record and Salem land records; trace collateral Mowry and Johnson branches against the court documents.",
-  "link": "https://salem.lib.virginia.edu/",
-  "label": "Explore the Salem Witch Trials Documentary Archive"
- },
- {
-  "title": "Two Mayflower routes, one Patriot ancestor",
-  "text": "The published pedigree gives two distinct passenger lines that converge at Nathan, through his father Salmon (Billington) and his mother Lydia (Hopkins). This would make John and Elinor Billington and Stephen Hopkins five Mayflower passenger ancestors in total when counting their children Francis and Constance. The modern descent remains conditional on the Chester–Wareham identification.",
-  "next": "Check the underlying cited Silver Book pages; request any existing documented descendant application through Wareham.",
-  "link": "https://themayflowersociety.org/wp-content/uploads/2025/10/Patriots-to-Passengerst-9-Oct.-2025-26-sept.pdf#page=255",
-  "label": "Mayflower Society published pedigree"
- },
- {
-  "title": "Blanton family: 1922 and 1958–60 court history",
-  "text": "Newspaper reports place William and his son Warnie in the 1922 Carter County tragedy. Accounts report Harrison killing Paul Herron after Herron’s acquittal, and accessory allegations against Warnie and Erna. A much later Ohio appellate case concerns a Warnie Blanton whose age, former Ashland police occupation and Phoenix residence fit the family; a manslaughter conviction was affirmed. This latter identity is strongly indicated, not fully verified. No family member is assigned guilt on the basis of an accusation. A separate original 1922 certificate documents 15-year-old William Blanton’s October death from typhoid fever; it names the Blanton–Phipps parents and Warnie was the informant.",
-  "next": "Seek William’s death certificate, Carter County court docket for the 1922 prosecutions, later prison and obituary records; verify the full name of the 1960 defendant.",
-  "link": "https://openjurist.org/111/ohioapp/111/state-v-blanton",
-  "label": "Read the 1960 judicial opinion"
- },
- {
-  "title": "John Martin Phipps — Union pension trail",
-  "text": "The original VA master index and 1890 veterans schedule confirm his Union Army service. The VA card gives XC 2678543 and WC 646831, which may identify the consolidated pension and widow files. This is independent evidence of his service and a promising route to the family’s earlier marriages and children.",
-  "next": "Locate the complete military pension file through NARA. Compare the original marriage testimony, birth records and applications with the family’s known relationships.",
-  "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3MS-43QF-5?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3A7BLH-ZRZM&action=view&cc=2968245&lang=en",
-  "label": "Original VA pension index card"
- },
- {
-  "title": "Jenkins–Adkins ancestry — 1848 marriage and 1850 neighbors",
-  "text": "Samuel H. Jenkins and America Adkins married August 31, 1848 according to the officiant’s certificate in the original register. The 1850 census shows their household immediately before John M. and Sarah Adkins, proposed parents of America. The original 1823 Pike County register records John Adkins marrying Sary Adkins. Other nearby Adkins households include an older woman who appears to be Olivia Adkins. These records make the earlier ancestry worth targeting, but do not independently establish every relationship.",
-  "next": "Look for deeds, estate distributions, marriage bonds and collateral children’s death certificates for the proposed Adkins relationships. Verify the Kentucky versus Virginia parental birthplace discrepancy.",
-  "link": "https://www.familysearch.org/ark:/61903/3:1:S3HT-68DS-STG?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AM65F-1F6&action=view&lang=en",
-  "label": "1850 census — adjacent Jenkins and Adkins households"
- },
- {
-  "title": "Pennsylvania deed index — early Kingsley land transactions",
-  "text": "The original Luzerne County grantor index, film 008036867, p. 46 (image 250), lists early Nathan Kingsley transactions. Chester and Wareham were not seen on that page. The search does not exclude other indexes, alternate spellings, grantee records, or records in Bradford County. The original deeds may help distinguish the men and identify their properties.",
-  "next": "Examine the original deeds and the grantee index, then search Bradford probate and deeds for Wareham’s collateral relatives. Continue locating a contemporary Chester-to-Wareham record.",
-  "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSX1-6QST-F?cat=228810&view=explore&lang=en&groupId=TH-909-67483-106709-63",
-  "label": "Kingsley grantor deed index, p. 46"
- },
- {
-  "title": "DAR eligibility — two established Kingsley patriot IDs",
-  "text": "Nathan Kingsley (A065077) and Salmon Kingsley Sr. (A065211) appear in the Mayflower Society’s 2025 patriot publication and a DAR chapter’s patriot list. An Ohio History Connection register also cites DAR national member 70498, Lineage Book 71:180–181, for Nathan. A biological descendant could apply once the line is proved. The major historical gap remains Chester’s relationship to Wareham. DAR’s live research database returned a server timeout on December 18, 2026; approved lineage applications have not been reviewed.",
-  "next": "When DAR’s GRS is accessible, search ancestor numbers and descendants Chester B. Kingsley and Roswell Erasmus Kingsley. Request registrar guidance on existing lineage evidence; verify vital records generation by generation. No member applications have been purchased.",
-  "link": "https://www.dar.org/research/genealogy-resources/using-genealogical-research-system-grs",
-  "label": "DAR Genealogical Research System guidance"
- },
- {
-  "title": "Nash family — a second Revolutionary lineage route",
-  "text": "John Nash’s signed will dated 20 October 1794 (Abbeville Box 70, packet 1720, film 007705265, image 85) names daughter Lusinda and wife Polly Harrison. The Metts family history cites a family Bible and 1876 genealogy supporting Lusinda’s marriage to Cain Broyles. The July 1795 estate inventory names four enslaved people. This route avoids the Chester–Wareham gap but requires proof that Emeline was Cain and Lucinda’s daughter and verification of John’s service. Reuben Long, Polly’s proposed father, is another patriot candidate.",
-  "next": "Seek Cain and Lucinda estate records in Whitfield/Murray County, Georgia, Greene County, Tennessee and Anderson County, South Carolina; locate Reuben Long’s will and John Nash’s military record and land grants. Investigate what happened to the people named in the Nash estate inventory.",
-  "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-T41Z?view=fullText&searchForm=advanced&lang=en",
-  "label": "Original signed John Nash will"
- },
- {
-  "title": "German parish books — original volumes located",
-  "text": "Two digitized Protestant church volumes cover the reported Breyel events: Dußlingen mixed register 1608–1748 (volume 1, FamilySearch film 1457448) and Ötisheim mixed register 1691–1733 (volume 1, film 1184989). Historic Germanna’s summary of Stephen Broyles’s 1991 work reports a notice in both parishes of Johannes and Ursula’s 1703 marriage, linking the two villages. It also reports Hans Jacob’s twin baptism on 26 March 1705. The original images have not been independently inspected; no purchase made. The Emeline–Cain connection remains unproved.",
-  "next": "Locate accessible copies of both films or obtain Archion access; check baptism, marriage and burial pages, record precise folios and translate the German handwriting.",
-  "link": "https://www.archion.de/en/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-wuerttemberg/dekanat-tuebingen/dusslingen/104277",
-  "label": "Dußlingen archival register catalog"
- },
- {
-  "title": "Two original Kingsley wills, 1677 and 1679",
-  "text": "John’s will names his son Eldad; Eldad’s names wife Mehitable and his minor son John. Original probate images 479 and 500 (vol. 4 part 1, pp. 4 and 42) were inspected directly. The reported 1665 birth entry supports the younger John’s identification; its original image is still sought. This materially improves the early Kingsley line but cannot resolve Chester’s parentage two centuries later.",
-  "next": "Compare the subsequent Windham probate and land records with the 1665 birth and 1679 will; continue searching Pennsylvania and South Carolina for a contemporary Chester–Wareham link.",
-  "link": "https://www.familysearch.org/ark:/61903/3:1:3QS7-997D-V3DL?cc=2018320",
-  "label": "Eldad’s original will"
- },
- {
-  "title": "English ancestry: Hampshire, Gloucestershire, London and Hertfordshire",
-  "text": "Hampshire Archives published images of the 1581 Stephen Hopkins baptism and his children’s parish entries; the Mayflower Society identifies his parents John Hopkins and Elizabeth Williams. Scholarly biographical research identifies Governor Prence’s father, a Lechlade carriage maker. Published research locates the Collier family in Southwark and the Johnson–Heath marriage in Ware. The original Collier and Johnson–Heath registers have not yet been independently inspected.",
-  "next": "Find and inspect surviving parish, probate and guild records before extending beyond the named generations. Do not attach speculative English pedigrees for the immigrant John Kingsley.",
-  "link": "https://hampshirearchivesandlocalstudies681882241.wordpress.com/the-hopkins-family/",
-  "label": "Hampshire Archives exhibit"
- },
- {
-  "title": "Religious persecution, colonization and Indigenous voices",
-  "text": "The 1667 court order against the Baptists places Governor Prence and a congregation founded by Eldad Kingsley on opposite sides of colonial religious enforcement. A 1671 letter of Sakonnet leader Awashonks addresses Prence; John Kingsley’s 1676 letter reveals settler hunger, exploitation and hostility toward Native people. The connections to the modern family remain contingent on the unresolved downstream links.",
-  "next": "Review more original court volumes and Indigenous-authored records, including the complete Prence correspondence. Investigate Indigenous land transfers without assuming every settler had the same role.",
-  "link": "https://www.historysource.org/history-source-sets/dawnland-war",
-  "label": "Massachusetts Historical Society source collection"
- }
+  {
+    "title": "Eight wartime letters",
+    "text": "First-pass manual transcriptions exist for all seventeen located images, arranged into eight candidate 1863 letter groups (seven dated and one undated signed fragment). Expanded abstracts are available in the Archive, without needing a genealogy account. One torn March letter cannot be recovered in full from the copy; the undated fragment may belong to another letter.",
+    "next": "Request directly from the original Tennessee custodian a fresh pension 5576 copy and written permission for online transcriptions and any chosen images. Compare page sequence, check uncertain readings and include complete verified texts after permissions are clear.",
+    "link": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-2236.pdf",
+    "label": "Official pension-copy request form"
+  },
+  {
+    "title": "The Flying Feather tradition",
+    "text": "Two Elliott County birth indexes name Amanda S. Jenkins; a 1915 original death certificate of her daughter corroborates the maiden name. The 1860 and 1870 census series finds Amanda with Samuel and America Jenkins; Amanda is 19 in 1870, 29 in 1880. The original August 31, 1848 marriage register confirms Samuel H. Jenkins married America Adkins. Their son’s 1928 death certificate independently identifies both parents. John M. and Sarah Adkins are compelling candidate parents of America; they appear in the next 1850 household, although her 1880 recorded father’s birthplace conflicts with John’s. Dawes card 3212 names a different Amanda. Flying Feather and Cherokee ancestry remain unverified.",
+    "next": "Obtain John Phipps’s full Union pension and Inness’s death certificate; locate documents explicitly naming Amanda’s parents, the Adkins heirs, and Samuel’s parents. Explore Guion Miller Eastern Cherokee applications without assuming a match.",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6953-3QC?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMX7B-1Y1&action=view&cc=1438024&lang=en",
+    "label": "Original 1870 census — Amanda, age 19"
+  },
+  {
+    "title": "The Blanton bourbon question",
+    "text": "A significant advance: James H. Blanton’s original 1919 death certificate identifies John Blanton and Sally Simpson. In 1850 and 1860 James appears with John N. Blanton, born in Tennessee. An 1880 Kentucky census places a William A. Blanton, aged nine, with parents James and Lear; the middle initial conflicts with William Benjamin, so that final identification is not proved. The Kentucky–Tennessee line has grown stronger, but no documented common ancestor with Albert Bacon Blanton of Frankfort has been found.",
+    "next": "Find William Benjamin’s adult death certificate or another record naming his parents, verify John N.’s parents, and separately trace Albert Bacon Blanton through Benjamin Harrison and Harrison Blanton.",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-LSTH-8?view=index&lang=en",
+    "label": "Original 1919 James H. Blanton death certificate"
+  },
+  {
+    "title": "Additional family branches",
+    "text": "Rosa Nell’s death certificate names C. C. Cantwell and Martha Smith, giving us the first lead on her parents. The Cantwell and Craig branches have not yet been fully traced. The proposed Kingsley–Broyles line now reaches early seventeenth-century Württemberg in a specialist genealogy citing parish registers and wills. UT’s archival biography names Roswell’s parents, and the 1846 land deeds identify him as a minor heir of Chester; Emeline’s parentage and some earlier connections still require primary proof. The original estate petition establishes that Cain was a son of Aaron.",
+    "next": "Search census schedules, marriage registers, vital certificates, land records, and cemetery registers. Add people only when their identity is supported.",
+    "link": "https://www.sos.mo.gov/images/archives/deathcerts/1939/1939_00011362.PDF",
+    "label": "Start with Roy's death certificate"
+  },
+  {
+    "title": "Slavery and family history",
+    "text": "Original Anderson District probate records prove the 1845 appraisal and sale of enslaved people from Aaron Broyles’s estate. Our working reading counts 34 people and names many, including children. Page 90 explicitly records Cain’s purchase of Sam, his wife and child for $500. The 1850 Greene County slave schedule lists six unnamed enslaved people under Cain. There is no verified record of Roswell personally owning enslaved people. Aaron’s equity petition also directly identifies Cain as his son. Emeline’s parentage and the full Broyles-to-Kingsley connection still need direct evidence.",
+    "next": "Review ambiguous names with another reader; search Cain’s probate, tax and slave schedules, postwar records and Freedmen’s Bureau records for Sam and his family. Preserve and share the names responsibly; do not assume identities or fate.",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:939L-FFSC-VY?view=fullText&lang=en",
+    "label": "Review original Cain purchase and certification"
+  },
+  {
+    "title": "25 Kingsley letters at the University of Tennessee",
+    "text": "The MS-0003 finding aid inventories all 25 letters across four folders, from 1850 to 1885. It names Roswell’s parents as Chester and Emeline. The originals are stored offsite; full manuscript services resume January 19, 2027. The catalog includes prewar, wartime and postwar family correspondence, including his marriage request.",
+    "next": "Ask the archive for scans, total page count, reuse terms, quote and availability (full services scheduled January 19, 2027). Compare with widow pension letters and transcribe the original manuscripts when obtained.",
+    "link": "https://scout.lib.utk.edu/repositories/2/resources/150",
+    "label": "Official collection finding aid"
+  },
+  {
+    "title": "Mayflower descent — evidence audit",
+    "text": "The Mayflower Society’s October 9, 2025 patriot compilation (printed p. 255) explicitly traces Nathan Kingsley to John Billington through Salmon, Ezra, Sarah Sabin, Mary Billington and Francis; and to Stephen Hopkins through Lydia Burgess, Thankful Snow, Nicholas Snow, Mark Snow and Constance. In 1835 Wareham swore that Lieutenant Nathan was his father; two affidavits independently corroborate the relationship. The SAR index records a separately approved application through Wareham. The 1878 and 1913 histories call Chester B. Wareham’s son and say he moved south, consistent with the 1928 Anderson biography. Chester’s 1846 court deeds name Erasmus R. among his minor heirs. Roy and Worley’s death certificates and Kirby’s obituary support the later generations. The remaining key linkage is the northern Chester B. to the South Carolina Chester; still strong but secondary evidence. No formal Mayflower membership application has been approved for this family. The statewide Connecticut probate index was manually checked: no Wareham appears between Walter and Willet Kingsley. This narrows the search but does not settle the relationship.",
+    "next": "Search Luzerne/Bradford County deeds, New Milford land and church records, family Bibles or correspondence for a contemporary Chester-to-Wareham relationship. Obtain the Society’s cited Silver Books; privately document living generations for formal application.",
+    "link": "https://themayflowersociety.org/wp-content/uploads/2025/10/Patriots-to-Passengerst-9-Oct.-2025-26-sept.pdf#page=255",
+    "label": "Mayflower Society patriot pedigree, p. 255"
+  },
+  {
+    "title": "Original plantation plats found",
+    "text": "The 1847–48 Anderson equity petition identifies three tracts totaling 1,080 acres, and original 1846 surveys of the 493-acre Home Place and 175-acre Calhoun tract have been located. The Home Place map depicts roads, creeks, a church and academy; a later bond names James Madison Gambrell as a buyer. Calhoun corresponds to modern Shady Grove, about four miles east of Belton. The plantation footprint remains unverified. See Aaron’s profile or Family Places for the details and links.",
+    "next": "Use the survey bearings, neighboring owners, the 1850 Gambrell bond and county deed grantor/grantee indices to trace later conveyances and match modern parcel boundaries. Seek historical church records and maps.",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-J94Q-T?view=fullText&lang=en",
+    "label": "1846 Home Place survey"
+  },
+  {
+    "title": "Betty’s maternal Adkins branch",
+    "text": "The 1940 census names Bertha as Warnie’s wife, and a Kentucky birth index supports her maiden name Adkins. Her reported dates and Phoenix burial need corroboration; her parents are not yet identified.",
+    "next": "Find the 1924 marriage certificate, earlier Kentucky households, death record and burial register.",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:QKH5-R7DF",
+    "label": "Kentucky birth record index"
+  },
+  {
+    "title": "Chester’s minor heirs and land inheritance",
+    "text": "A second landmark discovery: November 1846 Anderson District land conveyances name Erasmus R. Kingsley, Eugene, and Frances E. Kingsley as the minor heirs of Chester. Their guardian O. R. Broyles received payments from the estate through 1855. The separate 1846 Brock tract conveyance specifies 281 acres on Cherokee Creek; the Trussell tract was 32 acres, half owned by Chester. These records establish Roswell’s father and give direct geographic details of Chester’s land.",
+    "next": "Trace the original partition case for all numbered parcels, look for the 1835 Rhodam Trussell survey, and search for direct evidence identifying Emeline’s parents and Chester’s northern family.",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-V3Z7-J?view=fullText&lang=en",
+    "label": "1846 equity conveyance naming the minor heirs"
+  },
+  {
+    "title": "Salem, Massachusetts — early family connection",
+    "text": "The Mowry ancestors of the proposed Kingsley line lived in Salem before 1692. Roger and Mary both died before the witch trials. No direct participant has been identified; the geographic connection does not establish involvement.",
+    "next": "Locate the original 1685 Providence deed, Rehoboth birth record and Salem land records; trace collateral Mowry and Johnson branches against the court documents.",
+    "link": "https://salem.lib.virginia.edu/",
+    "label": "Explore the Salem Witch Trials Documentary Archive"
+  },
+  {
+    "title": "Two Mayflower routes, one Patriot ancestor",
+    "text": "The published pedigree gives two distinct passenger lines that converge at Nathan, through his father Salmon (Billington) and his mother Lydia (Hopkins). This would make John and Elinor Billington and Stephen Hopkins five Mayflower passenger ancestors in total when counting their children Francis and Constance. The modern descent remains conditional on the Chester–Wareham identification.",
+    "next": "Check the underlying cited Silver Book pages; request any existing documented descendant application through Wareham.",
+    "link": "https://themayflowersociety.org/wp-content/uploads/2025/10/Patriots-to-Passengerst-9-Oct.-2025-26-sept.pdf#page=255",
+    "label": "Mayflower Society published pedigree"
+  },
+  {
+    "title": "Blanton family: 1922 and 1958–60 court history",
+    "text": "Newspaper reports place William and his son Warnie in the 1922 Carter County tragedy. Accounts report Harrison killing Paul Herron after Herron’s acquittal, and accessory allegations against Warnie and Erna. A much later Ohio appellate case concerns a Warnie Blanton whose age, former Ashland police occupation and Phoenix residence fit the family; a manslaughter conviction was affirmed. The indexed June 30, 1966 Arizona Republic death notice names Betty Kingsley, Bertha and eight children; the court also identifies a Phoenix resident and father of eight. The identity is now very strongly supported; actual imprisonment and motives for moving are not established. No family member is assigned guilt on the basis of an accusation. A separate original 1922 certificate documents 15-year-old William Blanton’s October death from typhoid fever; it names the Blanton–Phipps parents and Warnie was the informant.",
+    "next": "Seek Carter County court dockets for the 1922 prosecutions, the original 1966 Arizona Republic page, city directories, the 1950 census, and Ohio prison records for the final disposition and actual time served.",
+    "link": "https://openjurist.org/111/ohioapp/111/state-v-blanton",
+    "label": "Read the 1960 judicial opinion"
+  },
+  {
+    "title": "John Martin Phipps — Union pension trail",
+    "text": "The original VA master index and 1890 veterans schedule confirm his Union Army service. The VA card gives XC 2678543 and WC 646831, which may identify the consolidated pension and widow files. This is independent evidence of his service and a promising route to the family’s earlier marriages and children.",
+    "next": "Locate the complete military pension file through NARA. Compare the original marriage testimony, birth records and applications with the family’s known relationships.",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3MS-43QF-5?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3A7BLH-ZRZM&action=view&cc=2968245&lang=en",
+    "label": "Original VA pension index card"
+  },
+  {
+    "title": "Jenkins–Adkins ancestry — 1848 marriage and 1850 neighbors",
+    "text": "Samuel H. Jenkins and America Adkins married August 31, 1848 according to the officiant’s certificate in the original register. The 1850 census shows their household immediately before John M. and Sarah Adkins, proposed parents of America. The original 1823 Pike County register records John Adkins marrying Sary Adkins. Other nearby Adkins households include an older woman who appears to be Olivia Adkins. These records make the earlier ancestry worth targeting, but do not independently establish every relationship.",
+    "next": "Look for deeds, estate distributions, marriage bonds and collateral children’s death certificates for the proposed Adkins relationships. Verify the Kentucky versus Virginia parental birthplace discrepancy.",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:S3HT-68DS-STG?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AM65F-1F6&action=view&lang=en",
+    "label": "1850 census — adjacent Jenkins and Adkins households"
+  },
+  {
+    "title": "Pennsylvania deed index — early Kingsley land transactions",
+    "text": "The original Luzerne County grantor index, film 008036867, p. 46 (image 250), lists early Nathan Kingsley transactions. Chester and Wareham were not seen on that page. The search does not exclude other indexes, alternate spellings, grantee records, or records in Bradford County. The original deeds may help distinguish the men and identify their properties.",
+    "next": "Search Connecticut-title land transfers in Pennsylvania State Archives MG-344, along with Luzerne grantee records, Bradford probate and family correspondence. The reported sale to Keeler and Bradshaw gives named grantees.",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSX1-6QST-F?cat=228810&view=explore&lang=en&groupId=TH-909-67483-106709-63",
+    "label": "Kingsley grantor deed index, p. 46"
+  },
+  {
+    "title": "DAR eligibility — two established Kingsley patriot IDs",
+    "text": "Nathan Kingsley (A065077) and Salmon Kingsley Sr. (A065211) appear in the Mayflower Society’s 2025 patriot publication and a DAR chapter’s patriot list. An Ohio History Connection register also cites DAR national member 70498, Lineage Book 71:180–181, for Nathan. A biological descendant could apply once the line is proved. The major historical gap remains Chester’s relationship to Wareham. DAR’s live research database returned a server timeout on December 18, 2026; approved lineage applications have not been reviewed.",
+    "next": "When DAR’s GRS is accessible, search ancestor numbers and descendants Chester B. Kingsley and Roswell Erasmus Kingsley. Request registrar guidance on existing lineage evidence; verify vital records generation by generation. No member applications have been purchased.",
+    "link": "https://www.dar.org/research/genealogy-resources/using-genealogical-research-system-grs",
+    "label": "DAR Genealogical Research System guidance"
+  },
+  {
+    "title": "Nash family — a second Revolutionary lineage route",
+    "text": "John Nash’s signed will dated 20 October 1794 (Abbeville Box 70, packet 1720, film 007705265, image 85) names daughter Lusinda and wife Polly Harrison. The Metts family history cites a family Bible and 1876 genealogy supporting Lusinda’s marriage to Cain Broyles. The July 1795 estate inventory names four enslaved people. This route avoids the Chester–Wareham gap but requires proof that Emeline was Cain and Lucinda’s daughter and verification of John’s service. Reuben Long, Polly’s proposed father, is another patriot candidate.",
+    "next": "Seek Cain and Lucinda estate records in Whitfield/Murray County, Georgia, Greene County, Tennessee and Anderson County, South Carolina; locate Reuben Long’s will and John Nash’s military record and land grants. Investigate what happened to the people named in the Nash estate inventory.",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-T41Z?view=fullText&searchForm=advanced&lang=en",
+    "label": "Original signed John Nash will"
+  },
+  {
+    "title": "German parish facsimiles inspected",
+    "text": "Four photographed original register excerpts in Stephen H. Broyles’s 1992 study were opened and inspected: Johannes’s May 1679 baptism, Conrad’s October 1703 burial, Johannes and Ursula’s November 1703 marriage, and Hans Jacob and Conrad’s March 1705 twin baptism. They provide direct parent–child evidence in Germany. Earlier derivative extracts identify the 1646 and 1678 marriages and 1652 Conrad baptism. The full archive folios and Emeline-to-Cain link remain unresolved.",
+    "next": "Obtain full-register folio references, check the earlier dates and the Virginia probate transition. Continue researching the Schelling and Dürr families; do not assume same-surname relationships.",
+    "link": "https://www.directlinesoftware.com/BroylesBriles/GermanOrigins.pdf#page=8",
+    "label": "View parish facsimiles and transcriptions, pp. 8–12"
+  },
+  {
+    "title": "Two original Kingsley wills, 1677 and 1679",
+    "text": "John’s will names his son Eldad; Eldad’s names wife Mehitable and his minor son John. Original probate images 479 and 500 (vol. 4 part 1, pp. 4 and 42) were inspected directly. The reported 1665 birth entry supports the younger John’s identification; its original image is still sought. This materially improves the early Kingsley line but cannot resolve Chester’s parentage two centuries later.",
+    "next": "Compare the subsequent Windham probate and land records with the 1665 birth and 1679 will; continue searching Pennsylvania and South Carolina for a contemporary Chester–Wareham link.",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3QS7-997D-V3DL?cc=2018320",
+    "label": "Eldad’s original will"
+  },
+  {
+    "title": "English ancestry: Hampshire, Gloucestershire, London and Hertfordshire",
+    "text": "Hampshire Archives published images of the 1581 Stephen Hopkins baptism and his children’s parish entries; the Mayflower Society identifies his parents John Hopkins and Elizabeth Williams. Scholarly biographical research identifies Governor Prence’s father, a Lechlade carriage maker. Published research locates the Collier family in Southwark and the Johnson–Heath marriage in Ware. The original Collier and Johnson–Heath registers have not yet been independently inspected.",
+    "next": "Find and inspect surviving parish, probate and guild records before extending beyond the named generations. Do not attach speculative English pedigrees for the immigrant John Kingsley.",
+    "link": "https://hampshirearchivesandlocalstudies681882241.wordpress.com/the-hopkins-family/",
+    "label": "Hampshire Archives exhibit"
+  },
+  {
+    "title": "Religious persecution, colonization and Indigenous voices",
+    "text": "The 1667 court order against the Baptists places Governor Prence and a congregation founded by Eldad Kingsley on opposite sides of colonial religious enforcement. A 1671 letter of Sakonnet leader Awashonks addresses Prence; John Kingsley’s 1676 letter reveals settler hunger, exploitation and hostility toward Native people. The connections to the modern family remain contingent on the unresolved downstream links.",
+    "next": "Review more original court volumes and Indigenous-authored records, including the complete Prence correspondence. Investigate Indigenous land transfers without assuming every settler had the same role.",
+    "link": "https://www.historysource.org/history-source-sets/dawnland-war",
+    "label": "Massachusetts Historical Society source collection"
+  },
+  {
+    "title": "Arizona: Betty, Warnie and the eight children",
+    "text": "The Arizona Republic’s 30 June 1966 death-notice index names Betty Kingsley as daughter of Warnie H. Blanton and lists Bertha and all eight children. The court opinion places the same-name father of eight in Phoenix by December 1958. Family recollection confirms Betty lived in Arizona. The date and reason for the family’s moves remain unproved.",
+    "next": "Search 1950 census, city directories, marriage record and prison commitment/release registers. Obtain original 1966 newspaper scan.",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:X4TJ-PM1S",
+    "label": "1966 death notice index"
+  },
+  {
+    "title": "Chester–Wareham: Connecticut-title records",
+    "text": "The 1878 Pike Township history identifies a 330-acre Connecticut-title sale from Wareham to Elisha Keeler and another to John Bradshaw. Pennsylvania State Archives MG-344 contains deeds and grant abstracts for these claims; the original sale and a contemporary Chester parentage record have not yet been found.",
+    "next": "Search Liber C (1778–1795) and Liber I (1786–1796); examine grantee records and estates of collateral Kingsleys.",
+    "link": "https://www.phmc.state.pa.us/bah/dam/mg/mg344.htm",
+    "label": "MG-344 official finding aid"
+  },
+  {
+    "title": "Seventeenth-century letters",
+    "text": "The 1631/32 Bradford–Prence letter is available in a 1907 facsimile/transcript edition and a reading copy; the 1646 letter concerning Shawomet, signed by Prence and three other colonists, is cataloged with a transcription at John Carter Brown Library. The 1671 Awashonks letter and 1676 John Kingsley letter supply different perspectives on colonial conflicts.",
+    "next": "Request the Shawomet manuscript and check the full Winthrop Papers for additional Prence correspondence.",
+    "link": "https://www.riamco.org/render?eadid=US-RPJCB-MSAmer&view=inventory",
+    "label": "John Carter Brown Library collection inventory"
+  }
 ];
 const places=[
- {
-  "id": "shady-grove",
-  "label": "Shady Grove Cemetery and family plot",
-  "region": "Anderson County, South Carolina",
-  "precision": "Mapped cemetery",
-  "query": "34.537050,-82.437899",
-  "note": "The Broyles–Horton–Kingsley family plot sits east of Belton, near Shady Grove Baptist Church. The topographic cemetery point is distinct from the adjacent church. It is a burial site, not the plantation. Local history identifies this area as the former Calhoun settlement, and an 1846 Broyles home survey describes a nearby Baptist meeting house and academy. The precise church and home footprint have not been conclusively matched.",
-  "persons": [
-   "aaron",
-   "fanny",
-   "cain",
-   "chester",
-   "emeline"
-  ],
-  "sources": [
-   "shadygrove",
-   "shadytopo",
-   "creekhistory",
-   "calhounroad",
-   "shadychurch",
-   "broyleshomeplat"
-  ]
- },
- {
-  "id": "calhoun",
-  "label": "Aaron Broyles Home Place — historic Calhoun",
-  "region": "Shady Grove area, east of Belton, Anderson County, SC",
-  "precision": "Historic tract surveyed; modern footprint unresolved",
-  "query": "Shady Grove Baptist Church, 1201 Shady Grove Road, Belton, SC",
-  "note": "The estate petition describes the 493-acre Home Place, 175-acre Gambrell/Calhoun tract and 412-acre Campbell tract. Joseph Cox’s February 12, 1846 survey shows a road to Hamburg, Baptist meeting house, academy and adjoining land. Calhoun is now the Shady Grove area; the map points to the modern church as a geographic anchor, not the exact plantation home or boundaries. The 1850 sale bond names James Madison Gambrell. Total three described tracts: 1,080 acres.",
-  "persons": [
-   "aaron",
-   "fanny",
-   "emeline"
-  ],
-  "sources": [
-   "aaronland",
-   "aaronequity",
-   "broylespartition",
-   "broyleshomeplat",
-   "broylescalhounplat",
-   "broylesgambrellbond",
-   "calhounroad",
-   "shadychurch",
-   "shady1833",
-   "reedcalhoun"
-  ]
- },
- {
-  "id": "creek-fork",
-  "label": "Chester Kingsley’s residence — Hencoop and Cherokee creeks",
-  "region": "Anderson County, South Carolina",
-  "precision": "Historical site; precise parcel unverified",
-  "query": "34.4537206,-82.4976279",
-  "note": "In 1928 a local history described an old house built by Chester at the fork of Hencoop and Cherokee creeks. Cherokee Creek is officially listed as a tributary of Hencoop. Map opens a mapped creek feature, NOT a verified residence or parcel. The house’s modern status is unknown. A November 1846 estate deed also identifies Chester’s 281-acre Brock tract on Cherokee Creek, sold to Joshua S. Acker for $662. This does not establish where the house sat within that or another tract.",
-  "persons": [
-   "chester",
-   "emeline",
-   "roswell"
-  ],
-  "sources": [
-   "creekhistory",
-   "creekgeog",
-   "cherokee",
-   "chesterbrock",
-   "chesterheirs"
-  ]
- },
- {
-  "id": "dusslingen",
-  "label": "Dußlingen, Württemberg",
-  "region": "Baden-Württemberg, Germany",
-  "precision": "Mapped town",
-  "query": "Dußlingen, Baden-Württemberg, Germany",
-  "note": "Historic Württemberg parish locality, today near Tübingen. Breyel family parish extracts identify Conrad as a farmer and Martin as a miller. The exact homes and mill are not yet identified.",
-  "persons": [
-   "conrad",
-   "margaretha",
-   "martin",
-   "annadurr",
-   "hans",
-   "johannes"
-  ],
-  "sources": [
-   "dusslingen",
-   "conrad",
-   "martin",
-   "hans"
-  ]
- },
- {
-  "id": "oetisheim",
-  "label": "Ötisheim, Württemberg",
-  "region": "Baden-Württemberg, Germany",
-  "precision": "Mapped town",
-  "query": "Ötisheim, Baden-Württemberg, Germany",
-  "note": "Reported site of Johannes and Ursula’s marriage in 1703 and Jacob’s birth in 1705. The original parish registers remain a research target.",
-  "persons": [
-   "johannes",
-   "ursula",
-   "jacob",
-   "hansjacobruop"
-  ],
-  "sources": [
-   "johannes",
-   "jacob",
-   "germanna"
-  ]
- },
- {
-  "id": "neuenburg",
-  "label": "Neuenbürg, Württemberg",
-  "region": "Baden-Württemberg, Germany",
-  "precision": "Mapped town",
-  "query": "Neuenbürg, Baden-Württemberg, Germany",
-  "note": "Reported birthplace of Maria Catharina Fleischmann in 1704.",
-  "persons": [
-   "catharina"
-  ],
-  "sources": [
-   "jacob"
-  ]
- },
- {
-  "id": "germanna",
-  "label": "Historic Germanna Visitor Center",
-  "region": "Locust Grove, Virginia",
-  "precision": "Public historic site",
-  "query": "Historic Germanna Visitor Center, Locust Grove, Virginia",
-  "note": "A research and visitor destination for the 1717 German immigrant community; this is not claimed as the exact Broyles homestead.",
-  "persons": [
-   "johannes",
-   "ursula",
-   "jacob",
-   "catharina"
-  ],
-  "sources": [
-   "germanna"
-  ]
- },
- {
-  "id": "culpeper",
-  "label": "Culpeper County",
-  "region": "Virginia",
-  "precision": "County",
-  "query": "Culpeper County, Virginia",
-  "note": "The compiled Broyles genealogy places Aaron’s 1767 birth here and traces earlier Virginia records. Historic county boundaries changed. Culpeper is also the reported Revolutionary-era home of John Nash and Reuben Long.",
-  "persons": [
-   "aaron",
-   "adam",
-   "jacob",
-   "catharina",
-   "johnnash",
-   "marylong",
-   "reubenlong",
-   "maryharrison"
-  ],
-  "sources": [
-   "aaronland",
-   "adam",
-   "jacob",
-   "nashmetts",
-   "longhistory",
-   "longwillabstract"
-  ]
- },
- {
-  "id": "limestone",
-  "label": "Little Limestone Creek",
-  "region": "Washington County, Tennessee",
-  "precision": "Mapped stream/area",
-  "query": "Little Limestone Creek, Washington County, Tennessee",
-  "note": "Reported location of Adam’s Tennessee home and the land inherited by Aaron and Joshua in 1782. No modern tract has been identified.",
-  "persons": [
-   "adam",
-   "maryunknown",
-   "aaron"
-  ],
-  "sources": [
-   "aaronland",
-   "adamwill"
-  ]
- },
- {
-  "id": "greeneville",
-  "label": "Greeneville and Greene County",
-  "region": "Tennessee",
-  "precision": "Town / county",
-  "query": "Greeneville, Tennessee",
-  "note": "Kingsley household and letters, Cain Broyles’s 1850 records, Roswell’s widow’s pension, and Roy’s recorded birthplace. The map is the town, not an individual home.",
-  "persons": [
-   "roy",
-   "roswell",
-   "nannie",
-   "cain",
-   "lucinda"
-  ],
-  "sources": [
-   "roy",
-   "ut",
-   "cainslave",
-   "pension"
-  ]
- },
- {
-  "id": "jefferson",
-  "label": "Jefferson County",
-  "region": "Tennessee",
-  "precision": "County",
-  "query": "Jefferson County, Tennessee",
-  "note": "Marriage of Roswell and Nannie on October 24, 1857. The certificate confirms the county; no wedding building is identified.",
-  "persons": [
-   "roswell",
-   "nannie"
-  ],
-  "sources": [
-   "marriage"
-  ]
- },
- {
-  "id": "wyalusing",
-  "label": "Wyalusing and the Susquehanna Valley",
-  "region": "Bradford County, Pennsylvania",
-  "precision": "Mapped town / historic area",
-  "query": "Wyalusing, Pennsylvania",
-  "note": "18th-century settlement of Nathan, Roccelana and Wareham. County history reports Nathan’s postwar lots 34 and 35, but their exact modern boundaries and surviving house location are still to be traced.",
-  "persons": [
-   "nathan",
-   "roccelana",
-   "wareham",
-   "urania"
-  ],
-  "sources": [
-   "bradford",
-   "nathanhistory",
-   "storeledger"
-  ]
- },
- {
-  "id": "windham",
-  "label": "Windham and Scotland",
-  "region": "Connecticut",
-  "precision": "Mapped town",
-  "query": "Windham, Connecticut",
-  "note": "Town register-based histories identify several Kingsley generations here; Scotland was historically associated with Windham. Consult original vital and cemetery records.",
-  "persons": [
-   "nathan",
-   "salmon",
-   "lydiaburgess",
-   "ezra",
-   "elizabethwright",
-   "johnk",
-   "sarahsabin"
-  ],
-  "sources": [
-   "kingsleygenealogy",
-   "panejoyce"
-  ]
- },
- {
-  "id": "merryall",
-  "label": "Upper Merryall Cemetery",
-  "region": "New Milford, Connecticut",
-  "precision": "Reported burial site",
-  "query": "Upper Merryall Cemetery, New Milford, Connecticut",
-  "note": "Wareham’s compiled profile reports burial here following his death at his son’s home. Verify the gravestone and interment register.",
-  "persons": [
-   "wareham"
-  ],
-  "sources": [
-   "warehamtree"
-  ]
- },
- {
-  "id": "rehoboth",
-  "label": "Rehoboth",
-  "region": "Massachusetts",
-  "precision": "Mapped town",
-  "query": "Rehoboth, Massachusetts",
-  "note": "Birth and marriage records in the proposed Kingsley–Sabin–Billington lineage reference this town. The Mayflower Society documents Mary and Samuel’s marriage here.",
-  "persons": [
-   "johnk",
-   "sarahsabin",
-   "eldad",
-   "mehitable",
-   "samuelsabin",
-   "marybillington",
-   "ezra",
-   "johnkimmigrant"
-  ],
-  "sources": [
-   "billington",
-   "panejoyce",
-   "kingsleygenealogy",
-   "johnwill1677",
-   "johnletter1676"
-  ]
- },
- {
-  "id": "plymouth",
-  "label": "Plymouth and Plymouth Colony",
-  "region": "Massachusetts",
-  "precision": "Mapped historic town",
-  "query": "Plymouth, Massachusetts",
-  "note": "The 1620 Mayflower landing and early settlement of the Billingtons. Their documented historical family is distinct from the proposed, not-yet-certified Kingsley lineage.",
-  "persons": [
-   "johnbillington",
-   "elinor",
-   "francis",
-   "christianpenn",
-   "marybillington",
-   "stephenhopkins",
-   "constancehopkins",
-   "nicholassnowsr"
-  ],
-  "sources": [
-   "billington",
-   "hopkins"
-  ]
- },
- {
-  "id": "billington-sea",
-  "label": "Billington Sea",
-  "region": "Plymouth, Massachusetts",
-  "precision": "Mapped lake",
-  "query": "Billington Sea, Plymouth, Massachusetts",
-  "note": "The Mayflower Society describes Francis’s early exploration of the ponds now known as Billington Sea. A present-day geographic landmark tied to the passenger.",
-  "persons": [
-   "francis"
-  ],
-  "sources": [
-   "billington"
-  ]
- },
- {
-  "id": "middleboro",
-  "label": "Middleborough",
-  "region": "Massachusetts",
-  "precision": "Mapped town",
-  "query": "Middleborough, Massachusetts",
-  "note": "Francis Billington’s documented death in 1684.",
-  "persons": [
-   "francis"
-  ],
-  "sources": [
-   "billington"
-  ]
- },
- {
-  "id": "magoffin",
-  "label": "Magoffin County and State Road Fork",
-  "region": "Kentucky",
-  "precision": "County / historical district",
-  "query": "Magoffin County, Kentucky",
-  "note": "The 1880 Phipps household, 1893 Blanton–Phipps marriage and compiled Warnie birthplace; the county pin is not an exact homestead.",
-  "persons": [
-   "john",
-   "amanda",
-   "iness",
-   "william",
-   "warnie"
-  ],
-  "sources": [
-   "iness1880",
-   "william1893",
-   "warnieprofile"
-  ]
- },
- {
-  "id": "hunnewell",
-  "label": "Hunnewell",
-  "region": "Greenup County, Kentucky",
-  "precision": "Mapped community",
-  "query": "Hunnewell, Greenup County, Kentucky",
-  "note": "The 1910 household of William, Anice and Warnie.",
-  "persons": [
-   "william",
-   "iness",
-   "warnie"
-  ],
-  "sources": [
-   "warnie1910"
-  ]
- },
- {
-  "id": "ashland",
-  "label": "Ashland",
-  "region": "Boyd County, Kentucky",
-  "precision": "Mapped city",
-  "query": "Ashland, Kentucky",
-  "note": "Inness’s reported 1925 death location and a later original death certificate of another son of Willie and Ennis.",
-  "persons": [
-   "iness",
-   "william"
-  ],
-  "sources": [
-   "inessdeath",
-   "inessprofile",
-   "claudecert"
-  ]
- },
- {
-  "id": "argillite",
-  "label": "Argillite",
-  "region": "Greenup County, Kentucky",
-  "precision": "Reported burial area",
-  "query": "Argillite, Kentucky",
-  "note": "Inness’s compiled profile reports burial here; exact cemetery unverified.",
-  "persons": [
-   "iness"
-  ],
-  "sources": [
-   "inessprofile"
-  ]
- },
- {
-  "id": "mount-sterling",
-  "label": "Mount Sterling",
-  "region": "Montgomery County, Kentucky",
-  "precision": "Mapped town",
-  "query": "Mount Sterling, Kentucky",
-  "note": "1935 residence of the Blanton household, recorded in the 1940 census.",
-  "persons": [
-   "warnie",
-   "bertha",
-   "betty"
-  ],
-  "sources": [
-   "census1940"
-  ]
- },
- {
-  "id": "new-boston",
-  "label": "New Boston",
-  "region": "Scioto County, Ohio",
-  "precision": "Mapped town",
-  "query": "New Boston, Ohio",
-  "note": "Betty’s birth in October 1930, as given in her obituary.",
-  "persons": [
-   "betty"
-  ],
-  "sources": [
-   "betty"
-  ]
- },
- {
-  "id": "fairfield",
-  "label": "Fairfield Township",
-  "region": "Highland County, Ohio",
-  "precision": "Township",
-  "query": "Fairfield Township, Highland County, Ohio",
-  "note": "1940 census household of Warnie, Bertha and Betty Jean.",
-  "persons": [
-   "warnie",
-   "bertha",
-   "betty"
-  ],
-  "sources": [
-   "census1940"
-  ]
- },
- {
-  "id": "phoenix",
-  "label": "Greenwood Memory Lawn Cemetery",
-  "region": "Phoenix, Arizona",
-  "precision": "Reported cemetery",
-  "query": "Greenwood Memory Lawn Cemetery, Phoenix, Arizona",
-  "note": "Reported burial site of Warnie and Bertha; cemetery register and individual graves remain to be checked.",
-  "persons": [
-   "warnie",
-   "bertha"
-  ],
-  "sources": [
-   "warnieprofile",
-   "berthaprofile",
-   "warnieobit"
-  ]
- },
- {
-  "id": "bowers-mill",
-  "label": "Bowers Mill",
-  "region": "Lawrence County, Missouri",
-  "precision": "Mapped community",
-  "query": "Bowers Mill, Missouri",
-  "note": "Kirby’s birthplace, named in his obituary.",
-  "persons": [
-   "kirby"
-  ],
-  "sources": [
-   "kirby"
-  ]
- },
- {
-  "id": "sarcoxie",
-  "label": "Sarcoxie Cemetery",
-  "region": "Sarcoxie, Missouri",
-  "precision": "Reported cemetery",
-  "query": "Sarcoxie Cemetery, Sarcoxie, Missouri",
-  "note": "Both obituaries identify Sarcoxie Cemetery; Betty’s obituary announced interment there November 24, 2025. The funeral was held near St. Joseph.",
-  "persons": [
-   "kirby",
-   "betty"
-  ],
-  "sources": [
-   "kirby",
-   "betty"
-  ]
- },
- {
-  "id": "st-joseph",
-  "label": "St. Joseph",
-  "region": "Missouri",
-  "precision": "Mapped city",
-  "query": "St. Joseph, Missouri",
-  "note": "Kirby’s dental practice and decades of Betty’s community involvement. No private addresses are mapped.",
-  "persons": [
-   "kirby",
-   "betty"
-  ],
-  "sources": [
-   "kirby",
-   "betty"
-  ]
- },
- {
-  "id": "umkc",
-  "label": "UMKC School of Dentistry",
-  "region": "Kansas City, Missouri",
-  "precision": "Public institution",
-  "query": "UMKC School of Dentistry, Kansas City, Missouri",
-  "note": "Kirby’s dental education; marker identifies the modern school rather than his historic classroom.",
-  "persons": [
-   "kirby"
-  ],
-  "sources": [
-   "kirby"
-  ]
- },
- {
-  "id": "campbell-broyles",
-  "label": "Campbell tract — 412 acres",
-  "region": "Broadmouth Creek watershed, Anderson County, South Carolina",
-  "precision": "Historic watershed location; parcel not located",
-  "query": "Broad Mouth Creek, Anderson County, South Carolina",
-  "note": "The equity petition places the Campbell tract at the fork of the Middle and North forks of Broadmouth Creek. Neighboring landowners included Telford, Horton, Gambrell heirs, Wyatt and Cox. The map is a watershed search, not a verified parcel.",
-  "persons": [
-   "aaron"
-  ],
-  "sources": [
-   "broylespartition"
-  ]
- },
- {
-  "id": "salem-mowry",
-  "label": "Salem and present-day Danvers",
-  "region": "Essex County, Massachusetts",
-  "precision": "Historical town area · no verified parcel",
-  "query": "Danvers, Massachusetts",
-  "note": "Roger and Mary Mowry were recorded in Salem decades before 1692. A later land deposition describes former Mowry property west of Salem, identified in a 1900 genealogy as near present-day Danvers. The tract has not been mapped and no involvement in the witch trials has been established.",
-  "persons": [
-   "rogermowry",
-   "maryjohnson",
-   "mehitable"
-  ],
-  "sources": [
-   "mowry1900",
-   "mowrymigration"
-  ]
- },
- {
-  "id": "hopkins-clatford",
-  "label": "All Saints Church, Upper Clatford",
-  "region": "Hampshire, England",
-  "precision": "Historic parish church",
-  "query": "All Saints Church Upper Clatford Hampshire England",
-  "note": "Stephen Hopkins’s 1581 baptism is recorded at Upper Clatford. This is a church location, not a verified family dwelling.",
-  "persons": [
-   "stephenhopkins",
-   "johnhopkinseng",
-   "elizabethwilliams"
-  ],
-  "sources": [
-   "hopkins",
-   "hopkinsengarchives",
-   "hopkinsengstudy"
-  ]
- },
- {
-  "id": "hopkins-hursley",
-  "label": "Hursley",
-  "region": "Hampshire, England",
-  "precision": "Historic parish",
-  "query": "Hursley Hampshire England",
-  "note": "Constance Hopkins was baptized in Hursley in 1606, before emigrating to Plymouth. The specific family house has not been identified.",
-  "persons": [
-   "constancehopkins",
-   "marykent"
-  ],
-  "sources": [
-   "hopkins"
-  ]
- },
- {
-  "id": "bermuda-seaventure",
-  "label": "Bermuda — Sea Venture shipwreck",
-  "region": "Bermuda",
-  "precision": "Island and historical event vicinity",
-  "query": "St George Bermuda",
-  "note": "The 1609 hurricane damaged the Sea Venture and brought its passengers to Bermuda. Stephen Hopkins was among the survivors. Map shows St. George’s area, not an asserted exact wreck coordinate.",
-  "persons": [
-   "stephenhopkins"
-  ],
-  "sources": [
-   "hopkins",
-   "folgerhopkins"
-  ]
- },
- {
-  "id": "jamestown",
-  "label": "Historic Jamestowne",
-  "region": "Virginia",
-  "precision": "Historical settlement",
-  "query": "Historic Jamestowne Virginia",
-  "note": "After the Bermuda shipwreck, Hopkins reached the English settlement in Virginia. His earlier experience helped shape his role at Plymouth.",
-  "persons": [
-   "stephenhopkins"
-  ],
-  "sources": [
-   "hopkins"
-  ]
- },
- {
-  "id": "cape-cod",
-  "label": "Eastham, Harwich and Cape Cod",
-  "region": "Barnstable County, Massachusetts",
-  "precision": "Historic town area",
-  "query": "Eastham Massachusetts",
-  "note": "The Snow and Burgess families lived here in the 1600s and 1700s; multiple births and marriages appear in the Hopkins genealogy. Map points to Eastham, not verified family land.",
-  "persons": [
-   "constancehopkins",
-   "nicholassnowsr",
-   "marksnow",
-   "janeprence",
-   "nicholassnowjr",
-   "lydiashaw",
-   "thankfulsnow",
-   "josephburgess",
-   "lydiaburgess"
-  ],
-  "sources": [
-   "hopkins",
-   "hopkins3",
-   "hopkins4",
-   "hopkins5"
-  ]
- },
- {
-  "id": "grayson",
-  "label": "Grayson and Wilson Creek",
-  "region": "Carter County, Kentucky",
-  "precision": "Historical locality",
-  "query": "Grayson Kentucky",
-  "note": "Newspapers connect this area with the 1922 death of William Blanton and subsequent Herron case. The precise Wilson Creek location is not yet mapped.",
-  "persons": [
-   "william",
-   "warnie"
-  ],
-  "sources": [
-   "blanton1922",
-   "blanton1922scan"
-  ]
- },
- {
-  "id": "morgan-county",
-  "label": "West Liberty and Elk Fork",
-  "region": "Morgan County, Kentucky",
-  "precision": "County / historical district",
-  "query": "West Liberty, Morgan County, Kentucky",
-  "note": "1860 Jenkins household, West Liberty post office, District 1; John Phipps’s 1890 veterans schedule at Elk Fork. The marker is approximate, not a surveyed household location. Samuel and America married here in 1848, were enumerated next to John and Sarah Adkins in 1850, and their son John died here in 1928.",
-  "persons": [
-   "amanda",
-   "samueljenkins",
-   "americajenkins",
-   "john",
-   "johnmadkins",
-   "sarahadkins"
-  ],
-  "sources": [
-   "amanda1860",
-   "john1890",
-   "jenkinsmarriage1848",
-   "jenkins1850",
-   "johnjenkins1928"
-  ]
- },
- {
-  "id": "elliott-county",
-  "label": "Elliott County",
-  "region": "Kentucky",
-  "precision": "County",
-  "query": "Elliott County, Kentucky",
-  "note": "John M. Phipps and Amanda S. Jenkins recorded births of daughters in 1874 and 1875. Exact birth locations are unverified. The 1870 census records Amanda, age 19, in the Jenkins household here.",
-  "persons": [
-   "amanda",
-   "john",
-   "samueljenkins",
-   "americajenkins"
-  ],
-  "sources": [
-   "amanda1874",
-   "amanda1875",
-   "jenkins1870"
-  ]
- },
- {
-  "id": "pike-county",
-  "label": "Pike County",
-  "region": "Kentucky",
-  "precision": "County",
-  "query": "Pike County, Kentucky",
-  "note": "The August 14, 1823 original marriage return records John Adkins and Sary Adkins here; proposed parents of America, relationship still under investigation.",
-  "persons": [
-   "johnmadkins",
-   "sarahadkins"
-  ],
-  "sources": [
-   "johnadkins1823",
-   "johnadkinstree"
-  ]
- },
- {
-  "id": "abbeville",
-  "label": "Abbeville County — Nash home tract and estate",
-  "region": "South Carolina (historic Ninety-Six District)",
-  "precision": "County only; precise home site unknown",
-  "query": "Abbeville County, South Carolina",
-  "note": "John Nash’s signed 1794 will names his home tract and nine children. The July 1795 estate inventory lists four enslaved people by name. Historic county boundaries differ from modern boundaries; land grants and plats are needed to locate the actual parcel.",
-  "persons": [
-   "johnnash",
-   "marylong",
-   "lucinda"
-  ],
-  "sources": [
-   "nashwill1794",
-   "nashinventory1795",
-   "nashmetts"
-  ]
- },
- {
-  "id": "kingsley-house",
-  "label": "Kingsley House · 96 Davis Street",
-  "region": "Rehoboth, Massachusetts",
-  "precision": "Historic identified property · private",
-  "query": "96 Davis Street, Rehoboth, Massachusetts",
-  "note": "National Register site associated with John and Eldad Kingsley and the rebuilding of the town following King Philip’s War. Exterior/site only; respect private property.",
-  "persons": [
-   "johnkimmigrant",
-   "eldad"
-  ],
-  "sources": [
-   "kingsleyhouse",
-   "kingsleyhousenom"
-  ]
- },
- {
-  "id": "swansea-baptist",
-  "label": "First Baptist Church in Swansea",
-  "region": "Swansea, Massachusetts",
-  "precision": "Historic congregation / present church",
-  "query": "First Baptist Church, Swansea, Massachusetts",
-  "note": "Congregation founded in 1663; Eldad Kingsley was one of its original members. The surviving church building is later than the foundation.",
-  "persons": [
-   "eldad"
-  ],
-  "sources": [
-   "swanseabaptist",
-   "baptist1667"
-  ]
- },
- {
-  "id": "lechlade",
-  "label": "Lechlade",
-  "region": "Gloucestershire, England",
-  "precision": "Town",
-  "query": "Lechlade-on-Thames, Gloucestershire, England",
-  "note": "Oxford’s biographical reference identifies this as the home of Thomas Prence’s carriage-making father. The exact workshop and residence are unknown.",
-  "persons": [
-   "thomasprencesr",
-   "thomasprence"
-  ],
-  "sources": [
-   "prenceodnb"
-  ]
- },
- {
-  "id": "st-olave-southwark",
-  "label": "St. Olave parish, Southwark",
-  "region": "London, England",
-  "precision": "Historic parish site",
-  "query": "St Olave Church, Tooley Street, Southwark, London",
-  "note": "Reported 1611 Collier marriage and 1612 Mary baptism. Historic parish, original building no longer survives; current record location and original images must be checked.",
-  "persons": [
-   "williamcollier",
-   "janeclark",
-   "marycollier"
-  ],
-  "sources": [
-   "marycolliereng",
-   "colliermerchant"
-  ]
- },
- {
-  "id": "norman-court",
-  "label": "Norman Court farm area · Upper Clatford",
-  "region": "Hampshire, England",
-  "precision": "Village / historic farm association",
-  "query": "Upper Clatford, Hampshire, England",
-  "note": "Hampshire Archives identifies the Hopkins and Williams families in connection with Norman Court farm and references inquisition 29M82/371. Exact historic or modern parcel not established.",
-  "persons": [
-   "johnhopkinseng",
-   "elizabethwilliams",
-   "stephenhopkins"
-  ],
-  "sources": [
-   "hopkinsengarchives"
-  ]
- },
- {
-  "id": "ware-hertfordshire",
-  "label": "Ware",
-  "region": "Hertfordshire, England",
-  "precision": "Town",
-  "query": "Ware, Hertfordshire, England",
-  "note": "Reported 1613 parish marriage of John Johnson and Mary Heath. Original marriage entry still to be independently reviewed.",
-  "persons": [
-   "johnjohnsoneng",
-   "maryheath"
-  ],
-  "sources": [
-   "johnsonheath"
-  ]
- },
- {
-  "id": "kennebec-trade",
-  "label": "Kennebec River trading region",
-  "region": "Maine",
-  "precision": "Approximate river region",
-  "query": "Fort Western, Augusta, Maine",
-  "note": "Plymouth partners including Prence traded with Wabanaki peoples on the Kennebec. Fort Western is a modern geographic reference near historic Cushnoc, not an assertion of the exact trading post or ownership boundary.",
-  "persons": [
-   "thomasprence"
-  ],
-  "sources": [
-   "prenceodnb",
-   "wabanaki"
-  ]
- },
- {
-  "id": "pokanoket",
-  "label": "Pokanoket / Sowams region",
-  "region": "Rhode Island",
-  "precision": "Historic Wampanoag homeland · region only",
-  "query": "Warren, Rhode Island",
-  "note": "The 1621 diplomacy involving Hopkins was conducted within the homeland of Ousamequin’s people, not on unclaimed land. Exact meeting point is not asserted.",
-  "persons": [
-   "stephenhopkins"
-  ],
-  "sources": [
-   "hopkinsindigenous",
-   "hopkinsprofileofficial"
-  ]
- },
- {
-  "id": "mowry-tavern",
-  "label": "Former Roger Mowry tavern area",
-  "region": "Providence, Rhode Island",
-  "precision": "Historic intersection · demolished",
-  "query": "North Main Street and Abbott Street, Providence, Rhode Island",
-  "note": "Historic tavern and community meeting site; building demolished in 1900.",
-  "persons": [
-   "rogermowry",
-   "maryjohnson"
-  ],
-  "sources": [
-   "mowrytavern",
-   "mowryfamily"
-  ]
- },
- {
-  "id": "hebron-church",
-  "label": "Hebron Lutheran Church",
-  "region": "Madison County, Virginia",
-  "precision": "Surviving historic church",
-  "query": "Hebron Lutheran Church, Madison, Virginia",
-  "note": "1740 church of the congregation formed by the Second Germanna Colony. Individual Broyles membership entries remain to be checked.",
-  "persons": [
-   "johannes",
-   "ursula"
-  ],
-  "sources": [
-   "hebronlutheran",
-   "germannanote70"
-  ]
- }
+  {
+    "id": "shady-grove",
+    "label": "Shady Grove Cemetery and family plot",
+    "region": "Anderson County, South Carolina",
+    "precision": "Mapped cemetery",
+    "query": "34.537050,-82.437899",
+    "note": "The Broyles–Horton–Kingsley family plot sits east of Belton, near Shady Grove Baptist Church. The topographic cemetery point is distinct from the adjacent church. It is a burial site, not the plantation. Local history identifies this area as the former Calhoun settlement, and an 1846 Broyles home survey describes a nearby Baptist meeting house and academy. The precise church and home footprint have not been conclusively matched.",
+    "persons": [
+      "aaron",
+      "fanny",
+      "cain",
+      "chester",
+      "emeline"
+    ],
+    "sources": [
+      "shadygrove",
+      "shadytopo",
+      "creekhistory",
+      "calhounroad",
+      "shadychurch",
+      "broyleshomeplat"
+    ]
+  },
+  {
+    "id": "calhoun",
+    "label": "Aaron Broyles Home Place — historic Calhoun",
+    "region": "Shady Grove area, east of Belton, Anderson County, SC",
+    "precision": "Historic tract surveyed; modern footprint unresolved",
+    "query": "Shady Grove Baptist Church, 1201 Shady Grove Road, Belton, SC",
+    "note": "The estate petition describes the 493-acre Home Place, 175-acre Gambrell/Calhoun tract and 412-acre Campbell tract. Joseph Cox’s February 12, 1846 survey shows a road to Hamburg, Baptist meeting house, academy and adjoining land. Calhoun is now the Shady Grove area; the map points to the modern church as a geographic anchor, not the exact plantation home or boundaries. The 1850 sale bond names James Madison Gambrell. Total three described tracts: 1,080 acres.",
+    "persons": [
+      "aaron",
+      "fanny",
+      "emeline"
+    ],
+    "sources": [
+      "aaronland",
+      "aaronequity",
+      "broylespartition",
+      "broyleshomeplat",
+      "broylescalhounplat",
+      "broylesgambrellbond",
+      "calhounroad",
+      "shadychurch",
+      "shady1833",
+      "reedcalhoun"
+    ]
+  },
+  {
+    "id": "creek-fork",
+    "label": "Chester Kingsley’s residence — Hencoop and Cherokee creeks",
+    "region": "Anderson County, South Carolina",
+    "precision": "Historical site; precise parcel unverified",
+    "query": "34.4537206,-82.4976279",
+    "note": "In 1928 a local history described an old house built by Chester at the fork of Hencoop and Cherokee creeks. Cherokee Creek is officially listed as a tributary of Hencoop. Map opens a mapped creek feature, NOT a verified residence or parcel. The house’s modern status is unknown. A November 1846 estate deed also identifies Chester’s 281-acre Brock tract on Cherokee Creek, sold to Joshua S. Acker for $662. This does not establish where the house sat within that or another tract.",
+    "persons": [
+      "chester",
+      "emeline",
+      "roswell"
+    ],
+    "sources": [
+      "creekhistory",
+      "creekgeog",
+      "cherokee",
+      "chesterbrock",
+      "chesterheirs"
+    ]
+  },
+  {
+    "id": "dusslingen",
+    "label": "Dußlingen, Württemberg",
+    "region": "Baden-Württemberg, Germany",
+    "precision": "Mapped town",
+    "query": "Dußlingen, Baden-Württemberg, Germany",
+    "note": "The reproduced 1679 baptism and 1703 burial show the Breyel family here. Parish extracts identify the 1646 Martin–Anna and 1678 Conrad–Margaretha marriages. The exact houses and the family mill are still unlocated.",
+    "persons": [
+      "conrad",
+      "margaretha",
+      "martin",
+      "annadurr",
+      "hans",
+      "johannes",
+      "conraddurr",
+      "hansschelling",
+      "agnesdurr"
+    ],
+    "sources": [
+      "dusslingen",
+      "conrad",
+      "martin",
+      "hans",
+      "germanBaptism1679",
+      "germanBurial1703",
+      "germanEarlyMarriage"
+    ]
+  },
+  {
+    "id": "oetisheim",
+    "label": "Ötisheim, Württemberg",
+    "region": "Baden-Württemberg, Germany",
+    "precision": "Mapped town",
+    "query": "Ötisheim, Baden-Württemberg, Germany",
+    "note": "The 1703 marriage entry and 1705 twin baptism have now been examined as photographed excerpts in a 1992 study. The exact house and original folio are still unknown.",
+    "persons": [
+      "johannes",
+      "ursula",
+      "jacob",
+      "hansjacobruop"
+    ],
+    "sources": [
+      "johannes",
+      "jacob",
+      "germanna",
+      "germanMarriage1703",
+      "germanTwins1705"
+    ]
+  },
+  {
+    "id": "neuenburg",
+    "label": "Neuenbürg, Württemberg",
+    "region": "Baden-Württemberg, Germany",
+    "precision": "Mapped town",
+    "query": "Neuenbürg, Baden-Württemberg, Germany",
+    "note": "Reported birthplace of Maria Catharina Fleischmann in 1704.",
+    "persons": [
+      "catharina"
+    ],
+    "sources": [
+      "jacob"
+    ]
+  },
+  {
+    "id": "germanna",
+    "label": "Historic Germanna Visitor Center",
+    "region": "Locust Grove, Virginia",
+    "precision": "Public historic site",
+    "query": "Historic Germanna Visitor Center, Locust Grove, Virginia",
+    "note": "A research and visitor destination for the 1717 German immigrant community; this is not claimed as the exact Broyles homestead.",
+    "persons": [
+      "johannes",
+      "ursula",
+      "jacob",
+      "catharina"
+    ],
+    "sources": [
+      "germanna"
+    ]
+  },
+  {
+    "id": "culpeper",
+    "label": "Culpeper County",
+    "region": "Virginia",
+    "precision": "County",
+    "query": "Culpeper County, Virginia",
+    "note": "The compiled Broyles genealogy places Aaron’s 1767 birth here and traces earlier Virginia records. Historic county boundaries changed. Culpeper is also the reported Revolutionary-era home of John Nash and Reuben Long.",
+    "persons": [
+      "aaron",
+      "adam",
+      "jacob",
+      "catharina",
+      "johnnash",
+      "marylong",
+      "reubenlong",
+      "maryharrison"
+    ],
+    "sources": [
+      "aaronland",
+      "adam",
+      "jacob",
+      "nashmetts",
+      "longhistory",
+      "longwillabstract"
+    ]
+  },
+  {
+    "id": "limestone",
+    "label": "Little Limestone Creek",
+    "region": "Washington County, Tennessee",
+    "precision": "Mapped stream/area",
+    "query": "Little Limestone Creek, Washington County, Tennessee",
+    "note": "Reported location of Adam’s Tennessee home and the land inherited by Aaron and Joshua in 1782. No modern tract has been identified.",
+    "persons": [
+      "adam",
+      "maryunknown",
+      "aaron"
+    ],
+    "sources": [
+      "aaronland",
+      "adamwill"
+    ]
+  },
+  {
+    "id": "greeneville",
+    "label": "Greeneville and Greene County",
+    "region": "Tennessee",
+    "precision": "Town / county",
+    "query": "Greeneville, Tennessee",
+    "note": "Kingsley household and letters, Cain Broyles’s 1850 records, Roswell’s widow’s pension, and Roy’s recorded birthplace. The map is the town, not an individual home.",
+    "persons": [
+      "roy",
+      "roswell",
+      "nannie",
+      "cain",
+      "lucinda"
+    ],
+    "sources": [
+      "roy",
+      "ut",
+      "cainslave",
+      "pension"
+    ]
+  },
+  {
+    "id": "jefferson",
+    "label": "Jefferson County",
+    "region": "Tennessee",
+    "precision": "County",
+    "query": "Jefferson County, Tennessee",
+    "note": "Marriage of Roswell and Nannie on October 24, 1857. The certificate confirms the county; no wedding building is identified.",
+    "persons": [
+      "roswell",
+      "nannie"
+    ],
+    "sources": [
+      "marriage"
+    ]
+  },
+  {
+    "id": "wyalusing",
+    "label": "Wyalusing and the Susquehanna Valley",
+    "region": "Bradford County, Pennsylvania",
+    "precision": "Mapped town / historic area",
+    "query": "Wyalusing, Pennsylvania",
+    "note": "18th-century settlement of Nathan, Roccelana and Wareham. County history reports Nathan’s postwar lots 34 and 35, but their exact modern boundaries and surviving house location are still to be traced.",
+    "persons": [
+      "nathan",
+      "roccelana",
+      "wareham",
+      "urania"
+    ],
+    "sources": [
+      "bradford",
+      "nathanhistory",
+      "storeledger",
+      "nathanSpringfield",
+      "warehamKeeler",
+      "susquehanna344"
+    ]
+  },
+  {
+    "id": "windham",
+    "label": "Windham and Scotland",
+    "region": "Connecticut",
+    "precision": "Mapped town",
+    "query": "Windham, Connecticut",
+    "note": "Town register-based histories identify several Kingsley generations here; Scotland was historically associated with Windham. Consult original vital and cemetery records.",
+    "persons": [
+      "nathan",
+      "salmon",
+      "lydiaburgess",
+      "ezra",
+      "elizabethwright",
+      "johnk",
+      "sarahsabin"
+    ],
+    "sources": [
+      "kingsleygenealogy",
+      "panejoyce"
+    ]
+  },
+  {
+    "id": "merryall",
+    "label": "Upper Merryall Cemetery",
+    "region": "New Milford, Connecticut",
+    "precision": "Reported burial site",
+    "query": "Upper Merryall Cemetery, New Milford, Connecticut",
+    "note": "Wareham’s compiled profile reports burial here following his death at his son’s home. Verify the gravestone and interment register.",
+    "persons": [
+      "wareham"
+    ],
+    "sources": [
+      "warehamtree"
+    ]
+  },
+  {
+    "id": "rehoboth",
+    "label": "Rehoboth",
+    "region": "Massachusetts",
+    "precision": "Mapped town",
+    "query": "Rehoboth, Massachusetts",
+    "note": "Birth and marriage records in the proposed Kingsley–Sabin–Billington lineage reference this town. The Mayflower Society documents Mary and Samuel’s marriage here.",
+    "persons": [
+      "johnk",
+      "sarahsabin",
+      "eldad",
+      "mehitable",
+      "samuelsabin",
+      "marybillington",
+      "ezra",
+      "johnkimmigrant"
+    ],
+    "sources": [
+      "billington",
+      "panejoyce",
+      "kingsleygenealogy",
+      "johnwill1677",
+      "johnletter1676"
+    ]
+  },
+  {
+    "id": "plymouth",
+    "label": "Plymouth and Plymouth Colony",
+    "region": "Massachusetts",
+    "precision": "Mapped historic town",
+    "query": "Plymouth, Massachusetts",
+    "note": "The 1620 Mayflower landing and early settlement of the Billingtons. Their documented historical family is distinct from the proposed, not-yet-certified Kingsley lineage.",
+    "persons": [
+      "johnbillington",
+      "elinor",
+      "francis",
+      "christianpenn",
+      "marybillington",
+      "stephenhopkins",
+      "constancehopkins",
+      "nicholassnowsr"
+    ],
+    "sources": [
+      "billington",
+      "hopkins"
+    ]
+  },
+  {
+    "id": "billington-sea",
+    "label": "Billington Sea",
+    "region": "Plymouth, Massachusetts",
+    "precision": "Mapped lake",
+    "query": "Billington Sea, Plymouth, Massachusetts",
+    "note": "The Mayflower Society describes Francis’s early exploration of the ponds now known as Billington Sea. A present-day geographic landmark tied to the passenger.",
+    "persons": [
+      "francis"
+    ],
+    "sources": [
+      "billington"
+    ]
+  },
+  {
+    "id": "middleboro",
+    "label": "Middleborough",
+    "region": "Massachusetts",
+    "precision": "Mapped town",
+    "query": "Middleborough, Massachusetts",
+    "note": "Francis Billington’s documented death in 1684.",
+    "persons": [
+      "francis"
+    ],
+    "sources": [
+      "billington"
+    ]
+  },
+  {
+    "id": "magoffin",
+    "label": "Magoffin County and State Road Fork",
+    "region": "Kentucky",
+    "precision": "County / historical district",
+    "query": "Magoffin County, Kentucky",
+    "note": "The 1880 Phipps household, 1893 Blanton–Phipps marriage and compiled Warnie birthplace; the county pin is not an exact homestead.",
+    "persons": [
+      "john",
+      "amanda",
+      "iness",
+      "william",
+      "warnie"
+    ],
+    "sources": [
+      "iness1880",
+      "william1893",
+      "warnieprofile"
+    ]
+  },
+  {
+    "id": "hunnewell",
+    "label": "Hunnewell",
+    "region": "Greenup County, Kentucky",
+    "precision": "Mapped community",
+    "query": "Hunnewell, Greenup County, Kentucky",
+    "note": "The 1910 household of William, Anice and Warnie.",
+    "persons": [
+      "william",
+      "iness",
+      "warnie"
+    ],
+    "sources": [
+      "warnie1910"
+    ]
+  },
+  {
+    "id": "ashland",
+    "label": "Ashland",
+    "region": "Boyd County, Kentucky",
+    "precision": "Mapped city",
+    "query": "Ashland, Kentucky",
+    "note": "Inness’s reported 1925 death location and a later original death certificate of another son of Willie and Ennis.",
+    "persons": [
+      "iness",
+      "william"
+    ],
+    "sources": [
+      "inessdeath",
+      "inessprofile",
+      "claudecert"
+    ]
+  },
+  {
+    "id": "argillite",
+    "label": "Argillite",
+    "region": "Greenup County, Kentucky",
+    "precision": "Reported burial area",
+    "query": "Argillite, Kentucky",
+    "note": "Inness’s compiled profile reports burial here; exact cemetery unverified.",
+    "persons": [
+      "iness"
+    ],
+    "sources": [
+      "inessprofile"
+    ]
+  },
+  {
+    "id": "mount-sterling",
+    "label": "Mount Sterling",
+    "region": "Montgomery County, Kentucky",
+    "precision": "Mapped town",
+    "query": "Mount Sterling, Kentucky",
+    "note": "1935 residence of the Blanton household, recorded in the 1940 census.",
+    "persons": [
+      "warnie",
+      "bertha",
+      "betty"
+    ],
+    "sources": [
+      "census1940"
+    ]
+  },
+  {
+    "id": "new-boston",
+    "label": "New Boston",
+    "region": "Scioto County, Ohio",
+    "precision": "Mapped town",
+    "query": "New Boston, Ohio",
+    "note": "Betty’s birth in October 1930, as given in her obituary.",
+    "persons": [
+      "betty"
+    ],
+    "sources": [
+      "betty"
+    ]
+  },
+  {
+    "id": "fairfield",
+    "label": "Fairfield Township",
+    "region": "Highland County, Ohio",
+    "precision": "Township",
+    "query": "Fairfield Township, Highland County, Ohio",
+    "note": "1940 census household of Warnie, Bertha and Betty Jean.",
+    "persons": [
+      "warnie",
+      "bertha",
+      "betty"
+    ],
+    "sources": [
+      "census1940"
+    ]
+  },
+  {
+    "id": "phoenix",
+    "label": "Greenwood Memory Lawn Cemetery",
+    "region": "Phoenix, Arizona",
+    "precision": "Reported cemetery",
+    "query": "Greenwood Memory Lawn Cemetery, Phoenix, Arizona",
+    "note": "Reported burial site of Warnie and Bertha; cemetery register and individual graves remain to be checked.",
+    "persons": [
+      "warnie",
+      "bertha"
+    ],
+    "sources": [
+      "warnieprofile",
+      "berthaprofile",
+      "warnieobit"
+    ]
+  },
+  {
+    "id": "bowers-mill",
+    "label": "Bowers Mill",
+    "region": "Lawrence County, Missouri",
+    "precision": "Mapped community",
+    "query": "Bowers Mill, Missouri",
+    "note": "Kirby’s birthplace, named in his obituary.",
+    "persons": [
+      "kirby"
+    ],
+    "sources": [
+      "kirby"
+    ]
+  },
+  {
+    "id": "sarcoxie",
+    "label": "Sarcoxie Cemetery",
+    "region": "Sarcoxie, Missouri",
+    "precision": "Reported cemetery",
+    "query": "Sarcoxie Cemetery, Sarcoxie, Missouri",
+    "note": "Both obituaries identify Sarcoxie Cemetery; Betty’s obituary announced interment there November 24, 2025. The funeral was held near St. Joseph.",
+    "persons": [
+      "kirby",
+      "betty"
+    ],
+    "sources": [
+      "kirby",
+      "betty"
+    ]
+  },
+  {
+    "id": "st-joseph",
+    "label": "St. Joseph",
+    "region": "Missouri",
+    "precision": "Mapped city",
+    "query": "St. Joseph, Missouri",
+    "note": "Kirby’s dental practice and decades of Betty’s community involvement. No private addresses are mapped.",
+    "persons": [
+      "kirby",
+      "betty"
+    ],
+    "sources": [
+      "kirby",
+      "betty"
+    ]
+  },
+  {
+    "id": "umkc",
+    "label": "UMKC School of Dentistry",
+    "region": "Kansas City, Missouri",
+    "precision": "Public institution",
+    "query": "UMKC School of Dentistry, Kansas City, Missouri",
+    "note": "Kirby’s dental education; marker identifies the modern school rather than his historic classroom.",
+    "persons": [
+      "kirby"
+    ],
+    "sources": [
+      "kirby"
+    ]
+  },
+  {
+    "id": "campbell-broyles",
+    "label": "Campbell tract — 412 acres",
+    "region": "Broadmouth Creek watershed, Anderson County, South Carolina",
+    "precision": "Historic watershed location; parcel not located",
+    "query": "Broad Mouth Creek, Anderson County, South Carolina",
+    "note": "The equity petition places the Campbell tract at the fork of the Middle and North forks of Broadmouth Creek. Neighboring landowners included Telford, Horton, Gambrell heirs, Wyatt and Cox. The map is a watershed search, not a verified parcel.",
+    "persons": [
+      "aaron"
+    ],
+    "sources": [
+      "broylespartition"
+    ]
+  },
+  {
+    "id": "salem-mowry",
+    "label": "Salem and present-day Danvers",
+    "region": "Essex County, Massachusetts",
+    "precision": "Historical town area · no verified parcel",
+    "query": "Danvers, Massachusetts",
+    "note": "Roger and Mary Mowry were recorded in Salem decades before 1692. A later land deposition describes former Mowry property west of Salem, identified in a 1900 genealogy as near present-day Danvers. The tract has not been mapped and no involvement in the witch trials has been established.",
+    "persons": [
+      "rogermowry",
+      "maryjohnson",
+      "mehitable"
+    ],
+    "sources": [
+      "mowry1900",
+      "mowrymigration"
+    ]
+  },
+  {
+    "id": "hopkins-clatford",
+    "label": "All Saints Church, Upper Clatford",
+    "region": "Hampshire, England",
+    "precision": "Historic parish church",
+    "query": "All Saints Church Upper Clatford Hampshire England",
+    "note": "Stephen Hopkins’s 1581 baptism is recorded at Upper Clatford. This is a church location, not a verified family dwelling.",
+    "persons": [
+      "stephenhopkins",
+      "johnhopkinseng",
+      "elizabethwilliams"
+    ],
+    "sources": [
+      "hopkins",
+      "hopkinsengarchives",
+      "hopkinsengstudy"
+    ]
+  },
+  {
+    "id": "hopkins-hursley",
+    "label": "Hursley",
+    "region": "Hampshire, England",
+    "precision": "Historic parish",
+    "query": "Hursley Hampshire England",
+    "note": "Constance Hopkins was baptized in Hursley in 1606, before emigrating to Plymouth. The specific family house has not been identified.",
+    "persons": [
+      "constancehopkins",
+      "marykent"
+    ],
+    "sources": [
+      "hopkins"
+    ]
+  },
+  {
+    "id": "bermuda-seaventure",
+    "label": "Bermuda — Sea Venture shipwreck",
+    "region": "Bermuda",
+    "precision": "Island and historical event vicinity",
+    "query": "St George Bermuda",
+    "note": "The 1609 hurricane damaged the Sea Venture and brought its passengers to Bermuda. Stephen Hopkins was among the survivors. Map shows St. George’s area, not an asserted exact wreck coordinate.",
+    "persons": [
+      "stephenhopkins"
+    ],
+    "sources": [
+      "hopkins",
+      "folgerhopkins"
+    ]
+  },
+  {
+    "id": "jamestown",
+    "label": "Historic Jamestowne",
+    "region": "Virginia",
+    "precision": "Historical settlement",
+    "query": "Historic Jamestowne Virginia",
+    "note": "After the Bermuda shipwreck, Hopkins reached the English settlement in Virginia. His earlier experience helped shape his role at Plymouth.",
+    "persons": [
+      "stephenhopkins"
+    ],
+    "sources": [
+      "hopkins"
+    ]
+  },
+  {
+    "id": "cape-cod",
+    "label": "Eastham, Harwich and Cape Cod",
+    "region": "Barnstable County, Massachusetts",
+    "precision": "Historic town area",
+    "query": "Eastham Massachusetts",
+    "note": "The Snow and Burgess families lived here in the 1600s and 1700s; multiple births and marriages appear in the Hopkins genealogy. Map points to Eastham, not verified family land.",
+    "persons": [
+      "constancehopkins",
+      "nicholassnowsr",
+      "marksnow",
+      "janeprence",
+      "nicholassnowjr",
+      "lydiashaw",
+      "thankfulsnow",
+      "josephburgess",
+      "lydiaburgess"
+    ],
+    "sources": [
+      "hopkins",
+      "hopkins3",
+      "hopkins4",
+      "hopkins5"
+    ]
+  },
+  {
+    "id": "grayson",
+    "label": "Grayson and Wilson Creek",
+    "region": "Carter County, Kentucky",
+    "precision": "Historical locality",
+    "query": "Grayson Kentucky",
+    "note": "Newspapers connect this area with the 1922 death of William Blanton and subsequent Herron case. The precise Wilson Creek location is not yet mapped.",
+    "persons": [
+      "william",
+      "warnie"
+    ],
+    "sources": [
+      "blanton1922",
+      "blanton1922scan"
+    ]
+  },
+  {
+    "id": "morgan-county",
+    "label": "West Liberty and Elk Fork",
+    "region": "Morgan County, Kentucky",
+    "precision": "County / historical district",
+    "query": "West Liberty, Morgan County, Kentucky",
+    "note": "1860 Jenkins household, West Liberty post office, District 1; John Phipps’s 1890 veterans schedule at Elk Fork. The marker is approximate, not a surveyed household location. Samuel and America married here in 1848, were enumerated next to John and Sarah Adkins in 1850, and their son John died here in 1928.",
+    "persons": [
+      "amanda",
+      "samueljenkins",
+      "americajenkins",
+      "john",
+      "johnmadkins",
+      "sarahadkins"
+    ],
+    "sources": [
+      "amanda1860",
+      "john1890",
+      "jenkinsmarriage1848",
+      "jenkins1850",
+      "johnjenkins1928"
+    ]
+  },
+  {
+    "id": "elliott-county",
+    "label": "Elliott County",
+    "region": "Kentucky",
+    "precision": "County",
+    "query": "Elliott County, Kentucky",
+    "note": "John M. Phipps and Amanda S. Jenkins recorded births of daughters in 1874 and 1875. Exact birth locations are unverified. The 1870 census records Amanda, age 19, in the Jenkins household here.",
+    "persons": [
+      "amanda",
+      "john",
+      "samueljenkins",
+      "americajenkins"
+    ],
+    "sources": [
+      "amanda1874",
+      "amanda1875",
+      "jenkins1870"
+    ]
+  },
+  {
+    "id": "pike-county",
+    "label": "Pike County",
+    "region": "Kentucky",
+    "precision": "County",
+    "query": "Pike County, Kentucky",
+    "note": "The August 14, 1823 original marriage return records John Adkins and Sary Adkins here; proposed parents of America, relationship still under investigation.",
+    "persons": [
+      "johnmadkins",
+      "sarahadkins"
+    ],
+    "sources": [
+      "johnadkins1823",
+      "johnadkinstree"
+    ]
+  },
+  {
+    "id": "abbeville",
+    "label": "Abbeville County — Nash home tract and estate",
+    "region": "South Carolina (historic Ninety-Six District)",
+    "precision": "County only; precise home site unknown",
+    "query": "Abbeville County, South Carolina",
+    "note": "John Nash’s signed 1794 will names his home tract and nine children. The July 1795 estate inventory lists four enslaved people by name. Historic county boundaries differ from modern boundaries; land grants and plats are needed to locate the actual parcel.",
+    "persons": [
+      "johnnash",
+      "marylong",
+      "lucinda"
+    ],
+    "sources": [
+      "nashwill1794",
+      "nashinventory1795",
+      "nashmetts"
+    ]
+  },
+  {
+    "id": "kingsley-house",
+    "label": "Kingsley House · 96 Davis Street",
+    "region": "Rehoboth, Massachusetts",
+    "precision": "Historic identified property · private",
+    "query": "96 Davis Street, Rehoboth, Massachusetts",
+    "note": "National Register site associated with John and Eldad Kingsley and the rebuilding of the town following King Philip’s War. Exterior/site only; respect private property.",
+    "persons": [
+      "johnkimmigrant",
+      "eldad"
+    ],
+    "sources": [
+      "kingsleyhouse",
+      "kingsleyhousenom"
+    ]
+  },
+  {
+    "id": "swansea-baptist",
+    "label": "First Baptist Church in Swansea",
+    "region": "Swansea, Massachusetts",
+    "precision": "Historic congregation / present church",
+    "query": "First Baptist Church, Swansea, Massachusetts",
+    "note": "Congregation founded in 1663; Eldad Kingsley was one of its original members. The surviving church building is later than the foundation.",
+    "persons": [
+      "eldad"
+    ],
+    "sources": [
+      "swanseabaptist",
+      "baptist1667"
+    ]
+  },
+  {
+    "id": "lechlade",
+    "label": "Lechlade",
+    "region": "Gloucestershire, England",
+    "precision": "Town",
+    "query": "Lechlade-on-Thames, Gloucestershire, England",
+    "note": "Oxford’s biographical reference identifies this as the home of Thomas Prence’s carriage-making father. The exact workshop and residence are unknown.",
+    "persons": [
+      "thomasprencesr",
+      "thomasprence"
+    ],
+    "sources": [
+      "prenceodnb"
+    ]
+  },
+  {
+    "id": "st-olave-southwark",
+    "label": "St. Olave parish, Southwark",
+    "region": "London, England",
+    "precision": "Historic parish site",
+    "query": "St Olave Church, Tooley Street, Southwark, London",
+    "note": "Reported 1611 Collier marriage and 1612 Mary baptism. Historic parish, original building no longer survives; current record location and original images must be checked.",
+    "persons": [
+      "williamcollier",
+      "janeclark",
+      "marycollier"
+    ],
+    "sources": [
+      "marycolliereng",
+      "colliermerchant"
+    ]
+  },
+  {
+    "id": "norman-court",
+    "label": "Norman Court farm area · Upper Clatford",
+    "region": "Hampshire, England",
+    "precision": "Village / historic farm association",
+    "query": "Upper Clatford, Hampshire, England",
+    "note": "Hampshire Archives identifies the Hopkins and Williams families in connection with Norman Court farm and references inquisition 29M82/371. Exact historic or modern parcel not established.",
+    "persons": [
+      "johnhopkinseng",
+      "elizabethwilliams",
+      "stephenhopkins"
+    ],
+    "sources": [
+      "hopkinsengarchives"
+    ]
+  },
+  {
+    "id": "ware-hertfordshire",
+    "label": "Ware",
+    "region": "Hertfordshire, England",
+    "precision": "Town",
+    "query": "Ware, Hertfordshire, England",
+    "note": "Reported 1613 parish marriage of John Johnson and Mary Heath. Original marriage entry still to be independently reviewed.",
+    "persons": [
+      "johnjohnsoneng",
+      "maryheath"
+    ],
+    "sources": [
+      "johnsonheath"
+    ]
+  },
+  {
+    "id": "kennebec-trade",
+    "label": "Kennebec River trading region",
+    "region": "Maine",
+    "precision": "Approximate river region",
+    "query": "Fort Western, Augusta, Maine",
+    "note": "Plymouth partners including Prence traded with Wabanaki peoples on the Kennebec. Fort Western is a modern geographic reference near historic Cushnoc, not an assertion of the exact trading post or ownership boundary.",
+    "persons": [
+      "thomasprence"
+    ],
+    "sources": [
+      "prenceodnb",
+      "wabanaki"
+    ]
+  },
+  {
+    "id": "pokanoket",
+    "label": "Pokanoket / Sowams region",
+    "region": "Rhode Island",
+    "precision": "Historic Wampanoag homeland · region only",
+    "query": "Warren, Rhode Island",
+    "note": "The 1621 diplomacy involving Hopkins was conducted within the homeland of Ousamequin’s people, not on unclaimed land. Exact meeting point is not asserted.",
+    "persons": [
+      "stephenhopkins"
+    ],
+    "sources": [
+      "hopkinsindigenous",
+      "hopkinsprofileofficial"
+    ]
+  },
+  {
+    "id": "mowry-tavern",
+    "label": "Former Roger Mowry tavern area",
+    "region": "Providence, Rhode Island",
+    "precision": "Historic intersection · demolished",
+    "query": "North Main Street and Abbott Street, Providence, Rhode Island",
+    "note": "Historic tavern and community meeting site; building demolished in 1900.",
+    "persons": [
+      "rogermowry",
+      "maryjohnson"
+    ],
+    "sources": [
+      "mowrytavern",
+      "mowryfamily"
+    ]
+  },
+  {
+    "id": "hebron-church",
+    "label": "Hebron Lutheran Church",
+    "region": "Madison County, Virginia",
+    "precision": "Surviving historic church",
+    "query": "Hebron Lutheran Church, Madison, Virginia",
+    "note": "1740 church of the congregation formed by the Second Germanna Colony. Individual Broyles membership entries remain to be checked.",
+    "persons": [
+      "johannes",
+      "ursula"
+    ],
+    "sources": [
+      "hebronlutheran",
+      "germannanote70"
+    ]
+  },
+  {
+    "id": "phoenix-area",
+    "label": "Phoenix, Arizona — Blanton residence",
+    "region": "Maricopa County, Arizona",
+    "precision": "Mapped city; exact residences unknown",
+    "query": "Phoenix, Arizona",
+    "note": "The 1960 Ohio opinion identifies Warnie as a resident of Phoenix at the time of the 1958 homicide. His Arizona Republic death notice was published June 30, 1966. Family recollection also places Betty in Arizona at an undetermined date. This is a city-level location, not a verified street address or evidence of why the family moved.",
+    "persons": [
+      "warnie",
+      "bertha",
+      "betty"
+    ],
+    "sources": [
+      "warnie1966notice",
+      "betty1966notice",
+      "blanton1960"
+    ]
+  },
+  {
+    "id": "stevensville-pike",
+    "label": "Stevensville and Pike Township",
+    "region": "Bradford County, Pennsylvania",
+    "precision": "Historic locality; deed boundaries unlocated",
+    "query": "Stevensville, Bradford County, Pennsylvania",
+    "note": "A county history reports Wareham’s Connecticut-title conveyances to early settlers here. Elisha Keeler bought 330 acres. The precise tract is not yet located; MG-344 is the next archival lead.",
+    "persons": [
+      "wareham"
+    ],
+    "sources": [
+      "warehamKeeler",
+      "susquehanna344"
+    ]
+  }
 ];
 
 const themes=[
- {
-  "id": "faith",
-  "title": "Religion: belief, dissent and persecution",
-  "period": "1636–2025",
-  "intro": "Faith runs through the written record, but the family’s proposed branches did not share one denomination or one attitude toward religious freedom.",
-  "entries": [
-   {
-    "title": "1636–1667 · From Puritan church to Baptist dissent",
-    "text": "John Kingsley signed the Dorchester church covenant associated with Richard Mather in 1636. His son Eldad helped establish the Baptist congregation at Rehoboth in 1663. In July 1667, Governor Thomas Prence’s court fined three leaders and ordered those involved to stop meeting in Rehoboth. The congregation continued in Swansea. If both proposed descent lines hold, the family descends from people on both sides of this religious dispute. The order does not say Eldad himself was personally fined.",
-    "persons": [
-     "johnkimmigrant",
-     "eldad",
-     "thomasprence"
-    ],
-    "sources": [
-     "dorchester1636",
-     "swanseabaptist",
-     "baptist1667",
-     "johnwill1677"
+  {
+    "id": "faith",
+    "title": "Religion: belief, dissent and persecution",
+    "period": "1636–2025",
+    "intro": "Faith runs through the written record, but the family’s proposed branches did not share one denomination or one attitude toward religious freedom.",
+    "entries": [
+      {
+        "title": "1636–1667 · From Puritan church to Baptist dissent",
+        "text": "John Kingsley signed the Dorchester church covenant associated with Richard Mather in 1636. His son Eldad helped establish the Baptist congregation at Rehoboth in 1663. In July 1667, Governor Thomas Prence’s court fined three leaders and ordered those involved to stop meeting in Rehoboth. The congregation continued in Swansea. If both proposed descent lines hold, the family descends from people on both sides of this religious dispute. The order does not say Eldad himself was personally fined.",
+        "persons": [
+          "johnkimmigrant",
+          "eldad",
+          "thomasprence"
+        ],
+        "sources": [
+          "dorchester1636",
+          "swanseabaptist",
+          "baptist1667",
+          "johnwill1677"
+        ]
+      },
+      {
+        "title": "1658–1661 · Quakers under colonial government",
+        "text": "Prence’s government enacted punitive restrictions on Quakers. The primary court minutes identify William Collier among assistants at two 1658 sittings involving anti-Quaker orders. Religious dissent could cost people money, personal safety and property. The crown intervened in 1661. This is a documented institutional history, not a claim that Collier personally carried out a particular physical punishment. The 1661 Plymouth witchcraft accusation against Goodwife Holmes also occurred during Prence’s governorship, but the accuser was punished for libel. There is no established relationship to the 1692 Salem trials.",
+        "persons": [
+          "thomasprence",
+          "williamcollier",
+          "rogermowry"
+        ],
+        "sources": [
+          "prencequakers",
+          "collier1658",
+          "collier1658dec",
+          "plymouthwitch"
+        ]
+      },
+      {
+        "title": "1717–1740 · German Lutheran migration",
+        "text": "The Breyel/Broyles line is associated with Württemberg’s Protestant parish records and the Second Germanna Colony. Its congregation sought religious continuity in Virginia, eventually building Hebron Lutheran Church in 1740. The photographed 1679, 1703 and 1705 German parish excerpts have now been inspected; the full folios and later Virginia church entries are still to be verified; community membership does not establish every person’s faith.",
+        "persons": [
+          "johannes",
+          "ursula",
+          "jacob"
+        ],
+        "sources": [
+          "germannanote70",
+          "hebronlutheran",
+          "germanBaptism1679",
+          "germanMarriage1703",
+          "germanTwins1705"
+        ]
+      },
+      {
+        "title": "1871–2025 · Church, family and mutual aid",
+        "text": "Nannie’s 1871 correspondence catalog includes church activities at Mars Hill; the letter itself remains to be acquired. Much later, Betty participated in Family Worship Center, Women’s Aglow and community volunteer work. These are specific documented examples, not evidence of a continuous denomination across every generation.",
+        "persons": [
+          "nannie",
+          "betty"
+        ],
+        "sources": [
+          "ut3",
+          "betty"
+        ]
+      }
     ]
-   },
-   {
-    "title": "1658–1661 · Quakers under colonial government",
-    "text": "Prence’s government enacted punitive restrictions on Quakers. The primary court minutes identify William Collier among assistants at two 1658 sittings involving anti-Quaker orders. Religious dissent could cost people money, personal safety and property. The crown intervened in 1661. This is a documented institutional history, not a claim that Collier personally carried out a particular physical punishment. The 1661 Plymouth witchcraft accusation against Goodwife Holmes also occurred during Prence’s governorship, but the accuser was punished for libel. There is no established relationship to the 1692 Salem trials.",
-    "persons": [
-     "thomasprence",
-     "williamcollier",
-     "rogermowry"
-    ],
-    "sources": [
-     "prencequakers",
-     "collier1658",
-     "collier1658dec",
-     "plymouthwitch"
+  },
+  {
+    "id": "work",
+    "title": "Work, property and everyday life",
+    "period": "1500s–2000s",
+    "intro": "Occupations are tied to named records and scholarly descriptions, including the often-overlooked work of women.",
+    "entries": [
+      {
+        "title": "English farming, shops and trades",
+        "text": "The Hampshire Archives associates the Hopkins and Williams families with Norman Court farm in Upper Clatford. Mary Hopkins’s 1613 inventory indicates that she and Stephen operated a shop. A carriage maker in Lechlade was father of Governor Prence, and William Collier’s English guild records are evidence of his trade. German parish scholarship reports millers and a weaver; the photographed marriage entry names Jacob Ruop as a gravedigger and Conrad’s burial entry identifies him as a farmer. These occupations illuminate an ordinary working background, rather than a speculative claim of nobility.",
+        "persons": [
+          "johnhopkinseng",
+          "elizabethwilliams",
+          "marykent",
+          "thomasprencesr",
+          "williamcollier",
+          "martin",
+          "conrad",
+          "johannes",
+          "hansjacobruop"
+        ],
+        "sources": [
+          "hopkinsengarchives",
+          "hopkinsengstudy",
+          "prenceodnb",
+          "colliermerchant",
+          "germannanote70",
+          "germanMarriage1703",
+          "germanBurial1703"
+        ]
+      },
+      {
+        "title": "Seventeenth-century business and government",
+        "text": "Hopkins worked as a minister’s clerk and later operated a tavern in Plymouth. Two indentured servants accompanied his family on the Mayflower. He held colonial office, but was also fined for violence and for tavern and pricing offenses. Roger Mowry’s Providence tavern served social and civic purposes, and he held local offices. Prence rose to leadership through colonial trade and government, including exclusive rights to trade with Native communities.",
+        "persons": [
+          "stephenhopkins",
+          "rogermowry",
+          "thomasprence"
+        ],
+        "sources": [
+          "hopkinsprofileofficial",
+          "mowrytavern",
+          "mowryfamily",
+          "prenceodnb"
+        ]
+      },
+      {
+        "title": "Kentucky farming and domestic labor",
+        "text": "Samuel Jenkins farmed, with property values reported in the 1850 and 1870 enumerations. Amanda’s 1870 census occupation was keeping house: a record of household labor rather than evidence of a specific paid profession. The Kentucky census, marriage and vital records preserve names and family relationships that are missing from many older accounts.",
+        "persons": [
+          "samueljenkins",
+          "amanda",
+          "john"
+        ],
+        "sources": [
+          "jenkins1850",
+          "jenkins1870",
+          "jenkinsmarriage1848",
+          "maretta1915"
+        ]
+      },
+      {
+        "title": "War, business, dentistry and civic work",
+        "text": "Roswell’s letters include postwar Dallas business correspondence (catalog descriptions, not complete manuscripts); Worley’s death certificate identifies a retired merchant. Kirby trained and served as a Navy dental technician, studied dentistry and practiced in St. Joseph. Betty led community organizations and participated in the dental auxiliary, school PTA and a local musical group. Warnie’s police work and the later associated court record show the need to examine abuses as well as contributions.",
+        "persons": [
+          "roswell",
+          "worley",
+          "kirby",
+          "betty",
+          "warnie"
+        ],
+        "sources": [
+          "ut1",
+          "ut2",
+          "worley",
+          "kirby",
+          "betty",
+          "blanton1922",
+          "blanton1960"
+        ]
+      }
     ]
-   },
-   {
-    "title": "1717–1740 · German Lutheran migration",
-    "text": "The Breyel/Broyles line is associated with Württemberg’s Protestant parish records and the Second Germanna Colony. Its congregation sought religious continuity in Virginia, eventually building Hebron Lutheran Church in 1740. Original individual register entries are still to be verified; community membership does not establish every person’s faith.",
-    "persons": [
-     "johannes",
-     "ursula",
-     "jacob"
-    ],
-    "sources": [
-     "germannanote70",
-     "hebronlutheran"
+  },
+  {
+    "id": "indigenous",
+    "title": "Indigenous relations, colonization and expansion",
+    "period": "1621–1800s",
+    "intro": "The story includes Indigenous governments and people with their own histories, not just their encounters with settlers. Evidence of particular relatives’ actions is distinguished from the broader history.",
+    "entries": [
+      {
+        "title": "1621 · Diplomacy in Wampanoag country",
+        "text": "Samoset and Tisquantum stayed at Stephen Hopkins’s house, and Hopkins participated in the diplomatic mission to Ousamequin (Massasoit). Early alliance involved strategic choices by Indigenous leaders. It did not make the land unoccupied or erase existing Native sovereignty. Hopkins also served on the settler government.",
+        "persons": [
+          "stephenhopkins"
+        ],
+        "sources": [
+          "hopkinsprofileofficial",
+          "hopkinsindigenous"
+        ]
+      },
+      {
+        "title": "1620s–1671 · Trading power and pressure on sovereignty",
+        "text": "Thomas Prence was one of eight undertakers who accepted colonial debt in exchange for exclusive rights to trade with Indigenous peoples; he later participated in the Kennebec partnership with Wabanaki trading communities. The 1671 letter from Sakonnet Wampanoag leader Awashonks to Prence demonstrates not only colonial coercion but Indigenous efforts to defend political authority. Prence died in 1673, before King Philip’s War. The sources do not specify that he personally enslaved Native people.",
+        "persons": [
+          "thomasprence"
+        ],
+        "sources": [
+          "prenceodnb",
+          "wabanaki",
+          "awashonks1671",
+          "plymouthgovernance"
+        ]
+      },
+      {
+        "title": "1676 · A settler’s letter from a time of war",
+        "text": "John Kingsley’s surviving 1676 letter relates illness, food shortages, property destruction and profiteering by other settlers and appeals for food assistance. It condemns the exploitation of neighbors yet also employs the hostile expression “wolfish heathen” for Indigenous enemies. The war was bound up with colonial expansion and Native resistance; the letter must not be mistaken for an impartial account. Connecticut appealed to other communities for relief.",
+        "persons": [
+          "johnkimmigrant",
+          "eldad"
+        ],
+        "sources": [
+          "johnletter1676",
+          "connecticutrelief",
+          "awashonks1671",
+          "kingsleyhousenom"
+        ]
+      },
+      {
+        "title": "1717 onward · Moving through the colonial frontier",
+        "text": "The Germanna migration and later movement from Virginia to South Carolina, Tennessee and Kentucky formed part of a wider process of settlement on Indigenous homelands. This provides context, not proof that a named Broyles, Nash or Blanton ancestor took part in a particular removal, treaty or attack. The exact land ownership and transfer history needs more documentary work.",
+        "persons": [
+          "johannes",
+          "adam",
+          "johnnash",
+          "cain",
+          "newton"
+        ],
+        "sources": [
+          "germannahistory",
+          "nashwill1794",
+          "nashmetts",
+          "broylespartition"
+        ]
+      },
+      {
+        "title": "Flying Feather · the family’s oral history",
+        "text": "The family remembers Amanda Jenkins as Flying Feather. The censuses and vital records establish a coherent Jenkins–Phipps family. Dawes card 3212 refers to a different woman; the 1880 enumeration reports Amanda as white, which is neither proof nor disproof of distant ancestry. No tribal affiliation or Native ancestry has yet been demonstrated by independent records. Native nation citizenship is distinct from descent or family tradition.",
+        "persons": [
+          "amanda",
+          "samueljenkins",
+          "americajenkins",
+          "iness"
+        ],
+        "sources": [
+          "dawes",
+          "jenkinsmarriage1848",
+          "jenkins1870",
+          "amanda1880",
+          "maretta1915"
+        ]
+      }
     ]
-   },
-   {
-    "title": "1871–2025 · Church, family and mutual aid",
-    "text": "Nannie’s 1871 correspondence catalog includes church activities at Mars Hill; the letter itself remains to be acquired. Much later, Betty participated in Family Worship Center, Women’s Aglow and community volunteer work. These are specific documented examples, not evidence of a continuous denomination across every generation.",
-    "persons": [
-     "nannie",
-     "betty"
-    ],
-    "sources": [
-     "ut3",
-     "betty"
+  },
+  {
+    "id": "power",
+    "title": "Slavery, law, war and public responsibility",
+    "period": "1790s–1960s",
+    "intro": "The archive preserves individual names and evidence of harm alongside achievement. No descendants bear personal responsibility for what an ancestor did, but the record should not be sanitized.",
+    "entries": [
+      {
+        "title": "1795 · John Nash’s estate",
+        "text": "The original probate inventory records four enslaved people: Edmond, Palliss (reading provisional), Carroline and Hannah. Their names and approximate ages are recoverable; the actual site of Nash’s roughly 401-acre home tract and the people’s later lives remain unknown. Revolutionary service and slaveholding can coexist in one life.",
+        "persons": [
+          "johnnash",
+          "lucinda"
+        ],
+        "sources": [
+          "nashwill1794",
+          "nashinventory1795",
+          "nashmetts"
+        ]
+      },
+      {
+        "title": "1845–1850 · Aaron and Cain Broyles",
+        "text": "Aaron Broyles’s estate appraisal and sale list enslaved people as valuable property. Cain purchased Sam, his wife and their child for $500. The 1850 slave census lists six unnamed individuals under Cain. We cannot assert their identities or individual treatment without additional evidence. The archive gives the names recovered from the 1845 manuscript and explains its uncertainties.",
+        "persons": [
+          "aaron",
+          "cain",
+          "emeline"
+        ],
+        "sources": [
+          "broylesapp",
+          "broyles90",
+          "cainslave"
+        ]
+      },
+      {
+        "title": "1860s · Ancestors on opposing sides",
+        "text": "Roswell Erasmus Kingsley served in the Confederate cavalry, fighting for a government founded in defense of slavery. Individual motives beyond the available records should not be invented. John Martin Phipps served in a Union Kentucky regiment. The letters and pension records document the family’s experiences and provide an avenue for further investigation.",
+        "persons": [
+          "roswell",
+          "nannie",
+          "john"
+        ],
+        "sources": [
+          "war",
+          "pension",
+          "johnva",
+          "john1890"
+        ]
+      },
+      {
+        "title": "1922 and 1960 · Warnie Blanton and the courts",
+        "text": "Newspapers identify Warnie as a deputy sheriff in the family dispute surrounding his father’s death and the later Herron case. An arrest or accusation is not a conviction. An Ohio appellate opinion affirmed a manslaughter conviction involving a same-name man with a closely matching background; a 1966 Phoenix death notice links the man to Betty and Bertha and corroborates eight children, making the identification very strongly supported. The actual time served remains unknown. The individual profile provides the separate evidence and cautions.",
+        "persons": [
+          "warnie",
+          "william"
+        ],
+        "sources": [
+          "blanton1922",
+          "blanton1922scan",
+          "blanton1960",
+          "warnie1966notice"
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "id": "work",
-  "title": "Work, property and everyday life",
-  "period": "1500s–2000s",
-  "intro": "Occupations are tied to named records and scholarly descriptions, including the often-overlooked work of women.",
-  "entries": [
-   {
-    "title": "English farming, shops and trades",
-    "text": "The Hampshire Archives associates the Hopkins and Williams families with Norman Court farm in Upper Clatford. Mary Hopkins’s 1613 inventory indicates that she and Stephen operated a shop. A carriage maker in Lechlade was father of Governor Prence, and William Collier’s English guild records are evidence of his trade. German parish scholarship reports millers and a weaver on the Breyel line, and a gravedigger in the Ruop family. These occupations illuminate an ordinary working background, rather than a speculative claim of nobility.",
-    "persons": [
-     "johnhopkinseng",
-     "elizabethwilliams",
-     "marykent",
-     "thomasprencesr",
-     "williamcollier",
-     "martin",
-     "conrad",
-     "johannes",
-     "hansjacobruop"
-    ],
-    "sources": [
-     "hopkinsengarchives",
-     "hopkinsengstudy",
-     "prenceodnb",
-     "colliermerchant",
-     "germannanote70"
+  },
+  {
+    "id": "earlyletters",
+    "title": "Early letters and parish documents",
+    "period": "1579–1705",
+    "intro": "Open the surviving documents and published transcriptions behind the earliest profiles. These are historical records about people in proposed lines; not every descendant connection is yet verified.",
+    "entries": [
+      {
+        "title": "1581 · Stephen Hopkins’s baptism",
+        "text": "Hampshire Archives publishes original parish images for Stephen and his children. John Hopkins married Elizabeth Williams in 1579, according to local heritage research. The Johns Hopkins hospital founder belongs to a separately documented Maryland family; no lineage link is established.",
+        "persons": [
+          "johnhopkinseng",
+          "elizabethwilliams",
+          "stephenhopkins",
+          "constancehopkins"
+        ],
+        "sources": [
+          "hopkinsengarchives",
+          "hopkins1579",
+          "johnshopkinsname"
+        ]
+      },
+      {
+        "title": "1631/32 · Bradford and Prence to Winthrop",
+        "text": "A surviving letter co-signed by Prence discusses migration and employment across colonial boundaries. The 1907 journal reproduces the original and a transcription; a modern-spelling reading copy is also linked.",
+        "persons": [
+          "thomasprence"
+        ],
+        "sources": [
+          "prence1632",
+          "prence1632read"
+        ]
+      },
+      {
+        "title": "1646 · Shawomet correspondence",
+        "text": "The John Carter Brown Library catalog identifies the original document, four signers, and a transcription in Box 1, Folder 2. The content has not yet been examined.",
+        "persons": [
+          "thomasprence"
+        ],
+        "sources": [
+          "prence1646"
+        ]
+      },
+      {
+        "title": "1663–1671 · Indigenous land and diplomacy",
+        "text": "The Sturgis Library holds a later copy of Sachemas’s 1663 conveyance to Bradford and Prence. In 1671 Awashonks wrote to the governor about peace and political authority under colonial pressure. The first is a deed and the second a letter.",
+        "persons": [
+          "thomasprence"
+        ],
+        "sources": [
+          "prence1663deed",
+          "awashonks1671",
+          "awashonksfacsimile"
+        ]
+      },
+      {
+        "title": "1676 · John Kingsley’s plea for food",
+        "text": "John Kingsley wrote to Connecticut for food relief during King Philip’s War, criticizing settlers who exploited the desperate but also using dehumanizing language about Indigenous opponents. A published transcript is linked.",
+        "persons": [
+          "johnkimmigrant"
+        ],
+        "sources": [
+          "johnletter1676",
+          "connecticutrelief"
+        ]
+      },
+      {
+        "title": "1679–1705 · The German parish handwriting",
+        "text": "Photographic excerpts show Johannes’s baptism, Conrad’s burial, the marriage of Johannes and Ursula and twins Hans Jacob and Conrad. Earlier derivative extracts name Hans, Martin, Conrad Dürr and Hans Schelling; the original earlier folios remain to be checked.",
+        "persons": [
+          "johannes",
+          "jacob",
+          "conrad",
+          "ursula",
+          "hansjacobruop",
+          "martin",
+          "margaretha",
+          "annadurr"
+        ],
+        "sources": [
+          "germanBaptism1679",
+          "germanBurial1703",
+          "germanMarriage1703",
+          "germanTwins1705",
+          "germanEarlyMarriage"
+        ]
+      }
     ]
-   },
-   {
-    "title": "Seventeenth-century business and government",
-    "text": "Hopkins worked as a minister’s clerk and later operated a tavern in Plymouth. Two indentured servants accompanied his family on the Mayflower. He held colonial office, but was also fined for violence and for tavern and pricing offenses. Roger Mowry’s Providence tavern served social and civic purposes, and he held local offices. Prence rose to leadership through colonial trade and government, including exclusive rights to trade with Native communities.",
-    "persons": [
-     "stephenhopkins",
-     "rogermowry",
-     "thomasprence"
-    ],
-    "sources": [
-     "hopkinsprofileofficial",
-     "mowrytavern",
-     "mowryfamily",
-     "prenceodnb"
-    ]
-   },
-   {
-    "title": "Kentucky farming and domestic labor",
-    "text": "Samuel Jenkins farmed, with property values reported in the 1850 and 1870 enumerations. Amanda’s 1870 census occupation was keeping house: a record of household labor rather than evidence of a specific paid profession. The Kentucky census, marriage and vital records preserve names and family relationships that are missing from many older accounts.",
-    "persons": [
-     "samueljenkins",
-     "amanda",
-     "john"
-    ],
-    "sources": [
-     "jenkins1850",
-     "jenkins1870",
-     "jenkinsmarriage1848",
-     "maretta1915"
-    ]
-   },
-   {
-    "title": "War, business, dentistry and civic work",
-    "text": "Roswell’s letters include postwar Dallas business correspondence (catalog descriptions, not complete manuscripts); Worley’s death certificate identifies a retired merchant. Kirby trained and served as a Navy dental technician, studied dentistry and practiced in St. Joseph. Betty led community organizations and participated in the dental auxiliary, school PTA and a local musical group. Warnie’s police work and the later associated court record show the need to examine abuses as well as contributions.",
-    "persons": [
-     "roswell",
-     "worley",
-     "kirby",
-     "betty",
-     "warnie"
-    ],
-    "sources": [
-     "ut1",
-     "ut2",
-     "worley",
-     "kirby",
-     "betty",
-     "blanton1922",
-     "blanton1960"
-    ]
-   }
-  ]
- },
- {
-  "id": "indigenous",
-  "title": "Indigenous relations, colonization and expansion",
-  "period": "1621–1800s",
-  "intro": "The story includes Indigenous governments and people with their own histories, not just their encounters with settlers. Evidence of particular relatives’ actions is distinguished from the broader history.",
-  "entries": [
-   {
-    "title": "1621 · Diplomacy in Wampanoag country",
-    "text": "Samoset and Tisquantum stayed at Stephen Hopkins’s house, and Hopkins participated in the diplomatic mission to Ousamequin (Massasoit). Early alliance involved strategic choices by Indigenous leaders. It did not make the land unoccupied or erase existing Native sovereignty. Hopkins also served on the settler government.",
-    "persons": [
-     "stephenhopkins"
-    ],
-    "sources": [
-     "hopkinsprofileofficial",
-     "hopkinsindigenous"
-    ]
-   },
-   {
-    "title": "1620s–1671 · Trading power and pressure on sovereignty",
-    "text": "Thomas Prence was one of eight undertakers who accepted colonial debt in exchange for exclusive rights to trade with Indigenous peoples; he later participated in the Kennebec partnership with Wabanaki trading communities. The 1671 letter from Sakonnet Wampanoag leader Awashonks to Prence demonstrates not only colonial coercion but Indigenous efforts to defend political authority. Prence died in 1673, before King Philip’s War. The sources do not specify that he personally enslaved Native people.",
-    "persons": [
-     "thomasprence"
-    ],
-    "sources": [
-     "prenceodnb",
-     "wabanaki",
-     "awashonks1671",
-     "plymouthgovernance"
-    ]
-   },
-   {
-    "title": "1676 · A settler’s letter from a time of war",
-    "text": "John Kingsley’s surviving 1676 letter relates illness, food shortages, property destruction and profiteering by other settlers and appeals for food assistance. It condemns the exploitation of neighbors yet also employs the hostile expression “wolfish heathen” for Indigenous enemies. The war was bound up with colonial expansion and Native resistance; the letter must not be mistaken for an impartial account. Connecticut appealed to other communities for relief.",
-    "persons": [
-     "johnkimmigrant",
-     "eldad"
-    ],
-    "sources": [
-     "johnletter1676",
-     "connecticutrelief",
-     "awashonks1671",
-     "kingsleyhousenom"
-    ]
-   },
-   {
-    "title": "1717 onward · Moving through the colonial frontier",
-    "text": "The Germanna migration and later movement from Virginia to South Carolina, Tennessee and Kentucky formed part of a wider process of settlement on Indigenous homelands. This provides context, not proof that a named Broyles, Nash or Blanton ancestor took part in a particular removal, treaty or attack. The exact land ownership and transfer history needs more documentary work.",
-    "persons": [
-     "johannes",
-     "adam",
-     "johnnash",
-     "cain",
-     "newton"
-    ],
-    "sources": [
-     "germannahistory",
-     "nashwill1794",
-     "nashmetts",
-     "broylespartition"
-    ]
-   },
-   {
-    "title": "Flying Feather · the family’s oral history",
-    "text": "The family remembers Amanda Jenkins as Flying Feather. The censuses and vital records establish a coherent Jenkins–Phipps family. Dawes card 3212 refers to a different woman; the 1880 enumeration reports Amanda as white, which is neither proof nor disproof of distant ancestry. No tribal affiliation or Native ancestry has yet been demonstrated by independent records. Native nation citizenship is distinct from descent or family tradition.",
-    "persons": [
-     "amanda",
-     "samueljenkins",
-     "americajenkins",
-     "iness"
-    ],
-    "sources": [
-     "dawes",
-     "jenkinsmarriage1848",
-     "jenkins1870",
-     "amanda1880",
-     "maretta1915"
-    ]
-   }
-  ]
- },
- {
-  "id": "power",
-  "title": "Slavery, law, war and public responsibility",
-  "period": "1790s–1960s",
-  "intro": "The archive preserves individual names and evidence of harm alongside achievement. No descendants bear personal responsibility for what an ancestor did, but the record should not be sanitized.",
-  "entries": [
-   {
-    "title": "1795 · John Nash’s estate",
-    "text": "The original probate inventory records four enslaved people: Edmond, Palliss (reading provisional), Carroline and Hannah. Their names and approximate ages are recoverable; the actual site of Nash’s roughly 401-acre home tract and the people’s later lives remain unknown. Revolutionary service and slaveholding can coexist in one life.",
-    "persons": [
-     "johnnash",
-     "lucinda"
-    ],
-    "sources": [
-     "nashwill1794",
-     "nashinventory1795",
-     "nashmetts"
-    ]
-   },
-   {
-    "title": "1845–1850 · Aaron and Cain Broyles",
-    "text": "Aaron Broyles’s estate appraisal and sale list enslaved people as valuable property. Cain purchased Sam, his wife and their child for $500. The 1850 slave census lists six unnamed individuals under Cain. We cannot assert their identities or individual treatment without additional evidence. The archive gives the names recovered from the 1845 manuscript and explains its uncertainties.",
-    "persons": [
-     "aaron",
-     "cain",
-     "emeline"
-    ],
-    "sources": [
-     "broylesapp",
-     "broyles90",
-     "cainslave"
-    ]
-   },
-   {
-    "title": "1860s · Ancestors on opposing sides",
-    "text": "Roswell Erasmus Kingsley served in the Confederate cavalry, fighting for a government founded in defense of slavery. Individual motives beyond the available records should not be invented. John Martin Phipps served in a Union Kentucky regiment. The letters and pension records document the family’s experiences and provide an avenue for further investigation.",
-    "persons": [
-     "roswell",
-     "nannie",
-     "john"
-    ],
-    "sources": [
-     "war",
-     "pension",
-     "johnva",
-     "john1890"
-    ]
-   },
-   {
-    "title": "1922 and 1960 · Warnie Blanton and the courts",
-    "text": "Newspapers identify Warnie as a deputy sheriff in the family dispute surrounding his father’s death and the later Herron case. An arrest or accusation is not a conviction. An Ohio appellate opinion affirmed a manslaughter conviction involving a same-name man with a closely matching background; the identification remains strongly indicated but not conclusive. The individual profile provides the separate evidence and cautions.",
-    "persons": [
-     "warnie",
-     "william"
-    ],
-    "sources": [
-     "blanton1922",
-     "blanton1922scan",
-     "blanton1960"
-    ]
-   }
-  ]
- }
+  }
 ];
