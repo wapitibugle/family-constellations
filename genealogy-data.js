@@ -784,6 +784,139 @@ const sources={
   "url": "https://www.werelate.org/wiki/Person:John_Kingsley_(5)",
   "description": "Cites the Rehoboth vital record of John’s birth to Eldad and Mehittabell Kingsley. Original image still sought; corroborates the published Kingsley genealogy.",
   "person": "johnk"
+ },
+ "mayflowerpatriots": {
+  "title": "Mayflower Society — Patriots to Passengers, 2025, printed p. 255",
+  "type": "Expert lineage compilation · Billington Silver Book 21:2:401 and Hopkins 6:143",
+  "url": "https://themayflowersociety.org/wp-content/uploads/2025/10/Patriots-to-Passengerst-9-Oct.-2025-26-sept.pdf#page=255",
+  "description": "Identifies Nathan Kingsley (DAR A065077), son of Salmon Kingsley and Lydia Burgess, with two distinct ancestral routes to John Billington and Stephen Hopkins. The pedigree is supported through Nathan; later family links still require documentation. The listed 1772 second marriage to Mary Thacher is inconsistent with local histories placing Roccelana with Nathan after the Revolution and may refer to a different Nathan; not asserted here.",
+  "person": "nathan"
+ },
+ "sarnathan": {
+  "title": "SAR Patriot Database — Nathan Kingsley P-330991",
+  "type": "Lineage society research index",
+  "url": "https://sarpatriots.sar.org/patriot/display/330991",
+  "description": "Names Roccelana Wareham as wife and Wareham as child; records a 2010 approved lineage through Wareham. The underlying SAR application and proof documents have not been purchased or inspected. Identifies militia service and biography; the database itself is a research aid, not primary proof.",
+  "person": "nathan"
+ },
+ "warehampension": {
+  "title": "Wareham Kingsley’s sworn declaration, 3 July 1835",
+  "type": "Original federal pension file R5971 · image 77 of 86",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-87MP-8B4J?view=fullText&lang=en",
+  "description": "New Milford, Litchfield County, Connecticut. Wareham, aged 69 on May 7, 1835, swore that his father Nathan Kingsley was a lieutenant in the military company in which Wareham served as his attendant. Direct firsthand evidence of paternity.",
+  "person": "wareham"
+ },
+ "warehampension2": {
+  "title": "Wareham’s declaration continued",
+  "type": "Original federal pension file R5971 · image 78 of 86",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-C7MP-8S4S-4?view=fullText&lang=en",
+  "description": "States he was born at East Windsor, Connecticut, later moved to the Wyoming region of Pennsylvania, then to Oblong, New York, and subsequently to New Milford, Connecticut. This correlates the Pennsylvania resident with his Connecticut death and burial.",
+  "person": "wareham"
+ },
+ "warehamwitness": {
+  "title": "Affidavits of William Huyck and H. Brown, 1835",
+  "type": "Original federal pension file R5971 · image 79 of 86",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-D7MP-DZSK?view=fullText&lang=en",
+  "description": "Two witnesses attest that Wareham attended his father Nathan, a lieutenant serving under Captain Simon Spalding, during the Revolution; they corroborate the July 3 declaration. Some date details in automated transcription are corrupt.",
+  "person": "wareham"
+ },
+ "warehamreview": {
+  "title": "Federal pension administrator’s retrospective case summary",
+  "type": "Federal pension file R5971 · later administrative correspondence",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-D7MP-DZSJ?view=fullText&lang=en",
+  "description": "Summarizes Wareham’s Revolutionary service as his father’s attendant, his moves and his War of 1812 military service. Pension eligibility was refused under the 1832 law for the attendant service; he also filed a disability claim for an injury to his left hand and wrist in the later war.",
+  "person": "wareham"
+ },
+ "warehambil": {
+  "title": "Proposed compensation for Wareham Kingsley, 1842",
+  "type": "27th Congress, 3rd session, Senate bill 53 · image 27",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-D7MP-DZ9T?view=fullText&lang=en",
+  "description": "Senate bill reported December 28, 1842 proposing a $4 monthly pension, effective March 4, 1842. The page establishes that the legislation was proposed, not that it was finally enacted or paid.",
+  "person": "wareham"
+ },
+ "warehamgrave1882": {
+  "title": "New Milford and Bridgewater town history (1882), p. 357",
+  "type": "Printed cemetery inscription",
+  "url": "https://www.cga.ct.gov/hco/books/History_of_the_Towns_of_New_Milford.pdf#page=371",
+  "description": "Upper Merryall burial-ground inscription places Wareham’s death on December 31, 1845, aged 80, near the graves of Nathan and Aurilla Kingsley. The age on the inscription differs slightly from his 1835 sworn birth age.",
+  "person": "wareham"
+ },
+ "hopkins": {
+  "title": "Mayflower Society — The Hopkins Family",
+  "type": "Official society passenger profile",
+  "url": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-hopkins-family/",
+  "description": "Identifies Stephen Hopkins, daughter Constance, their 1620 voyage, his earlier Bermuda shipwreck and Virginia experience, Constance’s marriage to Nicholas Snow and their son Mark. Stephen’s baptism in Upper Clatford and Constance’s baptism in Hursley are recorded.",
+  "person": "stephenhopkins"
+ },
+ "hopkins3": {
+  "title": "Pilgrim Hopkins Heritage Society — generation 3",
+  "type": "Expert family genealogy",
+  "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-third-generation/",
+  "description": "Mark Snow, son of Constance Hopkins, born 1628, married Jane Prence, daughter of Thomas Prence and Mary Collier. Lists their child Nicholas Snow.",
+  "person": "marksnow"
+ },
+ "hopkins4": {
+  "title": "Pilgrim Hopkins Heritage Society — generation 4",
+  "type": "Expert family genealogy",
+  "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-fourth-generation/",
+  "description": "Nicholas Snow, born 6 December 1663 at Eastham, married Lydia Shaw on 4 April 1689; daughter Thankful belongs to this family.",
+  "person": "nicholassnowjr"
+ },
+ "hopkins5": {
+  "title": "Pilgrim Hopkins Heritage Society — generation 5",
+  "type": "Expert family genealogy",
+  "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-fifth-generation-01/",
+  "description": "Thankful Snow, daughter of Nicholas and Lydia, married Joseph Burgess in 1723. Their children include Lydia Burges, wife of Salmon Kingsley.",
+  "person": "thankfulsnow"
+ },
+ "folgerhopkins": {
+  "title": "Folger Shakespeare Library — Stephen Hopkins and Stephano",
+  "type": "Historical discussion · qualified literary hypothesis",
+  "url": "https://www.folger.edu/podcasts/shakespeare-unlimited/stephen-hopkins-stephano-buckley/",
+  "description": "Discusses the theory that Hopkins and the Sea Venture wreck influenced Shakespeare’s The Tempest. It is a scholarly hypothesis rather than a proven identification.",
+  "person": "stephenhopkins"
+ },
+ "blanton1922": {
+  "title": "Big Sandy News, December 15, 1922 — Paul Herron case",
+  "type": "Historical local newspaper transcription",
+  "url": "https://lckghs.com/index.php/en/obituaries/2-uncategorised/371-obit-1922",
+  "description": "Reports William Blanton’s July death, Paul Herron’s acquittal, Harrison Blanton’s killing of Herron on December 9, and arrests of brothers Warnie and Erna on accessory allegations. It does not establish their convictions. Names, familial relationships, and locations correlate with the Blanton family.",
+  "person": "warnie"
+ },
+ "blanton1922scan": {
+  "title": "Yorkville Enquirer, December 12, 1922, p. 4",
+  "type": "Original digitized historical newspaper",
+  "url": "https://historicnewspapers.sc.edu/lccn/sn84026925/1922-12-12/ed-1/seq-4/",
+  "description": "Reports the Grayson killing and July 15 death of William Blanton at Wilson Creek; spells deputy Warnie’s name as Warner. The accounts disagree on some details but agree about the verdict and subsequent death.",
+  "person": "william"
+ },
+ "blanton1960": {
+  "title": "State v. Blanton, 111 Ohio App. 111 (1960), 170 N.E.2d 754",
+  "type": "Published judicial opinion · identity strongly indicated, not fully verified",
+  "url": "https://openjurist.org/111/ohioapp/111/state-v-blanton",
+  "description": "Ohio appellate opinion affirms a first-degree manslaughter conviction in the 1958 death of William Kenneth Hall. The defendant is named Warnie Blanton, age 59, formerly an Ashland police officer, then Phoenix resident and real estate/auction operator. These unusual matching biographical details strongly suggest the same individual; the full legal name or an independent prison record still needs verification.",
+  "person": "warnie"
+ },
+ "utclosure": {
+  "title": "UT Special Collections research services — access schedule",
+  "type": "Official archival access notice",
+  "url": "https://lib.utk.edu/services/special-collections-research-services",
+  "description": "Due to collection relocation, most reference and copying services are unavailable through 2026. Full manuscript access is scheduled for January 19, 2027. Requests require a research account.",
+  "person": "roswell"
+ },
+ "utcopy": {
+  "title": "UT Special Collections reproduction services",
+  "type": "Official archive reproduction terms and pricing",
+  "url": "https://lib.utk.edu/services/reproduction-services",
+  "description": "Lists $10 processing plus $3 per page for low-resolution scans or $10 per page for high-resolution scans; quote and availability must be confirmed. Archive asks users to determine copyright and credit the collection.",
+  "person": "roswell"
+ },
+ "tslaorder": {
+  "title": "Tennessee State Library & Archives — military record request form SS-2236",
+  "type": "Official order form",
+  "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-2236.pdf",
+  "description": "Lists Confederate widow pension copies at $10 for non-Tennessee residents; applicant name and pension number required. Request a separate confirmation on transcription and image publication.",
+  "person": "nannie"
  }
 };
 const certificateImages={
@@ -795,7 +928,7 @@ const letters=[
  {
   "date": "January 22, 1863",
   "title": "At last, a letter from home",
-  "summary": "Roswell says he has read Nannie’s letter so often he has nearly memorized it. Her encouragement comforts him amid camp life. He hopes they can live peacefully again in their Georgia home, asks her to kiss the children, and wants to know the baby’s name. He reports an irritating cough yet tries to reassure her. The reverse contains a postscript.",
+  "summary": "Writing from Tennessee, Roswell tells Nannie that her encouragement and admonitions comfort him in an environment he finds morally difficult. He says he has received and reread her letter almost to the point of memorizing it, hopes for a peaceful return to their Georgia home, and reports a troublesome cough despite gaining thirteen pounds. He asks her to kiss the boys, write frequently and tell him what she has chosen to name their baby. He contrasts his sleeping on the bare ground with her bed at home. A brief reverse-side postscript corrects his own date from January 21 to 22.",
   "pages": "2437–2438",
   "ark": "33SQ-GGYD-9F85",
   "i": 2436
@@ -803,7 +936,7 @@ const letters=[
  {
   "date": "January 25, 1863",
   "title": "Thinking of their little boy",
-  "summary": "Roswell describes feeling gloomy and looking at Nannie’s likeness for hours. His thoughts turn to their little boy and the family he misses. He longs for news from home. Part of the page is difficult to read.",
+  "summary": "The fifth letter he says he has written, with only one from Nannie received. He writes of the sight of campfires, anxiety about the coming military operations and his hope for survival. He dwells on looking at her picture for hours, thinking of their children, and feeling frustrated and lonely. He asks her parents to write, too. Part of the page and marginal writing are difficult to read; these are not inferred as certain.",
   "pages": "2439",
   "ark": "33S7-9GYD-9FH9",
   "i": 2438
@@ -811,7 +944,7 @@ const letters=[
  {
   "date": "February 14–16, 1863",
   "title": "A letter across a weekend",
-  "summary": "Through a rainy weekend, Roswell describes how much he misses his wife and children. He asks about their baby’s name, says he has read her letters repeatedly, and considers sending his diary pages home in installments.",
+  "summary": "Over a rainy weekend, he begins a letter from camp and repeatedly interrupts it to perform official duties, including chairing a court-martial. By Monday he reports a headache but says he weighs 152 pounds, nearly twenty pounds more than at the start of January. He repeatedly asks whether Nannie desires their reunion as much as he does; his loneliness and doubts seem to occupy him. He begs for more letters, notes that he has sent nine and received three, and asks for the baby’s name. He describes keeping a diary and considers mailing pages home so they will not be lost, asks about other family members and says he rereads all three of her letters frequently.",
   "pages": "2440–2442",
   "ark": "33SQ-GGYD-9F4C",
   "i": 2439
@@ -819,7 +952,7 @@ const letters=[
  {
   "date": "March 15, 1863 · damaged",
   "title": "Hoping the war will end",
-  "summary": "The surviving portions of a torn letter describe the hardships of camp life. Roswell encourages Nannie to keep her courage and hopes he will be able to return home. The manuscript has a large gap, so complete transcription is impossible without another copy.",
+  "summary": "The torn letter records Roswell’s return to camp, a hard chill and suffering as he slept without straw. He describes continued conscription duties, expensive food and uncertainty about being sent forward to combat. He urges Nannie to sustain her faith and pray they will soon reunite. A large physical tear destroys some words and clauses; no complete reconstruction is possible from this copy alone.",
   "pages": "2468–2469",
   "ark": "33S7-9GYD-9X1K",
   "i": 2467
@@ -827,7 +960,7 @@ const letters=[
  {
   "date": "March 22, 1863",
   "title": "A Sunday far from home",
-  "summary": "Roswell asks whether Nannie received the hundred-dollar Treasury note he sent. He describes his modest camp dinner, wishes he could eat with her, and expresses disappointment when no letter arrives. He recalls time they spent together just two weeks before.",
+  "summary": "Roswell worries that a hundred-dollar interest-bearing Treasury note might not have reached Nannie. He describes his modest Sunday meal of bread, boiled beef, butter and molasses, unusual variety for camp, and says he sleeps on bare ground using two blankets. He reports wartime rumors and optimistic predictions about Confederate prospects, which must be read as his beliefs rather than confirmed events. He is disappointed when a letter does not come, reminisces about their recent visit and their walk together to a shanty and brickyard, and sends affection to the children.",
   "pages": "2456–2458",
   "ark": "33S7-9GYD-9FMG",
   "i": 2455
@@ -835,7 +968,7 @@ const letters=[
  {
   "date": "June 26, 1863",
   "title": "After a difficult week",
-  "summary": "Roswell describes the strain and danger of military service. He mentions rain-soaked blankets, little rest, and relief that he survived. He closes with an emotional appeal for Nannie to send news and with love for the family.",
+  "summary": "Writing after several days of fighting, Roswell recounts danger, soaked clothes and blankets, hunger, sleeplessness and the fearsome sound of artillery. He describes having survived and makes no secret of the losses and hardships of battle; his battlefield claims are a participant’s account, not independently verified. He writes from the pulpit of a Methodist church, expresses gratitude for his survival, pleads for more letters from Nannie, and sends affection to the boys and regards to her parents.",
   "pages": "2449–2451",
   "ark": "33S7-9GYD-9FWV",
   "i": 2448
@@ -843,7 +976,7 @@ const letters=[
  {
   "date": "July 9, 1863",
   "title": "News after the retreat",
-  "summary": "Roswell recounts exhaustion, the loss of his diary and trunk during the retreat, and his concerns about the Confederate outlook. He expresses gratitude that he survived and sends his love to the family.",
+  "summary": "He describes an exhausting retreat in almost continuous rain, periods without proper food or sleep, and distress at seeing the dead buried hastily. He has become pessimistic about Confederate prospects, although he repeats rumors of military plans that were not necessarily correct. His diary and trunk have been lost. Grateful to have survived, he reports that he is unwell and begs Nannie to write, closing with devotion to her and the children.",
   "pages": "2432–2433",
   "ark": "33SQ-GGYD-9XR6",
   "i": 2431
@@ -851,7 +984,7 @@ const letters=[
  {
   "date": "Undated surviving signed page",
   "title": "A dream of Nannie",
-  "summary": "Roswell answers Nannie’s question about his feelings for her and describes a dream in which they are reunited. The experience ends when he awakens to the reality of the war. The surviving page has an affectionate closing and his signature; its date and association with other pages require verification.",
+  "summary": "This surviving signed page responds to Nannie’s question about his feelings for her. He calls her the dearest person in his life and recounts briefly dreaming of being reunited with her during the retreat, only to wake to the reality of war. He asks again why she does not write. The surviving address points to the same general period as the July correspondence, but the opening, date and relationship to other pages are uncertain.",
   "pages": "2448",
   "ark": "33S7-9GYD-9XBF",
   "i": 2447
@@ -873,7 +1006,6 @@ const letters=[
   "i": 2451
  }
 ];
-
 const people=[
  {
   "id": "kirby",
@@ -1067,7 +1199,7 @@ const people=[
   ],
   "parentLead": false,
   "spouse": "bertha",
-  "bio": "Betty’s father. Three indexed censuses connect the family: in 1910 and 1920, Warnie lived with William and Inness in Kentucky; in 1940, he lived with wife Bertha and their daughter Betty Jean in Ohio. Birth estimates differ across sources, but the family relationships correspond closely.",
+  "bio": "Betty’s father. Three indexed censuses connect the family: in 1910 and 1920, Warnie lived with William and Inness in Kentucky; in 1940, he lived with wife Bertha and their daughter Betty Jean in Ohio. Birth estimates differ across sources, but the family relationships correspond closely. A 1922 local newspaper reports that Warnie was a deputy sheriff involved in events surrounding his father’s death; the report explicitly names him as Harrison’s brother and Will Blanton’s son. A 1960 Ohio appellate decision concerns a same-name defendant with matching age, Ashland-area police background and Phoenix residence. The identity is strongly indicated but not independently confirmed by full name or prison records.",
   "facts": [
    [
     "Relationship",
@@ -1088,6 +1220,14 @@ const people=[
    [
     "Migration",
     "Kentucky → Ohio → Arizona; 1935 Mount Sterling, Kentucky"
+   ],
+   [
+    "1922 occupation",
+    "Deputy sheriff, according to contemporary news reports"
+   ],
+   [
+    "1958–60 court record",
+    "Likely same-name individual; conviction of first-degree manslaughter affirmed in 1960"
    ]
   ],
   "sources": [
@@ -1097,14 +1237,36 @@ const people=[
    "warnie1910",
    "warnie1920",
    "warnieobit",
-   "warnieprofile"
+   "warnieprofile",
+   "blanton1922",
+   "blanton1922scan",
+   "blanton1960"
   ],
   "places": [
    "magoffin",
    "hunnewell",
    "mount-sterling",
    "fairfield",
-   "phoenix"
+   "phoenix",
+   "grayson"
+  ],
+  "stories": [
+   {
+    "title": "1922: the death of his father and the Herron case",
+    "text": "Contemporary reports describe a dispute in Carter County connected with an arrest attempted by Deputy Warnie Blanton. His father William was killed on July 15. Paul Herron was acquitted in December after a self-defense claim. On December 9, Harrison Blanton killed Herron and was charged with murder. Warnie and brother Erna were subsequently arrested on allegations of being accessories. The reported charges are not convictions; the later outcomes are not yet located. Newspapers disagree on several minor particulars.",
+    "sources": [
+     "blanton1922",
+     "blanton1922scan"
+    ]
+   },
+   {
+    "title": "1958–1960: Ohio court case — likely but unconfirmed identification",
+    "text": "In State v. Blanton (1960), a defendant of this unusual name was described as a former Ashland police officer, married father of eight and Phoenix resident involved in real estate, auctions and livestock. A dispute involving business associates culminated in the December 8, 1958 death of William Kenneth Hall. Blanton was indicted for second-degree murder, pleaded not guilty and asserted self-defense. A three-judge panel convicted him of the lesser offense of first-degree manslaughter, sentencing him to one to twenty years. The appeal was unsuccessful on February 11, 1960. The court emphasized conflicting testimony; this is a judicial outcome, not a claim that every allegation is true. A prison/death or other record tying the case to Warnie Hager Blanton is still sought.",
+    "sources": [
+     "blanton1960",
+     "warnieobit"
+    ]
+   }
   ]
  },
  {
@@ -1232,7 +1394,7 @@ const people=[
   "parentLead": true,
   "status": "Strongly supported",
   "spouse": "iness",
-  "bio": "The 1910 and 1920 census indexes identify William and Inness as Warnie’s parents. Their 1893 marriage and a son’s 1961 death certificate corroborate the couple. An 1880 Magoffin County census lists a nine-year-old William A. Blanton, son of James H. and Lear, which supports the proposed parentage but has a conflicting middle initial. A cemetery index for William Benjamin “Willie” Blanton records 1870–1922; his own original adult death certificate is still sought.",
+  "bio": "The 1910 and 1920 census indexes identify William and Inness as Warnie’s parents. Their 1893 marriage and a son’s 1961 death certificate corroborate the couple. An 1880 Magoffin County census lists a nine-year-old William A. Blanton, son of James H. and Lear, which supports the proposed parentage but has a conflicting middle initial. A cemetery index for William Benjamin “Willie” Blanton records 1870–1922; his own original adult death certificate is still sought. Newspapers report that William Blanton died July 15, 1922 in a violent altercation near Wilson Creek, Carter County; the local article explicitly identifies his son Warnie as a deputy sheriff. The relationship and death year agree with the census and cemetery evidence.",
   "facts": [
    [
     "Relationship",
@@ -1248,7 +1410,7 @@ const people=[
    ],
    [
     "Death",
-    "1922 (cemetery index; original certificate sought)"
+    "July 15, 1922 · near Wilson Creek, Carter County (newspaper reports)"
    ],
    [
     "Possible parents",
@@ -1265,13 +1427,26 @@ const people=[
    "william1893",
    "claudecert",
    "william1880",
-   "williamgrave"
+   "williamgrave",
+   "blanton1922",
+   "blanton1922scan"
   ],
   "note": "The 1880 census is excellent evidence of this household but not conclusive of the identity of the adult William Benjamin. Do not confuse an attached death certificate for another William with the father.",
   "places": [
    "magoffin",
    "hunnewell",
-   "ashland"
+   "ashland",
+   "grayson"
+  ],
+  "stories": [
+   {
+    "title": "The 1922 Carter County tragedy",
+    "text": "William died in July following a disturbance and attempted arrest involving his son, Deputy Warnie. Paul Herron was tried for the killing and acquitted after claiming self-defense. In December, William’s son Harrison killed Herron and was indicted. No later verdict for Harrison or the separately accused brothers has been found. Newspaper reports are not an independent death certificate.",
+    "sources": [
+     "blanton1922",
+     "blanton1922scan"
+    ]
+   }
   ]
  },
  {
@@ -1388,7 +1563,9 @@ const people=[
    "chesterheirs",
    "chesterbrock",
    "chesterpayments",
-   "chesterpayments2"
+   "chesterpayments2",
+   "utclosure",
+   "utcopy"
   ],
   "note": "The 1846 land conveyances explicitly name Erasmus R. Kingsley as a minor heir of Chester; subsequent receipts identify his deceased father. UT’s biographical note identifies him as Roswell Erasmus and names his mother Emeline. The paternal link is now supported by direct contemporary evidence; the maternal identity still rests on correlated archival and family evidence.",
   "stories": [
@@ -1454,7 +1631,8 @@ const people=[
    "ut4",
    "ut1",
    "ut2",
-   "worleyparent"
+   "worleyparent",
+   "tslaorder"
   ],
   "note": "UT’s biographical note corroborates her name and lifespan; original vital records should still be checked.",
   "stories": [
@@ -1719,12 +1897,12 @@ const people=[
   "name": "Wareham Kingsley",
   "dates": "1766–1845",
   "branch": "k",
-  "status": "Strongly supported",
-  "bio": "A 19th-century county history names Wareham as the surviving son of Nathan and Roccelana, identifies his wife Urania Turrell, and lists six children including Chester B. The historical accounts describe a difficult childhood during the Revolutionary era, including captivity and eventual reunion with family. An early store ledger places Wareham and Nathan in the Wyalusing area. Date specifics remain secondary. Clement Heverly’s 1913 history corroborates the named children, including Chester, who settled in the South. Both histories are secondary evidence and may draw on the same earlier account.",
+  "status": "Documented · paternal link",
+  "bio": "The 1878 Bradford County history names Wareham as Nathan and Roccelana’s son, husband of Urania Turrell, and father of Chester B. Kingsley. His own sworn July 3, 1835 pension declaration now directly identifies his father as Lieutenant Nathan Kingsley and says he was 69 years old on May 7, consistent with a 1766 birth. Two 1835 affidavits by people who knew the men corroborate his declaration. He served as his father’s attendant during the Revolution and subsequently served in the War of 1812. He was injured in his left hand and wrist during that later service. His application for pension based on attendant duties was rejected; a later Senate bill proposed relief. He was born in East Windsor, lived in Wyoming, Pennsylvania, then Oblong, New York, and finally New Milford, Connecticut. A county history identifies his six children; Chester’s identity still rests on correlated secondary sources.",
   "facts": [
    [
     "Birth",
-    "May 7, 1766 · Connecticut (reported)"
+    "7 May 1766 · East Windsor, Connecticut (sworn 1835 age and birthplace)"
    ],
    [
     "Marriage",
@@ -1732,11 +1910,23 @@ const people=[
    ],
    [
     "Death",
-    "December 31, 1845 · at son Nathan’s home (reported)"
+    "December 31, 1845 · Upper Merryall cemetery inscription"
    ],
    [
     "Children",
     "Lydia, Roswell, Nathan, Chester B., Abigail, Roccelana (1878 history)"
+   ],
+   [
+    "Military service",
+    "Revolutionary War (attendant to father); War of 1812 veteran"
+   ],
+   [
+    "Pension claim",
+    "File R5971; attendant service was deemed ineligible under 1832 law"
+   ],
+   [
+    "Father",
+    "Lieutenant Nathan Kingsley · explicitly named in sworn declaration"
    ]
   ],
   "sources": [
@@ -1744,7 +1934,14 @@ const people=[
    "bradford",
    "warehamtree",
    "storeledger",
-   "heverly1913"
+   "heverly1913",
+   "warehampension",
+   "warehampension2",
+   "warehamwitness",
+   "warehamreview",
+   "warehambil",
+   "warehamgrave1882",
+   "sarnathan"
   ],
   "spouse": "urania",
   "parents": [
@@ -1755,6 +1952,19 @@ const people=[
   "places": [
    "wyalusing",
    "merryall"
+  ],
+  "stories": [
+   {
+    "title": "His own voice in federal records",
+    "text": "At New Milford in 1835, Wareham testified under oath about his Revolutionary War service and family. He described following his father in military service, his birthplace and later residences. Witnesses in Bradford County corroborated the father-son relationship. A subsequent federal review describes his War of 1812 service, disability claim and the reasons his claims were not allowed. A bill presented in the Senate in late 1842 sought $4 per month in relief. It is not yet established if the bill was enacted.",
+    "sources": [
+     "warehampension",
+     "warehampension2",
+     "warehamwitness",
+     "warehamreview",
+     "warehambil"
+    ]
+   }
   ]
  },
  {
@@ -2617,7 +2827,7 @@ const people=[
   "dates": "c. 1743–1822",
   "branch": "k",
   "status": "Strongly supported",
-  "bio": "A Connecticut-born settler of Wyalusing, Pennsylvania, and Revolutionary-era militia lieutenant. Historical accounts describe wartime family displacement and captivity; he eventually returned to his property. In 1787 he became one of Luzerne County’s early judges. His 1790 resignation explained the travel hardships, insufficient compensation and need to care for his farm. The Windham birth register names Salmon and Lydia. An 1884 biography of the Pennsylvania judge identifies Salmon as his father, supporting the identification of the Connecticut child with the later judge. The old records’ double-year date is January 23, 1744/45; some histories give 1743.",
+  "bio": "A Connecticut-born settler of Wyalusing, Pennsylvania, and Revolutionary-era militia lieutenant. Historical accounts describe wartime family displacement and captivity; he eventually returned to his property. In 1787 he became one of Luzerne County’s early judges. His 1790 resignation explained the travel hardships, insufficient compensation and need to care for his farm. The Windham birth register names Salmon and Lydia. An 1884 biography of the Pennsylvania judge identifies Salmon as his father, supporting the identification of the Connecticut child with the later judge. The old records’ double-year date is January 23, 1744/45; some histories give 1743. The Mayflower Society’s October 2025 patriot genealogy names him as a descendant of both John Billington and Stephen Hopkins, and the SAR research index independently identifies Wareham as his child. Wareham’s own 1835 sworn declaration identifies Nathan as his father and two witness affidavits corroborate it.",
   "facts": [
    [
     "Birth",
@@ -2634,6 +2844,14 @@ const people=[
    [
     "Death",
     "1822 (reported)"
+   ],
+   [
+    "Mayflower lines",
+    "John Billington and Stephen Hopkins — Mayflower Society published genealogy"
+   ],
+   [
+    "SAR patriot ID",
+    "P-330991 · DAR A065077"
    ]
   ],
   "sources": [
@@ -2642,7 +2860,11 @@ const people=[
    "nathanbench",
    "kingsleygenealogy",
    "nathan1744",
-   "heverly1913"
+   "heverly1913",
+   "mayflowerpatriots",
+   "sarnathan",
+   "warehampension",
+   "warehamwitness"
   ],
   "parents": [
    "salmon",
@@ -2659,12 +2881,21 @@ const people=[
      "nathanhistory",
      "nathanbench"
     ]
+   },
+   {
+    "title": "Captivity and the return to Wyalusing",
+    "text": "During the Revolutionary War, Nathan was captured and taken to Fort Niagara. His family took refuge with the Slocums near Wilkes-Barre. A later raid killed his older son Nathan and carried away young Wareham and Frances Slocum. Nathan escaped captivity and eventually reunited with his wife and surviving son; Frances remained with the Indigenous community and later became known as Maconaquah. The historical accounts record the experiences of a family in a violent frontier conflict, while the exact chronology varies by source.",
+    "sources": [
+     "sarnathan",
+     "bradford"
+    ]
    }
   ],
   "places": [
    "wyalusing",
    "windham"
-  ]
+  ],
+  "note": "The 2025 Mayflower patriot compilation also lists a 1772 marriage to Mary Thacher, but this may be a same-name conflation: the county histories report Roccelana alive through the late Revolutionary period. That second marriage is unresolved."
  },
  {
   "id": "roccelana",
@@ -2719,6 +2950,10 @@ const people=[
    [
     "Death",
     "February 17, 1813 · Urbana, New York (reported)"
+   ],
+   [
+    "Revolutionary service",
+    "DAR A065211; Connecticut patriot in Mayflower Society genealogy"
    ]
   ],
   "sources": [
@@ -2727,7 +2962,8 @@ const people=[
    "salmonprofile",
    "salmon1723",
    "salmon1743",
-   "nathan1744"
+   "nathan1744",
+   "mayflowerpatriots"
   ],
   "parents": [
    "ezra",
@@ -2745,7 +2981,7 @@ const people=[
   "dates": "c. 1724–1811 (reported)",
   "branch": "k",
   "status": "Documented",
-  "bio": "The Windham marriage register records Lydia Burgee and Salmon Kingsley in 1743. Nathan’s 1744/45 birth record names Lydia and Salmon as his parents. Her maiden surname is written as Burgess in many compiled genealogies.",
+  "bio": "The Windham marriage register records Lydia Burgee and Salmon Kingsley in 1743. Nathan’s 1744/45 birth record names Lydia and Salmon as his parents. Her maiden surname is written as Burgess in many compiled genealogies. The Mayflower Society specifically identifies her parents as Joseph Burgess and Thankful Snow and traces her through the Snow family to Constance and Stephen Hopkins, both passengers in 1620.",
   "facts": [
    [
     "Marriage",
@@ -2754,18 +2990,38 @@ const people=[
    [
     "Son",
     "Nathan Kingsley, January 23, 1744/45"
+   ],
+   [
+    "Birth",
+    "18 April 1724 · Yarmouth, Massachusetts (society genealogy)"
+   ],
+   [
+    "Parents",
+    "Joseph Burgess and Thankful Snow"
+   ],
+   [
+    "Mayflower ancestry",
+    "Constance Hopkins and Stephen Hopkins"
    ]
   ],
   "sources": [
    "kingsleygenealogy",
    "salmonprofile",
    "salmon1743",
-   "nathan1744"
+   "nathan1744",
+   "mayflowerpatriots",
+   "hopkins5"
   ],
   "spouse": "salmon",
   "places": [
-   "windham"
-  ]
+   "windham",
+   "cape-cod"
+  ],
+  "parents": [
+   "josephburgess",
+   "thankfulsnow"
+  ],
+  "parentLead": false
  },
  {
   "id": "ezra",
@@ -3271,15 +3527,355 @@ const people=[
    "salem-mowry",
    "rehoboth"
   ]
+ },
+ {
+  "id": "josephburgess",
+  "name": "Joseph Burgess",
+  "dates": "1701/02–after 1757",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "Born in Yarmouth, Massachusetts, Joseph married Thankful Snow at Eastham on April 11, 1723. Their daughter Lydia married Salmon Kingsley.",
+  "facts": [
+   [
+    "Birth",
+    "26 February 1701/02 · Yarmouth"
+   ],
+   [
+    "Marriage",
+    "11 April 1723 · Eastham"
+   ],
+   [
+    "Parents",
+    "Joseph Burgess and Thomasine Bangs (heritage society)"
+   ]
+  ],
+  "sources": [
+   "hopkins5",
+   "mayflowerpatriots"
+  ],
+  "spouse": "thankfulsnow",
+  "places": [
+   "cape-cod"
+  ]
+ },
+ {
+  "id": "thankfulsnow",
+  "name": "Thankful Snow Burgess",
+  "dates": "1701/02–after 1755",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "Daughter of Nicholas Snow and Lydia Shaw of Cape Cod. The published heritage genealogy identifies her as a fourth-generation descendant of Stephen Hopkins and the mother of Lydia Burgess.",
+  "facts": [
+   [
+    "Birth",
+    "7 February 1701/02 · Harwich"
+   ],
+   [
+    "Marriage",
+    "11 April 1723 · Joseph Burgess"
+   ],
+   [
+    "Parents",
+    "Nicholas Snow and Lydia Shaw"
+   ]
+  ],
+  "sources": [
+   "hopkins4",
+   "hopkins5",
+   "mayflowerpatriots"
+  ],
+  "parents": [
+   "nicholassnowjr",
+   "lydiashaw"
+  ],
+  "spouse": "josephburgess",
+  "places": [
+   "cape-cod"
+  ]
+ },
+ {
+  "id": "nicholassnowjr",
+  "name": "Nicholas Snow",
+  "dates": "1663–1751/54",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "Son of Mark Snow and Jane Prence; born in Eastham, he married Lydia Shaw and was father of Thankful Snow. His family later lived in Rochester, Massachusetts.",
+  "facts": [
+   [
+    "Birth",
+    "6 December 1663 · Eastham"
+   ],
+   [
+    "Marriage",
+    "4 April 1689 · Lydia Shaw"
+   ],
+   [
+    "Death",
+    "1751–1754 · Rochester"
+   ]
+  ],
+  "sources": [
+   "hopkins3",
+   "hopkins4",
+   "hopkins5"
+  ],
+  "parents": [
+   "marksnow",
+   "janeprence"
+  ],
+  "spouse": "lydiashaw",
+  "places": [
+   "cape-cod"
+  ]
+ },
+ {
+  "id": "lydiashaw",
+  "name": "Lydia Shaw Snow",
+  "dates": "c. 1670–1712 (reported)",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "Daughter of Jonathan Shaw and Phoebe Watson, she married Nicholas Snow in 1689; their daughter Thankful continued the Mayflower descendant line.",
+  "facts": [
+   [
+    "Marriage",
+    "4 April 1689"
+   ],
+   [
+    "Parents",
+    "Jonathan Shaw and Phoebe Watson (heritage genealogy)"
+   ]
+  ],
+  "sources": [
+   "hopkins4",
+   "hopkins5"
+  ],
+  "spouse": "nicholassnowjr",
+  "places": [
+   "cape-cod"
+  ]
+ },
+ {
+  "id": "marksnow",
+  "name": "Mark Snow",
+  "dates": "1628–1694",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "Son of Constance Hopkins, a Mayflower passenger, and Nicholas Snow. Mark married first Ann Cooke and later Jane Prence. Their son Nicholas is the next generation in the proposed line.",
+  "facts": [
+   [
+    "Birth",
+    "9 May 1628 · Plymouth or Eastham"
+   ],
+   [
+    "Marriage",
+    "2 January 1660 · Jane Prence"
+   ],
+   [
+    "Death",
+    "November 1694 · Eastham"
+   ]
+  ],
+  "sources": [
+   "hopkins",
+   "hopkins3",
+   "hopkins4"
+  ],
+  "parents": [
+   "nicholassnowsr",
+   "constancehopkins"
+  ],
+  "spouse": "janeprence",
+  "places": [
+   "cape-cod"
+  ]
+ },
+ {
+  "id": "janeprence",
+  "name": "Jane Prence Snow",
+  "dates": "1637–1712",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "Daughter of Plymouth Colony governor Thomas Prence and Mary Collier. Jane was Mark Snow’s second wife, and mother of Nicholas Snow. Thomas Prence’s earlier wife was a different woman; this does not by itself make Jane a Brewster descendant.",
+  "facts": [
+   [
+    "Birth",
+    "1 November 1637 · Duxbury"
+   ],
+   [
+    "Marriage",
+    "2 January 1660 · Mark Snow"
+   ],
+   [
+    "Death",
+    "28 May 1712 · Duxbury"
+   ]
+  ],
+  "sources": [
+   "hopkins3",
+   "hopkins4"
+  ],
+  "spouse": "marksnow",
+  "places": [
+   "cape-cod"
+  ]
+ },
+ {
+  "id": "nicholassnowsr",
+  "name": "Nicholas Snow",
+  "dates": "c. 1600–1676",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "Early Plymouth colonist who married Mayflower passenger Constance Hopkins around 1626. The couple had twelve children, including Mark Snow. Nicholas arrived after the Mayflower, not aboard it.",
+  "facts": [
+   [
+    "Marriage",
+    "c. 1626 · Plymouth"
+   ],
+   [
+    "Son",
+    "Mark Snow"
+   ]
+  ],
+  "sources": [
+   "hopkins",
+   "hopkins3"
+  ],
+  "spouse": "constancehopkins",
+  "places": [
+   "plymouth",
+   "cape-cod"
+  ]
+ },
+ {
+  "id": "constancehopkins",
+  "name": "Constance Hopkins Snow",
+  "dates": "1606–1677",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "Crossed the Atlantic on the Mayflower in 1620 with her father Stephen, stepmother Elizabeth and siblings. About 14 years old on the voyage, she later married Nicholas Snow and settled in Eastham. Her son Mark’s descendants include Lydia Burgess Kingsley.",
+  "facts": [
+   [
+    "Baptism",
+    "11 May 1606 · Hursley, Hampshire, England"
+   ],
+   [
+    "Voyage",
+    "Mayflower, 1620"
+   ],
+   [
+    "Marriage",
+    "c. 1626 · Nicholas Snow"
+   ],
+   [
+    "Death",
+    "October 1677 · Eastham"
+   ]
+  ],
+  "sources": [
+   "hopkins",
+   "hopkins3",
+   "mayflowerpatriots"
+  ],
+  "parents": [
+   "stephenhopkins",
+   "marykent"
+  ],
+  "spouse": "nicholassnowsr",
+  "places": [
+   "hopkins-hursley",
+   "plymouth",
+   "cape-cod"
+  ]
+ },
+ {
+  "id": "stephenhopkins",
+  "name": "Stephen Hopkins",
+  "dates": "1581–1644",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "One of the rare men with experience in both the first permanent English settlement in Virginia and the Plymouth Colony. In 1609, while traveling to Virginia on the Sea Venture, his ship was wrecked off Bermuda. He challenged the authority of the expedition’s leaders, was sentenced to death for mutiny and then pardoned. He survived the ordeal, reached Jamestown and later returned to England. In 1620 he sailed with his family on the Mayflower, signed its Compact, and helped the Plymouth colonists communicate with Indigenous people. His household received Samoset and Squanto. Later records also document legal disputes and fines. His daughter Constance is the next generation of this line.",
+  "facts": [
+   [
+    "Baptism",
+    "April 1581 · Upper Clatford, Hampshire"
+   ],
+   [
+    "Earlier voyage",
+    "Sea Venture, 1609 · Bermuda and Jamestown"
+   ],
+   [
+    "Voyage",
+    "Mayflower, 1620 · Compact signer"
+   ],
+   [
+    "First wife",
+    "Mary Kent"
+   ],
+   [
+    "Second wife",
+    "Elizabeth Fisher (not Constance’s mother)"
+   ],
+   [
+    "Death",
+    "Between June and July 1644 · Plymouth"
+   ]
+  ],
+  "sources": [
+   "hopkins",
+   "folgerhopkins",
+   "mayflowerpatriots"
+  ],
+  "spouse": "marykent",
+  "places": [
+   "hopkins-clatford",
+   "bermuda-seaventure",
+   "jamestown",
+   "plymouth"
+  ],
+  "stories": [
+   {
+    "title": "A shipwreck that may have inspired Shakespeare",
+    "text": "The wreck of the Sea Venture and the story of Stephen’s attempted rebellion have been linked by some scholars to The Tempest. The literary connection is plausible but not conclusively established. The shipwreck, his near-execution and pardon, and his later Mayflower passage are documented.",
+    "sources": [
+     "hopkins",
+     "folgerhopkins"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "marykent",
+  "name": "Mary Kent Hopkins",
+  "dates": "c. 1580s–before 1616",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "Stephen Hopkins’ first wife and mother of Constance. She remained in England with their children when Stephen sailed for Virginia in 1609 and died before his return. She did not travel on the Mayflower.",
+  "facts": [
+   [
+    "Marriage",
+    "Before May 1604"
+   ],
+   [
+    "Daughter",
+    "Constance Hopkins, baptized 1606"
+   ]
+  ],
+  "sources": [
+   "hopkins"
+  ],
+  "spouse": "stephenhopkins",
+  "places": [
+   "hopkins-hursley"
+  ]
  }
 ];
 const journal=[
  {
   "title": "Eight wartime letters",
-  "text": "Nannie Kingsley's 1914 widow's pension application contains eight letters by Roswell. The digitized pension packet has now been located. Seventeen manuscript images have been located in eight candidate letter groups, including a damaged March letter and an undated signed page. Summaries are available in the Archive; working transcriptions remain in private research.",
-  "next": "Compare all page groupings against the archival originals, review uncertain handwriting, and establish reproduction terms before public posting.",
-  "link": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GGYD-9FHL?i=2427&cc=1874474",
-  "label": "Browse pension records"
+  "text": "First-pass manual transcriptions exist for all seventeen located images, arranged into eight candidate 1863 letter groups (seven dated and one undated signed fragment). Expanded abstracts are available in the Archive, without needing a genealogy account. One torn March letter cannot be recovered in full from the copy; the undated fragment may belong to another letter.",
+  "next": "Request directly from the original Tennessee custodian a fresh pension 5576 copy and written permission for online transcriptions and any chosen images. Compare page sequence, check uncertain readings and include complete verified texts after permissions are clear.",
+  "link": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-2236.pdf",
+  "label": "Official pension-copy request form"
  },
  {
   "title": "The Flying Feather tradition",
@@ -3312,16 +3908,16 @@ const journal=[
  {
   "title": "25 Kingsley letters at the University of Tennessee",
   "text": "The MS-0003 finding aid inventories all 25 letters across four folders, from 1850 to 1885. It names Roswell’s parents as Chester and Emeline. The originals are stored offsite; full manuscript services resume January 19, 2027. The catalog includes prewar, wartime and postwar family correspondence, including his marriage request.",
-  "next": "Request existing digital copies or permission and pricing for scans; compare all dates with the pension letter grouping; transcribe original scans when obtained.",
+  "next": "Ask the archive for scans, total page count, reuse terms, quote and availability (full services scheduled January 19, 2027). Compare with widow pension letters and transcribe the original manuscripts when obtained.",
   "link": "https://scout.lib.utk.edu/repositories/2/resources/150",
   "label": "Official collection finding aid"
  },
  {
   "title": "Mayflower descent — evidence audit",
-  "text": "The proposed line from Dr. Kirby Kingsley is Roy Craig → Worley Roswell → Roswell Erasmus → Chester B. → Wareham → Nathan → Salmon → Ezra → Sarah Sabin → Mary Billington → Francis Billington → John Billington. Kirby’s obituary and the 1939 and 1932 death certificates establish the recent three links. The University of Tennessee finding aid names Roswell’s parents, and 1846 Anderson District deeds explicitly name Erasmus R. Kingsley as a minor heir of Chester. Guardian receipts identify E. R. and his siblings as Chester’s children. The 1878 and 1913 histories support Chester, Wareham and Nathan (the histories may share sources). The Windham birth indexes explicitly connect Nathan to Salmon and Lydia (1744/45), Salmon to Ezra and Elizabeth (1723), and the Rehoboth birth index connects Ezra to John and Sarah (1698). The 1686 marriage index and the 1882 Sabin genealogy establish that Sarah was Samuel Sabin and Mary Billington’s daughter; the official Mayflower Society lists the Billington–Sabin family. This is a strong candidate lineage, not a completed or approved society application.",
-  "next": "Seek original evidence for Chester’s parentage and southern migration and Wareham’s relationship to Nathan, such as a probate, land, church or family Bible record. Confirm the published Silver Book (vol. 21) and privately document living generations for a formal application.",
-  "link": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-billington-family/",
-  "label": "Official Billington family genealogy"
+  "text": "The Mayflower Society’s October 9, 2025 patriot compilation (printed p. 255) explicitly traces Nathan Kingsley to John Billington through Salmon, Ezra, Sarah Sabin, Mary Billington and Francis; and to Stephen Hopkins through Lydia Burgess, Thankful Snow, Nicholas Snow, Mark Snow and Constance. In 1835 Wareham swore that Lieutenant Nathan was his father; two affidavits independently corroborate the relationship. The SAR index records a separately approved application through Wareham. The 1878 and 1913 histories call Chester B. Wareham’s son and say he moved south, consistent with the 1928 Anderson biography. Chester’s 1846 court deeds name Erasmus R. among his minor heirs. Roy and Worley’s death certificates and Kirby’s obituary support the later generations. The remaining key linkage is the northern Chester B. to the South Carolina Chester; still strong but secondary evidence. No formal Mayflower membership application has been approved for this family.",
+  "next": "Locate a contemporary record connecting Chester to Wareham: New Milford probate, Pennsylvania deeds, family Bible, military or marriage records, and any migration correspondence. Obtain Silver Books cited by the Society, and privately document living generations for formal application.",
+  "link": "https://themayflowersociety.org/wp-content/uploads/2025/10/Patriots-to-Passengerst-9-Oct.-2025-26-sept.pdf#page=255",
+  "label": "Mayflower Society patriot pedigree, p. 255"
  },
  {
   "title": "Original plantation plats found",
@@ -3350,6 +3946,20 @@ const journal=[
   "next": "Locate the original 1685 Providence deed, Rehoboth birth record and Salem land records; trace collateral Mowry and Johnson branches against the court documents.",
   "link": "https://salem.lib.virginia.edu/",
   "label": "Explore the Salem Witch Trials Documentary Archive"
+ },
+ {
+  "title": "Two Mayflower routes, one Patriot ancestor",
+  "text": "The published pedigree gives two distinct passenger lines that converge at Nathan, through his father Salmon (Billington) and his mother Lydia (Hopkins). This would make John and Elinor Billington and Stephen Hopkins five Mayflower passenger ancestors in total when counting their children Francis and Constance. The modern descent remains conditional on the Chester–Wareham identification.",
+  "next": "Check the underlying cited Silver Book pages; request any existing documented descendant application through Wareham.",
+  "link": "https://themayflowersociety.org/wp-content/uploads/2025/10/Patriots-to-Passengerst-9-Oct.-2025-26-sept.pdf#page=255",
+  "label": "Mayflower Society published pedigree"
+ },
+ {
+  "title": "Blanton family: 1922 and 1958–60 court history",
+  "text": "Newspaper reports place William and his son Warnie in the 1922 Carter County tragedy. Accounts report Harrison killing Paul Herron after Herron’s acquittal, and accessory allegations against Warnie and Erna. A much later Ohio appellate case concerns a Warnie Blanton whose age, former Ashland police occupation and Phoenix residence fit the family; a manslaughter conviction was affirmed. This latter identity is strongly indicated, not fully verified. No family member is assigned guilt on the basis of an accusation.",
+  "next": "Seek William’s death certificate, Carter County court docket for the 1922 prosecutions, later prison and obituary records; verify the full name of the 1960 defendant.",
+  "link": "https://openjurist.org/111/ohioapp/111/state-v-blanton",
+  "label": "Read the 1960 judicial opinion"
  }
 ];
 const places=[
@@ -3652,10 +4262,14 @@ const places=[
    "elinor",
    "francis",
    "christianpenn",
-   "marybillington"
+   "marybillington",
+   "stephenhopkins",
+   "constancehopkins",
+   "nicholassnowsr"
   ],
   "sources": [
-   "billington"
+   "billington",
+   "hopkins"
   ]
  },
  {
@@ -3905,6 +4519,105 @@ const places=[
   "sources": [
    "mowry1900",
    "mowrymigration"
+  ]
+ },
+ {
+  "id": "hopkins-clatford",
+  "label": "All Saints Church, Upper Clatford",
+  "region": "Hampshire, England",
+  "precision": "Historic parish church",
+  "query": "All Saints Church Upper Clatford Hampshire England",
+  "note": "Stephen Hopkins’s 1581 baptism is recorded at Upper Clatford. This is a church location, not a verified family dwelling.",
+  "persons": [
+   "stephenhopkins"
+  ],
+  "sources": [
+   "hopkins"
+  ]
+ },
+ {
+  "id": "hopkins-hursley",
+  "label": "Hursley",
+  "region": "Hampshire, England",
+  "precision": "Historic parish",
+  "query": "Hursley Hampshire England",
+  "note": "Constance Hopkins was baptized in Hursley in 1606, before emigrating to Plymouth. The specific family house has not been identified.",
+  "persons": [
+   "constancehopkins",
+   "marykent"
+  ],
+  "sources": [
+   "hopkins"
+  ]
+ },
+ {
+  "id": "bermuda-seaventure",
+  "label": "Bermuda — Sea Venture shipwreck",
+  "region": "Bermuda",
+  "precision": "Island and historical event vicinity",
+  "query": "St George Bermuda",
+  "note": "The 1609 hurricane damaged the Sea Venture and brought its passengers to Bermuda. Stephen Hopkins was among the survivors. Map shows St. George’s area, not an asserted exact wreck coordinate.",
+  "persons": [
+   "stephenhopkins"
+  ],
+  "sources": [
+   "hopkins",
+   "folgerhopkins"
+  ]
+ },
+ {
+  "id": "jamestown",
+  "label": "Historic Jamestowne",
+  "region": "Virginia",
+  "precision": "Historical settlement",
+  "query": "Historic Jamestowne Virginia",
+  "note": "After the Bermuda shipwreck, Hopkins reached the English settlement in Virginia. His earlier experience helped shape his role at Plymouth.",
+  "persons": [
+   "stephenhopkins"
+  ],
+  "sources": [
+   "hopkins"
+  ]
+ },
+ {
+  "id": "cape-cod",
+  "label": "Eastham, Harwich and Cape Cod",
+  "region": "Barnstable County, Massachusetts",
+  "precision": "Historic town area",
+  "query": "Eastham Massachusetts",
+  "note": "The Snow and Burgess families lived here in the 1600s and 1700s; multiple births and marriages appear in the Hopkins genealogy. Map points to Eastham, not verified family land.",
+  "persons": [
+   "constancehopkins",
+   "nicholassnowsr",
+   "marksnow",
+   "janeprence",
+   "nicholassnowjr",
+   "lydiashaw",
+   "thankfulsnow",
+   "josephburgess",
+   "lydiaburgess"
+  ],
+  "sources": [
+   "hopkins",
+   "hopkins3",
+   "hopkins4",
+   "hopkins5"
+  ]
+ },
+ {
+  "id": "grayson",
+  "label": "Grayson and Wilson Creek",
+  "region": "Carter County, Kentucky",
+  "precision": "Historical locality",
+  "query": "Grayson Kentucky",
+  "note": "Newspapers connect this area with the 1922 death of William Blanton and subsequent Herron case. The precise Wilson Creek location is not yet mapped.",
+  "persons": [
+   "william",
+   "warnie"
+  ],
+  "sources": [
+   "blanton1922",
+   "blanton1922scan"
   ]
  }
 ];
