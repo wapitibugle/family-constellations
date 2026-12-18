@@ -100,10 +100,10 @@ const sources={
   "person": "john"
  },
  "dawes": {
-  "title": "Dawes enrollment card research lead",
-  "type": "Unverified identity",
-  "url": "https://www.okhistory.org/research/dawesresults.php?cardnum=3212&tribe=Cherokee&type=by%20Blood",
-  "description": "Cherokee-by-blood card 3212 was suggested as a possible lead. The card holder's identity and connection to this family are not demonstrated.",
+  "title": "Dawes card 3212 — different Amanda Jenkins",
+  "type": "Official enrollment index · identity excluded",
+  "url": "https://www.okhistory.org/research/dawesresults?cardgroup=by+Blood&cardnum=3212&tribe=Cherokee",
+  "description": "This Cherokee-by-blood household lists Amanda Jenkins, age 30 around the time of the Dawes enrollment, alongside David E. Jenkins and children. Our Kentucky Amanda was already 29 in 1880, married to John M. Phipps. Dates and household do not match. The card does not support a Cherokee connection for this family.",
   "person": "amanda"
  },
  "roswellparents": {
@@ -917,6 +917,97 @@ const sources={
   "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-2236.pdf",
   "description": "Lists Confederate widow pension copies at $10 for non-Tennessee residents; applicant name and pension number required. Request a separate confirmation on transcription and image publication.",
   "person": "nannie"
+ },
+ "amanda1880": {
+  "title": "1880 census — Amanda Phipps",
+  "type": "Original census image; indexed fields",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBM-9BCT?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMCZ6-XBP&action=view&cc=1417683&lang=en",
+  "description": "Amanda Phipps, 29, wife of John, has a recorded birthplace of Kentucky, father born Virginia, mother born Kentucky. Recorded as white. The couple’s infant Inna appears in the same household. Census racial classifications are not proof of the absence of distant Native ancestry.",
+  "person": "amanda"
+ },
+ "amanda1860": {
+  "title": "1860 census — Samuel and America Jenkins household",
+  "type": "Original census image · Morgan County",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB9J-9VH7?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMZBX-BYP&action=view&cc=1473181&lang=en",
+  "description": "July 23, 1860, District 1, West Liberty post office, p. 89: Samuel Jenkins, 37, farmer born Virginia; America Jenkins, 33, born Kentucky; Amanda S. Jenkins, 7, born Kentucky; Maranda S., Benjamin F., William and Pietta Whitt also in household. The 1860 census does not specify family relationships. Amanda’s name, middle initial, age and parental birthplaces are consistent with John Phipps’s later wife.",
+  "person": "amanda"
+ },
+ "amanda1874": {
+  "title": "1874 birth record — Phipps daughter",
+  "type": "Indexed historical birth registration",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:FWKV-JX6",
+  "description": "January 1, 1874, Elliott County, Kentucky: indexed birth entry for Lillian Phipps identifies father John M. Phipps and mother Amanda S. Jenkins. The index also gives a January 1874 death; the original register must be checked to resolve that and spelling differences.",
+  "person": "amanda"
+ },
+ "amanda1875": {
+  "title": "1875 birth record — Mollie Phipps",
+  "type": "Indexed historical birth registration",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:FWNZ-2FN",
+  "description": "June 5, 1875, Elliott County, Kentucky: Mollie Phipps’s indexed birth names John M. Phipps and Amanda S. Jenkins as parents. Independently corroborates the maternal maiden name and middle initial.",
+  "person": "amanda"
+ },
+ "maretta1915": {
+  "title": "1915 death certificate — Loretta (Maretta) Tackett",
+  "type": "Original Kentucky death certificate · no. 27831",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-GS7K-V?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3ANSSL-WRQ&action=view&cc=1417491&lang=en",
+  "description": "The original certificate names John M. Phipps and Amanda Jenkins as parents, both recorded as born Kentucky. Loretta Tackett, apparently the Maretta in the 1880 family, was born January 16, 1876 and died November 1, 1915 in Magoffin County. Cause recorded as childbirth; occupation housewife.",
+  "person": "amanda"
+ },
+ "deewhite1948": {
+  "title": "1948 death index — Dee White Phipps",
+  "type": "Indexed Ohio death record",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:X6K6-NB2",
+  "description": "This son’s Ohio death index records birth in Morgan County, Kentucky and mother Amanda Jenkins. Original image still to be checked.",
+  "person": "john"
+ },
+ "amandatree": {
+  "title": "Amanda Jenkins — proposed parents",
+  "type": "Contributed family tree · research lead",
+  "url": "https://www.familysearch.org/en/tree/person/details/GNT9-MVQ",
+  "description": "The shared tree proposes Samuel Henry Jenkins and America V. Adkins, reportedly married May 31, 1848 in Morgan County. The census independently supports the proposed household; the marriage date, full names, maiden name and Amanda’s reported death year require originals.",
+  "person": "amanda"
+ },
+ "guionmiller": {
+  "title": "Guion Miller Eastern Cherokee applications",
+  "type": "National Archives · research pathway",
+  "url": "https://www.archives.gov/research/native-americans/rolls/guion-miller-rolls",
+  "description": "Digitized applications, including unsuccessful claims, can document family histories and sometimes Indigenous names. These are distinct from Dawes enrollment. Search the children and relatives of Amanda as well as Jenkins, Adkins, Phipps and Blanton. No matching application established yet.",
+  "person": "amanda"
+ },
+ "johnva": {
+  "title": "John M. Phipps — Veterans Administration master index card",
+  "type": "Original federal military/pension index card",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3MS-43QF-5?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3A7BLH-ZRZM&action=view&cc=2968245&lang=en",
+  "description": "Private, Co. D, 45th Kentucky Infantry; McCombs, Kentucky; birth January 15, 1835, died April 7, 1907; enrollment September 2, 1863, discharge December 24, 1864. Pension identifiers XC 2678543 and WC 646831 appear on the card. These identifiers may help NARA locate the consolidated file.",
+  "person": "john"
+ },
+ "john1890": {
+  "title": "1890 veterans census — John M. Phipps",
+  "type": "Historical veterans schedule",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:939V-55Z4-F?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AK8S6-H3H&action=view&cc=1877095&lang=en",
+  "description": "Elk Fork, Morgan County: Private John M. Phipps, Company D, 45th Kentucky Infantry. Corroborates the Union service of the Kentucky ancestor.",
+  "person": "john"
+ },
+ "williamjr1922": {
+  "title": "1922 death certificate — William Blanton, age 15",
+  "type": "Original Kentucky death certificate · no. 21433",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TF-V9RJ-P?cc=1417491&lang=en",
+  "description": "Grayson, Carter County: a 15-year-old William Blanton died October 9, 1922 of typhoid fever. Parents recorded as William Blanton and Ennis Phiffs. Informant Warnie Blanton; burial listed as Hunnewell. This is the younger William, not the adult father who died in July.",
+  "person": "warnie"
+ },
+ "ctprobateindex": {
+  "title": "Connecticut probate index — Kingsley surname cards",
+  "type": "Original archival index · negative search",
+  "url": "https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=7626847",
+  "description": "Statewide probate index film 007626847 (3,855 images) has alphabetized Kingsley cards. Manual inspection of the sequence at images 1958–1963 showed Thomas J., Timothy, Walter G., Willet W., and William L.; no Wareham card occurs between Walter and Willet. Exact-name full-text searches yielded no result. It does not prove there was no estate or other record; variant names, other jurisdictions and unindexed records remain possible.",
+  "person": "wareham"
+ },
+ "ctprobatemilford": {
+  "title": "New Milford probate files — Kingsley surname range",
+  "type": "Archival collection · research pathway",
+  "url": "https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=7628919",
+  "description": "New Milford probate file series, DGS 007628919, surnames Keeler through Loveridge, 1787–1880. Next search includes probate packets and local land or church records, as well as deeds in Pennsylvania where Wareham lived in the 1790s. No direct Chester relationship has been located here.",
+  "person": "chester"
  }
 };
 const certificateImages={
@@ -1240,7 +1331,8 @@ const people=[
    "warnieprofile",
    "blanton1922",
    "blanton1922scan",
-   "blanton1960"
+   "blanton1960",
+   "williamjr1922"
   ],
   "places": [
    "magoffin",
@@ -1265,6 +1357,13 @@ const people=[
     "sources": [
      "blanton1960",
      "warnieobit"
+    ]
+   },
+   {
+    "title": "Another family tragedy in 1922",
+    "text": "Only months after their father’s reported death, a 15-year-old William Blanton died of typhoid fever in Grayson on October 9. His death certificate records William Blanton and Ennis Phiffs as parents and Warnie Blanton as informant. This contemporary record independently links Warnie and the Blanton–Phipps household.",
+    "sources": [
+     "williamjr1922"
     ]
    }
   ]
@@ -1429,7 +1528,8 @@ const people=[
    "william1880",
    "williamgrave",
    "blanton1922",
-   "blanton1922scan"
+   "blanton1922scan",
+   "williamjr1922"
   ],
   "note": "The 1880 census is excellent evidence of this household but not conclusive of the identity of the adult William Benjamin. Do not confuse an attached death certificate for another William with the father.",
   "places": [
@@ -1446,6 +1546,13 @@ const people=[
      "blanton1922",
      "blanton1922scan"
     ]
+   },
+   {
+    "title": "The other William Blanton death certificate",
+    "text": "Kentucky certificate 21433 is for the teenage son, not the adult father who reportedly died in July 1922. It corroborates the parents William Blanton and Ennis Phipps and names Warnie as informant. The adult William’s own certificate remains a priority.",
+    "sources": [
+     "williamjr1922"
+    ]
    }
   ]
  },
@@ -1461,9 +1568,9 @@ const people=[
    "john",
    "amanda"
   ],
-  "parentLead": true,
+  "parentLead": false,
   "spouse": "william",
-  "bio": "The 1880 census records an infant daughter Inna Phipps, age seven months, living with John M. and Amanda in Magoffin County. Innis married Willie Blanton in 1893. Census records in 1910 and 1920 connect Inness (also recorded as Anice and Ines) to Warnie. A 1925 Kentucky death index records Inness Blanton in Boyd County. Amanda’s maiden name and the Flying Feather tradition still need independent original-document verification.",
+  "bio": "The 1880 census records an infant daughter Inna Phipps, age seven months, living with John M. and Amanda in Magoffin County. Innis married Willie Blanton in 1893. Census records in 1910 and 1920 connect Inness (also recorded as Anice and Ines) to Warnie. A 1925 Kentucky death index records Inness Blanton in Boyd County. Her mother’s maiden name, Amanda S. Jenkins, is now independently corroborated by two birth indexes and the original death certificate of her sister Loretta (Maretta) Tackett. The Flying Feather nickname is still unverified.",
   "facts": [
    [
     "Birth",
@@ -1483,7 +1590,7 @@ const people=[
    ],
    [
     "Parents",
-    "John M. and Amanda Phipps in 1880; maiden name pending"
+    "John M. Phipps and Amanda S. Jenkins · 1880 household and sibling records"
    ]
   ],
   "sources": [
@@ -1495,9 +1602,14 @@ const people=[
    "warnie1920",
    "inessdeath",
    "inessprofile",
-   "claudecert"
+   "claudecert",
+   "amanda1880",
+   "amanda1874",
+   "amanda1875",
+   "maretta1915",
+   "williamjr1922"
   ],
-  "note": "Her 1925 death index confirms the date and age 45 but does not list parents. The full certificate is still needed for the maiden name Jenkins; a published genealogical account says it records her father as Mart Phipps and mother as Jenkins. The 1880 and later censuses strongly support her relationship to Warnie.",
+  "note": "The 1880 census places Inna with the couple; the 1893 marriage and later censuses support the family identity. Her own 1925 death certificate is still sought. Other independent records directly document Amanda’s maiden name.",
   "places": [
    "magoffin",
    "hunnewell",
@@ -1673,7 +1785,7 @@ const people=[
   "parentLead": true,
   "status": "Strongly supported · earlier ancestry lead",
   "spouse": "amanda",
-  "bio": "The 1880 census records John M. Phipps, age 44, with wife Amanda and their infant daughter Inna in Magoffin County. Kentucky genealogical research identifies him as a Union veteran of Company D, 45th Kentucky Mounted Infantry; a pension application reportedly dates to September 1872. His marriage to Amanda is independently preserved in family knowledge. His earlier parents and the original pension file remain to be verified.",
+  "bio": "The 1880 census records John M. Phipps, age 44, with wife Amanda and their infant daughter Inna in Magoffin County. Kentucky genealogical research identifies him as a Union veteran of Company D, 45th Kentucky Mounted Infantry; a pension application reportedly dates to September 1872. His marriage to Amanda is independently preserved in family knowledge. His earlier parents and the original pension file remain to be verified. Two federal records now independently confirm his Union Army service: the 1890 veterans schedule and the original Veterans Administration master index card. The latter records birth January 15, 1835, enrollment September 2, 1863, discharge December 24, 1864, and death April 7, 1907.",
   "facts": [
    [
     "Proposed relationship",
@@ -1681,37 +1793,64 @@ const people=[
    ],
    [
     "Military service",
-    "Union Army · Company D, 45th Kentucky Mounted Infantry"
+    "Union Army · Private, Co. D, 45th Kentucky Infantry (September 1863 – December 1864)"
    ],
    [
     "Research lead",
     "Civil War pension application"
+   ],
+   [
+    "Birth and death",
+    "January 15, 1835 – April 7, 1907 (VA card; earlier compiled birth date varies)"
+   ],
+   [
+    "Pension identifiers",
+    "XC 2678543; WC 646831, from original VA card"
    ]
   ],
   "sources": [
    "phipps",
    "phippsparents",
-   "iness1880"
+   "iness1880",
+   "johnva",
+   "john1890",
+   "amanda1880",
+   "amanda1874",
+   "amanda1875",
+   "maretta1915",
+   "deewhite1948"
   ],
-  "note": "The 1880 household supports the relationship to Inness; the full pension file may settle dates, previous marriages, children, and Amanda’s maiden name.",
+  "note": "The original pension index supplies case identifiers XC 2678543 and WC 646831. The full pension file may contain marital declarations, affidavits, children’s names and records of prior spouses; it has not yet been obtained. The 1835 birth date on the card differs a little from compiled dates.",
   "places": [
-   "magoffin"
+   "magoffin",
+   "morgan-county",
+   "elliott-county"
+  ],
+  "stories": [
+   {
+    "title": "Union veteran — primary record found",
+    "text": "The VA master index card records his rank, unit, Kentucky residence, enrollment and discharge dates, birth and death. The 1890 veterans schedule places him in Morgan County and names the same company and regiment. The full pension application is the next target.",
+    "sources": [
+     "johnva",
+     "john1890"
+    ]
+   }
   ]
  },
  {
   "id": "amanda",
-  "name": "Amanda “Mandy” Jenkins",
-  "dates": "Born c. 1851",
+  "name": "Amanda S. “Mandy” Jenkins",
+  "dates": "Born c. 1851–1853",
   "branch": "b",
   "x": 970,
   "y": 148,
-  "status": "Family tradition · research lead",
+  "status": "Strongly supported · ancestry lead",
   "spouse": "john",
-  "bio": "The 1880 census identifies Amanda as 29 years old, wife of John M. Phipps and mother of infant Inna. Family tradition, preserved across several siblings’ childhoods, remembers Amanda Jenkins as “Flying Feather” and describes Native American ancestry. The census supports the household relationship but not that nickname, Cherokee identity, or the particular Dawes card. These claims are not represented as established.",
+  "bio": "The 1880 census records Amanda, 29, as the Kentucky-born wife of John M. Phipps and mother of infant Inna. In 1874 and 1875, Elliott County birth indexes explicitly identify her as Amanda S. Jenkins. The original 1915 death certificate of daughter Loretta (apparently Maretta in the 1880 census) and another son’s 1948 death index corroborate her maiden name. A promising 1860 Morgan County census records a seven-year-old Amanda S. Jenkins with Samuel and America Jenkins. Their birthplaces match Amanda’s reported parental birthplaces in 1880. Family tradition remembers her as Flying Feather; no contemporary record yet confirms that name or Native ancestry.",
   "facts": [
    [
     "Birth",
-    "c. 1851 (1880 census age)"
+    "c. 1851–1853 · Kentucky (census age variation)"
    ],
    [
     "Spouse",
@@ -1723,22 +1862,68 @@ const people=[
    ],
    [
     "Maiden name",
-    "Jenkins (family knowledge and compiled records; original needed)"
+    "Amanda S. Jenkins · 1874 and 1875 birth indexes and daughter’s 1915 original death certificate"
    ],
    [
     "Oral history",
     "“Flying Feather” — not yet independently verified"
+   ],
+   [
+    "Possible parents",
+    "Samuel Jenkins and America (possibly Adkins) Jenkins; 1860 household and matching birthplaces"
+   ],
+   [
+    "Dawes card 3212",
+    "Different woman; age and household are inconsistent"
+   ],
+   [
+    "1880 census classification",
+    "White; does not establish or exclude distant Native ancestry"
    ]
   ],
   "sources": [
    "phipps",
    "dawes",
    "iness1880",
-   "inessprofile"
+   "inessprofile",
+   "amanda1880",
+   "amanda1860",
+   "amanda1874",
+   "amanda1875",
+   "maretta1915",
+   "deewhite1948",
+   "amandatree",
+   "guionmiller"
   ],
-  "note": "Neither Cherokee enrollment, the nickname's historical origin, nor a connection to Dawes card 3212 has been proven. Do not treat this as a verified tribal affiliation or citizenship.",
+  "note": "Amanda’s maiden name is now independently documented. The proposed parents are strong candidates, not yet directly proven; her nickname and Native ancestry remain family oral history. Dawes card 3212 refers to another Amanda Jenkins. Tribal citizenship is a separate determination made by the tribe.",
   "places": [
-   "magoffin"
+   "magoffin",
+   "morgan-county",
+   "elliott-county"
+  ],
+  "parents": [
+   "samueljenkins",
+   "americajenkins"
+  ],
+  "parentLead": true,
+  "stories": [
+   {
+    "title": "A daughter’s death certificate preserves her name",
+    "text": "Loretta Tackett, born January 16, 1876, died from childbirth in Magoffin County on November 1, 1915. Her original certificate names both parents, John M. Phipps and Amanda Jenkins. The 1880 household includes a daughter Maretta of approximately the same age; the spelling variation is consistent with other recorded family names.",
+    "sources": [
+     "maretta1915",
+     "iness1880"
+    ]
+   },
+   {
+    "title": "The Flying Feather investigation",
+    "text": "The oral history has been preserved across multiple generations. The particular Dawes family previously suggested does not match ours: its Amanda was about 30 when our Amanda would have been about 50. A different collection, the Eastern Cherokee applications of 1906–1909, may include useful family testimony, even in claims that were denied. No matching application or historical evidence for the nickname has been found yet.",
+    "sources": [
+     "dawes",
+     "guionmiller",
+     "amanda1880"
+    ]
+   }
   ]
  },
  {
@@ -1782,7 +1967,7 @@ const people=[
   "name": "Chester B. Kingsley",
   "dates": "1798–1846",
   "branch": "k",
-  "status": "Strongly supported",
+  "status": "Strongly supported · ancestry lead",
   "bio": "The 1878 Bradford County history identifies Wareham and Urania’s son Chester B. Kingsley, who moved south. That independently corroborates the compiled pedigree. The 1928 Anderson County history remembers him as a cabinetmaker from the Northeast, married to a Broyles woman, who built a house at the fork of Hencoop and Cherokee creeks. UT’s finding aid names Chester and Emeline as Roswell’s parents. The original birth and marriage records are still sought. A 1913 Bradford County history also lists Chester B. in Wareham’s family and states he moved south. The rare matching name, migration and 1928 South Carolina biography make this identification strong; a Pennsylvania probate or South Carolina deed would make it more definitive. His 1846 estate conveyances identify three minor heirs — Erasmus R., Eugene and Frances E. — with Dr. O. R. Broyles acting for them. The court authorized a land partition and public auction. The original records identify several numbered parcels and specifically describe the Brock tract (281 acres) and the Trussell tract (32 acres, half Chester’s).",
   "facts": [
    [
@@ -1833,14 +2018,16 @@ const people=[
    "chesterheirs",
    "chesterbrock",
    "chesterpayments",
-   "chesterpayments2"
+   "chesterpayments2",
+   "ctprobateindex",
+   "ctprobatemilford"
   ],
   "spouse": "emeline",
   "parents": [
    "wareham",
    "urania"
   ],
-  "parentLead": false,
+  "parentLead": true,
   "places": [
    "shady-grove",
    "creek-fork"
@@ -1855,8 +2042,19 @@ const people=[
      "chesterpayments",
      "chesterpayments2"
     ]
+   },
+   {
+    "title": "The missing Mayflower link",
+    "text": "The two Bradford histories identify Wareham’s son Chester B., who moved south; South Carolina history recalls a northeastern cabinetmaker of that name. A direct contemporary record connecting them is still missing. The Connecticut archive index did not list Wareham under that spelling. Future searches should include Luzerne/Bradford, Pennsylvania deeds and deeds or church records in Connecticut.",
+    "sources": [
+     "bradford",
+     "heverly1913",
+     "chesterhistory",
+     "ctprobateindex"
+    ]
    }
-  ]
+  ],
+  "note": "The Chester-to-Wareham link is supported by correlated historical accounts but is not established by a contemporary record. The diagram marks this relationship as proposed; the links above and below it have different evidentiary strengths."
  },
  {
   "id": "emeline",
@@ -1941,7 +2139,9 @@ const people=[
    "warehamreview",
    "warehambil",
    "warehamgrave1882",
-   "sarnathan"
+   "sarnathan",
+   "ctprobateindex",
+   "ctprobatemilford"
   ],
   "spouse": "urania",
   "parents": [
@@ -1963,6 +2163,14 @@ const people=[
      "warehamwitness",
      "warehamreview",
      "warehambil"
+    ]
+   },
+   {
+    "title": "Probate search: no exact-name index entry",
+    "text": "December 2026: The Connecticut State Library probate index (digitized film 007626847) was searched, including the alphabetical W entries. The cards go from Walter G. to Willet W. Kingsley without a Wareham entry between. This is useful negative evidence, not a finding that no probate or estate existed. Pennsylvania land deeds, church or family records, and New Milford land records remain promising.",
+    "sources": [
+     "ctprobateindex",
+     "ctprobatemilford"
     ]
    }
   ]
@@ -3867,6 +4075,74 @@ const people=[
   "places": [
    "hopkins-hursley"
   ]
+ },
+ {
+  "id": "samueljenkins",
+  "name": "Samuel Jenkins",
+  "dates": "Born c. 1823",
+  "branch": "b",
+  "status": "Research lead · candidate parent",
+  "spouse": "americajenkins",
+  "bio": "A farmer in District 1 of Morgan County, Kentucky, in 1860, aged 37 and born in Virginia. He headed the household containing seven-year-old Amanda S. Jenkins. Adult Amanda Phipps reported her father was born Virginia. This is a compelling but not definitive parentage lead.",
+  "facts": [
+   [
+    "Birth",
+    "c. 1823 · Virginia (1860 census)"
+   ],
+   [
+    "Occupation",
+    "Farmer"
+   ],
+   [
+    "Household",
+    "Samuel, America, Amanda S., Maranda S., Benjamin F., William and Pietta Whitt"
+   ],
+   [
+    "Name",
+    "Samuel Henry is reported in a contributed tree; middle name unverified"
+   ]
+  ],
+  "sources": [
+   "amanda1860",
+   "amanda1880",
+   "amandatree"
+  ],
+  "note": "The 1860 census establishes the household but does not enumerate parent-child relationships. No Native ancestry or tribal affiliation has been established.",
+  "places": [
+   "morgan-county"
+  ]
+ },
+ {
+  "id": "americajenkins",
+  "name": "America Jenkins",
+  "dates": "Born c. 1827",
+  "branch": "b",
+  "status": "Research lead · candidate parent",
+  "spouse": "samueljenkins",
+  "bio": "America was recorded as 33, born Kentucky, in Samuel Jenkins’s 1860 Morgan County household. The younger Amanda S. Jenkins in the same household matches the adult Amanda’s name and reported maternal birthplace. The contributed tree identifies her as America V. Adkins, but an original marriage record is still needed.",
+  "facts": [
+   [
+    "Birth",
+    "c. 1827 · Kentucky (1860 census)"
+   ],
+   [
+    "Possible maiden name",
+    "Adkins, not yet confirmed"
+   ],
+   [
+    "Possible marriage",
+    "May 31, 1848 · Morgan County (compiled family tree)"
+   ]
+  ],
+  "sources": [
+   "amanda1860",
+   "amanda1880",
+   "amandatree"
+  ],
+  "note": "The 1860 census establishes the household but does not enumerate parent-child relationships. No Native ancestry or tribal affiliation has been established.",
+  "places": [
+   "morgan-county"
+  ]
  }
 ];
 const journal=[
@@ -3879,10 +4155,10 @@ const journal=[
  },
  {
   "title": "The Flying Feather tradition",
-  "text": "The 1880 census records John M. and Amanda Phipps with an infant daughter Inna. The 1893 marriage and later census records connect Inness to the Blanton family. Oral history remembers Amanda as Flying Feather; no original evidence yet verifies that nickname, Cherokee ancestry or the Dawes card identification.",
-  "next": "Obtain Inness’s original death certificate and John and Amanda’s original marriage and military pension records; compare Dawes application, card and known household facts without assuming a match.",
-  "link": "https://www.okhistory.org/research/dawesresults.php?cardnum=3212&tribe=Cherokee&type=by%20Blood",
-  "label": "View the Dawes research lead"
+  "text": "Two Elliott County birth indexes explicitly name Amanda S. Jenkins; a 1915 original death certificate of her daughter corroborates the maiden name. The 1860 Morgan County census places a similarly aged Amanda S. Jenkins with Samuel and America Jenkins, matching her 1880 recorded parental birthplaces. The proposed parents are strong leads. Dawes card 3212 names a different Amanda, approximately 20 years younger; neither the family nickname Flying Feather nor Cherokee ancestry has been independently verified.",
+  "next": "Obtain John’s full Union pension and Inness’s death certificate; seek the Jenkins–Adkins marriage record and trace the family through eastern Kentucky records. Search Eastern Cherokee applications, including rejected and collateral claims.",
+  "link": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB9J-9VH7?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AMZBX-BYP&action=view&cc=1473181&lang=en",
+  "label": "Original 1860 Jenkins household census"
  },
  {
   "title": "The Blanton bourbon question",
@@ -3914,8 +4190,8 @@ const journal=[
  },
  {
   "title": "Mayflower descent — evidence audit",
-  "text": "The Mayflower Society’s October 9, 2025 patriot compilation (printed p. 255) explicitly traces Nathan Kingsley to John Billington through Salmon, Ezra, Sarah Sabin, Mary Billington and Francis; and to Stephen Hopkins through Lydia Burgess, Thankful Snow, Nicholas Snow, Mark Snow and Constance. In 1835 Wareham swore that Lieutenant Nathan was his father; two affidavits independently corroborate the relationship. The SAR index records a separately approved application through Wareham. The 1878 and 1913 histories call Chester B. Wareham’s son and say he moved south, consistent with the 1928 Anderson biography. Chester’s 1846 court deeds name Erasmus R. among his minor heirs. Roy and Worley’s death certificates and Kirby’s obituary support the later generations. The remaining key linkage is the northern Chester B. to the South Carolina Chester; still strong but secondary evidence. No formal Mayflower membership application has been approved for this family.",
-  "next": "Locate a contemporary record connecting Chester to Wareham: New Milford probate, Pennsylvania deeds, family Bible, military or marriage records, and any migration correspondence. Obtain Silver Books cited by the Society, and privately document living generations for formal application.",
+  "text": "The Mayflower Society’s October 9, 2025 patriot compilation (printed p. 255) explicitly traces Nathan Kingsley to John Billington through Salmon, Ezra, Sarah Sabin, Mary Billington and Francis; and to Stephen Hopkins through Lydia Burgess, Thankful Snow, Nicholas Snow, Mark Snow and Constance. In 1835 Wareham swore that Lieutenant Nathan was his father; two affidavits independently corroborate the relationship. The SAR index records a separately approved application through Wareham. The 1878 and 1913 histories call Chester B. Wareham’s son and say he moved south, consistent with the 1928 Anderson biography. Chester’s 1846 court deeds name Erasmus R. among his minor heirs. Roy and Worley’s death certificates and Kirby’s obituary support the later generations. The remaining key linkage is the northern Chester B. to the South Carolina Chester; still strong but secondary evidence. No formal Mayflower membership application has been approved for this family. The statewide Connecticut probate index was manually checked: no Wareham appears between Walter and Willet Kingsley. This narrows the search but does not settle the relationship.",
+  "next": "Search Luzerne/Bradford County deeds, New Milford land and church records, family Bibles or correspondence for a contemporary Chester-to-Wareham relationship. Obtain the Society’s cited Silver Books; privately document living generations for formal application.",
   "link": "https://themayflowersociety.org/wp-content/uploads/2025/10/Patriots-to-Passengerst-9-Oct.-2025-26-sept.pdf#page=255",
   "label": "Mayflower Society patriot pedigree, p. 255"
  },
@@ -3956,10 +4232,17 @@ const journal=[
  },
  {
   "title": "Blanton family: 1922 and 1958–60 court history",
-  "text": "Newspaper reports place William and his son Warnie in the 1922 Carter County tragedy. Accounts report Harrison killing Paul Herron after Herron’s acquittal, and accessory allegations against Warnie and Erna. A much later Ohio appellate case concerns a Warnie Blanton whose age, former Ashland police occupation and Phoenix residence fit the family; a manslaughter conviction was affirmed. This latter identity is strongly indicated, not fully verified. No family member is assigned guilt on the basis of an accusation.",
+  "text": "Newspaper reports place William and his son Warnie in the 1922 Carter County tragedy. Accounts report Harrison killing Paul Herron after Herron’s acquittal, and accessory allegations against Warnie and Erna. A much later Ohio appellate case concerns a Warnie Blanton whose age, former Ashland police occupation and Phoenix residence fit the family; a manslaughter conviction was affirmed. This latter identity is strongly indicated, not fully verified. No family member is assigned guilt on the basis of an accusation. A separate original 1922 certificate documents 15-year-old William Blanton’s October death from typhoid fever; it names the Blanton–Phipps parents and Warnie was the informant.",
   "next": "Seek William’s death certificate, Carter County court docket for the 1922 prosecutions, later prison and obituary records; verify the full name of the 1960 defendant.",
   "link": "https://openjurist.org/111/ohioapp/111/state-v-blanton",
   "label": "Read the 1960 judicial opinion"
+ },
+ {
+  "title": "John Martin Phipps — Union pension trail",
+  "text": "The original VA master index and 1890 veterans schedule confirm his Union Army service. The VA card gives XC 2678543 and WC 646831, which may identify the consolidated pension and widow files. This is independent evidence of his service and a promising route to the family’s earlier marriages and children.",
+  "next": "Locate the complete military pension file through NARA. Compare the original marriage testimony, birth records and applications with the family’s known relationships.",
+  "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3MS-43QF-5?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3A7BLH-ZRZM&action=view&cc=2968245&lang=en",
+  "label": "Original VA pension index card"
  }
 ];
 const places=[
@@ -4618,6 +4901,40 @@ const places=[
   "sources": [
    "blanton1922",
    "blanton1922scan"
+  ]
+ },
+ {
+  "id": "morgan-county",
+  "label": "West Liberty and Elk Fork",
+  "region": "Morgan County, Kentucky",
+  "precision": "County / historical district",
+  "query": "West Liberty, Morgan County, Kentucky",
+  "note": "1860 Jenkins household, West Liberty post office, District 1; John Phipps’s 1890 veterans schedule at Elk Fork. The marker is approximate, not a surveyed household location.",
+  "persons": [
+   "amanda",
+   "samueljenkins",
+   "americajenkins",
+   "john"
+  ],
+  "sources": [
+   "amanda1860",
+   "john1890"
+  ]
+ },
+ {
+  "id": "elliott-county",
+  "label": "Elliott County",
+  "region": "Kentucky",
+  "precision": "County",
+  "query": "Elliott County, Kentucky",
+  "note": "John M. Phipps and Amanda S. Jenkins recorded births of daughters in 1874 and 1875. Exact birth locations are unverified.",
+  "persons": [
+   "amanda",
+   "john"
+  ],
+  "sources": [
+   "amanda1874",
+   "amanda1875"
   ]
  }
 ];
