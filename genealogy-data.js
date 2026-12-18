@@ -1064,6 +1064,20 @@ const sources={
   "url": "https://www.familysearch.org/en/tree/person/details/KCZJ-Z9V",
   "description": "Shared genealogy proposes Henry B. Jenkins Jr. and Sarah “Sally” Peters as Samuel’s parents. His 1880 census states his father was born North Carolina and mother Virginia; an original record connecting Samuel to these proposed parents has not been located. Do not rely on unrelated Virginia Samuel Jenkins census records.",
   "person": "samueljenkins"
+ },
+ "luzernegrantor46": {
+  "title": "Luzerne County grantor deed index, Kingsley entries (1780–1907)",
+  "type": "Original county index · land research",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSX1-6QST-F?cat=228810&view=explore&lang=en&groupId=TH-909-67483-106709-63",
+  "description": "Digital film 008036867, image 250, printed page 46. Lists early Nathan Kingsley conveyances recorded in the 1790s and 1800s; several identify Springfield, a valuable lead for original deeds. Chester and Wareham were not seen on this page. This is a grantor index only, not a complete search of all property or probate records. Identity of each Nathan must be checked against the deeds.",
+  "person": "nathan"
+ },
+ "luzernedeedcatalog": {
+  "title": "Luzerne County deeds and indexes, 1780–1907",
+  "type": "Archive finding aid",
+  "url": "https://www.familysearch.org/en/search/catalog/228810",
+  "description": "Catalog of Luzerne County deeds and indexes; grantor I–L film 008036867, grantee K–L film 008085805. Identify early Kingsley transactions, then inspect original deeds for relatives and geographic descriptions, including land later transferred to Bradford County.",
+  "person": "chester"
  }
 };
 const certificateImages={
@@ -2093,7 +2107,9 @@ const people=[
    "chesterpayments",
    "chesterpayments2",
    "ctprobateindex",
-   "ctprobatemilford"
+   "ctprobatemilford",
+   "luzernedeedcatalog",
+   "luzernegrantor46"
   ],
   "spouse": "emeline",
   "parents": [
@@ -2118,12 +2134,14 @@ const people=[
    },
    {
     "title": "The missing Mayflower link",
-    "text": "The two Bradford histories identify Wareham’s son Chester B., who moved south; South Carolina history recalls a northeastern cabinetmaker of that name. A direct contemporary record connecting them is still missing. The Connecticut archive index did not list Wareham under that spelling. Future searches should include Luzerne/Bradford, Pennsylvania deeds and deeds or church records in Connecticut.",
+    "text": "The two Bradford histories identify Wareham’s son Chester B., who moved south; South Carolina history recalls a northeastern cabinetmaker of that name. A direct contemporary record connecting them is still missing. The Connecticut archive index did not list Wareham under that spelling. Future searches should include Luzerne/Bradford, Pennsylvania deeds and deeds or church records in Connecticut. A visual search of the early Luzerne grantor index found Nathan Kingsley entries (printed p. 46), but no Chester or Wareham entry on that page; this limited search does not establish their absence from county records.",
     "sources": [
      "bradford",
      "heverly1913",
      "chesterhistory",
-     "ctprobateindex"
+     "ctprobateindex",
+     "luzernegrantor46",
+     "luzernedeedcatalog"
     ]
    }
   ],
@@ -2214,7 +2232,8 @@ const people=[
    "warehamgrave1882",
    "sarnathan",
    "ctprobateindex",
-   "ctprobatemilford"
+   "ctprobatemilford",
+   "luzernegrantor46"
   ],
   "spouse": "urania",
   "parents": [
@@ -3145,7 +3164,8 @@ const people=[
    "mayflowerpatriots",
    "sarnathan",
    "warehampension",
-   "warehamwitness"
+   "warehamwitness",
+   "luzernegrantor46"
   ],
   "parents": [
    "salmon",
@@ -3156,11 +3176,12 @@ const people=[
   "stories": [
    {
     "title": "Farm, land and public service",
-    "text": "County histories describe Nathan’s early property in the Susquehanna valley and his postwar return to Wyalusing, where he held town lots 34 and 35 and operated a distillery. The account mentions a historic house that survived into 1878. The precise modern parcel and present-day condition are unresolved.",
+    "text": "County histories describe Nathan’s early property in the Susquehanna valley and his postwar return to Wyalusing, where he held town lots 34 and 35 and operated a distillery. The account mentions a historic house that survived into 1878. The precise modern parcel and present-day condition are unresolved. The early county deed index records Nathan Kingsley transactions, including Springfield parcels. The original deeds still need examination to distinguish namesakes and locate the property.",
     "sources": [
      "bradford",
      "nathanhistory",
-     "nathanbench"
+     "nathanbench",
+     "luzernegrantor46"
     ]
    },
    {
@@ -4453,6 +4474,13 @@ const journal=[
   "next": "Look for deeds, estate distributions, marriage bonds and collateral children’s death certificates for the proposed Adkins relationships. Verify the Kentucky versus Virginia parental birthplace discrepancy.",
   "link": "https://www.familysearch.org/ark:/61903/3:1:S3HT-68DS-STG?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AM65F-1F6&action=view&lang=en",
   "label": "1850 census — adjacent Jenkins and Adkins households"
+ },
+ {
+  "title": "Pennsylvania deed index — early Kingsley land transactions",
+  "text": "The original Luzerne County grantor index, film 008036867, p. 46 (image 250), lists early Nathan Kingsley transactions. Chester and Wareham were not seen on that page. The search does not exclude other indexes, alternate spellings, grantee records, or records in Bradford County. The original deeds may help distinguish the men and identify their properties.",
+  "next": "Examine the original deeds and the grantee index, then search Bradford probate and deeds for Wareham’s collateral relatives. Continue locating a contemporary Chester-to-Wareham record.",
+  "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSX1-6QST-F?cat=228810&view=explore&lang=en&groupId=TH-909-67483-106709-63",
+  "label": "Kingsley grantor deed index, p. 46"
  }
 ];
 const places=[
