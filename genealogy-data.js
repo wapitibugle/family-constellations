@@ -2156,6 +2156,48 @@ const sources={
     "url": "https://archive.org/details/recordsofgeneral02pres/page/208/mode/2up",
     "description": "Records of the General Synod of Ulster, June 1735, Dungannon. The digitized edition’s OCR says Vance acknowledged writing the letter at the request of a visitor from America, saying he aimed to protect the infant church against Hemphill’s teachings. He acknowledged calling Hemphill an instrument of the Devil. Strabane Presbytery objected, and the synod debated the case. The minutes do not name the American recipient in this passage; Franklin’s pamphlet does. Scan and remaining pages 215–223 should be checked for exact wording and further details.",
     "person": "hughkirkpatrick"
+  },
+  "embreewill1820": {
+    "title": "Elihu Embree’s signed will — 10 January 1820, first page",
+    "type": "Original Washington County will book 1 · FamilySearch image 83 of 269",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-2TMQ-S9",
+    "description": "Handwritten county-record copy inspected. Embree identifies Nancy and children Francis (possibly written Frances), Abigail, Sophia, Moriah and John. He directs legal emancipation once the Carriger estate’s claim is extinguished under an agreement with Godfrey and Christian Carriger. He discusses schooling, money, and a small piece of land on his property for Nancy and her family. The will also directs estate surplus toward abolition. These are testamentary instructions, not proof that emancipation was accomplished. The record establishes no parentage for Elizabeth Worley or Joseph.",
+    "person": "nancyhendry"
+  },
+  "embreewill1820end": {
+    "title": "Elihu Embree’s will — continuation and probate",
+    "type": "Original Washington County will book 1 · FamilySearch image 84 of 269",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:S7WF-SVVF-Z9?lang=en&i=83&groupId=1909088",
+    "description": "Continuation of the will on the upper left page, with Embree’s date, witnesses and probate entry. Image 84 confirms the first page belongs to this instrument. The signed record copy was inspected; the family relationship to the Worleys is not supplied here.",
+    "person": "nancyhendry"
+  },
+  "vancestavely": {
+    "title": "Patrick Vance’s family in Ireland — his grandson William Stavely",
+    "type": "Dictionary of Irish Biography · Richey and Woods",
+    "url": "https://www.dib.ie/biography/staveley-stavely-william-a8266",
+    "description": "Identifies Aaron Staveley’s wife as daughter of Rev. Patrick Vance of Ray, County Donegal; their son William was born in 1743 at Ferniskey, near Kells, County Antrim, and studied at Glasgow in 1760 and later Paisley. Documents the minister’s Irish and Scottish religious network; does not identify Hugh Kirkpatrick or prove his European ancestry.",
+    "person": "hughkirkpatrick"
+  },
+  "vancefasti": {
+    "title": "William Stavely — ministerial career and Scottish training",
+    "type": "Reformed Presbyterian Church of Ireland, Fasti (2018), p. 27",
+    "url": "https://www.rpc.org/wp-content/uploads/2018/04/Fasti-RPCI-2018.pdf#page=27",
+    "description": "Church ministerial register identifies Stavely as Patrick Vance’s grandson, ministerial training at Paisley, ordination at Conlig, and imprisonment in 1797–98 on suspicion of United Irishmen sympathies. This is collateral Vance history, not a verified family ancestor.",
+    "person": "hughkirkpatrick"
+  },
+  "vancestavely1989": {
+    "title": "The Vance–Stavely marriage of 1741",
+    "type": "Reformed Theological Journal (1989), Adam Loughridge, p. 41",
+    "url": "https://www.rpc.org/wp-content/uploads/2025/01/RTJ-1989.pdf#page=45",
+    "description": "Reports Aaron Stavely married the daughter of Rev. Patrick Vance in 1741; their daughters Esther Agnew and Eliza Cussack emigrated to America. William attended Glasgow University. The family is a specific future research route, not a documented Kirkpatrick birth connection.",
+    "person": "hughkirkpatrick"
+  },
+  "cartermarriageinventory": {
+    "title": "Carter County early marriage bonds and books",
+    "type": "TNGenWeb inventory of Tennessee State Library & Archives microfilm",
+    "url": "https://www.tngenweb.org/carter/marriage-records-inventory-and-access-physical-and-on-line/",
+    "description": "Identifies loose marriage bonds and licenses, 1790–1829, TSLA film 59, and marriage books beginning 1796/97. This is an archival finding aid, not proof of Elizabeth’s parentage or even the location of either wedding.",
+    "person": "nancyhendry"
   }
 };
 const certificateImages={
@@ -6987,7 +7029,10 @@ const people=[
       "burtarchive",
       "burtsession",
       "burtchurchhistory",
-      "vancesynod1735"
+      "vancesynod1735",
+      "vancestavely",
+      "vancefasti",
+      "vancestavely1989"
     ],
     "places": [
       "nottingham-lots",
@@ -7054,6 +7099,17 @@ const people=[
           "burtsession",
           "burtchurchhistory",
           "hemphillireland"
+        ]
+      },
+      {
+        "title": "A new Vance trail from Donegal into Scottish religious records",
+        "text": "Independent Irish biography and the Reformed Presbyterian ministerial register identify William Stavely as a grandson of Patrick Vance of Ray. His mother, Vance’s daughter, married Aaron Stavely in 1741 according to a 1989 historical study; William was born near Kells, Antrim, studied in Glasgow, and later trained at Paisley. His sisters reportedly emigrated to America. This establishes a separate family trail around the minister named in Franklin’s 1735 pamphlet, not Hugh’s Scottish birth, the identity of Hugh’s parents, or descent from a clan. The crucial original Kirkpatrick relationship document remains the 1738 Delaware will of James Vance; the original Vance-to-Kilpatrick letter has not been found.",
+        "sources": [
+          "vancestavely",
+          "vancefasti",
+          "vancestavely1989",
+          "hemphillireland",
+          "franklin1735"
         ]
       }
     ]
@@ -7155,7 +7211,10 @@ const people=[
       "embreeemancipator",
       "embreewriting",
       "embreenancy",
-      "embreewillindex"
+      "embreewillindex",
+      "embreewill1820",
+      "embreewill1820end",
+      "cartermarriageinventory"
     ],
     "parents": [
       "georgehendry",
@@ -7197,6 +7256,25 @@ const people=[
           "embreewriting",
           "embreenancy",
           "embreewillindex",
+          "hendrywills"
+        ]
+      },
+      {
+        "title": "1820 — the actual Embree will and Nancy’s family",
+        "text": "Both consecutive filmed pages of Elihu Embree’s 1820 testament were located and examined. His instructions explicitly identify Nancy and her children, provide for legal emancipation after a Carriger estate claim was resolved, and discuss money, housing and education. This complicates the abolitionist narrative: Nancy and her children remained legally enslaved when he wrote the will. Their actual freedom and later lives require probate settlements and manumission records. This Nancy was a different person from Nancy Hendry. There is still no original record establishing that Elizabeth Worley Carriger Embree was Joseph A. Worley’s sister.",
+        "sources": [
+          "embreewill1820",
+          "embreewill1820end",
+          "embreenancy",
+          "embreeemancipator"
+        ]
+      },
+      {
+        "title": "What still needs to connect Elizabeth and Joseph",
+        "text": "The published Hendry probate transcription names Nancy’s daughters Elizabeth and Mary, while the DAR Bible index identifies Elizabeth Worley Carriger as Elihu Embree’s 1808 bride. Neither record as presently available proves that these Elizabeths are the same woman, and neither names Joseph as her brother. Carter County’s early marriage bonds (TSLA film 59) and original Carriger probate files are the next documentary targets. Joseph’s 1875 will proves his daughter Nannie, not his own birth family.",
+        "sources": [
+          "cartermarriageinventory",
+          "embreebible",
           "hendrywills"
         ]
       }
@@ -7966,6 +8044,20 @@ const journal=[
     "next": "Ask Library of Virginia Archives Reference Services (archdesk@lva.virginia.gov) to identify exhibit or page containing the original letter from Deborah to Benjamin Borden Jr., and the 1790 testimony, in 015-1834-041 or related Borden v. Bowyer / Peck v. Borden files. Request an image number or scan and publication terms. No archive inquiry has been sent.",
     "link": "https://old.lva.virginia.gov/chancery/case_detail.asp?CFN=015-1834-041",
     "label": "Official chancery case index"
+  },
+  {
+    "title": "Embree’s will located; the Elizabeth–Joseph bridge remains open",
+    "text": "Washington County will book 1, film images 83–84, contains Elihu Embree’s January 10, 1820 testament. Direct inspection confirms his plan to emancipate Nancy and her family once the Carriger claim was resolved. This confirms the documented history of the Embree household, but does not establish a sibling relationship between Elizabeth and Joseph or a direct connection to this family.",
+    "next": "Find Carter County marriage bonds (1790–1829, TSLA film 59), the earlier Carriger estate records, the actual Embree Bible transcription (DAR TN:S1:V71 p. 64) and original Frederick County Will Book 6 p. 469. Seek a signed record explicitly identifying Joseph’s parents or siblings; also follow Nancy and her children through subsequent emancipation and probate proceedings.",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-2TMQ-S9",
+    "label": "Open the first page of the will"
+  },
+  {
+    "title": "Patrick Vance’s Irish and Scottish family network",
+    "text": "Franklin’s 1735 printed pamphlet identifies Vance and J. Kilpatrick as brothers-in-law, and Irish Synod minutes document Vance’s response. The Dictionary of Irish Biography and Reformed Presbyterian Fasti identify his grandson William Stavely. His Scottish education and the Ray/Kells family trail are concrete geographical evidence but are not a Kirkpatrick ancestry record.",
+    "next": "Inspect the original James Vance will, Kent County Delaware, 1738 (Register of Wills H–I); compare Hannah Killpatrick and John to the church and deed records. Search Ray parish/ministerial records and surviving Glasgow matriculation registers for Patrick, not just people with similar surnames. No original Vance letter or Scottish birthplace for Hugh has been located.",
+    "link": "https://www.rpc.org/wp-content/uploads/2018/04/Fasti-RPCI-2018.pdf#page=27",
+    "label": "Read the Irish Presbyterian ministerial register"
   }
 ];
 const places=[
@@ -9326,6 +9418,19 @@ const themes=[
           "hendryquaker1770",
           "hopewell1746"
         ]
+      },
+      {
+        "title": "1735 · An Irish church dispute reaches Benjamin Franklin",
+        "text": "Franklin reports that Reverend Vance of northern Ireland sent a letter to his brother-in-law J. Kilpatrick in Pennsylvania. The Irish synod minutes and historical biography identify the controversy with Rev. Samuel Hemphill and the minister Patrick Vance of Ray. A later church history connects elder John Kirkpatrick to Vance, but the reported relationship of elder John to Hugh and descent to the modern family remain conditional. The original letter itself has not been located.",
+        "persons": [
+          "hughkirkpatrick"
+        ],
+        "sources": [
+          "franklin1735",
+          "vancesynod1735",
+          "hemphillireland",
+          "vancestavely"
+        ]
       }
     ]
   },
@@ -9743,3 +9848,858 @@ const themes=[
     ]
   }
 ];
+const noteworthy = [
+  {
+    "id": "kirby",
+    "person": "kirby",
+    "name": "Dr. Kirby Kingsley",
+    "tags": [
+      "Military service",
+      "Medicine & education",
+      "Work & enterprise"
+    ],
+    "title": "Dentistry and World War II Navy service",
+    "text": "Served as a Navy dental technician during World War II, studied dentistry at UMKC, and practiced in St. Joseph for 33 years.",
+    "sources": [
+      "kirby"
+    ],
+    "caution": ""
+  },
+  {
+    "id": "betty",
+    "person": "betty",
+    "name": "Betty Jean Blanton Kingsley",
+    "tags": [
+      "Community service",
+      "Religion & clergy",
+      "Arts & culture",
+      "Migration & settlement"
+    ],
+    "title": "A community leader and musician",
+    "text": "Led volunteer efforts in the dental auxiliary and school PTA, performed in the Moila Moppettes kitchen band, and participated in church and Women’s Aglow. Family remembers her Arizona years.",
+    "sources": [
+      "betty",
+      "oregon1950bertha"
+    ],
+    "caution": "The precise dates and reasons for the Arizona moves remain open."
+  },
+  {
+    "id": "warnie",
+    "person": "warnie",
+    "name": "Warnie Hager Blanton",
+    "tags": [
+      "Law & crime",
+      "Work & enterprise",
+      "Migration & settlement"
+    ],
+    "title": "Deputy sheriff, motel manager and manslaughter case",
+    "text": "A 1922 newspaper places him in county law enforcement during the dispute in which his father died. The 1950 census places him and Bertha at the Ken-Mar Auto Court in Oregon. A 1960 Ohio appellate decision upheld a manslaughter conviction of a same-name man with matching age, police background, Phoenix residence and family details.",
+    "sources": [
+      "blanton1922",
+      "oregon1950image",
+      "blanton1960",
+      "warnie1966notice"
+    ],
+    "caution": "Identification very strongly supported; later prison record not obtained. 1922 charges against Warnie were allegations, not proof of conviction."
+  },
+  {
+    "id": "bertha",
+    "person": "bertha",
+    "name": "Bertha M. Adkins Blanton",
+    "tags": [
+      "Work & enterprise",
+      "Migration & settlement"
+    ],
+    "title": "From Phoenix to an Oregon motel",
+    "text": "The 1950 federal census records her 1949 Phoenix residence and motel work in Redmond, Oregon, with her husband, both reporting extraordinarily long hours.",
+    "sources": [
+      "oregon1950bertha",
+      "oregon1950warnie",
+      "oregon1950image"
+    ],
+    "caution": "The census does not identify why they moved or establish property ownership."
+  },
+  {
+    "id": "william",
+    "person": "william",
+    "name": "William Benjamin Blanton",
+    "tags": [
+      "Law & crime",
+      "Family tragedy"
+    ],
+    "title": "The 1922 Carter County family tragedy",
+    "text": "Newspapers describe William’s death following a dispute involving his deputy-sheriff son Warnie; the man tried for his death was acquitted. A separate 1922 certificate records the death of William’s teenage son from typhoid fever.",
+    "sources": [
+      "blanton1922",
+      "blanton1922scan",
+      "williamjr1922"
+    ],
+    "caution": "Adult William’s original death certificate and subsequent case dispositions are not yet located."
+  },
+  {
+    "id": "john",
+    "person": "john",
+    "name": "John Martin Phipps",
+    "tags": [
+      "Union service",
+      "Civil War",
+      "Military service"
+    ],
+    "title": "Union veteran in the 45th Kentucky Mounted Infantry",
+    "text": "John’s VA index card and 1890 veterans schedule identify his service in Company D, 45th Kentucky Mounted Infantry. The full pension application may reveal more about his marriage and children.",
+    "sources": [
+      "johnva",
+      "john1890"
+    ],
+    "caution": ""
+  },
+  {
+    "id": "amanda",
+    "person": "amanda",
+    "name": "Amanda S. “Mandy” Jenkins",
+    "tags": [
+      "Indigenous history & family lore",
+      "Family records"
+    ],
+    "title": "“Flying Feather” — a family tradition under investigation",
+    "text": "Several generations remember the name Flying Feather. Kentucky census and vital records support Amanda Jenkins’s identity and family context, but the particular Cherokee Dawes entry previously suggested does not match her age.",
+    "sources": [
+      "amanda1860",
+      "amanda1880",
+      "maretta1915",
+      "dawes",
+      "guionmiller"
+    ],
+    "caution": "Indigenous ancestry and the nickname are not independently documented."
+  },
+  {
+    "id": "roswell",
+    "person": "roswell",
+    "name": "Roswell Erasmus Kingsley",
+    "tags": [
+      "Confederate service",
+      "Civil War",
+      "Military service",
+      "Letters & testimony",
+      "Work & enterprise"
+    ],
+    "title": "Confederate captain, husband and letter writer",
+    "text": "Roswell’s archived 1863 wartime correspondence and official records identify a Confederate captain. Court records also identify him as a minor heir of Chester; UT’s separate collection catalogs his courtship, travel and business correspondence.",
+    "sources": [
+      "war",
+      "pension",
+      "ut1",
+      "ut2",
+      "chesterheirs"
+    ],
+    "caution": ""
+  },
+  {
+    "id": "nannie",
+    "person": "nannie",
+    "name": "Nancy Josephine “Nannie” Worley",
+    "tags": [
+      "Civil War",
+      "Letters & testimony",
+      "Family records",
+      "Religion & clergy"
+    ],
+    "title": "The widow who preserved the letters",
+    "text": "Her own correspondence describes family responsibilities and church activities. In 1914 she used Roswell’s wartime letters as evidence for a Confederate widow’s pension, preserving them for future generations.",
+    "sources": [
+      "ut3",
+      "pension",
+      "nannieletter"
+    ],
+    "caution": ""
+  },
+  {
+    "id": "worley",
+    "person": "worley",
+    "name": "Worley Roswell Kingsley",
+    "tags": [
+      "Work & enterprise",
+      "Family records"
+    ],
+    "title": "Merchant and the crucial family certificate",
+    "text": "The retired Missouri merchant’s death certificate establishes his parents, Roswell Kingsley and Nannie Worley, providing the bridge back to the Confederate correspondence.",
+    "sources": [
+      "worley"
+    ],
+    "caution": ""
+  },
+  {
+    "id": "chester",
+    "person": "chester",
+    "name": "Chester B. Kingsley",
+    "tags": [
+      "Work & enterprise",
+      "Migration & settlement",
+      "Family records"
+    ],
+    "title": "Cabinetmaking, migration and three orphaned children",
+    "text": "South Carolina history remembers the Northeastern cabinetmaker at the fork of Hencoop and Cherokee creeks. His estate’s original property conveyances and guardian receipts name Erasmus and his siblings as heirs.",
+    "sources": [
+      "chesterhistory",
+      "chesterheirs",
+      "chesterpayments"
+    ],
+    "caution": "The link from Chester to Wareham remains strongly supported by two histories, not yet proven by a contemporary record."
+  },
+  {
+    "id": "wareham",
+    "person": "wareham",
+    "name": "Wareham Kingsley",
+    "tags": [
+      "Revolutionary patriot",
+      "Military service",
+      "Letters & testimony"
+    ],
+    "title": "Revolutionary service and sworn pension testimony",
+    "text": "He described serving as his father Nathan’s attendant during the Revolution, later serving in the War of 1812 and suffering a hand and wrist injury. His 1835 declaration and witnesses name his father. His pension was denied and a later relief bill proposed.",
+    "sources": [
+      "warehampension",
+      "warehamwitness",
+      "warehamreview",
+      "warehambil"
+    ],
+    "caution": "The Chester-to-Wareham descent link remains unresolved. Revolutionary attendant service did not qualify for the pension."
+  },
+  {
+    "id": "nathan",
+    "person": "nathan",
+    "name": "Nathan Kingsley",
+    "tags": [
+      "Revolutionary patriot",
+      "Military service",
+      "Civic leadership",
+      "Migration & settlement",
+      "Indigenous history & family lore"
+    ],
+    "title": "Revolutionary lieutenant, captive and county judge",
+    "text": "A military lieutenant in the Revolution, Nathan experienced wartime captivity and family displacement. He returned to Wyalusing and was appointed one of Luzerne County’s early judges in 1787.",
+    "sources": [
+      "nathanhistory",
+      "nathanbench",
+      "warehampension",
+      "darnathan70498"
+    ],
+    "caution": "A strong historical patriot candidate; this family’s line still depends on the Chester-to-Wareham connection."
+  },
+  {
+    "id": "roccelana",
+    "person": "roccelana",
+    "name": "Roccelana Wareham Kingsley",
+    "tags": [
+      "Family tragedy",
+      "Migration & settlement",
+      "Indigenous history & family lore"
+    ],
+    "title": "Displaced by the Revolutionary War",
+    "text": "County histories describe the separation and losses of Nathan’s family and Roccelana’s eventual return to Wyalusing.",
+    "sources": [
+      "bradford",
+      "nathanhistory"
+    ],
+    "caution": "Older family and descent links remain conditional."
+  },
+  {
+    "id": "aaron",
+    "person": "aaron",
+    "name": "Major Aaron Broyles",
+    "tags": [
+      "Slavery & emancipation",
+      "Land & property",
+      "Work & enterprise"
+    ],
+    "title": "Plantation wealth and the 1845 sale of enslaved people",
+    "text": "Probate records document the appraisal and sale of people, including Sam, Ezekiel, Polly, Emeline, Martha and many others. The 1846 plats identify the 493-acre Home Place and other tracts. The working count is 34 enslaved people.",
+    "sources": [
+      "broylesapp",
+      "broyles87",
+      "broyles89",
+      "broyles90",
+      "broyleshomeplat"
+    ],
+    "caution": "The estate’s documented enslavement is distinct from the remaining family-link evidence; no exact modern footprint is established."
+  },
+  {
+    "id": "cain",
+    "person": "cain",
+    "name": "Major Cain Broyles",
+    "tags": [
+      "Slavery & emancipation",
+      "Land & property",
+      "Family records"
+    ],
+    "title": "Purchased Sam, his wife and their child",
+    "text": "Aaron’s original 1845 sale bill records Cain buying Sam and his family for $500. A transcribed 1850 slave schedule lists six people under Cain in Tennessee. The 1850 household also includes young Erasmus Kingsley.",
+    "sources": [
+      "broyles90",
+      "cainslave",
+      "broylespartition"
+    ],
+    "caution": "The fate of Sam’s family is unknown. Cain’s link to Roswell through Emeline is still provisional."
+  },
+  {
+    "id": "johnnash",
+    "person": "johnnash",
+    "name": "John Nash",
+    "tags": [
+      "Slavery & emancipation",
+      "Revolutionary patriot",
+      "Family records"
+    ],
+    "title": "A possible patriot whose estate enslaved four people",
+    "text": "The 1795 inventory identifies Edmond, Palliss (reading uncertain), Carroline and Hannah. His 1794 will names daughter Lusinda. Compiled military and lineage histories suggest Revolutionary service.",
+    "sources": [
+      "nashinventory1795",
+      "nashwill1794",
+      "nashmetts"
+    ],
+    "caution": "Slaveholding is documented; precise Revolutionary service and descent need separate verification."
+  },
+  {
+    "id": "reubenlong",
+    "person": "reubenlong",
+    "name": "Reuben Long",
+    "tags": [
+      "Revolutionary patriot",
+      "Slavery & emancipation",
+      "Land & property"
+    ],
+    "title": "Patriot candidate and reported slaveholding",
+    "text": "Published family history attributes material support during the Revolution and a 1783 tax listing of sixteen enslaved people to Reuben. A will abstract names a daughter Polly, wife of John Nash.",
+    "sources": [
+      "longhistory",
+      "longwillabstract",
+      "nashmetts"
+    ],
+    "caution": "Original probate and tax list remain to be examined; the patriotic identification and family connection are provisional."
+  },
+  {
+    "id": "johannes",
+    "person": "johannes",
+    "name": "Johannes Broyle (Breyel)",
+    "tags": [
+      "Migration & settlement",
+      "Religion & clergy",
+      "Work & enterprise"
+    ],
+    "title": "Weaver who emigrated from Württemberg in 1717",
+    "text": "The reproduced 1679 Dußlingen baptism, 1703 Ötisheim marriage and 1705 baptisms of twins link the German household. Germanna research documents immigration to Virginia and Lutheran community origins.",
+    "sources": [
+      "germanBaptism1679",
+      "germanMarriage1703",
+      "germanTwins1705",
+      "germannahistory",
+      "hebronlutheran"
+    ],
+    "caution": "German records identify the historical family; earlier links in the American descent still need confirmation."
+  },
+  {
+    "id": "conrad",
+    "person": "conrad",
+    "name": "Conrad Breyel",
+    "tags": [
+      "Work & enterprise",
+      "Family tragedy",
+      "Family records"
+    ],
+    "title": "A farmer’s death recorded in a German parish",
+    "text": "The reproduced 1703 Dußlingen burial record describes a fatal farming-era accident involving a fall from a crabapple tree and a broken back. It also identifies Conrad as a citizen and farmer.",
+    "sources": [
+      "germanBurial1703",
+      "germanBaptism1679"
+    ],
+    "caution": "Older descent remains provisional."
+  },
+  {
+    "id": "hansjacobruop",
+    "person": "hansjacobruop",
+    "name": "Hans Jacob Ruop",
+    "tags": [
+      "Work & enterprise",
+      "Family records"
+    ],
+    "title": "Citizen and gravedigger in Ötisheim",
+    "text": "The 1703 parish marriage record describes the deceased father of Ursula as Jacob Ruop, citizen and local gravedigger.",
+    "sources": [
+      "germanMarriage1703",
+      "germannanote70"
+    ],
+    "caution": "Older descent remains provisional."
+  },
+  {
+    "id": "johnbillington",
+    "person": "johnbillington",
+    "name": "John Billington",
+    "tags": [
+      "Mayflower",
+      "Law & crime",
+      "Migration & settlement"
+    ],
+    "title": "Mayflower Compact signer convicted of murder",
+    "text": "He arrived with his wife and sons in 1620. In 1630 he was convicted of murdering fellow colonist John Newcomen and executed at Plymouth.",
+    "sources": [
+      "billington",
+      "billingtonamerican",
+      "billingtonrecords"
+    ],
+    "caution": "Mayflower ancestry is a strong proposed path through Chester and Wareham, not a certified lineage."
+  },
+  {
+    "id": "elinor",
+    "person": "elinor",
+    "name": "Elinor (Ellen) Billington",
+    "tags": [
+      "Mayflower",
+      "Family tragedy",
+      "Migration & settlement"
+    ],
+    "title": "Mayflower passenger who remained after her husband’s execution",
+    "text": "Elinor crossed the Atlantic in 1620 with her family, and later remarried Gregory Armstrong. A Plymouth deed documents her in 1642/43.",
+    "sources": [
+      "billington",
+      "billingtonamerican",
+      "billingtonrecords"
+    ],
+    "caution": "Her maiden name is unknown; descent is conditional."
+  },
+  {
+    "id": "francis",
+    "person": "francis",
+    "name": "Francis Billington",
+    "tags": [
+      "Mayflower",
+      "Family records",
+      "Migration & settlement"
+    ],
+    "title": "Mayflower child and a surviving English record",
+    "text": "He came to Plymouth with his parents in 1620, and a 1650 English manor survey independently identifies him as John Billington’s son. He married Christian Penn Eaton in 1634.",
+    "sources": [
+      "billington",
+      "billingtonrecords"
+    ],
+    "caution": "The family’s proposed descent remains conditional on Chester and Wareham."
+  },
+  {
+    "id": "stephenhopkins",
+    "person": "stephenhopkins",
+    "name": "Stephen Hopkins",
+    "tags": [
+      "Mayflower",
+      "Migration & settlement",
+      "Indigenous history & family lore",
+      "Law & crime"
+    ],
+    "title": "Jamestown survivor, Mayflower passenger and interpreter",
+    "text": "Survived the 1609 Sea Venture wreck in Bermuda and a death sentence for mutiny, then traveled to Plymouth aboard the Mayflower. His experience in Virginia helped him participate in early Plymouth relations with Indigenous peoples.",
+    "sources": [
+      "hopkins",
+      "folgerhopkins",
+      "hopkinsindigenous",
+      "hopkinsengarchives"
+    ],
+    "caution": "Strong proposed ancestry through Nathan Kingsley, not yet certified."
+  },
+  {
+    "id": "constancehopkins",
+    "person": "constancehopkins",
+    "name": "Constance Hopkins Snow",
+    "tags": [
+      "Mayflower",
+      "Migration & settlement",
+      "Family records"
+    ],
+    "title": "A teenage passenger aboard the Mayflower",
+    "text": "About fourteen during the 1620 crossing, she later married Nicholas Snow and settled at Eastham. Her son Mark leads into the proposed Hopkins line.",
+    "sources": [
+      "hopkins",
+      "hopkins3",
+      "mayflowerpatriots"
+    ],
+    "caution": "Proposed descent, not a certified lineage."
+  },
+  {
+    "id": "thomasprence",
+    "person": "thomasprence",
+    "name": "Governor Thomas Prence",
+    "tags": [
+      "Religion & clergy",
+      "Civic leadership",
+      "Indigenous history & family lore",
+      "Letters & testimony"
+    ],
+    "title": "Governor, religious restrictions and Indigenous diplomacy",
+    "text": "In Plymouth’s court records Prence presided over restrictions on Quakers and Baptist gatherings. The archive preserves colonial correspondence, including a 1671 diplomatic letter from Sakonnet leader Awashonks and a 1632 letter co-signed with Governor Bradford.",
+    "sources": [
+      "prencequakers",
+      "baptist1667",
+      "awashonks1671",
+      "prence1632"
+    ],
+    "caution": "The older Mayflower-era descent remains conditional."
+  },
+  {
+    "id": "williamcollier",
+    "person": "williamcollier",
+    "name": "William Collier",
+    "tags": [
+      "Civic leadership",
+      "Religion & clergy",
+      "Work & enterprise"
+    ],
+    "title": "Merchant, magistrate and anti-Quaker proceedings",
+    "text": "A Plymouth investor and colonial magistrate, Collier sat on court proceedings involving punishments and restrictions on Quakers.",
+    "sources": [
+      "colliermerchant",
+      "collier1658",
+      "collier1658dec"
+    ],
+    "caution": "Older descent remains conditional."
+  },
+  {
+    "id": "johnkimmigrant",
+    "person": "johnkimmigrant",
+    "name": "John Kingsley (immigrant)",
+    "tags": [
+      "Religion & clergy",
+      "Letters & testimony",
+      "Migration & settlement",
+      "Indigenous history & family lore"
+    ],
+    "title": "A 1636 church covenant and a 1676 appeal for relief",
+    "text": "He signed the Dorchester church covenant and later wrote about hunger and suffering during the colonial war; his letter also reflects contemporary colonial attitudes. His 1677 will names Eldad.",
+    "sources": [
+      "dorchester1636",
+      "johnletter1676",
+      "johnwill1677"
+    ],
+    "caution": "Older descent remains conditional."
+  },
+  {
+    "id": "eldad",
+    "person": "eldad",
+    "name": "Eldad Kingsley",
+    "tags": [
+      "Religion & clergy",
+      "Community service",
+      "Family records"
+    ],
+    "title": "Baptist founding member under colonial religious restrictions",
+    "text": "Helped organize the Baptist church at Rehoboth in 1663. In 1667 Prence’s court ordered the group to stop meeting there; the congregation continued at Swansea.",
+    "sources": [
+      "swanseabaptist",
+      "baptist1667",
+      "eldadwill1679"
+    ],
+    "caution": "The order does not say Eldad was personally fined; the older descent remains conditional."
+  },
+  {
+    "id": "rogermowry",
+    "person": "rogermowry",
+    "name": "Roger Mowry",
+    "tags": [
+      "Work & enterprise",
+      "Migration & settlement",
+      "Religion & clergy"
+    ],
+    "title": "A Salem settler and Providence tavern keeper",
+    "text": "Records place Roger and his family in early Salem and later Providence. His land west of Salem was recalled in a 1700 deposition.",
+    "sources": [
+      "mowry1900",
+      "mowrytavern",
+      "mowrymigration"
+    ],
+    "caution": "He died before the Salem witch trials; there is no documented participation. The proposed descent remains conditional."
+  },
+  {
+    "id": "josephworley",
+    "person": "josephworley",
+    "name": "Joseph A. Worley",
+    "tags": [
+      "Land & property",
+      "Family records"
+    ],
+    "title": "The signed will that establishes Nannie’s father",
+    "text": "Joseph’s 1875 will names Nannie by her married name, Nannie J. Kingsley, and appoints Roswell as one executor.",
+    "sources": [
+      "josephworleywill",
+      "josephworleycodicil",
+      "nanniedeath1916"
+    ],
+    "caution": "His own parents and the possible sister Elizabeth are still unproved."
+  },
+  {
+    "id": "janekirkpatrick",
+    "person": "janekirkpatrick",
+    "name": "Jane Kirkpatrick Brown Worley",
+    "tags": [
+      "Family records",
+      "Land & property"
+    ],
+    "title": "Two marriages and an identified daughter",
+    "text": "The 1823 and 1834 marriage abstracts explain Jane’s surname Brown. The 1850 census and 1916 death certificate identify her in Nannie’s family. An 1841 deed abstract names her as Jacob Kirkpatrick’s daughter.",
+    "sources": [
+      "janebrown1823",
+      "worleybrown1834",
+      "nanniedeath1916",
+      "jacobdeedabstract"
+    ],
+    "caution": "The original 1841 deed still needs inspection."
+  },
+  {
+    "id": "hughkirkpatrick",
+    "person": "hughkirkpatrick",
+    "name": "Hugh Kirkpatrick",
+    "tags": [
+      "Work & enterprise",
+      "Land & property",
+      "Religion & clergy"
+    ],
+    "title": "Tavern application and 1765 land conveyance",
+    "text": "The Chester County Archives index independently records a 1732 tavern application. Deed research identifies a 205-acre conveyance to son John in 1765 and a 1766 will.",
+    "sources": [
+      "kirkpatrictavern1732",
+      "kirkdeed1765",
+      "kirkwill1768"
+    ],
+    "caution": "Hugh’s birthplace and earlier ancestry are unknown; descent to Jane remains proposed."
+  },
+  {
+    "id": "franklin-vance",
+    "person": "hughkirkpatrick",
+    "name": "John Kilpatrick and Rev. Patrick Vance",
+    "tags": [
+      "Letters & testimony",
+      "Religion & clergy",
+      "Migration & settlement"
+    ],
+    "title": "A 1735 religious dispute printed by Benjamin Franklin",
+    "text": "Franklin’s pamphlet refers to the Irish Presbyterian minister Vance’s letter to J. Kilpatrick in Pennsylvania, his brother-in-law. Irish Synod records reveal the dispute over Samuel Hemphill’s theology. The Vance family also had documented Irish and Scottish Presbyterian connections.",
+    "sources": [
+      "franklin1735",
+      "vancesynod1735",
+      "kirkjohncollateral",
+      "hemphillireland",
+      "vancefasti"
+    ],
+    "caution": "Elder John’s identification as Hugh’s brother and thus any family connection are unproved. The original letter has not been located."
+  },
+  {
+    "id": "johnkirkpatrick",
+    "person": "johnkirkpatrick",
+    "name": "John Kirkpatrick (often called John Hugh)",
+    "tags": [
+      "Land & property",
+      "Migration & settlement"
+    ],
+    "title": "Early land deeds from Pennsylvania to Tennessee",
+    "text": "Research correlates 1765 and 1769 deeds and a 1797 Bent Creek conveyance to Jacob, James and Wilkins. An 1887 biography claims Scottish immigration, but the deed-based study disputes the claim.",
+    "sources": [
+      "johnkirkdeeds",
+      "hughkirkproof",
+      "kirkpatrickgood"
+    ],
+    "caution": "Still a research lead; do not assign an unverified Scottish birthplace or Revolutionary service."
+  },
+  {
+    "id": "revjohnwhite",
+    "person": "revjohnwhite",
+    "name": "Rev. John White",
+    "tags": [
+      "Religion & clergy"
+    ],
+    "title": "A Baptist minister in the Kirkpatrick family tradition",
+    "text": "An 1887 account identifies Isabella’s father as a Baptist minister named John White.",
+    "sources": [
+      "kirkpatrickgood"
+    ],
+    "caution": "His exact identity and connection have not been established; multiple people had the same name."
+  },
+  {
+    "id": "nancyhendry",
+    "person": "nancyhendry",
+    "name": "Nancy (Ann) Hendry Worley",
+    "tags": [
+      "Family records",
+      "Land & property"
+    ],
+    "title": "A Virginia inheritance followed Nancy to Tennessee",
+    "text": "Will abstracts identify Nancy and her daughters Elizabeth and Mary. A 1799 power-of-attorney abstract locates Nancy in Carter County and concerns inherited land.",
+    "sources": [
+      "hendrywills",
+      "carterdeeds"
+    ],
+    "caution": "The link between Nancy and Joseph A. Worley is unproven."
+  },
+  {
+    "id": "miny1799",
+    "person": "johnjosephworley",
+    "name": "Miny and Mary Worley",
+    "tags": [
+      "Slavery & emancipation",
+      "Law & crime",
+      "Family records"
+    ],
+    "title": "Miny’s sale in Carter County, 1799",
+    "text": "A recorded transaction sells Miny, a girl, for $133.33 to Mary Worley, witnessed by Mary Humphreys and Abraham Henry. Their names resemble the proposed Hendry family network.",
+    "sources": [
+      "miny1799transcript",
+      "miny1799book",
+      "hendrywills"
+    ],
+    "caution": "The purchaser’s identity, the witnesses’ relationships and any connection to John or Joseph remain unproven. No slave ownership is attributed to John by this sale."
+  },
+  {
+    "id": "embree",
+    "person": "nancyhendry",
+    "name": "Elizabeth Worley Carriger Embree and Elihu Embree",
+    "tags": [
+      "Slavery & emancipation",
+      "Letters & testimony",
+      "Work & enterprise",
+      "Religion & clergy"
+    ],
+    "title": "Antislavery publishing and the enslaved people in Embree’s will",
+    "text": "Elizabeth Worley married abolitionist and ironmaster Elihu Embree in 1808. His 1820 newspaper campaigned against slavery, yet the two filmed pages of his will show he still held Nancy and her children legally enslaved and directed legal emancipation and support.",
+    "sources": [
+      "embreeanb",
+      "embreeemancipator",
+      "embreewill1820",
+      "embreewill1820end",
+      "embreenancy"
+    ],
+    "caution": "Possible collateral family only: whether Elizabeth was Nancy Hendry’s daughter and Joseph’s sister is unproved. Actual manumission and later lives are not yet established. The enslaved Nancy was not Nancy Hendry."
+  },
+  {
+    "id": "francisworley",
+    "person": "francisworley",
+    "name": "Francis Worley Jr.",
+    "tags": [
+      "Law & crime",
+      "Land & property",
+      "Civic leadership"
+    ],
+    "title": "Pennsylvania–Maryland border disputes",
+    "text": "Accounts name Francis in the disputes over competing colonial land claims in the 1730s, including a protest and contemporary warrant.",
+    "sources": [
+      "worleyprotest1736",
+      "worleywarrant1736",
+      "cresapwar"
+    ],
+    "caution": "Identity, family descent and original probate remain to be verified."
+  },
+  {
+    "id": "georgehendry",
+    "person": "georgehendry",
+    "name": "George Hendry",
+    "tags": [
+      "Law & crime",
+      "Land & property",
+      "Family records"
+    ],
+    "title": "A disputed deed and confinement in Winchester",
+    "text": "George’s published 1782 probate transcription recounts a contested property transaction and imprisonment; it names wife Deborah and daughter Nancy.",
+    "sources": [
+      "hendrywills",
+      "hendrydeed1798"
+    ],
+    "caution": "Kinship through Joseph is conditional; original probate needs review."
+  },
+  {
+    "id": "deborahborden",
+    "person": "deborahborden",
+    "name": "Deborah Borden Hendry",
+    "tags": [
+      "Letters & testimony",
+      "Religion & clergy",
+      "Family records",
+      "Land & property"
+    ],
+    "title": "A 1750 letter seeking justice over her inheritance",
+    "text": "An 1899 publication preserves a passage from Deborah’s 1750 letter urging her brother to settle the estate. Later probate discusses the family conflict, burial ground and bequests. A county history records a 1746 religious-dissent charge.",
+    "sources": [
+      "bordenletter1750",
+      "hendrywills",
+      "bordenreligion",
+      "bordencasefinding"
+    ],
+    "caution": "The original letter and religious court record are not yet located. Descent through Joseph is unproved."
+  },
+  {
+    "id": "benborden1675",
+    "person": "benborden1675",
+    "name": "Benjamin Borden (Virginia land speculator)",
+    "tags": [
+      "Land & property",
+      "Indigenous history & family lore",
+      "Civic leadership",
+      "Work & enterprise"
+    ],
+    "title": "An enormous Virginia land grant and a generations-long dispute",
+    "text": "A scholarly history documents the 92,100-acre Virginia patent and the recruitment of settlers as Indigenous peoples were displaced. Estate litigation lasted for generations.",
+    "sources": [
+      "bordenhistorian",
+      "bordenland",
+      "bordenappeal1829",
+      "bordencasefinding"
+    ],
+    "caution": "Do not attribute slaveholding from his son’s estate or from case indexes alone. The family path through Joseph is provisional."
+  },
+  {
+    "id": "zeruiahwinter",
+    "person": "zeruiahwinter",
+    "name": "Zeruiah Winter Borden",
+    "tags": [
+      "Religion & clergy",
+      "Law & crime",
+      "Family tragedy"
+    ],
+    "title": "Religious dissent and a reported smallpox death",
+    "text": "A published church history reports a 1746 grand-jury presentment for remarks opposing baptism against Zeruiah and two daughters. An 1899 family history reports her death during the 1753 smallpox epidemic.",
+    "sources": [
+      "bordenreligion",
+      "hopewell1746",
+      "bordenmortonslavery"
+    ],
+    "caution": "Original court record and death evidence remain unverified; descent through Joseph is conditional."
+  },
+  {
+    "id": "richardborden",
+    "person": "richardborden",
+    "name": "Richard Borden",
+    "tags": [
+      "Civic leadership",
+      "Migration & settlement",
+      "Land & property"
+    ],
+    "title": "English yeoman’s son and Rhode Island settler",
+    "text": "The published pedigree cites Headcorn parish and marriage entries, colonial surveying and public offices in Rhode Island.",
+    "sources": [
+      "bordenpedigree"
+    ],
+    "caution": "The early descent is a research lead, and the original English entries still need review."
+  }
+];
+const noteworthyAliases = {
+  "Slavery & emancipation": "slavery enslaved slaves slaveholding slaveholder abolition abolitionist emancipation plantation manumission",
+  "Religion & clergy": "pastor minister church priest preacher faith religious persecution baptism quaker baptist presbyterian lutheran",
+  "Law & crime": "crime criminal murder killing court conviction lawsuit trial imprisonment",
+  "Revolutionary patriot": "patriot dar sar revolution american revolutionary militia",
+  "Union service": "union federal army civil war",
+  "Confederate service": "confederacy confederate csa civil war",
+  "Indigenous history & family lore": "native american cherokee indian indigenous flying feather oral history settlement",
+  "Medicine & education": "dentist doctor medical school university teacher",
+  "Family tragedy": "death loss grief epidemic tragedy",
+  "Letters & testimony": "letter letters correspondence journal affidavit petition manuscript testimony",
+  "Migration & settlement": "immigration migration travel emigrant settlement",
+  "Work & enterprise": "occupation trade profession employment business farmer",
+  "Community service": "volunteering civic community service",
+  "Land & property": "land deed plantation acreage farm estate",
+  "Family records": "will probate genealogy inheritance marriage birth certificate",
+  "Military service": "veteran military war soldier captain",
+  "Civic leadership": "judge leader governor public office magistrate government",
+  "Arts & culture": "music band art culture"
+};
