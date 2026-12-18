@@ -1162,6 +1162,34 @@ const sources={
   "url": "https://greenpickup.us/getperson.php?personID=I254&tree=Pickel_Bartlett",
   "description": "Lists Frances Emeline as a daughter and reconstructs Cain’s early census household. The 1860 census places Cain in Varnells Station, Whitfield County, Georgia, suggesting Georgia probate records as an additional avenue.",
   "person": "cain"
+ },
+ "dusslingenarchion": {
+  "title": "Dußlingen parish register — mixed volume 1608–1748",
+  "type": "Original register catalog (images require access)",
+  "url": "https://www.archion.de/en/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-wuerttemberg/dekanat-tuebingen/dusslingen/104277",
+  "description": "Official Protestant church archive catalog. Volume 1 contains marriages 1639–1748, baptisms 1638–1712 plus earlier retrospective entries 1608–1655, and burials 1638–1748. Covers the reported Martin/Anna marriage, Conrad birth and death, Johannes baptism, and the 1703 marriage notice. Images have not been viewed independently; Archion requires access. Specialist genealogy cites FamilySearch film 1457448.",
+  "person": "martin"
+ },
+ "otisheimarchion": {
+  "title": "Ötisheim parish register — mixed volume 1691–1733",
+  "type": "Original register catalog (images require access)",
+  "url": "https://www.archion.de/en/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-wuerttemberg/dekanat-muehlacker/oetisheim/85857",
+  "description": "Official church archive catalog identifies volume 1, covering the reported 1703 marriage and child baptisms 1705–1716. Specialist genealogy cites FamilySearch film 1184989. The images have not yet been independently read.",
+  "person": "johannes"
+ },
+ "germannanote70": {
+  "title": "Historic Germanna — research on the Breyel family in two German villages",
+  "type": "Specialist research summary of German parish records",
+  "url": "https://germanna.org/wp-content/uploads/history/note0070.html",
+  "description": "Summarizes Stephen H. Broyles’s 1991 study: reported baptism of Johannes 1 May 1679, marriage to Ursula Ruop 6 Nov 1703 also noted in Dußlingen, twin baptism of Hans Jacob and Conrad 26 Mar 1705, and last documented German baptism (Maria Elisabetha, 5 Jul 1716). The cross-parish marriage notice provides key identity evidence.",
+  "person": "johannes"
+ },
+ "germannahistory": {
+  "title": "Historic Germanna — history of the German colonies in Virginia",
+  "type": "Historical institution",
+  "url": "https://germanna.org/about/history/",
+  "description": "Provides historical context for the two Germanna colonies, including the 1717 migration from southwestern Germany. Arrival date and voyage particulars are not fully settled.",
+  "person": "johannes"
  }
 };
 const certificateImages={
@@ -2797,7 +2825,7 @@ const people=[
   "dates": "1705–1763",
   "branch": "k",
   "status": "Research lead",
-  "bio": "Born in Ötisheim in present-day Germany. Reportedly emigrated as a child in 1717. His Virginia will lists his sons including Adam.",
+  "bio": "Born in Ötisheim in present-day Germany. Reportedly emigrated as a child in 1717. His Virginia will lists his sons including Adam. German church-record research identifies Jacob as one of twins baptized 26 March 1705 in Ötisheim. The 1691–1733 register is now located; independent image verification remains outstanding.",
   "facts": [
    [
     "Evidence",
@@ -2805,7 +2833,9 @@ const people=[
    ]
   ],
   "sources": [
-   "jacob"
+   "jacob",
+   "otisheimarchion",
+   "germannanote70"
   ],
   "spouse": "catharina",
   "parents": [
@@ -2848,7 +2878,7 @@ const people=[
   "dates": "1679–1733",
   "branch": "k",
   "status": "Research lead",
-  "bio": "A weaver from Württemberg who emigrated to Virginia in 1717 with his family. The specialist compilation cites German parish registers and Virginia importation and probate records.",
+  "bio": "A weaver from Württemberg who emigrated to Virginia in 1717 with his family. The specialist compilation cites German parish registers and Virginia importation and probate records. Specialist research identifies his baptism on 1 May 1679 and marriage to Ursula Ruop in Ötisheim on 6 November 1703, independently noted in Dußlingen’s marriage register. The last identified child baptism before departure is Maria Elisabetha in July 1716. These parish entries are reported, not independently inspected.",
   "facts": [
    [
     "Evidence",
@@ -2857,7 +2887,11 @@ const people=[
   ],
   "sources": [
    "johannes",
-   "germanna"
+   "germanna",
+   "dusslingenarchion",
+   "otisheimarchion",
+   "germannanote70",
+   "germannahistory"
   ],
   "spouse": "ursula",
   "parents": [
@@ -2887,7 +2921,7 @@ const people=[
   "dates": "c. 1680–c. 1744",
   "branch": "k",
   "status": "Research lead",
-  "bio": "Married Johannes in Ötisheim in 1703; traveled with the family to Virginia in 1717.",
+  "bio": "Married Johannes in Ötisheim in 1703; traveled with the family to Virginia in 1717. Research identifies Ursula as daughter of Hans Jacob Ruop, a gravedigger, and places her marriage in Ötisheim in 1703, with a separate notice in Dußlingen. The original volumes are located.",
   "facts": [
    [
     "Evidence",
@@ -2895,7 +2929,10 @@ const people=[
    ]
   ],
   "sources": [
-   "johannes"
+   "johannes",
+   "otisheimarchion",
+   "dusslingenarchion",
+   "germannanote70"
   ],
   "spouse": "johannes",
   "places": [
@@ -2909,7 +2946,7 @@ const people=[
   "dates": "1652–1703",
   "branch": "k",
   "status": "Research lead",
-  "bio": "A Dußlingen farmer. The specialist genealogy transcribes his death register and identifies him as the father of Johannes.",
+  "bio": "A Dußlingen farmer. The specialist genealogy transcribes his death register and identifies him as the father of Johannes. A transcribed 1703 burial entry describes a fall involving a crabapple tree, a broken back and five days of survival. The precise nature of the fall depends on interpretation of the German wording.",
   "facts": [
    [
     "Evidence",
@@ -2917,7 +2954,9 @@ const people=[
    ]
   ],
   "sources": [
-   "conrad"
+   "conrad",
+   "dusslingenarchion",
+   "germannanote70"
   ],
   "spouse": "margaretha",
   "parents": [
@@ -2956,7 +2995,7 @@ const people=[
   "dates": "1622–1691",
   "branch": "k",
   "status": "Research lead",
-  "bio": "A miller in Dußlingen, Württemberg, whose marriage and death are reported in parish records. The earliest proposed ancestral connection is his father Hans.",
+  "bio": "A miller in Dußlingen, Württemberg, whose marriage and death are reported in parish records. The earliest proposed ancestral connection is his father Hans. His reported death register calls him the upstream miller. The parish book is now identified by archive volume and film number; the original handwriting still needs checking.",
   "facts": [
    [
     "Evidence",
@@ -2965,7 +3004,8 @@ const people=[
   ],
   "sources": [
    "martin",
-   "hans"
+   "hans",
+   "dusslingenarchion"
   ],
   "spouse": "annadurr",
   "parents": [
@@ -3003,7 +3043,7 @@ const people=[
   "dates": "Died c. 1635",
   "branch": "k",
   "status": "Research lead",
-  "bio": "The oldest identified member of this proposed line. His children’s marriage records reportedly name him. His own birth date and the identity of Martin’s mother are not established.",
+  "bio": "The oldest identified member of this proposed line. His children’s marriage records reportedly name him. His own birth date and the identity of Martin’s mother are not established. The earliest Dußlingen volume includes retrospective baptism entries; the marriage entries of his children are an avenue for confirmation.",
   "facts": [
    [
     "Evidence",
@@ -3011,7 +3051,8 @@ const people=[
    ]
   ],
   "sources": [
-   "hans"
+   "hans",
+   "dusslingenarchion"
   ],
   "places": [
    "dusslingen"
@@ -4770,6 +4811,13 @@ const journal=[
   "next": "Seek Cain and Lucinda estate records in Whitfield/Murray County, Georgia, Greene County, Tennessee and Anderson County, South Carolina; locate Reuben Long’s will and John Nash’s military record and land grants. Investigate what happened to the people named in the Nash estate inventory.",
   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-T41Z?view=fullText&searchForm=advanced&lang=en",
   "label": "Original signed John Nash will"
+ },
+ {
+  "title": "German parish books — original volumes located",
+  "text": "Two digitized Protestant church volumes cover the reported Breyel events: Dußlingen mixed register 1608–1748 (volume 1, FamilySearch film 1457448) and Ötisheim mixed register 1691–1733 (volume 1, film 1184989). Historic Germanna’s summary of Stephen Broyles’s 1991 work reports a notice in both parishes of Johannes and Ursula’s 1703 marriage, linking the two villages. It also reports Hans Jacob’s twin baptism on 26 March 1705. The original images have not been independently inspected; no purchase made. The Emeline–Cain connection remains unproved.",
+  "next": "Locate accessible copies of both films or obtain Archion access; check baptism, marriage and burial pages, record precise folios and translate the German handwriting.",
+  "link": "https://www.archion.de/en/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-wuerttemberg/dekanat-tuebingen/dusslingen/104277",
+  "label": "Dußlingen archival register catalog"
  }
 ];
 const places=[
