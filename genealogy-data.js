@@ -558,7 +558,7 @@ const sources={
     "title": "Amanda Jane Worley — family-tree profile",
     "type": "Contributed genealogy",
     "url": "https://ancestors.familysearch.org/en/K1DK-CXK/amanda-jane-worley-1830-1889",
-    "description": "A contributed tree for Amanda Jane Worley Donaldson, now confirmed as Nannie’s sister through Joseph’s original will, names Joseph Worley and Jane Kirkpatrick. Jane’s identity and maternity of Nannie are still unproved; the marriage abstract names Jane Brown.",
+    "description": "Amanda’s contributed profile names Joseph and Jane Kirkpatrick; her sister Nannie’s 1916 death record now independently confirms those same parents for Nannie.",
     "person": "nannie"
   },
   "sabin1882": {
@@ -1622,7 +1622,7 @@ const sources={
     "title": "Joseph Worley and Jane Brown — Jefferson County marriage abstract",
     "type": "Tennessee Genealogical Society, Ansearchin’ News vol. 38 no. 3 (1991), printed p. 120",
     "url": "https://tngs9.wildapricot.org/Ansearchn-News",
-    "description": "Lists a marriage record dated February 7, 1834 for Joseph Worley and Jane Brown. Their identity and any earlier marriage or birth name of Jane remain to be independently established; do not assume Jane Brown and Jane Kirkpatrick are the same person without evidence.",
+    "description": "Marriage abstract dated February 7, 1834 names Joseph Worley and Jane Brown. Jane Kirkpatrick married John Brown in 1823 in the same county; Nannie’s 1916 death certificate identifies Jane Kirkpatrick as her mother. Together these strongly support the remarriage interpretation.",
     "person": "nannie"
   },
   "worleystuartbio": {
@@ -1645,6 +1645,167 @@ const sources={
     "url": "https://tngenweb.org/histnews/worely-nannie-d-1916/",
     "description": "The notice says she was raised near Bull’s Gap and had lived near Greeneville before moving to a daughter’s home. Its reported newspaper date conflicts with the June death date in the UT finding aid; obtain the original issue before relying on precise date.",
     "person": "nannie"
+  },
+  "nanniedeath1916": {
+    "title": "Nancy Kingsely — 1916 North Carolina death certificate index",
+    "type": "Civil death record index; original image linked",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:F34T-BBV",
+    "description": "Death 14 June 1916, Providence Township (indexed Providener), Mecklenburg County, North Carolina; born 19 March 1842, Tennessee; buried 17 June, Greeneville, Tennessee (indexed Greenville). Explicitly names Joseph A. Worley as father and Jane Kirkpatrick as mother. The index is misspelled Kingsely; original scan not yet manually transcribed.",
+    "person": "nannie"
+  },
+  "nanniedeathimage": {
+    "title": "Original 1916 death certificate image",
+    "type": "North Carolina civil registration — linked original image",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DYSV-QN",
+    "description": "Original linked from the death-index entry; parent names have been verified in the index, not manually checked against the handwriting. FamilySearch access may require a free account.",
+    "person": "nannie"
+  },
+  "worleycensus1850": {
+    "title": "1850 U.S. census — Joseph and Jane Worley household",
+    "type": "Federal census index with linked original",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:MCD2-W4N",
+    "description": "Jefferson County, Tennessee, household 1995. Index records Joseph 48; Jame [likely Jane] 47; Amanda J. 15; Catharine J. 13; Nancy E. C. 8; Elsie Annett 7; Augustus 18. Transcribed initials/spellings may be imperfect; 1850 did not explicitly record kinship. The names and ages match the later records.",
+    "person": "nannie"
+  },
+  "janebrown1823": {
+    "title": "John Brown and Jane Kirkpatrick — 1823 marriage",
+    "type": "Tennessee Genealogical Society, Ansearchin’ News vol. 37 no. 3 (1990), Jefferson County marriage abstracts",
+    "url": "https://tngs9.wildapricot.org/Ansearchn-News",
+    "description": "The abstract gives June 3, 1823, for John Brown and Jane Kirkpatrick. FamilySearch profile lists May 5, 1823, possibly different license/return dates. Exact original dates require inspection. Combined with the 1834 Jane Brown entry and Nannie’s death record, this strongly supports two marriages.",
+    "person": "janekirkpatrick"
+  },
+  "janefstree": {
+    "title": "Jane Kirkpatrick — documented records and contributed genealogy",
+    "type": "FamilySearch tree and attached record citations",
+    "url": "https://www.familysearch.org/en/tree/person/details/K8D7-LC9",
+    "description": "Profile lists John Brown and Joseph Worley as spouses; Jacob Kirkpatrick and Isbell White as parents; cites 1823 and 1834 marriages, census records, 1916 death certificate and Jarnagin Collection pp. 245, 248. Relationships in contributed tree are not independently authoritative.",
+    "person": "janekirkpatrick"
+  },
+  "jacobdeedabstract": {
+    "title": "Jacob Kirkpatrick’s 1841 gifts to daughters and sons-in-law",
+    "type": "Published/contributed deed abstracts; Jefferson County Deed Book W, pp. 215, 218–220, 222",
+    "url": "https://www.familysearch.org/en/tree/person/details/MY99-MVW",
+    "description": "The profile research notes give exact references for four gift deeds naming Elizabeth Arnott, Jane Worley, Catherine Pangle and Cassandra White as Jacob’s daughters and Joseph Worley, William Pangle, Noah White and Holbert Arnott as sons-in-law. Page 222 separately records 140 acres on Bent Creek to Joseph for $700. Original images not yet inspected.",
+    "person": "jacobkirkpatrick"
+  },
+  "jacobdeedcatalog": {
+    "title": "Jefferson County deed book W — original microfilm catalog",
+    "type": "FamilySearch catalog: Tennessee State Library and Archives microfilm",
+    "url": "https://www.familysearch.org/en/search/catalog/koha:202318",
+    "description": "Deeds V–X, 1839–1843: microfilm 968324, DGS 8478662. The catalog has no remote viewing link for this film. Request book W pp. 215, 218–220 and 222 from Jefferson County or state archives, or consult at an authorized location.",
+    "person": "jacobkirkpatrick"
+  },
+  "jacobmarriage1800": {
+    "title": "Jacob Kirkpatrick and Isabel White — 1800 marriage bond",
+    "type": "Greene County early marriage abstracts, entry 661",
+    "url": "https://www.bholliman.com/files/Green-Co-Tennessee-Early-Marriages-23pp.pdf#page=9",
+    "description": "Marriage bond dated 9 April 1800, names Jacob Kirkpatrick, Isabel (or Ezebel) White and bondsman David White. No explicit evidence here that Isabel was Jane’s biological mother, but timing and corroborating family history support the candidate.",
+    "person": "isbellwhite"
+  },
+  "kirkpatrickgood": {
+    "title": "1887 Goodspeed biography of Samuel Jacob Kirkpatrick",
+    "type": "19th-century biographical history; transcription has date errors",
+    "url": "https://tngenweb.org/washington/research-aids/goodspeeds-biographical-sketches/goodspeeds-biographies/",
+    "description": "Grandson Samuel’s biography identifies Jacob as a son of John Kirkpatrick and Jennie Wilkins and Isabella as daughter of Baptist minister John White. It claims John immigrated from Scotland in 1750, which later deed research disputes. Several dates in the transcription are impossible; use relationship claims cautiously.",
+    "person": "jacobkirkpatrick"
+  },
+  "johnkirkdeeds": {
+    "title": "John Kirkpatrick and Jane Wilkins — deed research and scans",
+    "type": "Document-based independent family research, including 1797 Bent Creek deed",
+    "url": "https://www.caulleyscorner.com/Kirk-Kil/hugh-johnhugh1741.html",
+    "description": "Researcher locates a 1797 deed from John to Jacob, James and Wilkins Kirkpatrick, registered 9 July 1800; 1769 sale by John and Jane of land earlier granted by Hugh. Warns that John’s Revolutionary service has been disputed and formerly accepted DAR lineage frozen, and that Scotland birthplace and William/Waugh parentage are unsupported. Consult original documents.",
+    "person": "johnkirkpatrick"
+  },
+  "hughkirkdeeds": {
+    "title": "Hugh Kirkpatrick — 1765 deed, estate papers and early records",
+    "type": "Independent research with reproductions of original deeds and probate",
+    "url": "https://www.caulleyscorner.com/Kirk-Kil/hugh1697.html",
+    "description": "Reports Hugh on 1729 tax list, 1732 tavern petition, 1748 militia appointment, 1765 conveyance to son John, and 1768 will; territory near present Rising Sun, Maryland, was claimed by Pennsylvania and Maryland. Birthplace unknown.",
+    "person": "hughkirkpatrick"
+  },
+  "hughkirkproof": {
+    "title": "The parents of John Kirkpatrick — documentary argument",
+    "type": "Illustrated research paper with 1765 and 1769 deed references",
+    "url": "https://www.caulleyscorner.com/Kirk-Kil/JohnHughKirkpatricksParents.pdf",
+    "description": "Explains why William Kirkpatrick and Margaret Waugh are likely the wrong parents; same-property deeds support Hugh as father of John and Jane Wilkins’s husband. This is an independently argued candidate, not proof of the full descent to this family.",
+    "person": "hughkirkpatrick"
+  },
+  "worleyjohnhistorical": {
+    "title": "Carter County John and Nancy Worley — historical records and leads",
+    "type": "Compiled history with quoted 1799 power of attorney and 1796 court record",
+    "url": "https://www.anamericanfamilyhistory.com/TennesseeFamilies%26Places/Worley%20Family/Worley%20John%201755.html",
+    "description": "John appears in accounts of early Carter County jurors. Nancy of Carter County executed a power of attorney dated 30 June 1799 concerning her deceased brother George’s share of the Virginia Hendry estate. This supports the identity of Nancy Hendry Worley, not Joseph’s relationship to her. The reported 1806 witness Joseph cannot readily be the child born in 1803. A 1799 sale claims Mary Worley purchased an enslaved woman named Minnie; relationship of Mary to this family is unproved.",
+    "person": "johnjosephworley"
+  },
+  "worleywhiteconflict": {
+    "title": "White County John Worley/Woosley — 1815 will conflict",
+    "type": "Published will and inventory abstracts, White County, Tennessee",
+    "url": "https://genealogytrails.com/tenn/white/wills.html",
+    "description": "An 1815 will gives son Joseph an interest and names Joseph’s eldest daughter Agnes. Nannie’s father, born about 1802–03, would have been about 12, so the White County will cannot responsibly be attached as his father’s probate. Distinguish the White County household from Carter County John.",
+    "person": "josephworley"
+  },
+  "worloldfamily": {
+    "title": "Francis, Nathan and Carter County John Worley — earlier genealogy",
+    "type": "Compiled family group with probate and Revolutionary service leads",
+    "url": "https://anamericanfamilyhistory.com/TennesseeFamilies%26Places/Worley%20Family.html",
+    "description": "Proposes Nathan Worley and Abigail Lott as John’s parents and Francis Worley and Charity Ruth as Nathan’s parents. Reports Francis’s 1768 York County will, and Nathan’s Revolutionary-era service. Relationships need original proof; Joseph-to-John remains unverified.",
+    "person": "johnjosephworley"
+  },
+  "hendrywills": {
+    "title": "George and Deborah Hendry — 1782 and 1796 wills",
+    "type": "Published transcriptions of Frederick County, Virginia wills",
+    "url": "https://www.anamericanfamilyhistory.com/TennesseeFamilies%26Places/Hendry%20Family/Hendry%2C%20George%201725.html",
+    "description": "George’s will proved 1 October 1782 names daughter Nancy Worly; Deborah’s will dated 24 September 1796, proved 2 July 1799, Will Book 6 p. 469 (film 31350), names Nancy Worley and her daughters Elizabeth and Mary. Deborah bequeaths Nancy her saddle and clothing. These strengthen Nancy’s parentage independently of any claimed descent through Joseph.",
+    "person": "nancyhendry"
+  },
+  "hendrydeed1798": {
+    "title": "Deborah Hendry’s 1798 deed to her son Abraham",
+    "type": "Frederick County deed book 25, p. 487 — published abstract",
+    "url": "https://www.harrellcollaborative.com/images/share/Frederick-County-VA-DB-15-26.pdf#page=36",
+    "description": "13 October 1798 deed for £200 conveys 100 acres to Abraham, part of land conveyed from Benjamin Borden to George Hendry and wife Deborah in 1752 and devised to Deborah in George’s 1782 will. Recorded 3 December 1798. Identifies home tract as Well place.",
+    "person": "deborahborden"
+  },
+  "bordenwill1742": {
+    "title": "Benjamin Borden — 1742 will and 1750 estate correspondence",
+    "type": "Historical genealogy, The Borden Family, printed pp. 75–79",
+    "url": "https://www.seekingmyroots.com/members/files/G000396.pdf#page=81",
+    "description": "Includes text of the 1742 will, proved 9 December 1743, naming Deborah and wife Zeruiah. Also cites Deborah’s February 19, 1750 letter urging her brother to settle their father’s estate. The source notes that the will does not mention enslaved people; this alone does not settle whether he owned any. Original court records are the next step.",
+    "person": "benborden1675"
+  },
+  "bordenland": {
+    "title": "Borden’s Grant and settlement of the Shenandoah Valley",
+    "type": "Journal of the Historical Society of Western Virginia, summer 1964, printed p. 25",
+    "url": "https://www.virginiaroom.org/digital/files/original/67/6332/JHSWV_01_01_Summer_1964.pdf#page=27",
+    "description": "Historical study describes Borden’s 92,100-acre grant, recruitment of 92 families, and will in Frederick County Will Book 1 p. 4. Settler expansion occurred as Indigenous peoples were displaced. This is historical context; the descent through Joseph is not established.",
+    "person": "benborden1675"
+  },
+  "bordenreligion": {
+    "title": "Religious prosecution of Zeruiah and her daughters",
+    "type": "Patriots All, Clarke County history",
+    "url": "https://www.seekingmyroots.com/members/files/H011287.pdf#page=7",
+    "description": "Reports prosecution of Zeruiah Winter Borden, Deborah Borden and Mercy Fearnley for speaking against baptism. Also places Borden’s Great Spring tract near Greenway Court in present Clarke County. Verify original court entry and exact date.",
+    "person": "deborahborden"
+  },
+  "bordengenealogy": {
+    "title": "Borden–Jennings family history — Deborah and George Hendry",
+    "type": "Compiled genealogy with earlier Borden and Winter family detail",
+    "url": "https://www.bordensite.com/Downloadable%20Files/GENEALOGIES/A%20GENE.%20HISTORY%20OF%20THE%20JENNINGS%20FAMILY/z_ENTIRE_BOOK.pdf#page=132",
+    "description": "Identifies Deborah as daughter of Benjamin Borden and Zeruiah Winter, wife of George Hendry, and George as son of Thomas Hendry and Ann Thomas. These older extensions are research leads; will and deeds independently strengthen the Borden relationship.",
+    "person": "deborahborden"
+  },
+  "bordenpedigree": {
+    "title": "Richard Borden’s English parish and family pedigree",
+    "type": "Historic genealogy with will abstracts and parish citations",
+    "url": "https://bordensite.com/Downloadable%20Files/GENEALOGIES/BORDEN_RICHARD_b.1595-6/RICHARD_BORDEN_PEDIGREE.pdf",
+    "description": "Richard baptized 22 February 1595/96, Headcorn, Kent; married Joan Fowle 28 September 1625; migrated to Rhode Island 1637–38. Their child Benjamin born May 1649 married Abigail Grover. Matthew Borden’s 1620 will explicitly names son Richard, wife Joan and several properties. Earlier descent is conditional on the Worley parentage link.",
+    "person": "richardborden"
+  },
+  "bordenfamilygroup": {
+    "title": "Benjamin Borden and Abigail Grover — children",
+    "type": "Compiled New England genealogy",
+    "url": "https://genealogyofnewengland.com/f_53fa.htm",
+    "description": "Lists Benjamin born 6 April 1675 as child of Benjamin (1649) and Abigail Grover. Dates of death differ from the Virginia landholder’s 1743 will; confirm the specific father/son identity with original records rather than relying on the tree.",
+    "person": "benborden1649"
   }
 };
 const certificateImages={
@@ -2445,9 +2606,9 @@ const people=[
     "branch": "k",
     "x": 450,
     "y": 148,
-    "status": "Documented · father confirmed",
+    "status": "Documented · both parents identified",
     "spouse": "roswell",
-    "bio": "Nannie was the wife of Roswell Kingsley and the mother identified on Worley's death certificate. In 1914 she applied for a Confederate widow's pension in Greene County, Tennessee, providing her husband's wartime letters and other documents as evidence. UT’s separate family-letter collection includes her own correspondence and gives her birth as March 19, 1842, and death as June 14, 1916. Her father Joseph Worley is now directly documented by his original February 9, 1875 will, in which he names her among his children using her married name. Her mother remains uncertain.",
+    "bio": "Nannie was the wife of Roswell Kingsley and the mother identified on Worley's death certificate. In 1914 she applied for a Confederate widow's pension in Greene County, Tennessee, providing her husband's wartime letters and other documents as evidence. UT’s separate family-letter collection includes her own correspondence and gives her birth as March 19, 1842, and death as June 14, 1916. Her father Joseph Worley is now directly documented by his original February 9, 1875 will, in which he names her among his children using her married name. Her 1916 North Carolina death record independently identifies her father as Joseph A. Worley and mother as Jane Kirkpatrick. At age eight she was enumerated in their 1850 Jefferson County household.",
     "facts": [
       [
         "Relationship",
@@ -2467,11 +2628,19 @@ const people=[
       ],
       [
         "Mother",
-        "Possibly Jane Worley; maiden name and relationship unresolved"
+        "Jane Kirkpatrick — identified in 1916 civil death record"
       ],
       [
         "Childhood",
         "Near Bulls Gap, Tennessee (historic obituary transcription)"
+      ],
+      [
+        "Died",
+        "June 14, 1916 · Providence Township, Mecklenburg County, North Carolina"
+      ],
+      [
+        "Buried",
+        "June 17, 1916 · Greeneville, Tennessee"
       ]
     ],
     "sources": [
@@ -2493,9 +2662,13 @@ const people=[
       "josephworleyabstract",
       "worleybrown1834",
       "worleystuartbio",
-      "nannieobit1916"
+      "nannieobit1916",
+      "nanniedeath1916",
+      "nanniedeathimage",
+      "worleycensus1850",
+      "janebrown1823"
     ],
-    "note": "Original will establishes her father. The mother’s identity is not proved. UT’s biographical note gives her dates, but the published obituary transcription has a conflicting newspaper date.",
+    "note": "The 1875 will and 1916 death record independently support Joseph; the death record expressly names Jane Kirkpatrick as mother. The 1850 household and two marriage entries corroborate this. The newspaper transcription has a conflicting date; the civil death entry is stronger.",
     "stories": [
       {
         "title": "Family correspondence and widowhood",
@@ -2506,13 +2679,13 @@ const people=[
         ]
       },
       {
-        "title": "Father identified in his own handwriting",
-        "text": "Joseph Worley’s signed will of February 9, 1875 names Nannie J. Kingsley among his children; it also names Roswell E. Kingsley as an executor. Nannie and two sisters appear to be given an additional $350 apiece above their equal portions. The UT correspondence includes a December 1860 letter from Jan Worley to her daughter expressing concern for her health and offering food and help. A contributed tree for Nannie’s now-confirmed sister Amanda names Jane Kirkpatrick as mother. A published 1834 marriage abstract instead records Jane Brown marrying Joseph Worley, while a nephew’s biography identifies his own grandmother as Maria Gaines. These may represent different marriages; Nannie’s mother and Jane’s maiden name remain unproved.",
+        "title": "Parents identified by will and death record",
+        "text": "Joseph’s 1875 original will names Nannie J. Kingsley and her husband as executor. The 1850 census index identifies an eight-year-old Nancy in the household of Joseph and Jane. Nannie’s 1916 death certificate index identifies Joseph A. Worley and Jane Kirkpatrick as her parents. Jane’s marriage to John Brown in 1823 and Joseph Worley’s marriage to Jane Brown in 1834 explain the different surnames. Maria Gaines was reported as the grandmother of Nannie’s nephew George Stuart and may represent an earlier marriage; Nannie’s own record names Jane.",
         "sources": [
           "josephworleywill",
-          "josephworleycodicil",
-          "ut2",
-          "worleyparent",
+          "nanniedeath1916",
+          "worleycensus1850",
+          "janebrown1823",
           "worleybrown1834",
           "worleystuartbio"
         ]
@@ -2521,10 +2694,13 @@ const people=[
     "places": [
       "greeneville",
       "jefferson",
-      "bulls-gap"
+      "bulls-gap",
+      "providence-nc",
+      "bent-creek"
     ],
     "parents": [
-      "josephworley"
+      "josephworley",
+      "janekirkpatrick"
     ],
     "parentLead": false
   },
@@ -6085,11 +6261,11 @@ const people=[
   },
   {
     "id": "josephworley",
-    "name": "Joseph Worley",
+    "name": "Joseph A. Worley",
     "dates": "1803–1875 (reported)",
     "branch": "k",
     "status": "Documented · father of Nannie",
-    "bio": "Father of Nancy Josephine “Nannie” Worley Kingsley, as established by his signed February 9, 1875 will. He held real and personal property in the Hamblen County area and instructed his executors to manage its sale. The will explicitly identifies six children and appoints son-in-law R. E. Kingsley as one of three executors. Compiled genealogy reports birth in Carter County and death in Whitesburg; his parents are not yet established by primary records.",
+    "bio": "Father of Nancy Josephine “Nannie” Worley Kingsley, as established by his signed February 9, 1875 will. He held real and personal property in the Hamblen County area and instructed his executors to manage its sale. The will explicitly identifies six children and appoints son-in-law R. E. Kingsley as one of three executors. Compiled genealogy reports birth in Carter County and death in Whitesburg; his parents are not yet established by primary records. His middle initial A. is supplied by Nannie’s death record. The 1850 census records Joseph and Jane with their household; his 1841 purchase of 140 acres on Bent Creek is cited in deed book W p. 222.",
     "facts": [
       [
         "Relationship",
@@ -6127,10 +6303,12 @@ const people=[
         ]
       },
       {
-        "title": "The next generation back",
-        "text": "A contributed family tree identifies John Joseph Worley and Nancy Ann Hendry as possible parents. They are not yet included as ancestors because the specific relationship lacks primary evidence. The surname variants Worley, Worely and similar spellings should be searched in early East Tennessee probate and land records.",
+        "title": "The Carter County parentage hypothesis — not proved",
+        "text": "The contributed FamilySearch profile names John Joseph Worley and Nancy Hendry. Their association with Carter County is supported by historical references, but no record located expressly names our Joseph as their child. A different White County John’s 1815 will names son Joseph and Joseph’s already living eldest daughter Agnes; this cannot safely be the Joseph born about 1803. The 1806 Carter deed witness Joseph likewise appears to be a different person. Treat the dashed path as a hypothesis.",
         "sources": [
-          "worleyelderlead"
+          "worleyelderlead",
+          "worleywhiteconflict",
+          "worleyjohnhistorical"
         ]
       }
     ],
@@ -6140,10 +6318,711 @@ const people=[
       "josephworleyabstract",
       "josephworleygravelead",
       "worleystuartbio",
-      "worleyelderlead"
+      "worleyelderlead",
+      "nanniedeath1916",
+      "worleycensus1850",
+      "jacobdeedabstract",
+      "worleywhiteconflict",
+      "worleyjohnhistorical"
     ],
     "places": [
+      "hamblen-worley",
+      "bent-creek"
+    ],
+    "spouse": "janekirkpatrick",
+    "parents": [
+      "johnjosephworley",
+      "nancyhendry"
+    ],
+    "parentLead": true
+  },
+  {
+    "id": "janekirkpatrick",
+    "name": "Jane Kirkpatrick Brown Worley",
+    "dates": "1802–1875 (reported)",
+    "branch": "k",
+    "status": "Documented · mother of Nannie",
+    "bio": "Nannie’s mother is explicitly named in the 1916 death record. Jane Kirkpatrick married John Brown in Jefferson County in 1823 and Jane Brown married Joseph Worley there in 1834. The census places her with Joseph and Nancy in 1850. The Jarnagin Collection and 1841 deed abstracts point to Jacob Kirkpatrick as her father; Isabella White is her likely mother. Exact birth and death dates are compiled.",
+    "facts": [
+      [
+        "Relationship",
+        "Kirby’s paternal 2× great-grandmother"
+      ],
+      [
+        "First marriage",
+        "John Brown · 1823, Jefferson County"
+      ],
+      [
+        "Second marriage",
+        "Joseph Worley · Feb 7, 1834"
+      ],
+      [
+        "Motherhood",
+        "Named on Nannie’s death certificate"
+      ],
+      [
+        "Proposed parents",
+        "Jacob Kirkpatrick and Isabel White"
+      ]
+    ],
+    "sources": [
+      "nanniedeath1916",
+      "worleycensus1850",
+      "janebrown1823",
+      "worleybrown1834",
+      "janefstree",
+      "jacobdeedabstract",
+      "jacobdeedcatalog"
+    ],
+    "parents": [
+      "jacobkirkpatrick",
+      "isbellwhite"
+    ],
+    "parentLead": true,
+    "spouse": "josephworley",
+    "places": [
+      "bent-creek",
       "hamblen-worley"
+    ],
+    "stories": [
+      {
+        "title": "Two surnames explained",
+        "text": "The first married name was Brown, not her birth name. This is evidenced by the 1823 and 1834 marriage abstracts, both in Jefferson County, and by her daughter’s death certificate.",
+        "sources": [
+          "janebrown1823",
+          "worleybrown1834",
+          "nanniedeath1916"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jacobkirkpatrick",
+    "name": "Jacob Kirkpatrick",
+    "dates": "c. 1771–1844",
+    "branch": "k",
+    "status": "Research lead · strong deed abstracts",
+    "bio": "Several 1841 Jefferson County deed abstracts explicitly identify Jane Worley as Jacob’s daughter and Joseph Worley as his son-in-law. A 1797 deed from John Kirkpatrick to Jacob, James and Wilkins Kirkpatrick corroborates the earlier family grouping. Jacob married Isabel White in 1800 and held land around Bent Creek. The deed scans have not been independently inspected.",
+    "facts": [
+      [
+        "Marriage",
+        "9 April 1800, Greene County, Tennessee"
+      ],
+      [
+        "Deeds",
+        "Book W, pp. 215, 218–220, 222"
+      ],
+      [
+        "Land",
+        "Bent Creek and White Horn Fork"
+      ],
+      [
+        "Possible father and mother",
+        "John Kirkpatrick and Jennie Wilkins"
+      ]
+    ],
+    "sources": [
+      "jacobdeedabstract",
+      "jacobdeedcatalog",
+      "jacobmarriage1800",
+      "kirkpatrickgood",
+      "johnkirkdeeds"
+    ],
+    "parents": [
+      "johnkirkpatrick",
+      "jenniewilkins"
+    ],
+    "parentLead": true,
+    "spouse": "isbellwhite",
+    "places": [
+      "bent-creek"
+    ]
+  },
+  {
+    "id": "isbellwhite",
+    "name": "Isabel (Isabella) White Kirkpatrick",
+    "dates": "c. 1780–1844 (reported)",
+    "branch": "k",
+    "status": "Research lead · marriage documented",
+    "bio": "The 1800 Greene County marriage bond names Isabel White and Jacob Kirkpatrick, with David White as bondsman. Jane was born after their marriage. A family biography identifies Isabella as daughter of John White, a Baptist minister; this is not direct proof of Jane’s mother or the minister’s exact identity.",
+    "facts": [
+      [
+        "Marriage",
+        "April 9, 1800"
+      ],
+      [
+        "Possible father",
+        "Rev. John White"
+      ]
+    ],
+    "sources": [
+      "jacobmarriage1800",
+      "kirkpatrickgood",
+      "janefstree"
+    ],
+    "parents": [
+      "revjohnwhite"
+    ],
+    "parentLead": true,
+    "spouse": "jacobkirkpatrick",
+    "places": [
+      "bent-creek"
+    ]
+  },
+  {
+    "id": "revjohnwhite",
+    "name": "Rev. John White",
+    "dates": "18th century",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "An 1887 biography of Samuel Jacob Kirkpatrick names a Baptist minister John White as Isabella’s father. Exact birthplace, service and identity are unverified; do not confuse him with other John Whites.",
+    "facts": [
+      [
+        "Reported occupation",
+        "Baptist minister"
+      ]
+    ],
+    "sources": [
+      "kirkpatrickgood"
+    ]
+  },
+  {
+    "id": "johnkirkpatrick",
+    "name": "John Kirkpatrick (often called John Hugh)",
+    "dates": "c. 1741–1812",
+    "branch": "k",
+    "status": "Research lead · deed evidence",
+    "bio": "The Kirkpatrick research links John to Jane Wilkins through a 1769 deed and identifies the 1797 Bent Creek conveyance to Jacob, James and Wilkins. A Goodspeed biography of his great-grandson says he came from Scotland in 1750, but a deed-based study disputes that birthplace and identifies Hugh Kirkpatrick as the more likely father. Claimed Revolutionary service is disputed; do not count him as a verified DAR patriot.",
+    "facts": [
+      [
+        "Land",
+        "Prior Nottingham Lots property and Bent Creek"
+      ],
+      [
+        "Revolutionary claim",
+        "Disputed identity, not verified"
+      ],
+      [
+        "Spouse",
+        "Jane/Jean Wilkins"
+      ]
+    ],
+    "sources": [
+      "johnkirkdeeds",
+      "kirkpatrickgood",
+      "hughkirkproof"
+    ],
+    "parents": [
+      "hughkirkpatrick"
+    ],
+    "parentLead": true,
+    "spouse": "jenniewilkins",
+    "places": [
+      "bent-creek",
+      "nottingham-lots"
+    ]
+  },
+  {
+    "id": "jenniewilkins",
+    "name": "Jane (Jean / Jennie) Wilkins Kirkpatrick",
+    "dates": "18th century–c. 1820",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Appears as John’s wife in the 1769 land-sale research. An 1887 family biography describes her as from Pennsylvania. The deed research references her father’s property in a court petition, but more original evidence is needed before adding her parents.",
+    "facts": [
+      [
+        "Spouse",
+        "John Kirkpatrick"
+      ],
+      [
+        "Location",
+        "Pennsylvania and East Tennessee"
+      ]
+    ],
+    "sources": [
+      "johnkirkdeeds",
+      "kirkpatrickgood"
+    ],
+    "spouse": "johnkirkpatrick",
+    "places": [
+      "nottingham-lots",
+      "bent-creek"
+    ]
+  },
+  {
+    "id": "hughkirkpatrick",
+    "name": "Hugh Kirkpatrick",
+    "dates": "c. 1697–1768",
+    "branch": "k",
+    "status": "Research lead · early colonial deeds",
+    "bio": "Independent research identifies Hugh as the man who conveyed 205 acres to his son John in 1765, with John and wife Jane selling the same tract in 1769. Hugh appears on early tax lists, petitioned for a tavern license in 1732 and reportedly became a militia captain in 1748. The Nottingham Lots lay in disputed Maryland/Pennsylvania territory. His actual birthplace is unknown; Scotland or Ireland is conjectural.",
+    "facts": [
+      [
+        "Records",
+        "1729 tax list; 1732 tavern application; 1765 deed; 1768 probate"
+      ],
+      [
+        "Occupation",
+        "Tavern license applicant; militia officer (reported)"
+      ]
+    ],
+    "sources": [
+      "hughkirkdeeds",
+      "hughkirkproof"
+    ],
+    "places": [
+      "nottingham-lots"
+    ]
+  },
+  {
+    "id": "johnjosephworley",
+    "name": "John Worley (often called John Joseph)",
+    "dates": "c. 1754–after 1806",
+    "branch": "k",
+    "status": "Research lead · Joseph’s father unproved",
+    "bio": "A Carter County historical compilation identifies John as an early juror in 1796 and associates his wife Nancy with the Hendry estate. The proposed relationship to Joseph A. Worley remains unverified. Do not assign the White County 1815 will or its date of death to this man without evidence.",
+    "facts": [
+      [
+        "Reported home",
+        "Turkeytown, Carter County, Tennessee"
+      ],
+      [
+        "Parentage",
+        "Nathan Worley and Abigail Lott (compiled hypothesis)"
+      ],
+      [
+        "Critical gap",
+        "No direct record naming Joseph A. as son"
+      ]
+    ],
+    "sources": [
+      "worleyelderlead",
+      "worleyjohnhistorical",
+      "worleywhiteconflict",
+      "worloldfamily"
+    ],
+    "parents": [
+      "nathanworley",
+      "abigaillott"
+    ],
+    "parentLead": true,
+    "spouse": "nancyhendry",
+    "places": [
+      "carter-worley"
+    ]
+  },
+  {
+    "id": "nancyhendry",
+    "name": "Nancy (Ann) Hendry Worley",
+    "dates": "c. 1756–after 1799",
+    "branch": "k",
+    "status": "Research lead · relations to Hendrys well supported",
+    "bio": "George Hendry’s will proved in 1782 names Nancy Worly as a daughter. Deborah’s 1796 will names Nancy and her daughters Elizabeth and Mary. A 1799 Carter County power of attorney concerns Nancy’s inheritance from her brother George. These records substantiate Nancy’s Hendry origins, but do not identify Nannie’s father Joseph as Nancy’s child.",
+    "facts": [
+      [
+        "Parents",
+        "George Hendry and Deborah Borden (will abstracts)"
+      ],
+      [
+        "1799",
+        "Carter County power of attorney regarding inherited Virginia land"
+      ],
+      [
+        "Proposed son",
+        "Joseph A. Worley; not established"
+      ]
+    ],
+    "sources": [
+      "hendrywills",
+      "worleyjohnhistorical",
+      "worleyelderlead"
+    ],
+    "parents": [
+      "georgehendry",
+      "deborahborden"
+    ],
+    "parentLead": true,
+    "spouse": "johnjosephworley",
+    "places": [
+      "carter-worley",
+      "frederick-hendry"
+    ]
+  },
+  {
+    "id": "nathanworley",
+    "name": "Nathan Worley",
+    "dates": "c. 1730–unknown",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Compiled accounts place Nathan in Pennsylvania and later Virginia, propose his marriage to Abigail Lott and name John among his possible sons. His Revolutionary service is reported, but identity and parent-child links need original records.",
+    "facts": [
+      [
+        "Possible father",
+        "Francis Worley"
+      ],
+      [
+        "Reported service",
+        "Captain Reinhard Boot’s company"
+      ]
+    ],
+    "sources": [
+      "worloldfamily"
+    ],
+    "parents": [
+      "francisworley",
+      "charityruth"
+    ],
+    "parentLead": true,
+    "spouse": "abigaillott"
+  },
+  {
+    "id": "abigaillott",
+    "name": "Abigail Lott Worley",
+    "dates": "18th century",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Proposed wife of Nathan Worley in compiled family groups. No independent marriage or parentage record has been verified.",
+    "facts": [
+      [
+        "Possible spouse",
+        "Nathan Worley"
+      ]
+    ],
+    "sources": [
+      "worloldfamily"
+    ],
+    "spouse": "nathanworley"
+  },
+  {
+    "id": "francisworley",
+    "name": "Francis Worley Jr.",
+    "dates": "before 1700–1768 (reported)",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Compiled research reports a 1768 will in Manchester Township, York County, Pennsylvania, and identifies his son Nathan in the family group. Francis appears in accounts of land disputes in the Pennsylvania–Maryland border region, but the primary will and identity require verification.",
+    "facts": [
+      [
+        "Will lead",
+        "17 June 1768, proved 10 August 1768, York County"
+      ]
+    ],
+    "sources": [
+      "worloldfamily"
+    ],
+    "spouse": "charityruth"
+  },
+  {
+    "id": "charityruth",
+    "name": "Charity Ruth Worley",
+    "dates": "early 1700s",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Proposed spouse of Francis Worley and mother of Nathan in compiled research. No original record independently established.",
+    "facts": [
+      [
+        "Possible spouse",
+        "Francis Worley Jr."
+      ]
+    ],
+    "sources": [
+      "worloldfamily"
+    ],
+    "spouse": "francisworley"
+  },
+  {
+    "id": "georgehendry",
+    "name": "George Hendry",
+    "dates": "c. 1725–1782",
+    "branch": "k",
+    "status": "Research lead · historical person with probate",
+    "bio": "His will dated 18 February 1782 and proved 1 October names wife Deborah and daughter Nancy Worly. The will describes an earlier disputed deed and confinement in Winchester; it directs distribution of his estate among children. This is a historical person with documentary support, but descent through Joseph is conditional.",
+    "facts": [
+      [
+        "Will",
+        "Frederick County, Virginia; proved 1 October 1782"
+      ],
+      [
+        "Spouse",
+        "Deborah Borden"
+      ]
+    ],
+    "sources": [
+      "hendrywills",
+      "hendrydeed1798",
+      "bordengenealogy"
+    ],
+    "spouse": "deborahborden",
+    "places": [
+      "frederick-hendry"
+    ]
+  },
+  {
+    "id": "deborahborden",
+    "name": "Deborah Borden Hendry",
+    "dates": "c. 1720s–1799",
+    "branch": "k",
+    "status": "Research lead · historical person with probate",
+    "bio": "The 1796 will names Nancy Worley and granddaughters Elizabeth and Mary. A deed in 1798 conveys 100 acres to son Abraham and refers to land given to George and Deborah by Benjamin Borden in 1752. Her father’s will and the 1750 correspondence support her Borden origins. A county history also describes her religious prosecution alongside her mother and sister.",
+    "facts": [
+      [
+        "Will",
+        "24 September 1796; proved 2 July 1799, Frederick County, WB 6 p. 469"
+      ],
+      [
+        "Land",
+        "Well place, 100-acre grant to Abraham"
+      ],
+      [
+        "Letter",
+        "19 February 1750, pressing for estate settlement"
+      ]
+    ],
+    "sources": [
+      "hendrywills",
+      "hendrydeed1798",
+      "bordenwill1742",
+      "bordenreligion",
+      "bordengenealogy"
+    ],
+    "parents": [
+      "benborden1675",
+      "zeruiahwinter"
+    ],
+    "parentLead": true,
+    "spouse": "georgehendry",
+    "places": [
+      "frederick-hendry",
+      "borden-grant"
+    ],
+    "stories": [
+      {
+        "title": "An 18th-century family letter",
+        "text": "A published historical genealogy cites Deborah’s 1750 letter to her brother asking for action on their long-unsettled inheritance. It is an important potential addition to the family correspondence archive, but the manuscript and the descent through Joseph still need verification.",
+        "sources": [
+          "bordenwill1742"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "benborden1675",
+    "name": "Benjamin Borden (Virginia land speculator)",
+    "dates": "c. 1675–1743",
+    "branch": "k",
+    "status": "Research lead · historical person with probate",
+    "bio": "Benjamin Borden was a major colonial Virginia land promoter. His will of 1742, proved 1743, names daughter Deborah and wife Zeruiah. A historical study describes a 92,100-acre grant in the Shenandoah/James River valley and recruitment of settler families as Indigenous peoples were pushed west. His will does not mention enslaved people; this alone does not establish that he never held any.",
+    "facts": [
+      [
+        "Grant",
+        "92,100 acres, Borden’s Grant"
+      ],
+      [
+        "Will",
+        "3 April 1742; proved 9 Dec 1743, Frederick County, book 1 p. 4"
+      ],
+      [
+        "Proposed older parents",
+        "Benjamin Borden and Abigail Grover; identity to prove"
+      ]
+    ],
+    "sources": [
+      "bordenwill1742",
+      "bordenland",
+      "bordenfamilygroup",
+      "bordenreligion"
+    ],
+    "parents": [
+      "benborden1649",
+      "abigailgrover"
+    ],
+    "parentLead": true,
+    "spouse": "zeruiahwinter",
+    "places": [
+      "borden-grant"
+    ]
+  },
+  {
+    "id": "zeruiahwinter",
+    "name": "Zeruiah Winter Borden",
+    "dates": "c. 1680s–1750s",
+    "branch": "k",
+    "status": "Research lead · historic probate evidence",
+    "bio": "Named as Benjamin’s wife in his will. A Clarke County history reports that she and daughters Deborah and Mercy faced prosecution for remarks opposing baptism. Exact original court record, dates and her parents are not yet verified.",
+    "facts": [
+      [
+        "Spouse",
+        "Benjamin Borden"
+      ],
+      [
+        "Religious history",
+        "Reported colonial court prosecution"
+      ]
+    ],
+    "sources": [
+      "bordenwill1742",
+      "bordenreligion",
+      "bordengenealogy"
+    ],
+    "spouse": "benborden1675",
+    "places": [
+      "borden-grant"
+    ]
+  },
+  {
+    "id": "benborden1649",
+    "name": "Benjamin Borden of Rhode Island / New Jersey",
+    "dates": "1649–early 1700s",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "A published Borden pedigree identifies Benjamin as child of Richard Borden and Joan Fowle, married to Abigail Grover. A compiled list identifies their son Benjamin born 1675. The son’s identification with the Virginia landholder still needs verification.",
+    "facts": [
+      [
+        "Born",
+        "May 1649, Portsmouth, Rhode Island"
+      ],
+      [
+        "Marriage",
+        "22 September 1670, Abigail Grover"
+      ]
+    ],
+    "sources": [
+      "bordenpedigree",
+      "bordenfamilygroup"
+    ],
+    "parents": [
+      "richardborden",
+      "joanfowle"
+    ],
+    "parentLead": true,
+    "spouse": "abigailgrover",
+    "places": [
+      "portsmouth-ri"
+    ]
+  },
+  {
+    "id": "abigailgrover",
+    "name": "Abigail Grover Borden",
+    "dates": "17th century",
+    "branch": "k",
+    "status": "Research lead",
+    "bio": "Spouse of Benjamin Borden in the published Richard Borden pedigree. The connection to the Virginia Borden generation is provisional.",
+    "facts": [
+      [
+        "Marriage",
+        "22 September 1670"
+      ]
+    ],
+    "sources": [
+      "bordenpedigree",
+      "bordenfamilygroup"
+    ],
+    "spouse": "benborden1649"
+  },
+  {
+    "id": "richardborden",
+    "name": "Richard Borden",
+    "dates": "1595/96–1671",
+    "branch": "k",
+    "status": "Research lead · English records cited",
+    "bio": "The published Borden pedigree cites Richard’s baptism at Headcorn, Kent, marriage to Joan Fowle in 1625, emigration to Rhode Island in 1637–38, surveying, colonial public offices and 1671 probate. The possible connection to this family rests on the still-unproved Joseph-to-John link.",
+    "facts": [
+      [
+        "Baptism",
+        "22 February 1595/96, Headcorn, Kent"
+      ],
+      [
+        "Marriage",
+        "28 September 1625"
+      ],
+      [
+        "Migration",
+        "1637–38 to Portsmouth, Rhode Island"
+      ]
+    ],
+    "sources": [
+      "bordenpedigree"
+    ],
+    "parents": [
+      "matthewborden",
+      "joanborden"
+    ],
+    "parentLead": true,
+    "spouse": "joanfowle",
+    "places": [
+      "headcorn",
+      "portsmouth-ri"
+    ]
+  },
+  {
+    "id": "joanfowle",
+    "name": "Joan Fowle Borden",
+    "dates": "early 1600s–1688",
+    "branch": "k",
+    "status": "Research lead · English records cited",
+    "bio": "Married Richard Borden in 1625 at Headcorn, Kent, and moved with him to Rhode Island. A family pedigree discusses a Cranbrook property inheritance. Full connection to this family is provisional.",
+    "facts": [
+      [
+        "Marriage",
+        "28 September 1625"
+      ],
+      [
+        "Death",
+        "1688, Rhode Island (published pedigree)"
+      ]
+    ],
+    "sources": [
+      "bordenpedigree"
+    ],
+    "spouse": "richardborden",
+    "places": [
+      "headcorn",
+      "portsmouth-ri"
+    ]
+  },
+  {
+    "id": "matthewborden",
+    "name": "Matthew Borden",
+    "dates": "16th century–1620",
+    "branch": "k",
+    "status": "Research lead · will abstract",
+    "bio": "A 1620 English will abstract names Joan as wife and Richard as son, leaving Richard houses and land at Headcorn. Matthew was a yeoman; the pedigree also names farms in Smarden and Headcorn. The potential family connection is contingent on several earlier links, especially Joseph’s parentage.",
+    "facts": [
+      [
+        "Will",
+        "26 Sept 1620, proved 27 Oct (Arch. Cant., book 63, folio 134)"
+      ],
+      [
+        "Home",
+        "Headcorn, Kent, England"
+      ]
+    ],
+    "sources": [
+      "bordenpedigree"
+    ],
+    "spouse": "joanborden",
+    "places": [
+      "headcorn"
+    ]
+  },
+  {
+    "id": "joanborden",
+    "name": "Joan Borden (birth surname unknown)",
+    "dates": "16th–17th century",
+    "branch": "k",
+    "status": "Research lead · will abstract",
+    "bio": "Matthew’s 1620 will names his wife Joan and provides rents and household goods. No reliable maiden name has been established in the cited source.",
+    "facts": [
+      [
+        "Spouse",
+        "Matthew Borden"
+      ]
+    ],
+    "sources": [
+      "bordenpedigree"
+    ],
+    "spouse": "matthewborden",
+    "places": [
+      "headcorn"
     ]
   }
 ];
@@ -6324,11 +7203,11 @@ const journal=[
     "label": "John Carter Brown Library collection inventory"
   },
   {
-    "title": "Worley branch — Joseph proved, mother and grandparents unresolved",
-    "text": "Located original loose will of Joseph Worley, Hamblen County, February 9, 1875 with March 11 codicil, DGS 004486644, images 566–567. It names daughter Nannie J. Kingsley and R. E. Kingsley as executor. Jane Kirkpatrick in a contributed profile, Jane Brown in an 1834 marriage abstract, and Maria Gaines in a nephew’s biography need reconciliation. An older Worley/Hendry family-group lead is not proved.",
-    "next": "Find the 1850 household, 1834 original marriage and any prior marriage records, Nannie’s death certificate, Joseph’s full estate settlements, and records naming Joseph’s parents.",
-    "link": "https://www.familysearch.org/ark:/61903/3:1:9Q97-YSQ9-3DZ8",
-    "label": "Original 1875 will"
+    "title": "Worley branch — both parents documented; two older lines investigated",
+    "text": "Nannie’s 1916 North Carolina death record names Joseph A. Worley and Jane Kirkpatrick. The 1850 census records Nancy aged eight with Joseph and Jane. The 1823 marriage of Jane Kirkpatrick and John Brown and 1834 marriage of Jane Brown and Joseph Worley explain the surnames. Four 1841 deed abstracts identify Jane as Jacob Kirkpatrick’s daughter; Jacob married Isabel White in 1800. The deed film is cataloged but has no online viewing link. Deed research identifies earlier John and Hugh Kirkpatrick candidates, with conflicting Revolutionary claims. Joseph’s suggested parents John Worley and Nancy Hendry remain unproved; an apparently conflated 1815 White County will names an adult Joseph with a daughter. Nancy’s Hendry and Borden connections have separate historical evidence, but every step beyond Joseph is provisional. The conditional Borden branch reaches sixteenth-century Kent.",
+    "next": "Obtain Jefferson County deed book W pp. 215, 218–220, 222 (film 968324 / DGS 8478662), 1823 and 1834 marriage originals, 1797 deed book E and 1765/1769 Nottingham deeds. Seek Carter County estate, guardianship, deed and church records linking the specific Joseph to John and Nancy. Do not confuse the White County household. Obtain the original 1916 certificate and validate dates and informant.",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:F34T-BBV",
+    "label": "Nannie’s 1916 death record"
   }
 ];
 const places=[
@@ -7328,9 +8207,142 @@ const places=[
     "sources": [
       "nannieobit1916"
     ]
+  },
+  {
+    "id": "providence-nc",
+    "label": "Providence Township, Mecklenburg County",
+    "region": "North Carolina",
+    "precision": "Township; exact residence unknown",
+    "query": "Providence Township, Mecklenburg County, North Carolina",
+    "note": "Nannie died here June 14, 1916 according to the death certificate index. Her body was returned to Greeneville.",
+    "persons": [
+      "nannie"
+    ],
+    "sources": [
+      "nanniedeath1916"
+    ]
+  },
+  {
+    "id": "bent-creek",
+    "label": "Bent Creek and Whitesburg",
+    "region": "East Tennessee",
+    "precision": "Creek and town; deed tracts not yet surveyed",
+    "query": "Bent Creek, Whitesburg, Tennessee",
+    "note": "Jacob Kirkpatrick’s 1841 deeds name the Bent Creek tracts and transfer acreage to Joseph. The 1797 deed references a junction with White Horn. Historic parcels require plat reconstruction.",
+    "persons": [
+      "nannie",
+      "josephworley",
+      "janekirkpatrick",
+      "jacobkirkpatrick",
+      "isbellwhite",
+      "johnkirkpatrick",
+      "jenniewilkins"
+    ],
+    "sources": [
+      "jacobdeedabstract",
+      "johnkirkdeeds"
+    ]
+  },
+  {
+    "id": "nottingham-lots",
+    "label": "West Nottingham / Rising Sun",
+    "region": "Cecil County, Maryland and historic Chester County, Pennsylvania",
+    "precision": "Historic disputed boundary region",
+    "query": "Rising Sun, Maryland",
+    "note": "Hugh’s land was in the historic Nottingham Lots where colonial boundary claims overlapped. A 1765-to-1769 deed chain is the key candidate proof.",
+    "persons": [
+      "hughkirkpatrick",
+      "johnkirkpatrick",
+      "jenniewilkins"
+    ],
+    "sources": [
+      "hughkirkdeeds",
+      "hughkirkproof"
+    ]
+  },
+  {
+    "id": "carter-worley",
+    "label": "Carter County / Turkeytown vicinity",
+    "region": "East Tennessee",
+    "precision": "County and reported settlement",
+    "query": "Elizabethton, Tennessee",
+    "note": "Historic research describes John Worley’s presence as a juror and Nancy’s 1799 power of attorney. No precise household or land ownership identification for Joseph proved.",
+    "persons": [
+      "johnjosephworley",
+      "nancyhendry"
+    ],
+    "sources": [
+      "worleyjohnhistorical"
+    ]
+  },
+  {
+    "id": "frederick-hendry",
+    "label": "Frederick County Hendry estate",
+    "region": "Virginia",
+    "precision": "Historic county; Well place exact footprint unknown",
+    "query": "Frederick County, Virginia",
+    "note": "George and Deborah Hendry’s wills and deeds concern land in Frederick County. The family may connect to the Carter Worleys; Joseph’s descent remains unproved.",
+    "persons": [
+      "nancyhendry",
+      "georgehendry",
+      "deborahborden"
+    ],
+    "sources": [
+      "hendrywills",
+      "hendrydeed1798"
+    ]
+  },
+  {
+    "id": "borden-grant",
+    "label": "Borden’s Grant and Great Spring tract",
+    "region": "Rockbridge and Clarke counties, Virginia",
+    "precision": "Historic grant and general region; no exact home footprint",
+    "query": "Rockbridge County, Virginia",
+    "note": "A historically documented 92,100-acre colonial grant encompassed much of present Rockbridge County; separate Great Spring tract associated with present Clarke County. The Borden descent through Joseph is not established.",
+    "persons": [
+      "benborden1675",
+      "deborahborden",
+      "zeruiahwinter"
+    ],
+    "sources": [
+      "bordenland",
+      "bordenreligion"
+    ]
+  },
+  {
+    "id": "headcorn",
+    "label": "Headcorn, Kent",
+    "region": "England",
+    "precision": "Parish and village",
+    "query": "Headcorn, Kent, England",
+    "note": "Borden pedigree cites Richard’s baptism and marriage plus Matthew’s 1620 will. All links to this family are contingent on the Worley parentage hypothesis.",
+    "persons": [
+      "richardborden",
+      "joanfowle",
+      "matthewborden",
+      "joanborden"
+    ],
+    "sources": [
+      "bordenpedigree"
+    ]
+  },
+  {
+    "id": "portsmouth-ri",
+    "label": "Portsmouth",
+    "region": "Rhode Island",
+    "precision": "Historic town",
+    "query": "Portsmouth, Rhode Island",
+    "note": "Richard and Joan Borden migrated here in 1637–38; Benjamin born in 1649 is reported among their children. Descent uncertain.",
+    "persons": [
+      "richardborden",
+      "joanfowle",
+      "benborden1649"
+    ],
+    "sources": [
+      "bordenpedigree"
+    ]
   }
 ];
-
 const themes=[
   {
     "id": "faith",
@@ -7394,6 +8406,19 @@ const themes=[
         "sources": [
           "ut3",
           "betty"
+        ]
+      },
+      {
+        "title": "1700s · Religious dissent in the possible Hendry–Borden branch",
+        "text": "A Clarke County historical account describes a colonial prosecution of Zeruiah Borden and her daughters Deborah and Mercy for speaking against baptism. Separately, an 1887 Kirkpatrick biography describes Isabel White’s father as a Baptist minister. The exact records and the older lineage links remain under investigation.",
+        "persons": [
+          "deborahborden",
+          "zeruiahwinter",
+          "revjohnwhite"
+        ],
+        "sources": [
+          "bordenreligion",
+          "kirkpatrickgood"
         ]
       }
     ]
