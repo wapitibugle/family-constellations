@@ -1734,7 +1734,7 @@ const sources={
     "title": "Carter County John and Nancy Worley — historical records and leads",
     "type": "Compiled history with quoted 1799 power of attorney and 1796 court record",
     "url": "https://www.anamericanfamilyhistory.com/TennesseeFamilies%26Places/Worley%20Family/Worley%20John%201755.html",
-    "description": "John appears in accounts of early Carter County jurors. Nancy of Carter County executed a power of attorney dated 30 June 1799 concerning her deceased brother George’s share of the Virginia Hendry estate. This supports the identity of Nancy Hendry Worley, not Joseph’s relationship to her. The reported 1806 witness Joseph cannot readily be the child born in 1803. A 1799 sale claims Mary Worley purchased an enslaved woman named Minnie; relationship of Mary to this family is unproved.",
+    "description": "John appears in accounts of early Carter County jurors. Nancy of Carter County executed a power of attorney dated 30 June 1799 concerning her deceased brother George’s share of the Virginia Hendry estate. This supports the identity of Nancy Hendry Worley, not Joseph’s relationship to her. The reported 1806 witness Joseph cannot readily be the child born in 1803. A recorded 1799 sale of Miny to Mary Worley has now been found in a separate court-record typescript (see that source); relationship of Mary to this family is unproved.",
     "person": "johnjosephworley"
   },
   "worleywhiteconflict": {
@@ -2009,6 +2009,146 @@ const sources={
     "url": "https://www.nps.gov/articles/thomas-cresap-and-maryland-s-colonial-frontier.htm",
     "description": "Context for the dispute between the proprietors of Maryland and Pennsylvania; later survey fixed the Mason-Dixon boundary. No claim Francis participated in violence.",
     "person": "francisworley"
+  },
+  "miny1799transcript": {
+    "title": "Miny — recorded sale on 13 July 1799",
+    "type": "Microfilmed court-record typescript · Carter County Wills 1794–1847 · image 5 of 36 · recorded p. 19",
+    "url": "https://www.familysearch.org/ark:/61903/3:2:77TV-TJ63?wc=M6Q7-429%3A179632401%2C179932001%26cc%3D1909088&cc=1909088&lang=en&i=4&groupId=1909088",
+    "description": "The actual scanned typescript, printed p. 3, was inspected. It records John Powers of Frederick County, VA, selling the enslaved girl Miny and claiming title to her future children to Mary Worley of Carter County, TN, for $133.33. Signatures/witnesses recorded as Mary Humphreys and Abe Henry; Abraham Henry proved the bill in open court at August term 1799; recorded Aug. 22 by clerk George Williams. Original handwritten book not located. Distinguish this Nancy/Hendry-related cluster from the unproven ancestry of Joseph.",
+    "person": "johnjosephworley"
+  },
+  "miny1799book": {
+    "title": "Carter County Wills and Inventories 1794–1847 — printed transcript",
+    "type": "Published court-record transcript · p. 3, original book p. 19",
+    "url": "https://www.familysearch.org/library/books/viewer/705260/?offset=2#page=7&viewer=picture&o=ocr&n=0&q=Worley",
+    "description": "Printed transcription was visually checked against the microfilmed typescript. Same underlying record, not independent corroboration. The original spelling Miny replaces the previously reported Minnie. Search of indexable text for Worley returned this entry; incomplete coverage cannot exclude another record.",
+    "person": "johnjosephworley"
+  },
+  "hendryquaker1770": {
+    "title": "1770 Crooked Run Quaker wedding — Hendry witnesses",
+    "type": "Published family history quoting Hopewell Friends History p. 252",
+    "url": "https://www.seekingmyroots.com/members/files/G004431A.pdf#page=188",
+    "description": "The Mackeys and Allied Families, p. 178, cites the family column for the Dec. 12, 1770 marriage of Thomas Fernly and Martha Mellson: Deborah Hendry and George Hendry appear as witnesses alongside other Borden relatives. Original certificate and meeting-book page remain to be checked. Presence is not proof of Quaker membership.",
+    "person": "deborahborden"
+  },
+  "kirkbrandywine1720": {
+    "title": "John Kirkpatrick in the 1720 Lower Brandywine congregation",
+    "type": "Charles Knowles Bolton, Scotch Irish Pioneers (1910), p. 282",
+    "url": "https://worcesterhistorical.com/wp-content/uploads/2024/10/scotch-emigration-1718-Charles-Bolton.pdf#page=298",
+    "description": "Names John Kirkpatrick among early congregation participants; cites the church history. This is the elder John, reported brother of Hugh, not Hugh’s son John.",
+    "person": "hughkirkpatrick"
+  },
+  "kirkjohncollateral": {
+    "title": "John Kirkpatrick, Hugh’s reported brother — land and family documents",
+    "type": "Independent documentary genealogy · scans and abstracts",
+    "url": "https://caulleyscorner.com/Kirk-Kil/john1687.html",
+    "description": "Cites 1720 church purchase, 1722 land survey, 1729 tax list, 1865 Gayley church history p. 10, and 1738 Kent County Delaware will of James Vance, Register of Wills H-I, naming Hannah Killpatrick as wife of John. The 1865 history identifies John as the brother-in-law of Rev. Patrick Vance. The asserted Hugh–elder John brotherhood is secondary evidence.",
+    "person": "hughkirkpatrick"
+  },
+  "kirkchestergenealogy": {
+    "title": "Hugh and John: 1722/23 land and the distinction between two Johns",
+    "type": "Independent genealogy · linked grant and probate scans",
+    "url": "https://www.caulleyscorner.com/kirkpatrick.html",
+    "description": "Reports Hugh and another William Kirkpatrick received a 1722/23 Christiana Hundred land grant; distinguishes Hugh’s older brother John (d. 1772) from Hugh’s son John. The researcher rejects several conflated pedigrees and leaves Hugh’s parents unknown. Direct European birth evidence not located.",
+    "person": "hughkirkpatrick"
+  },
+  "franklin1735": {
+    "title": "Benjamin Franklin’s 1735 pamphlet — J. Kilpatrick named",
+    "type": "Contemporary printed source · Yale Franklin Papers transcription",
+    "url": "https://franklinpapers.org/yale?d=-1390021279&page=037a&vol=2",
+    "description": "Some Observations on the Proceedings against the Rev. Mr. Hemphill, second edition, Philadelphia: B. Franklin, 1735. The opening identifies a letter from a Presbyterian minister Vance in northern Ireland to his brother-in-law J. Kilpatrick in Pennsylvania. The text was indexed in search; the stable text view may require accepting the publisher’s fair-use notice. This is period evidence of the kinship, not proof of the recipient’s precise identity, Hugh’s parentage or the larger family chain.",
+    "person": "hughkirkpatrick"
+  },
+  "franklin1735catalog": {
+    "title": "Franklin’s Hemphill pamphlet — bibliographic record",
+    "type": "Wellcome Collection · 1735 second edition",
+    "url": "https://content.www.wellcomecollection.org/works/efwqz6ug",
+    "description": "Catalog confirms Benjamin Franklin as author and printer, Philadelphia 1735. Full text availability is through ECCO.",
+    "person": "hughkirkpatrick"
+  },
+  "hemphillireland": {
+    "title": "Samuel Hemphill and Patrick Vance of Ray, Donegal",
+    "type": "Dictionary of Irish Biography · Linde Lunney",
+    "url": "https://www.dib.ie/biography/hemphill-samuel-a3919",
+    "description": "Vance, minister at Ray, accused Hemphill of unorthodox theology and wrote to a brother-in-law in America. Vance later withdrew the accusation; the dispute reached the Irish synod in 1735. The DIB identifies Ray, not Burt, as Vance’s ministerial charge.",
+    "person": "hughkirkpatrick"
+  },
+  "hemphilllebeau": {
+    "title": "The 1735 controversy — Benjamin Franklin and religious freedom",
+    "type": "Scholarly book · Bryan Le Beau, Jonathan Dickinson and the Formative Years of American Presbyterianism, p. 46",
+    "url": "https://fileserver-az.core.ac.uk/download/pdf/232565450.pdf#page=59",
+    "description": "Describes the disagreement in Ireland, Vance’s letter to J. Kilpatrick, Hemphill’s Philadelphia preaching, and Franklin’s personal defense of Hemphill. It is unknown whether Kilpatrick circulated the letter.",
+    "person": "hughkirkpatrick"
+  },
+  "burtarchive": {
+    "title": "Burt Presbyterian Church — surviving 1676–1719 session book",
+    "type": "Congregation’s official historical records page",
+    "url": "https://www.burtpresbyterianchurch.com/historical-records",
+    "description": "Original Kirk Session Book of Burt is held at the Gamble Library, Union Theological College, Belfast. Later registers begin in the nineteenth century. The 17th-century book is unusually early and a useful candidate search.",
+    "person": "hughkirkpatrick"
+  },
+  "burtsession": {
+    "title": "Burt 1676–1719 — baptism and marriage search",
+    "type": "Oliver D. Cresswell’s 1995 register extracts · Ewing Family Association",
+    "url": "https://www.ewingfamilyassociation.org/research/KirkSessionBook/Rekirkbook.pdf",
+    "description": "Searchable transcription contains Vance surname entries, including Robert Vance marrying Isabella Thomson on May 12, 1696, and James Vance marrying Margaret Gibson July 29, 1708. No exact Kirkpatrick or Kilpatrick surname match found in this transcription. Neither Vance marriage is assigned to Hugh’s family. Variant spellings, other parish records and the manuscript remain to be researched.",
+    "person": "hughkirkpatrick"
+  },
+  "burtchurchhistory": {
+    "title": "Burt’s early Presbyterian history",
+    "type": "Official congregation history",
+    "url": "https://www.burtpresbyterianchurch.com/history",
+    "description": "Records Scottish Presbyterian settlement, legal exclusion of nonconformists and Burt’s 1673 foundation; contextualizes the possible migration rather than proving Hugh’s birthplace.",
+    "person": "hughkirkpatrick"
+  },
+  "embreegenealogy": {
+    "title": "Elizabeth Worley Carriger Embree — proposed relationship",
+    "type": "Contributed genealogy · not proof",
+    "url": "https://www.wikitree.com/wiki/Worley-945",
+    "description": "Lists Elizabeth (Worley) Embree as child of John and Nancy, and Joseph as another child. This is not independent proof of either relationship; Nancy’s parents’ will abstracts identify a daughter Elizabeth, not her married identity.",
+    "person": "nancyhendry"
+  },
+  "embreebible": {
+    "title": "Embree family Bible — DAR transcription index",
+    "type": "Family Bible Preservation Project · DAR GRC TN:S1:V71 p. 64",
+    "url": "https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/C/CARRIGER.pdf#page=2",
+    "description": "Index identifies Elihu’s second marriage to Elizabeth Worley Carriger in 1808. Seek the actual family Bible transcription and marriage bond to test the link to Nancy Hendry’s daughter.",
+    "person": "nancyhendry"
+  },
+  "embreeanb": {
+    "title": "Elihu Embree — iron manufacturer and abolitionist",
+    "type": "American National Biography, Durwood Dunn",
+    "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570362117",
+    "description": "Confirms 1808 marriage to Elizabeth Worley, five children with her, Quaker parentage and iron business. Does not identify Elizabeth’s parents.",
+    "person": "nancyhendry"
+  },
+  "embreeemancipator": {
+    "title": "The Emancipator — April 30, 1820, first issue",
+    "type": "Tennessee Virtual Archive · original publication",
+    "url": "https://teva.contentdm.oclc.org/digital/collection/p15138coll18/id/3588/",
+    "description": "Digitized original issue of Embree’s antislavery newspaper, with state archive historical note. Prior weekly Manumission Intelligencer; the paper reached roughly 2,000 subscribers and ran until October 1820.",
+    "person": "nancyhendry"
+  },
+  "embreewriting": {
+    "title": "Elizabeth and Elihu — enslavement and abolition",
+    "type": "Writing Appalachia (University Press of Kentucky, 2020), pp. 47–50",
+    "url": "https://academic.oup.com/kentucky-scholarship-online/book/34196/chapter-abstract/289597707",
+    "description": "Elizabeth brought enslaved people into her second marriage. Embree sold people in 1809 and purchased them back in 1812 with the objective of emancipation, yet still held a woman and children legally enslaved when he died.",
+    "person": "nancyhendry"
+  },
+  "embreenancy": {
+    "title": "Nancy and her children — archival research",
+    "type": "Historian Anne G’Fellers Mason, article excerpt on Bunk History",
+    "url": "https://www.bunkhistory.org/resources/he-published-the-first-abolitionist-newspaper-in-america-he-was-also-an-enslaver",
+    "description": "From records, describes a 1809 deed of trust naming Nancy, Frank, William, Abigail and Sophia as collateral. Elizabeth’s earlier marriage had brought enslaved people into the household. Elihu’s 1820 will tried to provide freedom, housing and education, but legal and financial constraints complicated it. This enslaved Nancy is not Nancy Hendry Worley.",
+    "person": "nancyhendry"
+  },
+  "embreewillindex": {
+    "title": "Elihu Embree’s will, January 10, 1820",
+    "type": "Washington County Archives public will index · box/file 36/9",
+    "url": "https://wctnarchives.org/wp-content/uploads/2018/09/wills-public1.pdf#page=50",
+    "description": "Official archive index of the original will; seek the will and the deed of trust. The index is not the full will.",
+    "person": "nancyhendry"
   }
 };
 const certificateImages={
@@ -6533,6 +6673,15 @@ const people=[
           "worleystuartbio",
           "stuartmethodist"
         ]
+      },
+      {
+        "title": "1799 property transaction — useful, but not a birth record",
+        "text": "A court-record typescript puts Mary Worley, John Powers of Frederick County, and two Henry/Humphreys-connected witnesses together in Carter County in 1799. This helps trace the older Worley–Hendry cluster but never names Joseph. The reported 1803 birthplace and his suggested parents still lack a direct link. The Carter County 1794–1847 published transcript is narrow; the search is not proof that no other relevant record survives.",
+        "sources": [
+          "miny1799transcript",
+          "miny1799book",
+          "hendrywills"
+        ]
       }
     ],
     "sources": [
@@ -6550,7 +6699,10 @@ const people=[
       "carterprobate",
       "carterdeeds",
       "carterrecordloss",
-      "stuartmethodist"
+      "stuartmethodist",
+      "miny1799transcript",
+      "miny1799book",
+      "hendrywills"
     ],
     "places": [
       "hamblen-worley",
@@ -6817,11 +6969,23 @@ const people=[
       "nottinghamchurch",
       "kirkdeed1765",
       "nottinghamlots",
-      "kirkwill1768"
+      "kirkwill1768",
+      "franklin1735",
+      "franklin1735catalog",
+      "hemphillireland",
+      "hemphilllebeau",
+      "kirkjohncollateral",
+      "kirkbrandywine1720",
+      "kirkchestergenealogy",
+      "burtarchive",
+      "burtsession",
+      "burtchurchhistory"
     ],
     "places": [
       "nottingham-lots",
-      "west-nottingham-church"
+      "west-nottingham-church",
+      "burt-donegal",
+      "brandywine-delaware"
     ],
     "stories": [
       {
@@ -6858,6 +7022,30 @@ const people=[
           "hughkirkdeeds",
           "hughkirkproof"
         ]
+      },
+      {
+        "title": "A possible Irish kinship — printed by Benjamin Franklin in 1735",
+        "text": "Hugh’s reported older brother John (d. 1772) appears in the early Lower Brandywine church history by 1720. Gayley’s 1865 Nottingham history identifies elder John as brother-in-law of the Rev. Patrick Vance; a researcher cites James Vance’s 1738 Delaware will naming Hannah Killpatrick, wife of John. Franklin’s 1735 pamphlet defending the Rev. Samuel Hemphill identifies a letter sent by a northern Irish minister Vance to his brother-in-law J. Kilpatrick in Pennsylvania. The Irish biographical dictionary confirms Vance’s objection to Hemphill’s theology and identifies Vance as minister of Ray, Co. Donegal. Franklin supported the controversial preacher. The contemporary pamphlet, colonial church history and later research create a strong collateral lead; whether elder John was definitely Hugh’s brother and whether he was the letter recipient still need record-level proof. John is not the younger John who received Hugh’s land. No evidence shows Hugh met Franklin.",
+        "sources": [
+          "franklin1735",
+          "franklin1735catalog",
+          "hemphillireland",
+          "hemphilllebeau",
+          "kirkjohncollateral",
+          "kirkbrandywine1720",
+          "kirkchestergenealogy"
+        ]
+      },
+      {
+        "title": "Ireland and Scotland — a real search, not a royal pedigree",
+        "text": "Hugh’s earliest reported Delaware land grant dates from 1722/23. The 1676–1719 Burt church book survives in Belfast; its searchable baptism and marriage extracts contain Vance names but no exact Kirkpatrick or Kilpatrick hits. Patrick Vance ministered at Ray, so Burt is only one possible record set. Nothing here identifies Hugh’s own parents or baptism. A Scottish surname and an Irish in-law connection cannot establish a birthplace or descent from a particular Scottish clan.",
+        "sources": [
+          "kirkchestergenealogy",
+          "burtarchive",
+          "burtsession",
+          "burtchurchhistory",
+          "hemphillireland"
+        ]
       }
     ]
   },
@@ -6887,7 +7075,14 @@ const people=[
       "worleyjohnhistorical",
       "worleywhiteconflict",
       "worloldfamily",
-      "carterdeeds"
+      "carterdeeds",
+      "miny1799transcript",
+      "miny1799book",
+      "hendrywills",
+      "embreegenealogy",
+      "embreebible",
+      "embreeemancipator",
+      "embreenancy"
     ],
     "parents": [
       "nathanworley",
@@ -6908,11 +7103,12 @@ const people=[
         ]
       },
       {
-        "title": "Minnie — a woman named in a reported 1799 sale",
-        "text": "A historical compilation records that Mary Worley of Carter County bought an enslaved woman named Minnie on July 13, 1799 from John Powers of Frederick County, Virginia, with Abraham Hendry witnessing the transaction. The original bill of sale and Mary’s precise identity have not yet been verified. Do not attribute the purchase to Nancy or John, or assume Mary was their daughter.",
+        "title": "Miny — the 1799 sale located in a court-record transcript",
+        "text": "On July 13, 1799, John Powers of Frederick County, Virginia, sold a girl named Miny to Mary Worley of Carter County for $133.33. This transaction purported to transfer ownership of Miny and her future children. Mary Humphreys and Abe Henry witnessed it; Abraham Henry proved it in court that August, and George Williams recorded it August 22. The actual microfilmed typescript of the court book was inspected, not merely a family-tree claim. The witness names are compatible with the Hendry family network: Deborah’s will names a daughter Mary associated with Humphries and a son Abraham. Their exact identities, purchaser Mary’s identity, Miny’s later life and our Joseph’s parentage are not established. The original handwritten page remains to be located.",
         "sources": [
-          "worleyjohnhistorical",
-          "carterdeeds"
+          "miny1799transcript",
+          "miny1799book",
+          "hendrywills"
         ]
       }
     ]
@@ -6942,7 +7138,15 @@ const people=[
       "hendrywills",
       "worleyjohnhistorical",
       "worleyelderlead",
-      "carterdeeds"
+      "carterdeeds",
+      "miny1799transcript",
+      "embreegenealogy",
+      "embreebible",
+      "embreeanb",
+      "embreeemancipator",
+      "embreewriting",
+      "embreenancy",
+      "embreewillindex"
     ],
     "parents": [
       "georgehendry",
@@ -6952,7 +7156,8 @@ const people=[
     "spouse": "johnjosephworley",
     "places": [
       "carter-worley",
-      "frederick-hendry"
+      "frederick-hendry",
+      "jonesborough-embree"
     ],
     "stories": [
       {
@@ -6962,6 +7167,28 @@ const people=[
           "worleyjohnhistorical",
           "hendrywills",
           "carterdeeds"
+        ]
+      },
+      {
+        "title": "A family-cluster clue in a sale of a child",
+        "text": "The 1799 recorded sale of Miny names a Mary Worley as purchaser, and Mary Humphreys and Abraham Henry as witnesses. Deborah’s will and related records name a daughter Mary Humphries and son Abraham Hendry. Those similar names and the Carter–Frederick geographic connection warrant testing; they do not establish the witnesses’ identities, the purchaser’s relationship, or Joseph’s parents. The child Miny and her descendants deserve further research.",
+        "sources": [
+          "miny1799transcript",
+          "hendrywills"
+        ]
+      },
+      {
+        "title": "A possible daughter married an abolitionist who also enslaved people",
+        "text": "Contributed genealogies identify Elizabeth Worley Carriger as the daughter Elizabeth named in the Hendry family. The marriage of Elizabeth Worley to Elihu Embree in 1808 is documented in a scholarly biography and a DAR-indexed family Bible, but the identity of her parents must be confirmed. If the link to Joseph is established, Elizabeth would be his sister and Elihu a relative by marriage. He ran the pioneering antislavery newspaper The Emancipator in Jonesborough in 1820. Elizabeth brought enslaved people from her earlier marriage; the historian Anne G’Fellers Mason describes an 1809 deed of trust naming Nancy and four children — Frank, William, Abigail and Sophia — pledged as collateral. Embree later became an abolitionist, yet some people remained legally enslaved when he died. His will sought to release Nancy and her children, with provision for their housing and education. Their eventual fate still needs original records. Do not conflate the enslaved Nancy with Nancy Hendry, or identify Miny as one of these people without evidence.",
+        "sources": [
+          "embreegenealogy",
+          "embreebible",
+          "embreeanb",
+          "embreeemancipator",
+          "embreewriting",
+          "embreenancy",
+          "embreewillindex",
+          "hendrywills"
         ]
       }
     ]
@@ -7093,7 +7320,8 @@ const people=[
     "sources": [
       "hendrywills",
       "hendrydeed1798",
-      "bordengenealogy"
+      "bordengenealogy",
+      "hendryquaker1770"
     ],
     "spouse": "deborahborden",
     "places": [
@@ -7156,7 +7384,8 @@ const people=[
       "bordenappeal1829",
       "bordenmortonslavery",
       "bordenjuniorwill",
-      "hopewell1746"
+      "hopewell1746",
+      "hendryquaker1770"
     ],
     "parents": [
       "benborden1675",
@@ -7211,6 +7440,14 @@ const people=[
         "sources": [
           "hopewell1746",
           "bordenreligion"
+        ]
+      },
+      {
+        "title": "1770 — a wedding links the Borden and Hendry households",
+        "text": "A published genealogy, citing the Hopewell Friends marriage record, places Deborah and George Hendry among the family witnesses at the marriage of Deborah’s nephew Thomas Fernly and Martha Mellson at Crooked Run on December 12, 1770. The meeting record is a promising check on the family relationships and religious associations; attendance does not establish their denomination.",
+        "sources": [
+          "hendryquaker1770",
+          "hopewell1746"
         ]
       }
     ]
@@ -7699,6 +7936,27 @@ const journal=[
     "next": "Request from Library of Virginia Archives Reference Services (archdesk@lva.virginia.gov): exact image/page of Deborah Borden’s 19 February 1750 letter to her brother, 1790 deposition about Worthington, 1753 estate inventory and named enslaved persons; 015-1834-041 and related 015-1804-114 / 015-1903-119. Search Carter deed index reel 104, probate B-154, guardian B-154, wills B-158 and Jefferson deeds for Joseph’s parentage. Check 1765 and 1769 Kirkpatrick deeds and original will. Do not presume multiple similarly named Worleys are the same person.",
     "link": "https://old.lva.virginia.gov/chancery/case_detail.asp?CFN=015-1834-041",
     "label": "Open 3,093-page Borden chancery case"
+  },
+  {
+    "title": "The Carter County evidence — Miny, the parentage gap, and the Embree lead",
+    "text": "The actual microfilmed typescript records the July 1799 sale of Miny. Abraham Henry proved the bill in court; Mary Humphreys also witnessed. This adds detail and a network clue but not proof of Joseph’s parents. Elizabeth Worley’s 1808 marriage to the future abolitionist Elihu Embree is supported by a DAR Bible index and scholarly biography; her identity as Nancy’s daughter is unverified. The 1820 will is indexed by Washington County Archives.",
+    "next": "Obtain the original recorded sale (p. 19), Carter County loose estates, guardian registers, 1795 onward deed index, the Carriger estate, and Embree 1809 trust/1820 will; obtain actual DAR Bible transcript TN:S1:V71 p. 64 and marriage bonds. Do not equate the 1806 Joseph witness or White County 1815 Joseph with Nannie’s father.",
+    "link": "https://www.familysearch.org/ark:/61903/3:2:77TV-TJ63?wc=M6Q7-429%3A179632401%2C179932001%26cc%3D1909088&cc=1909088&lang=en&i=4&groupId=1909088",
+    "label": "Carter County transcript, image 5"
+  },
+  {
+    "title": "Kirkpatrick origins — an Irish link in Franklin’s 1735 pamphlet",
+    "text": "Franklin’s contemporary pamphlet names J. Kilpatrick as northern Irish minister Vance’s brother-in-law. Gayley’s later church history reportedly identifies elder John as Patrick Vance’s brother-in-law. The Dictionary of Irish Biography identifies Vance as minister of Ray. Cresswell’s Burt session-book extracts cover 1676–1719; Vance is present but no exact Kirkpatrick or Kilpatrick match was found. No verified European generation is added.",
+    "next": "Recover the 1722/23 Hugh land survey, 1738 James Vance will (Kent County Delaware, H-I), Gayley 1865 pp. 10 and relevant sibling entries, and Irish General Synod vol. 2 pp. 208–209, 215–223. Test variants in Ray and adjacent parishes and Scottish records only with identifying evidence.",
+    "link": "https://www.dib.ie/biography/hemphill-samuel-a3919",
+    "label": "Dictionary of Irish Biography"
+  },
+  {
+    "title": "The 1750 letter — original search status",
+    "text": "Weld’s 1899 publication reproduces a passage of Deborah’s letter dated February 19, 1750. Augusta Chancery 015-1834-041 is the promising archive of related litigation (3,093 scanned pages). The archive bulk download returned a server error during this pass; the manuscript page has not been identified or examined. The smaller related case and other published indexes remain useful.",
+    "next": "Ask Library of Virginia Archives Reference Services (archdesk@lva.virginia.gov) to identify exhibit or page containing the original letter from Deborah to Benjamin Borden Jr., and the 1790 testimony, in 015-1834-041 or related Borden v. Bowyer / Peck v. Borden files. Request an image number or scan and publication terms. No archive inquiry has been sent.",
+    "link": "https://old.lva.virginia.gov/chancery/case_detail.asp?CFN=015-1834-041",
+    "label": "Official chancery case index"
   }
 ];
 const places=[
@@ -8892,6 +9150,54 @@ const places=[
       "nottinghamchurch",
       "hughkirkdeeds"
     ]
+  },
+  {
+    "id": "burt-donegal",
+    "label": "Burt Presbyterian Church (European research lead)",
+    "region": "Carrownamaddy, Burt, County Donegal, Ireland",
+    "precision": "Congregation · historical context only",
+    "query": "Burt Presbyterian Church, Carrownamaddy, County Donegal, Ireland",
+    "note": "Founded 1673. The 1676–1719 Kirk Session Book is held at Gamble Library in Belfast. No exact Kirkpatrick/Kilpatrick match in the published extracts; not an established family home. The minister Patrick Vance associated with elder John served at Ray, not necessarily Burt.",
+    "persons": [
+      "hughkirkpatrick"
+    ],
+    "sources": [
+      "burtarchive",
+      "burtsession",
+      "burtchurchhistory",
+      "hemphillireland"
+    ]
+  },
+  {
+    "id": "brandywine-delaware",
+    "label": "Lower Brandywine Presbyterian Church",
+    "region": "New Castle County, Delaware",
+    "precision": "Historical congregation · original building site not verified",
+    "query": "Lower Brandywine Presbyterian Church, Wilmington, Delaware",
+    "note": "Published church history identifies John Kirkpatrick among early Presbyterians in 1720. The elder John’s alleged relationship to Hugh is under investigation. Modern church location is not necessarily the original 1720 site.",
+    "persons": [
+      "hughkirkpatrick"
+    ],
+    "sources": [
+      "kirkbrandywine1720",
+      "kirkjohncollateral"
+    ]
+  },
+  {
+    "id": "jonesborough-embree",
+    "label": "Jonesborough — The Emancipator",
+    "region": "Washington County, Tennessee",
+    "precision": "Town · collateral research lead",
+    "query": "Historic Downtown Jonesborough, Tennessee",
+    "note": "Embree published in Jonesborough in 1820. His 1808 marriage to Elizabeth Worley is documented, but her identity as Nancy Hendry’s daughter and the broader family link remain unproved.",
+    "persons": [
+      "nancyhendry"
+    ],
+    "sources": [
+      "embreeemancipator",
+      "embreeanb",
+      "embreegenealogy"
+    ]
   }
 ];
 const themes=[
@@ -8983,6 +9289,32 @@ const themes=[
           "nottinghamchurch",
           "worleystuartbio",
           "stuartmethodist"
+        ]
+      },
+      {
+        "title": "1735 · Franklin, Vance and the Kilpatrick letter",
+        "text": "Benjamin Franklin defended Samuel Hemphill in an early religious dispute and named the Irish minister Vance’s brother-in-law J. Kilpatrick in his pamphlet. A later Nottingham history connects elder John Kirkpatrick to Patrick Vance. Hugh’s exact birthplace and sibling relationship remain provisional.",
+        "persons": [
+          "hughkirkpatrick"
+        ],
+        "sources": [
+          "franklin1735",
+          "franklin1735catalog",
+          "hemphillireland",
+          "hemphilllebeau",
+          "kirkjohncollateral"
+        ]
+      },
+      {
+        "title": "1770 · Quaker wedding witnesses",
+        "text": "A published history of the Mackey family cites the Quaker marriage record of Thomas Fernly and Martha Mellson, naming Deborah and George Hendry in the family witness column. Meeting attendance does not prove membership; original certificate still sought.",
+        "persons": [
+          "deborahborden",
+          "georgehendry"
+        ],
+        "sources": [
+          "hendryquaker1770",
+          "hopewell1746"
         ]
       }
     ]
@@ -9239,8 +9571,8 @@ const themes=[
         ]
       },
       {
-        "title": "1753 and 1799 · Moll, Roger and Minnie",
-        "text": "A 1753 will abstract names Moll in Benjamin Borden Jr.’s household and a published appraisal names Roger and others. A 1799 transaction compiled from historical records names Minnie in a purchase by Mary Worley. The Borden chancery indexes additionally identify named enslaved persons whose specific enslavers have not yet been determined. The proposed Worley–Hendry link and Mary’s identity remain unproved.",
+        "title": "1753 and 1799 · Moll, Roger and Miny",
+        "text": "A 1753 will abstract names Moll in Benjamin Borden Jr.’s household and a published appraisal names Roger and others. A microfilmed Carter County transcript records the 1799 sale of Miny by John Powers to Mary Worley for $133.33, including a claim to Miny’s future children. Names Mary Humphreys and Abraham Henry link this transaction to an important family-cluster investigation. The Borden chancery indexes separately name enslaved persons whose enslavers remain to be established. The proposed Worley–Hendry parentage and Mary’s identity are not proved.",
         "persons": [
           "deborahborden",
           "benborden1675",
@@ -9251,7 +9583,25 @@ const themes=[
           "bordenmortonslavery",
           "worleyjohnhistorical",
           "bordencase1834",
-          "bordencase1903"
+          "bordencase1903",
+          "miny1799transcript",
+          "miny1799book"
+        ]
+      },
+      {
+        "title": "1808–1820 · abolitionism and continued enslavement",
+        "text": "Elihu Embree, husband of Elizabeth Worley, published The Emancipator in 1820. Elizabeth’s ownership of enslaved people and the constraints surrounding Nancy and her children reveal a complicated history. Elizabeth’s proposed relationship to John and Nancy Worley is not proved; neither is the older generation’s link to Joseph. The original newspaper is available through the Tennessee Virtual Archive.",
+        "persons": [
+          "nancyhendry",
+          "johnjosephworley"
+        ],
+        "sources": [
+          "embreegenealogy",
+          "embreebible",
+          "embreeemancipator",
+          "embreewriting",
+          "embreenancy",
+          "embreewillindex"
         ]
       }
     ]
@@ -9365,6 +9715,18 @@ const themes=[
           "bordenletter1750",
           "bordencase1834",
           "bordencasefinding"
+        ]
+      },
+      {
+        "title": "1735 · a transatlantic religious controversy",
+        "text": "A contemporary Franklin pamphlet refers to Vance’s letter to his brother-in-law in Pennsylvania. This is a reference to correspondence, not the original letter. The Irish General Synod minutes, vol. 2 pp. 208–209 and 215–223, are a priority for recovering more of the record.",
+        "persons": [
+          "hughkirkpatrick"
+        ],
+        "sources": [
+          "franklin1735",
+          "hemphillireland",
+          "hemphilllebeau"
         ]
       }
     ]
