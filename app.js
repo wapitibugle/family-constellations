@@ -76,6 +76,14 @@ document.getElementById('placesFilter').onchange=renderPlaces;renderPlaces();
 document.getElementById("peopleList").innerHTML=people.map(p=>'<button class="'+p.branch+'" data-person="'+p.id+'"><strong>'+esc(p.name)+'</strong><small>'+esc(p.dates)+' · '+esc(p.status)+'</small></button>').join("");
 document.querySelectorAll(".content-panel [data-person]").forEach(b=>b.onclick=()=>selectPerson(b.dataset.person,true));
 const historicalEvents=[
+ {year:1632,title:"Bradford and Thomas Prence sign a letter to John Winthrop",sub:"Original in Boston Public Library; 1907 facsimile and transcription and a readable version.",section:"colonial-correspondence"},
+ {year:1646,title:"Thomas Prence co-signs Shawomet correspondence",sub:"John Carter Brown Library original and transcript cataloged; text not yet obtained.",section:"source-prence1646"},
+ {year:1679,title:"Johannes Breyel baptized in Dußlingen",sub:"Photographed original parish excerpt inspected; parents Conrad and Margaretha.",section:"source-germanBaptism1679"},
+ {year:1703,title:"Johannes and Ursula marry in Ötisheim",sub:"Photographed original identifies both fathers and connects the two German villages.",section:"source-germanMarriage1703"},
+ {year:1705,title:"Hans Jacob and Conrad baptized as twins",sub:"Photographed original parish excerpt; parents Johannes and Ursula.",section:"source-germanTwins1705"},
+ {year:1958,title:"Court record places Warnie Blanton in Phoenix",sub:"Ohio appellate opinion; first-degree manslaughter conviction affirmed in 1960.",person:"warnie"},
+ {year:1966,title:"Arizona Republic death notice identifies Betty as Warnie’s daughter",sub:"Indexed notice also names Bertha and eight children; date of migration still unknown.",section:"source-warnie1966notice"},
+
  {year:1636,title:"John Kingsley signs the Dorchester church covenant",sub:"Published covenant record; early Kingsley immigrant.",person:"johnkimmigrant"},
  {year:1658,title:"William Collier sits on court involving anti-Quaker orders",sub:"Published contemporary court records.",person:"williamcollier"},
  {year:1663,title:"Eldad Kingsley helps organize the Baptist church",sub:"Historic church registration.",person:"eldad"},
