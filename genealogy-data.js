@@ -558,7 +558,7 @@ const sources={
     "title": "Amanda Jane Worley — family-tree profile",
     "type": "Contributed genealogy",
     "url": "https://ancestors.familysearch.org/en/K1DK-CXK/amanda-jane-worley-1830-1889",
-    "description": "A proposed sibling’s contributed tree names Joseph Worley and Jane Kirkpatrick as parents. The UT correspondence supports the Worley family names but does not itself prove Jane’s maiden name or Nannie’s parentage.",
+    "description": "A contributed tree for Amanda Jane Worley Donaldson, now confirmed as Nannie’s sister through Joseph’s original will, names Joseph Worley and Jane Kirkpatrick. Jane’s identity and maternity of Nannie are still unproved; the marriage abstract names Jane Brown.",
     "person": "nannie"
   },
   "sabin1882": {
@@ -1589,6 +1589,62 @@ const sources={
     "url": "https://www.joycetice.com/heverly/locgovt.htm",
     "description": "Lists Wareham Kingsley as constable of Wyalusing in 1792 and 1797. This places him in the locality close to Chester’s reported 1798 birth; it does not establish paternity.",
     "person": "wareham"
+  },
+  "josephworleywill": {
+    "title": "Joseph Worley’s original will — February 9, 1875",
+    "type": "Original signed will · Hamblen County, Tennessee; loose wills U–Z, DGS 004486644, image 566, Will Book 1 p. 27",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-YSQ9-3DZ8",
+    "description": "The photographed original was inspected in December 2026. Joseph directs distribution among all his children and explicitly names Nannie J. Kingsley. He names R. E. Kingsley among his executors, and appears to give Nannie, Amanda J. Donaldson and K. I. Haney an additional $350 each over the other heirs’ shares. This is direct documentary evidence of Nannie’s father. The will also discusses sale of real and personal property; further transcription and the estate settlement are sought.",
+    "person": "josephworley"
+  },
+  "josephworleycodicil": {
+    "title": "Joseph Worley’s original signature and codicil — March 11, 1875",
+    "type": "Original loose will continuation · DGS 004486644, image 567",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:9Q97-YSQ9-3DCY",
+    "description": "Continuation of February 9 will showing Joseph’s signature and witnesses, followed by March 11 codicil modifying sale and distribution arrangements. Original image inspected.",
+    "person": "josephworley"
+  },
+  "josephworleyabstract": {
+    "title": "Hamblen County wills — published abstract of Joseph’s will",
+    "type": "Tennessee Genealogical Society, Ansearchin’ News, vol. 49 no. 4 (winter 2002); will book p. 27",
+    "url": "https://tngs9.wildapricot.org/Ansearchn-News",
+    "description": "Published summary lists children William L. Worley, A. G. Worley, Mariah Stewart, Amanda J. Donaldson, K. I. Haney and Nannie J. Kingsley. The will names William J. Donaldson, H. S. Worley and R. E. Kingsley as executors. Independently checked against the photographed will.",
+    "person": "josephworley"
+  },
+  "josephworleygravelead": {
+    "title": "Joseph Worley — compiled burial and date lead",
+    "type": "Collaborative genealogy and indexed memorial lead (gravestone not inspected)",
+    "url": "https://www.wikitree.com/wiki/Worley-2264",
+    "description": "Compiled records report April 12, 1803 in Carter County, Tennessee, and June 17, 1875 at Whitesburg, Hamblen County. Find a Grave memorial number 21154054 is associated in the genealogy comparison index; actual inscription and burial still need verification.",
+    "person": "josephworley"
+  },
+  "worleybrown1834": {
+    "title": "Joseph Worley and Jane Brown — Jefferson County marriage abstract",
+    "type": "Tennessee Genealogical Society, Ansearchin’ News vol. 38 no. 3 (1991), printed p. 120",
+    "url": "https://tngs9.wildapricot.org/Ansearchn-News",
+    "description": "Lists a marriage record dated February 7, 1834 for Joseph Worley and Jane Brown. Their identity and any earlier marriage or birth name of Jane remain to be independently established; do not assume Jane Brown and Jane Kirkpatrick are the same person without evidence.",
+    "person": "nannie"
+  },
+  "worleystuartbio": {
+    "title": "George Rutledge Stuart — 1911 biographical directory",
+    "type": "Published early biographical account transcribed by TNGenWeb",
+    "url": "https://tngenweb.org/whos-who/stuart-geo-rutledge/",
+    "description": "George Stuart reports his mother as Maria Worley, maternal grandfather Joseph Worley and maternal grandmother Maria Gaines. Mariah Stewart appears in Joseph’s 1875 will. This raises the possibility of an earlier marriage or different maternal line; it does not prove Nannie’s mother.",
+    "person": "josephworley"
+  },
+  "worleyelderlead": {
+    "title": "Possible older Worley generation — submitted genealogy lead",
+    "type": "Contributed tree; no sources on cited Nathan profile",
+    "url": "https://ancestors.familysearch.org/en/2Z3G-1SN/nathan-worley-1773-1847",
+    "description": "A contributed family group includes Joseph Worley (1803–1875) as a child of John Joseph Worley (1754–1820) and Nancy Ann Hendry (1756–1815). This is an unverified hypothesis, not a documented lineage. Seek probate, deeds and vital records for the specific Joseph.",
+    "person": "josephworley"
+  },
+  "nannieobit1916": {
+    "title": "Nannie Kingsley — historic obituary transcription",
+    "type": "TNGenWeb historical news project; source citation has a date discrepancy",
+    "url": "https://tngenweb.org/histnews/worely-nannie-d-1916/",
+    "description": "The notice says she was raised near Bull’s Gap and had lived near Greeneville before moving to a daughter’s home. Its reported newspaper date conflicts with the June death date in the UT finding aid; obtain the original issue before relying on precise date.",
+    "person": "nannie"
   }
 };
 const certificateImages={
@@ -2342,7 +2398,9 @@ const people=[
       "chesterpayments",
       "chesterpayments2",
       "utclosure",
-      "utcopy"
+      "utcopy",
+      "josephworleywill",
+      "josephworleycodicil"
     ],
     "note": "The 1846 land conveyances explicitly name Erasmus R. Kingsley as a minor heir of Chester; subsequent receipts identify his deceased father. UT’s biographical note identifies him as Roswell Erasmus and names his mother Emeline. The paternal link is now supported by direct contemporary evidence; the maternal identity still rests on correlated archival and family evidence.",
     "stories": [
@@ -2363,6 +2421,14 @@ const people=[
           "chesterpayments",
           "chesterpayments2"
         ]
+      },
+      {
+        "title": "Executor for his father-in-law",
+        "text": "Joseph Worley’s 1875 original will names Roswell E. Kingsley as one of three executors, alongside William J. Donaldson and H. S. Worley. The document explicitly identifies Joseph’s daughter Nannie by her married name. The estate administration records may contain more of Roswell’s own writing.",
+        "sources": [
+          "josephworleywill",
+          "josephworleycodicil"
+        ]
       }
     ],
     "places": [
@@ -2379,9 +2445,9 @@ const people=[
     "branch": "k",
     "x": 450,
     "y": 148,
-    "status": "Strongly supported",
+    "status": "Documented · father confirmed",
     "spouse": "roswell",
-    "bio": "Nannie was the wife of Roswell Kingsley and the mother identified on Worley's death certificate. In 1914 she applied for a Confederate widow's pension in Greene County, Tennessee, providing her husband's wartime letters and other documents as evidence. UT’s separate family-letter collection includes her own correspondence and gives her birth as March 19, 1842, and death as June 14, 1916.",
+    "bio": "Nannie was the wife of Roswell Kingsley and the mother identified on Worley's death certificate. In 1914 she applied for a Confederate widow's pension in Greene County, Tennessee, providing her husband's wartime letters and other documents as evidence. UT’s separate family-letter collection includes her own correspondence and gives her birth as March 19, 1842, and death as June 14, 1916. Her father Joseph Worley is now directly documented by his original February 9, 1875 will, in which he names her among his children using her married name. Her mother remains uncertain.",
     "facts": [
       [
         "Relationship",
@@ -2394,6 +2460,18 @@ const people=[
       [
         "Pension application",
         "No. 5576 · Greene County, Tennessee · 1914"
+      ],
+      [
+        "Father",
+        "Joseph Worley — named in original 1875 will"
+      ],
+      [
+        "Mother",
+        "Possibly Jane Worley; maiden name and relationship unresolved"
+      ],
+      [
+        "Childhood",
+        "Near Bulls Gap, Tennessee (historic obituary transcription)"
       ]
     ],
     "sources": [
@@ -2409,9 +2487,15 @@ const people=[
       "ut1",
       "ut2",
       "worleyparent",
-      "tslaorder"
+      "tslaorder",
+      "josephworleywill",
+      "josephworleycodicil",
+      "josephworleyabstract",
+      "worleybrown1834",
+      "worleystuartbio",
+      "nannieobit1916"
     ],
-    "note": "UT’s biographical note corroborates her name and lifespan; original vital records should still be checked.",
+    "note": "Original will establishes her father. The mother’s identity is not proved. UT’s biographical note gives her dates, but the published obituary transcription has a conflicting newspaper date.",
     "stories": [
       {
         "title": "Family correspondence and widowhood",
@@ -2422,19 +2506,27 @@ const people=[
         ]
       },
       {
-        "title": "Possible parents",
-        "text": "The UT collection includes letters associated with Joseph and Jane Worley and a letter addressed to Mr. and Mrs. Worley before Roswell’s marriage. A compiled profile for a proposed sister gives Joseph Worley and Jane Kirkpatrick as parents. This is a useful lead, not a verified parent-child connection.",
+        "title": "Father identified in his own handwriting",
+        "text": "Joseph Worley’s signed will of February 9, 1875 names Nannie J. Kingsley among his children; it also names Roswell E. Kingsley as an executor. Nannie and two sisters appear to be given an additional $350 apiece above their equal portions. The UT correspondence includes a December 1860 letter from Jan Worley to her daughter expressing concern for her health and offering food and help. A contributed tree for Nannie’s now-confirmed sister Amanda names Jane Kirkpatrick as mother. A published 1834 marriage abstract instead records Jane Brown marrying Joseph Worley, while a nephew’s biography identifies his own grandmother as Maria Gaines. These may represent different marriages; Nannie’s mother and Jane’s maiden name remain unproved.",
         "sources": [
-          "ut1",
+          "josephworleywill",
+          "josephworleycodicil",
           "ut2",
-          "worleyparent"
+          "worleyparent",
+          "worleybrown1834",
+          "worleystuartbio"
         ]
       }
     ],
     "places": [
       "greeneville",
-      "jefferson"
-    ]
+      "jefferson",
+      "bulls-gap"
+    ],
+    "parents": [
+      "josephworley"
+    ],
+    "parentLead": false
   },
   {
     "id": "john",
@@ -5990,6 +6082,69 @@ const people=[
       "dusslingen"
     ],
     "spouse": "hansschelling"
+  },
+  {
+    "id": "josephworley",
+    "name": "Joseph Worley",
+    "dates": "1803–1875 (reported)",
+    "branch": "k",
+    "status": "Documented · father of Nannie",
+    "bio": "Father of Nancy Josephine “Nannie” Worley Kingsley, as established by his signed February 9, 1875 will. He held real and personal property in the Hamblen County area and instructed his executors to manage its sale. The will explicitly identifies six children and appoints son-in-law R. E. Kingsley as one of three executors. Compiled genealogy reports birth in Carter County and death in Whitesburg; his parents are not yet established by primary records.",
+    "facts": [
+      [
+        "Relationship",
+        "Kirby’s paternal 2× great-grandfather"
+      ],
+      [
+        "Will",
+        "February 9, 1875; codicil March 11"
+      ],
+      [
+        "Children",
+        "William L., A. G., Mariah Stuart, Amanda J. Donaldson, K. I. Haney and Nannie J. Kingsley"
+      ],
+      [
+        "Executors",
+        "W. J. Donaldson, H. S. Worley, R. E. Kingsley"
+      ],
+      [
+        "Birth and death",
+        "April 12, 1803 – June 17, 1875 (compiled dates)"
+      ],
+      [
+        "Parents",
+        "Possible John Joseph Worley and Nancy Ann Hendry; not proved"
+      ]
+    ],
+    "stories": [
+      {
+        "title": "The original will and family estate",
+        "text": "Joseph directs the disposal of land and other property and distribution among his children. His instructions expressly identify Nannie by her married name and give her and two sisters what appears to be an extra $350 each; his son-in-law Roswell is an executor. He provides for land sale terms and a subsequent codicil. The precise estate valuation and settlement are still sought.",
+        "sources": [
+          "josephworleywill",
+          "josephworleycodicil",
+          "josephworleyabstract"
+        ]
+      },
+      {
+        "title": "The next generation back",
+        "text": "A contributed family tree identifies John Joseph Worley and Nancy Ann Hendry as possible parents. They are not yet included as ancestors because the specific relationship lacks primary evidence. The surname variants Worley, Worely and similar spellings should be searched in early East Tennessee probate and land records.",
+        "sources": [
+          "worleyelderlead"
+        ]
+      }
+    ],
+    "sources": [
+      "josephworleywill",
+      "josephworleycodicil",
+      "josephworleyabstract",
+      "josephworleygravelead",
+      "worleystuartbio",
+      "worleyelderlead"
+    ],
+    "places": [
+      "hamblen-worley"
+    ]
   }
 ];
 const journal=[
@@ -6167,6 +6322,13 @@ const journal=[
     "next": "Request the Shawomet manuscript and check the full Winthrop Papers for additional Prence correspondence.",
     "link": "https://www.riamco.org/render?eadid=US-RPJCB-MSAmer&view=inventory",
     "label": "John Carter Brown Library collection inventory"
+  },
+  {
+    "title": "Worley branch — Joseph proved, mother and grandparents unresolved",
+    "text": "Located original loose will of Joseph Worley, Hamblen County, February 9, 1875 with March 11 codicil, DGS 004486644, images 566–567. It names daughter Nannie J. Kingsley and R. E. Kingsley as executor. Jane Kirkpatrick in a contributed profile, Jane Brown in an 1834 marriage abstract, and Maria Gaines in a nephew’s biography need reconciliation. An older Worley/Hendry family-group lead is not proved.",
+    "next": "Find the 1850 household, 1834 original marriage and any prior marriage records, Nannie’s death certificate, Joseph’s full estate settlements, and records naming Joseph’s parents.",
+    "link": "https://www.familysearch.org/ark:/61903/3:1:9Q97-YSQ9-3DZ8",
+    "label": "Original 1875 will"
   }
 ];
 const places=[
@@ -7136,6 +7298,35 @@ const places=[
       "oregon1950image",
       "oregon1950nara",
       "kenmar1954"
+    ]
+  },
+  {
+    "id": "hamblen-worley",
+    "label": "Hamblen County and Whitesburg",
+    "region": "Tennessee",
+    "precision": "County and reported locality; exact land not yet located",
+    "query": "Whitesburg, Hamblen County, Tennessee",
+    "note": "Joseph’s original 1875 will is preserved in Hamblen County. Compiled records report he died at Whitesburg; the estate properties and burial require verification.",
+    "persons": [
+      "josephworley"
+    ],
+    "sources": [
+      "josephworleywill",
+      "josephworleygravelead"
+    ]
+  },
+  {
+    "id": "bulls-gap",
+    "label": "Bulls Gap",
+    "region": "East Tennessee",
+    "precision": "Town and vicinity",
+    "query": "Bulls Gap, Tennessee",
+    "note": "Nannie’s historical obituary transcription says she was raised in the vicinity. No specific childhood home has been located.",
+    "persons": [
+      "nannie"
+    ],
+    "sources": [
+      "nannieobit1916"
     ]
   }
 ];
