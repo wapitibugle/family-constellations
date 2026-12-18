@@ -728,6 +728,34 @@ const sources={
   "url": "https://www.familysearch.org/ark:/61903/1:1:QVLN-XCTT",
   "description": "An indexed memorial for William Benjamin “Willie” Blanton gives 1870–1922; full original adult death certificate still sought.",
   "person": "william"
+ },
+ "chesterheirs": {
+  "title": "Chester Kingsley — 1846 equity conveyances naming his minor heirs",
+  "type": "Original deed · November 5, 1846; recorded December 1849, pp. 48–49, image 36",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-V3Z7-J?view=fullText&lang=en",
+  "description": "The estate conveyances refer to a partition suit filed on behalf of Erasmus R. Kingsley, Eugene Kingsley and Frances E. Kingsley, named minor heirs at law of deceased Chester Kingsley. A 32-acre Trussell tract was partly Chester’s; George Mattison bought it. The second conveyance concerns Burrell Magee. This independently verifies Roswell Erasmus’s paternal relationship when read with the archival biography and later records.",
+  "person": "roswell"
+ },
+ "chesterbrock": {
+  "title": "Chester Kingsley estate — Brock tract conveyance",
+  "type": "Original deed · November 4, 1846; recorded December 1849, pp. 46–47, image 35",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-V3ZW-M?view=fullText&lang=en",
+  "description": "Joshua S. Acker purchased the 281-acre Brock tract for $662, on the waters of Cherokee Creek, a tributary of the Rocky River. Names the same three minor heirs and their representative Dr. O. R. Broyles.",
+  "person": "chester"
+ },
+ "chesterpayments": {
+  "title": "Estate of Chester Kingsley — guardianship payments",
+  "type": "Original equity accounts · 1848–1851, image 58",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-KSRY-R?view=fullText&lang=en",
+  "description": "Signed receipts by O. R. Broyles on behalf of his wards E. R., E. T. and F. E. Kingsley from the real estate of their deceased father Chester. The accounts carry a cumulative sum of $5,079.04.",
+  "person": "roswell"
+ },
+ "chesterpayments2": {
+  "title": "Estate of Chester Kingsley — guardianship payments continued",
+  "type": "Original equity accounts · 1852–1855, image 129",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-KS24-8?view=fullText&lang=en",
+  "description": "Continuation of receipts from the real estate of Chester, father of the same three wards. The ledger closes with a cumulative total of $7,613.71. Final receipt appears dated April 20, 1855.",
+  "person": "chester"
  }
 };
 
@@ -1286,10 +1314,10 @@ const people=[
    "chester",
    "emeline"
   ],
-  "parentLead": true,
-  "status": "Strongly supported",
+  "parentLead": false,
+  "status": "Documented",
   "spouse": "nannie",
-  "bio": "The father named in Worley's 1932 death certificate. Tennessee's archives identify Roswell E. Kingsley as a Confederate captain in Company G, 4th Georgia Cavalry, and preserve his letters to his wife during the Civil War. An original War Department report confirms his rank and regiment. A certified marriage record gives his wedding date as October 24, 1857. The University of Tennessee finding aid identifies Chester and Emeline Kingsley as Roswell’s parents and gives birth June 8, 1837, South Carolina, and death October 21, 1876.",
+  "bio": "The father named in Worley's 1932 death certificate. Tennessee's archives identify Roswell E. Kingsley as a Confederate captain in Company G, 4th Georgia Cavalry, and preserve his letters to his wife during the Civil War. An original War Department report confirms his rank and regiment. A certified marriage record gives his wedding date as October 24, 1857. The University of Tennessee finding aid identifies Chester and Emeline Kingsley as Roswell’s parents and gives birth June 8, 1837, South Carolina, and death October 21, 1876. Two independent sets of original Anderson District documents now establish his paternal connection: an 1846 conveyance names Erasmus R. Kingsley with siblings Eugene and Frances as Chester’s minor heirs, and guardian payment accounts repeatedly identify E. R. Kingsley and the other two wards as children of deceased Chester. Combined with the UT archival biography and his later recorded name, this is compelling identity evidence.",
   "facts": [
    [
     "Relationship",
@@ -1306,6 +1334,18 @@ const people=[
    [
     "Historical document",
     "Civil War correspondence, 1863"
+   ],
+   [
+    "Father",
+    "Chester Kingsley — documented in 1846 partition conveyance and guardianship receipts"
+   ],
+   [
+    "Orphaned",
+    "Both parents died by 1846; Dr. O. R. Broyles represented the three minor heirs"
+   ],
+   [
+    "Heirs named",
+    "Erasmus R., Eugene, and Frances E. Kingsley"
    ]
   ],
   "sources": [
@@ -1317,9 +1357,13 @@ const people=[
    "ut",
    "ut1",
    "ut2",
-   "roswellparents"
+   "roswellparents",
+   "chesterheirs",
+   "chesterbrock",
+   "chesterpayments",
+   "chesterpayments2"
   ],
-  "note": "UT’s archival biographical note corroborates Roswell’s proposed parents and exact lifespan; the parent-child link remains dashed until a primary record confirms it.",
+  "note": "The 1846 land conveyances explicitly name Erasmus R. Kingsley as a minor heir of Chester; subsequent receipts identify his deceased father. UT’s biographical note identifies him as Roswell Erasmus and names his mother Emeline. The paternal link is now supported by direct contemporary evidence; the maternal identity still rests on correlated archival and family evidence.",
   "stories": [
    {
     "title": "Courtship, travel and trade",
@@ -1327,6 +1371,16 @@ const people=[
     "sources": [
      "ut1",
      "ut2"
+    ]
+   },
+   {
+    "title": "Orphaned heir: the 1846 court case",
+    "text": "When Chester died in 1846, his three children were named as minors in a real-estate division proceeding. The sale deeds specify the 32-acre Trussell tract (half belonged to Chester) and 281-acre Brock tract, among others. Dr. O. R. Broyles represented the children and signed receipts for their inheritance from 1848 through 1855. The cumulative sum in the later equity ledger is $7,613.71 for the three wards together — not Roswell’s individual share. In the records Roswell appears as Erasmus R. or E. R. Kingsley, consistent with the name Erasmus in his childhood household and Roswell Erasmus in later archival records.",
+    "sources": [
+     "chesterheirs",
+     "chesterbrock",
+     "chesterpayments",
+     "chesterpayments2"
     ]
    }
   ],
@@ -1524,7 +1578,7 @@ const people=[
   "dates": "1798–1846",
   "branch": "k",
   "status": "Strongly supported",
-  "bio": "The 1878 Bradford County history identifies Wareham and Urania’s son Chester B. Kingsley, who moved south. That independently corroborates the compiled pedigree. The 1928 Anderson County history remembers him as a cabinetmaker from the Northeast, married to a Broyles woman, who built a house at the fork of Hencoop and Cherokee creeks. UT’s finding aid names Chester and Emeline as Roswell’s parents. The original birth and marriage records are still sought. A 1913 Bradford County history also lists Chester B. in Wareham’s family and states he moved south. The rare matching name, migration and 1928 South Carolina biography make this identification strong; a Pennsylvania probate or South Carolina deed would make it more definitive.",
+  "bio": "The 1878 Bradford County history identifies Wareham and Urania’s son Chester B. Kingsley, who moved south. That independently corroborates the compiled pedigree. The 1928 Anderson County history remembers him as a cabinetmaker from the Northeast, married to a Broyles woman, who built a house at the fork of Hencoop and Cherokee creeks. UT’s finding aid names Chester and Emeline as Roswell’s parents. The original birth and marriage records are still sought. A 1913 Bradford County history also lists Chester B. in Wareham’s family and states he moved south. The rare matching name, migration and 1928 South Carolina biography make this identification strong; a Pennsylvania probate or South Carolina deed would make it more definitive. His 1846 estate conveyances identify three minor heirs — Erasmus R., Eugene and Frances E. — with Dr. O. R. Broyles acting for them. The court authorized a land partition and public auction. The original records identify several numbered parcels and specifically describe the Brock tract (281 acres) and the Trussell tract (32 acres, half Chester’s).",
   "facts": [
    [
     "Occupation",
@@ -1541,6 +1595,22 @@ const people=[
    [
     "Parents",
     "Wareham Kingsley and Urania Turrell (1878 county history; strongly supported)"
+   ],
+   [
+    "Children named by court",
+    "Erasmus R., Eugene, Frances E. Kingsley"
+   ],
+   [
+    "Brock tract",
+    "281 acres on Cherokee Creek; Joshua S. Acker purchase $662"
+   ],
+   [
+    "Trussell tract",
+    "32 acres, half owned by Chester; bought by George Mattison"
+   ],
+   [
+    "Inheritance",
+    "$7,613.71 cumulative ledger receipt for all three wards, 1855"
    ]
   ],
   "sources": [
@@ -1554,7 +1624,11 @@ const people=[
    "creekgeog",
    "cherokee",
    "shadygrove",
-   "heverly1913"
+   "heverly1913",
+   "chesterheirs",
+   "chesterbrock",
+   "chesterpayments",
+   "chesterpayments2"
   ],
   "spouse": "emeline",
   "parents": [
@@ -1565,6 +1639,18 @@ const people=[
   "places": [
    "shady-grove",
    "creek-fork"
+  ],
+  "stories": [
+   {
+    "title": "The estate of Chester Kingsley, 1846–55",
+    "text": "The three children were minors when their father died. Their guardian’s signed receipts in Anderson’s equity ledger account for money distributed from their father’s real estate. Deeds identify the Brock tract on Cherokee Creek and the Trussell tract in Anderson and Abbeville districts. This is primary proof of the Roswell-to-Chester link, and a new route to locating Chester’s actual land, in addition to the 1928 history describing his home at the Hencoop and Cherokee creek fork.",
+    "sources": [
+     "chesterheirs",
+     "chesterbrock",
+     "chesterpayments",
+     "chesterpayments2"
+    ]
+   }
   ]
  },
  {
@@ -1573,7 +1659,7 @@ const people=[
   "dates": "1812–1845",
   "branch": "k",
   "status": "Strongly supported",
-  "bio": "UT’s finding aid names Emeline Kingsley as Roswell’s mother. Compiled records identify her as Frances Emeline Broyles, daughter of Cain Broyles and Lucinda Nash. The Shady Grove cemetery record and 1928 local history corroborate the Kingsley–Broyles marriage. The direct primary link to Cain has not yet been established.",
+  "bio": "UT’s finding aid names Emeline Kingsley as Roswell’s mother. Compiled records identify her as Frances Emeline Broyles, daughter of Cain Broyles and Lucinda Nash. The Shady Grove cemetery record and 1928 local history corroborate the Kingsley–Broyles marriage. The direct primary link to Cain has not yet been established. The 1846 Chester estate deeds name her husband’s three minor children. Although the deeds do not name their mother, the UT archival biography identifies Emeline as Roswell’s mother. The connection to Cain is still under review.",
   "facts": [
    [
     "Evidence",
@@ -1585,7 +1671,9 @@ const people=[
    "frances",
    "cain",
    "emelinegrave",
-   "chesterhistory"
+   "chesterhistory",
+   "chesterheirs",
+   "chesterpayments"
   ],
   "spouse": "chester",
   "parents": [
@@ -1683,7 +1771,7 @@ const people=[
   "dates": "1788–1864",
   "branch": "k",
   "status": "Research lead",
-  "bio": "Proposed grandfather of Roswell. The original 1845 estate-sale ledger of Aaron Broyles explicitly lists Cain Broyles as the purchaser of Sam, his wife and their child for $500, as well as household items. A transcription of the 1850 federal slave schedule in Greene County, Tennessee lists six enslaved Black people under Cain: a woman of 50, two men aged 23 and 22, a woman of 21, and boys aged 3 and 1. The contemporary population census places young Erasmus Kingsley in Cain’s household. The identities of those six people and fate of Sam’s family remain unverified. The real-estate division petition names Cain, a Tennessee resident, as a child of Aaron. This directly establishes his paternal relationship independently of the estate sale.",
+  "bio": "Proposed grandfather of Roswell. The original 1845 estate-sale ledger of Aaron Broyles explicitly lists Cain Broyles as the purchaser of Sam, his wife and their child for $500, as well as household items. A transcription of the 1850 federal slave schedule in Greene County, Tennessee lists six enslaved Black people under Cain: a woman of 50, two men aged 23 and 22, a woman of 21, and boys aged 3 and 1. The contemporary population census places young Erasmus Kingsley in Cain’s household. The identities of those six people and fate of Sam’s family remain unverified. The real-estate division petition names Cain, a Tennessee resident, as a child of Aaron. This directly establishes his paternal relationship independently of the estate sale. The 1846 estate case identifies Dr. O. R. Broyles, not Cain, as the representative of Chester’s minor heirs; Cain subsequently housed young Erasmus. These facts should not be conflated.",
   "facts": [
    [
     "Evidence of enslaving",
@@ -1711,7 +1799,8 @@ const people=[
    "cainslave",
    "emelinegrave",
    "shadygrove",
-   "broylespartition"
+   "broylespartition",
+   "chesterheirs"
   ],
   "spouse": "lucinda",
   "parents": [
@@ -3105,7 +3194,7 @@ const journal=[
  },
  {
   "title": "Additional family branches",
-  "text": "Rosa Nell’s death certificate names C. C. Cantwell and Martha Smith, giving us the first lead on her parents. The Cantwell and Craig branches have not yet been fully traced. The proposed Kingsley–Broyles line now reaches early seventeenth-century Württemberg in a specialist genealogy citing parish registers and wills. UT’s archival biography now corroborates Roswell’s parents; Emeline’s parentage and some earlier connections still require primary proof. The original estate petition establishes that Cain was a son of Aaron.",
+  "text": "Rosa Nell’s death certificate names C. C. Cantwell and Martha Smith, giving us the first lead on her parents. The Cantwell and Craig branches have not yet been fully traced. The proposed Kingsley–Broyles line now reaches early seventeenth-century Württemberg in a specialist genealogy citing parish registers and wills. UT’s archival biography names Roswell’s parents, and the 1846 land deeds identify him as a minor heir of Chester; Emeline’s parentage and some earlier connections still require primary proof. The original estate petition establishes that Cain was a son of Aaron.",
   "next": "Search census schedules, marriage registers, vital certificates, land records, and cemetery registers. Add people only when their identity is supported.",
   "link": "https://www.sos.mo.gov/images/archives/deathcerts/1939/1939_00011362.PDF",
   "label": "Start with Roy's death certificate"
@@ -3126,8 +3215,8 @@ const journal=[
  },
  {
   "title": "Mayflower descent — evidence audit",
-  "text": "The proposed line from Dr. Kirby Kingsley is Roy Craig → Worley Roswell → Roswell Erasmus → Chester B. → Wareham → Nathan → Salmon → Ezra → Sarah Sabin → Mary Billington → Francis Billington → John Billington. Kirby’s obituary and the 1939 and 1932 death certificates establish the recent three links. The UT finding aid names Roswell’s parents; 1878 and 1913 histories independently support Chester, Wareham and Nathan (the histories may share sources). The Windham birth indexes explicitly connect Nathan to Salmon and Lydia (1744/45), Salmon to Ezra and Elizabeth (1723), and the Rehoboth birth index connects Ezra to John and Sarah (1698). The 1686 marriage index and the 1882 Sabin genealogy establish that Sarah was Samuel Sabin and Mary Billington’s daughter; the official Mayflower Society lists the Billington–Sabin family. This is a strong candidate lineage, not a completed or approved society application.",
-  "next": "Obtain a primary guardianship, probate, family Bible or other record naming Roswell as Chester’s child; look for original evidence for Chester’s migration and the Wareham links. Confirm the published Silver Book (vol. 21) and privately document any living generations for a formal application.",
+  "text": "The proposed line from Dr. Kirby Kingsley is Roy Craig → Worley Roswell → Roswell Erasmus → Chester B. → Wareham → Nathan → Salmon → Ezra → Sarah Sabin → Mary Billington → Francis Billington → John Billington. Kirby’s obituary and the 1939 and 1932 death certificates establish the recent three links. The University of Tennessee finding aid names Roswell’s parents, and 1846 Anderson District deeds explicitly name Erasmus R. Kingsley as a minor heir of Chester. Guardian receipts identify E. R. and his siblings as Chester’s children. The 1878 and 1913 histories support Chester, Wareham and Nathan (the histories may share sources). The Windham birth indexes explicitly connect Nathan to Salmon and Lydia (1744/45), Salmon to Ezra and Elizabeth (1723), and the Rehoboth birth index connects Ezra to John and Sarah (1698). The 1686 marriage index and the 1882 Sabin genealogy establish that Sarah was Samuel Sabin and Mary Billington’s daughter; the official Mayflower Society lists the Billington–Sabin family. This is a strong candidate lineage, not a completed or approved society application.",
+  "next": "Seek original evidence for Chester’s parentage and southern migration and Wareham’s relationship to Nathan, such as a probate, land, church or family Bible record. Confirm the published Silver Book (vol. 21) and privately document living generations for a formal application.",
   "link": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-billington-family/",
   "label": "Official Billington family genealogy"
  },
@@ -3144,6 +3233,13 @@ const journal=[
   "next": "Find the 1924 marriage certificate, earlier Kentucky households, death record and burial register.",
   "link": "https://www.familysearch.org/ark:/61903/1:1:QKH5-R7DF",
   "label": "Kentucky birth record index"
+ },
+ {
+  "title": "Chester’s minor heirs and land inheritance",
+  "text": "A second landmark discovery: November 1846 Anderson District land conveyances name Erasmus R. Kingsley, Eugene, and Frances E. Kingsley as the minor heirs of Chester. Their guardian O. R. Broyles received payments from the estate through 1855. The separate 1846 Brock tract conveyance specifies 281 acres on Cherokee Creek; the Trussell tract was 32 acres, half owned by Chester. These records establish Roswell’s father and give direct geographic details of Chester’s land.",
+  "next": "Trace the original partition case for all numbered parcels, look for the 1835 Rhodam Trussell survey, and search for direct evidence identifying Emeline’s parents and Chester’s northern family.",
+  "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-V3Z7-J?view=fullText&lang=en",
+  "label": "1846 equity conveyance naming the minor heirs"
  }
 ];
 
@@ -3202,7 +3298,7 @@ const places=[
   "region": "Anderson County, South Carolina",
   "precision": "Historical site; precise parcel unverified",
   "query": "34.4537206,-82.4976279",
-  "note": "In 1928 a local history described an old house built by Chester at the fork of Hencoop and Cherokee creeks. Cherokee Creek is officially listed as a tributary of Hencoop. Map opens a mapped creek feature, NOT a verified residence or parcel. The house’s modern status is unknown.",
+  "note": "In 1928 a local history described an old house built by Chester at the fork of Hencoop and Cherokee creeks. Cherokee Creek is officially listed as a tributary of Hencoop. Map opens a mapped creek feature, NOT a verified residence or parcel. The house’s modern status is unknown. A November 1846 estate deed also identifies Chester’s 281-acre Brock tract on Cherokee Creek, sold to Joshua S. Acker for $662. This does not establish where the house sat within that or another tract.",
   "persons": [
    "chester",
    "emeline",
@@ -3211,7 +3307,9 @@ const places=[
   "sources": [
    "creekhistory",
    "creekgeog",
-   "cherokee"
+   "cherokee",
+   "chesterbrock",
+   "chesterheirs"
   ]
  },
  {
