@@ -1190,6 +1190,209 @@ const sources={
   "url": "https://germanna.org/about/history/",
   "description": "Provides historical context for the two Germanna colonies, including the 1717 migration from southwestern Germany. Arrival date and voyage particulars are not fully settled.",
   "person": "johannes"
+ },
+ "eldadwill1679": {
+  "title": "Eldad Kingsley’s 1679 will and inventory",
+  "type": "Primary record · manuscript inspected",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-997D-V3DL?cc=2018320",
+  "description": "Plymouth Colony probate, vol. 4, part 1, pp. 42–43, film image 500. Eldad’s will names wife Mehitable, son John (not of age), other sons and daughters. He leaves land and housing to his wife, with remainder to John; he mentions property received from his father. John Myles witnessed the will. The manuscript was inspected directly; summary is a working reading, not a complete transcription.",
+  "person": "eldad"
+ },
+ "johnwill1677": {
+  "title": "John Kingsley’s 1677 will",
+  "type": "Primary record · manuscript inspected",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G97D-V3L9?cc=2018320",
+  "description": "Plymouth Colony probate, vol. 4, part 1, p. 4, film image 479. Written in Rehoboth, John’s will names wife Mary and son Eldad, naming Eldad executor after Mary’s death. John provides for his wife during her life and discusses what should happen to his property. The original manuscript was inspected; no scan is republished here.",
+  "person": "johnkimmigrant"
+ },
+ "swanseabaptist": {
+  "title": "First Baptist Church, Swansea — historic registration",
+  "type": "National Register nomination",
+  "url": "https://npgallery.nps.gov/GetAsset/b5ef3fb3-93fb-43ae-b11d-a8933ec4393b#page=5",
+  "description": "National Park Service historic church documentation identifies Eldad Kingsley among the seven original members of the church founded in 1663 by John Myles.",
+  "person": "eldad"
+ },
+ "baptist1667": {
+  "title": "Plymouth court order concerning Baptist worship, 1667",
+  "type": "Published court record transcript",
+  "url": "https://biblicalstudies.org.uk/pdf/bq/05-8_382.pdf#page=2",
+  "description": "The July 2, 1667 proceedings name Governor Thomas Prence and assistants. Myles and Brown were each fined £5; Tanner also received a fine. Everyone concerned was ordered to stop the meetings in Rehoboth. The church moved to Swansea. Eldad’s individual fine is not documented in this order.",
+  "person": "eldad"
+ },
+ "dorchester1636": {
+  "title": "Dorchester church covenant, 1636",
+  "type": "Historical register transcript",
+  "url": "https://www.dorchesteratheneum.org/wp-content/uploads/2024/10/PDF1207-Dorchester-Old-North-Burying-Ground-Inscriptions-from-the-Old-Burial-Ground-Dorchester-in-The-New-England-Historical-and-Genealogical-Register.pdf#page=2",
+  "description": "John Kingsley appears among seven original signatories of the Dorchester church covenant associated with minister Richard Mather in 1636.",
+  "person": "johnkimmigrant"
+ },
+ "johnletter1676": {
+  "title": "John Kingsley’s appeal for food, 1676",
+  "type": "Historical publication · facsimile and transcript",
+  "url": "https://ldsgenealogy.com/books/earlyrehobothdoc03bowe.pdf#page=38",
+  "description": "Richard LeBaron Bowen, Early Rehoboth, vol. 3, pp. 20–22, prints the letter and reproduces the manuscript. Kingsley describes hunger, displacement, illness and the loss of property during King Philip’s War, condemns colonists who exploit shortages, and appeals to Connecticut for food relief. His use of dehumanizing religious language about Indigenous people is also evidence of colonial attitudes.",
+  "person": "johnkimmigrant"
+ },
+ "connecticutrelief": {
+  "title": "Connecticut response to Rehoboth’s distress, 1676",
+  "type": "Published historical records",
+  "url": "https://ldsgenealogy.com/books/earlyrehobothdoc03bowe.pdf#page=41",
+  "description": "Connecticut authorities issued an appeal to towns to assist the distressed settlements in May 1676. This establishes a public relief response; it does not establish how much food John personally received.",
+  "person": "johnkimmigrant"
+ },
+ "kingsleyhouse": {
+  "title": "Kingsley House, Rehoboth",
+  "type": "National Register of Historic Places",
+  "url": "https://npgallery.nps.gov/AssetDetail/NRIS/83000688",
+  "description": "Historic house at 96 Davis Street, Rehoboth, Massachusetts. The registration associates the property with John and Eldad, and dates the surviving early house approximately to the late seventeenth century. Private property; no access implied.",
+  "person": "johnkimmigrant"
+ },
+ "kingsleyhousenom": {
+  "title": "Kingsley House nomination — family and rebuilding",
+  "type": "Historic property documentation",
+  "url": "https://s3-us-west-2.amazonaws.com/gohistoric-docs/065.pdf#page=2",
+  "description": "The nomination describes John’s rebuilding after the destruction of his earlier house during King Philip’s War and the transfer of property through Eldad. The building date is approximate, not an exact verified construction day.",
+  "person": "eldad"
+ },
+ "janeprenceparents": {
+  "title": "Hopkins descendant lineage, third generation",
+  "type": "Lineage society reference",
+  "url": "https://pilgrimhopkins.com/heritage-lineage-descendants-third-generation/",
+  "description": "The lineage identifies Jane Prence’s parents as Thomas Prence and Mary Collier, her husband as Mark Snow and their son Nicholas. The downstream family connection remains subject to the Chester–Wareham identification.",
+  "person": "janeprence"
+ },
+ "prenceodnb": {
+  "title": "Thomas Prence — Oxford Dictionary of National Biography",
+  "type": "Scholarly biographical reference",
+  "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581797268",
+  "description": "Jenny Hale Pulsipher identifies Prence as son of a Lechlade carriage maker, a 1621 Fortune immigrant, and one of the undertakers with exclusive colonial rights to trade with Indigenous peoples. He was an assistant or governor from 1632 to his death in 1673.",
+  "person": "thomasprence"
+ },
+ "prencequakers": {
+  "title": "Plymouth Colony: Quaker persecution",
+  "type": "National Park Service historical study",
+  "url": "https://www.govinfo.gov/content/pkg/GOVPUB-I29-PURL-gpo235837/pdf/GOVPUB-I29-PURL-gpo235837.pdf#page=76",
+  "description": "Documents restrictions, punishments, and property consequences imposed on Quakers in Plymouth Colony and royal intervention in 1661. The governor’s administration enforced these discriminatory policies.",
+  "person": "thomasprence"
+ },
+ "collier1658": {
+  "title": "Plymouth Court of Assistants, 1658",
+  "type": "Published primary court records",
+  "url": "https://sail1620.starchapter.com/images/downloads/Early_Records_of_Plymouth_Colony_and_Massachusetts_Bay/records_of_the_colony_of_new_plymouth_in_new_england_vols._3___4___new_plymouth_colony__1855_.pdf#page=161",
+  "description": "William Collier was listed as a court assistant on August 4, 1658 when fines relating to Quaker gatherings were ordered. This is institutional participation, not evidence he personally administered a punishment.",
+  "person": "williamcollier"
+ },
+ "collier1658dec": {
+  "title": "Plymouth Court of Assistants, December 1658",
+  "type": "Published primary court records",
+  "url": "https://sail1620.starchapter.com/images/downloads/Early_Records_of_Plymouth_Colony_and_Massachusetts_Bay/records_of_the_colony_of_new_plymouth_in_new_england_vols._3___4___new_plymouth_colony__1855_.pdf#page=168",
+  "description": "Court orders of 1658 document punitive responses to Quakers, including an order involving Quakers arriving by sea. Collier is listed among the assistants at the December 3 sitting.",
+  "person": "williamcollier"
+ },
+ "marycolliereng": {
+  "title": "Mary Collier — Southwark parish and marriage research",
+  "type": "Compiled genealogy citing records",
+  "url": "https://aleph0.clarku.edu/~djoyce/gen/report/rr01/rr01_455.html",
+  "description": "Cites Mary’s baptism at St. Olave, Southwark, 18 February 1612, her marriage to Prence in 1635, and her father William Collier. Parish scan not independently inspected.",
+  "person": "marycollier"
+ },
+ "colliermerchant": {
+  "title": "William Collier and Jane Clark — English origins",
+  "type": "Compiled research citing English records",
+  "url": "https://www.gdcooke.org/ss/org2-o/p10805.htm",
+  "description": "Cites London grocers’ guild records, marriage at St. Olave, Southwark in 1611, and Great Migration research on Collier as merchant and magistrate. English register and guild images still need independent inspection.",
+  "person": "williamcollier"
+ },
+ "awashonks1671": {
+  "title": "Awashonks’s 1671 letter to Governor Prence",
+  "type": "Primary-source teaching edition · Massachusetts Historical Society",
+  "url": "https://www.historysource.org/history-source-sets/dawnland-war",
+  "description": "The Sakonnet Wampanoag leader Awashonks addressed Prence to assert authority over her own community and negotiate the limits of Plymouth’s jurisdiction. The museum places the letter in the context of coercive colonial treaties and subsequent war.",
+  "person": "thomasprence"
+ },
+ "plymouthgovernance": {
+  "title": "Plymouth leadership and colonial government",
+  "type": "Pilgrim Hall Museum",
+  "url": "https://www.pilgrimhall.org/leadership-governance-in-plymouth-colony/",
+  "description": "Historical overview of colonial governance, including worsening relations with Indigenous communities and land pressures during Prence’s tenure.",
+  "person": "thomasprence"
+ },
+ "wabanaki": {
+  "title": "Wabanaki history and colonial trade",
+  "type": "National Park Service historical resource",
+  "url": "https://www.nps.gov/parkhistory/online_books/acad/wabanaki_peoples_vol1.pdf#page=152",
+  "description": "Provides context for the Kennebec River trading system and Wabanaki communities who negotiated with European traders. It is not evidence of a particular personal act of mistreatment by Prence.",
+  "person": "thomasprence"
+ },
+ "hopkinsindigenous": {
+  "title": "Indigenous leadership and governance",
+  "type": "Pilgrim Hall Museum",
+  "url": "https://www.pilgrimhall.org/indigenous-leadership-governance/",
+  "description": "Explains Wampanoag leadership on its own terms and early diplomacy at Plymouth, including the mission involving Edward Winslow, Stephen Hopkins and Tisquantum.",
+  "person": "stephenhopkins"
+ },
+ "hopkinsengarchives": {
+  "title": "Hampshire Archives — Hopkins parish and farm records",
+  "type": "County archive exhibit · original record images",
+  "url": "https://hampshirearchivesandlocalstudies681882241.wordpress.com/the-hopkins-family/",
+  "description": "Shows the 1581 Stephen baptism (HRO 11M69/PR1) and Hursley children’s baptisms (39M69/PR1). An inquisition, 29M82/371, identifies Norman Court, Upper Clatford, a farm associated with both the Hopkins and Williams families. No specific modern property boundary claimed.",
+  "person": "stephenhopkins"
+ },
+ "hopkinsengstudy": {
+  "title": "The English origins of Stephen Hopkins",
+  "type": "Lineage society summary of scholarly genealogical research",
+  "url": "https://pilgrimhopkins.com/the-english-origins-of-stephen-hopkins/",
+  "description": "Summarizes Ernest Martin Christensen’s 2004 and Caleb Johnson’s 1998 American Genealogist research. John Hopkins and Elizabeth Williams are identified as Stephen’s parents; Mary’s 1613 estate inventory supports the conclusion that the younger couple were shopkeepers.",
+  "person": "stephenhopkins"
+ },
+ "hopkinsprofileofficial": {
+  "title": "Stephen Hopkins and his family",
+  "type": "General Society of Mayflower Descendants",
+  "url": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-hopkins-family/",
+  "description": "Biographical profile identifies parents, children, travels, two indentured servants on the Mayflower, early diplomacy, public office, and later court fines for violence and liquor and pricing offenses.",
+  "person": "stephenhopkins"
+ },
+ "johnsonheath": {
+  "title": "John Johnson and Mary Heath — parish research",
+  "type": "Compiled genealogy citing scholarly record research",
+  "url": "https://www.mathcs.clarku.edu/~djoyce/gen/report/rr01/rr01_274.html",
+  "description": "Identifies the 1613 Ware, Hertfordshire marriage of John Johnson and Mary Heath, and their daughter Mary Johnson. Further confirmation against Great Migration and parish originals is warranted.",
+  "person": "maryjohnson"
+ },
+ "mowrytavern": {
+  "title": "Roger Mowry’s Providence tavern",
+  "type": "Local historical research",
+  "url": "https://sowamsearlyhistory.org/roger-mowry-tavern-a-17th-century-providence-landmark/",
+  "description": "Records and historical illustrations locate the tavern near North Main and Abbott Streets. It served civic, social and religious purposes before the historic building was demolished in 1900.",
+  "person": "rogermowry"
+ },
+ "mowryfamily": {
+  "title": "Roger Mowry, tavernkeeper and public servant",
+  "type": "Historical association biographical research",
+  "url": "https://flagonandtrencher.org/wp-content/uploads/2025/11/mowry-roger.pdf#page=2",
+  "description": "Summarizes Mowry’s public service, tavern, and marriage to Mary Johnson, daughter of John Johnson and Mary Heath. After his death, Mary married John Kingsley.",
+  "person": "rogermowry"
+ },
+ "hebronlutheran": {
+  "title": "History of Hebron Lutheran Church",
+  "type": "Church preservation foundation",
+  "url": "https://hebronlutheranchurchfoundation.com/history/",
+  "description": "The 1717 Second Germanna Colony was Lutheran. Its congregation established a German chapel in what became Madison County; the surviving church dates to 1740. No individual baptism or membership for a particular Broyles relative is asserted solely from this history.",
+  "person": "johannes"
+ },
+ "plymouthwitch": {
+  "title": "Plymouth witchcraft accusations, 1661",
+  "type": "Town historical publication",
+  "url": "https://www.plymouth-ma.gov/DocumentCenter/View/6887/Issue-1---Plymouth-On-The-Move#page=26",
+  "description": "The Town of Plymouth recounts the 1661 accusation against Goodwife Holmes, and the libel finding against her accuser Dinah Sylvester. This occurred under Prence’s administration; it was not the Salem trials of 1692. His individual participation is not established here.",
+  "person": "thomasprence"
+ },
+ "pennland": {
+  "title": "Christian Penn’s arrival and first marriage",
+  "type": "General Society of Mayflower Descendants",
+  "url": "https://themayflowersociety.org/passenger-profile/passenger-profiles/the-eaton-family/",
+  "description": "The Eaton family profile records Christian Penn’s arrival in 1623 aboard the Anne, and her first marriage to Francis Eaton. No connection to William Penn is established by the source.",
+  "person": "christianpenn"
  }
 };
 const certificateImages={
@@ -1366,6 +1569,13 @@ const people=[
    {
     "title": "Community life in St. Joseph",
     "text": "Betty’s obituary remembers her as a leader in the dental auxiliary and Eugene Field school PTA. She sang with the Moila Moppettes kitchen band, performing as Minnie Pearl and playing a kazoo and washtub. She was active in Family Worship Center and Women’s Aglow.",
+    "sources": [
+     "betty"
+    ]
+   },
+   {
+    "title": "Faith and volunteer service",
+    "text": "Betty’s obituary describes religious participation, leadership in the dental auxiliary and the school PTA, and musical performances for the community. Her faith included prayer groups, Family Worship Center and Women’s Aglow. These are documented activities, not an inference about the whole family’s beliefs.",
     "sources": [
      "betty"
     ]
@@ -2883,6 +3093,10 @@ const people=[
    [
     "Evidence",
     "Original records cited but not yet independently verified"
+   ],
+   [
+    "Work",
+    "Weaver, per German parish research"
    ]
   ],
   "sources": [
@@ -2891,7 +3105,8 @@ const people=[
    "dusslingenarchion",
    "otisheimarchion",
    "germannanote70",
-   "germannahistory"
+   "germannahistory",
+   "hebronlutheran"
   ],
   "spouse": "ursula",
   "parents": [
@@ -2907,12 +3122,21 @@ const people=[
      "germanna",
      "johannes"
     ]
+   },
+   {
+    "title": "Lutheran migration and church building",
+    "text": "The 1717 Second Germanna migration included German Lutherans. Their Virginia community formed a congregation which eventually erected the 1740 Hebron church in present-day Madison County. The church’s history provides the cultural setting of the proposed Breyel branch; individual Broyles entries in church registers remain the next evidence target.",
+    "sources": [
+     "hebronlutheran",
+     "germannanote70"
+    ]
    }
   ],
   "places": [
    "dusslingen",
    "oetisheim",
-   "germanna"
+   "germanna",
+   "hebron-church"
   ]
  },
  {
@@ -2937,7 +3161,8 @@ const people=[
   "spouse": "johannes",
   "places": [
    "oetisheim",
-   "germanna"
+   "germanna",
+   "hebron-church"
   ]
  },
  {
@@ -2951,6 +3176,10 @@ const people=[
    [
     "Evidence",
     "Original records cited but not yet independently verified"
+   ],
+   [
+    "Work",
+    "Farmer (reported parish research)"
    ]
   ],
   "sources": [
@@ -3000,6 +3229,10 @@ const people=[
    [
     "Evidence",
     "Original records cited but not yet independently verified"
+   ],
+   [
+    "Work",
+    "Miller (reported parish research)"
    ]
   ],
   "sources": [
@@ -3667,6 +3900,10 @@ const people=[
    [
     "Death",
     "Windham, Connecticut · date varies in compilations"
+   ],
+   [
+    "Father and mother",
+    "Eldad and Mehitable, supported by reported 1665 birth and original 1679 probate"
    ]
   ],
   "sources": [
@@ -3675,17 +3912,28 @@ const people=[
    "sarah1686",
    "ezra1698",
    "sabin1882",
-   "john1665"
+   "john1665",
+   "eldadwill1679"
   ],
   "parents": [
    "eldad",
    "mehitable"
   ],
-  "parentLead": true,
+  "parentLead": false,
   "spouse": "sarahsabin",
   "places": [
    "windham",
    "rehoboth"
+  ],
+  "stories": [
+   {
+    "title": "The 1679 probate breakthrough",
+    "text": "Eldad’s original will names his wife Mehitable and son John, who was still under age, fitting the reported 1665 Rehoboth birth entry (the original birth image has not yet been independently inspected). It directs property to Mehitable and then to John. The record directly supports the father-son link; further corroboration with the later Windham records remains useful.",
+    "sources": [
+     "eldadwill1679",
+     "john1665"
+    ]
+   }
   ]
  },
  {
@@ -3734,20 +3982,51 @@ const people=[
   "name": "Eldad Kingsley",
   "dates": "c. 1638–1679",
   "branch": "k",
-  "status": "Research lead",
-  "bio": "Compiled records identify Eldad and Mehitable Mowry as John Kingsley’s parents. This extends the proposed paternal line into seventeenth-century New England; his own parentage is not asserted here.",
+  "status": "Documented person · paternal link",
+  "bio": "Founding member of the Baptist church organized at Rehoboth in 1663. In 1667 the colonial court under Governor Thomas Prence ordered the group to stop meeting there, and it moved to Swansea. His father John’s 1677 will identifies him explicitly. Eldad’s own 1679 will names his wife Mehitable and son John, directly reinforcing the early Kingsley genealogy.",
   "facts": [
    [
     "Home",
     "Rehoboth, Massachusetts (compiled records)"
+   ],
+   [
+    "Religion",
+    "Baptist · founding church member, 1663"
+   ],
+   [
+    "Probate",
+    "1679 will names wife Mehitable and son John"
    ]
   ],
   "sources": [
-   "panejoyce"
+   "panejoyce",
+   "johnwill1677",
+   "eldadwill1679",
+   "swanseabaptist",
+   "baptist1667",
+   "kingsleyhousenom",
+   "janeprenceparents"
   ],
   "spouse": "mehitable",
   "places": [
-   "rehoboth"
+   "rehoboth",
+   "kingsley-house",
+   "swansea-baptist"
+  ],
+  "parents": [
+   "johnkimmigrant"
+  ],
+  "parentLead": false,
+  "stories": [
+   {
+    "title": "Religious freedom and colonial enforcement",
+    "text": "The Plymouth court fined three church leaders and ordered everyone connected with the Rehoboth Baptist meeting to stop. Eldad was associated with this congregation as an original member, but the court order does not identify him individually as fined. Governor Thomas Prence, on a different proposed ancestral branch, presided.",
+    "sources": [
+     "swanseabaptist",
+     "baptist1667",
+     "janeprenceparents"
+    ]
+   }
   ]
  },
  {
@@ -3776,7 +4055,9 @@ const people=[
    "mowry1685",
    "mowry1900",
    "mowrymigration",
-   "john1665"
+   "john1665",
+   "eldadwill1679",
+   "johnwill1677"
   ],
   "spouse": "eldad",
   "places": [
@@ -3918,11 +4199,22 @@ const people=[
   "sources": [
    "billington",
    "billingtonamerican",
-   "billingtonmuseum"
+   "billingtonmuseum",
+   "pennland"
   ],
   "spouse": "francis",
   "places": [
    "plymouth"
+  ],
+  "stories": [
+   {
+    "title": "Land and an independent identity",
+    "text": "Christian arrived aboard the Anne in 1623. She married Francis Eaton before marrying Francis Billington after Eaton died. Her own history is supported by Mayflower scholarship; there is no established kinship with William Penn, founder of Pennsylvania, and the shared surname alone cannot prove it.",
+    "sources": [
+     "pennland",
+     "billington"
+    ]
+   }
   ]
  },
  {
@@ -4044,16 +4336,33 @@ const people=[
    [
     "Death",
     "5 January 1666/67 · Providence"
+   ],
+   [
+    "Occupation and civic service",
+    "Tavernkeeper; constable and surveyor (published records)"
    ]
   ],
   "sources": [
    "mowry1900",
    "mowry1685",
-   "mowrymigration"
+   "mowrymigration",
+   "mowrytavern",
+   "mowryfamily"
   ],
   "spouse": "maryjohnson",
   "places": [
-   "salem-mowry"
+   "salem-mowry",
+   "mowry-tavern"
+  ],
+  "stories": [
+   {
+    "title": "A tavern at the center of Providence",
+    "text": "Mowry’s establishment served more than drink: it was a gathering place for civic, religious and judicial life. The building survived into the twentieth century before demolition in 1900. His English birthplace is unresolved.",
+    "sources": [
+     "mowrytavern",
+     "mowryfamily"
+    ]
+   }
   ]
  },
  {
@@ -4076,12 +4385,33 @@ const people=[
   "sources": [
    "mowry1900",
    "mowrymigration",
-   "mowry1685"
+   "mowry1685",
+   "johnsonheath",
+   "mowryfamily",
+   "johnwill1677",
+   "eldadwill1679"
   ],
   "spouse": "rogermowry",
   "places": [
    "salem-mowry",
-   "rehoboth"
+   "rehoboth",
+   "mowry-tavern"
+  ],
+  "parents": [
+   "johnjohnsoneng",
+   "maryheath"
+  ],
+  "parentLead": true,
+  "stories": [
+   {
+    "title": "The blended Kingsley and Mowry households",
+    "text": "After tavernkeeper Roger Mowry died, Mary married John Kingsley. Her daughter Mehitable was married to John’s son Eldad. John’s will names wife Mary and son Eldad, and Eldad’s names wife Mehitable. Mary was John’s later wife, not the biological mother of Eldad.",
+    "sources": [
+     "mowryfamily",
+     "johnwill1677",
+     "eldadwill1679"
+    ]
+   }
   ]
  },
  {
@@ -4268,12 +4598,18 @@ const people=[
   ],
   "sources": [
    "hopkins3",
-   "hopkins4"
+   "hopkins4",
+   "janeprenceparents"
   ],
   "spouse": "marksnow",
   "places": [
    "cape-cod"
-  ]
+  ],
+  "parents": [
+   "thomasprence",
+   "marycollier"
+  ],
+  "parentLead": false
  },
  {
   "id": "nicholassnowsr",
@@ -4374,19 +4710,29 @@ const people=[
    [
     "Death",
     "Between June and July 1644 · Plymouth"
+   ],
+   [
+    "Occupation and service",
+    "Shopkeeper, minister’s clerk, tavernkeeper, colonial assistant"
    ]
   ],
   "sources": [
    "hopkins",
    "folgerhopkins",
-   "mayflowerpatriots"
+   "mayflowerpatriots",
+   "hopkinsengarchives",
+   "hopkinsengstudy",
+   "hopkinsprofileofficial",
+   "hopkinsindigenous"
   ],
   "spouse": "marykent",
   "places": [
    "hopkins-clatford",
    "bermuda-seaventure",
    "jamestown",
-   "plymouth"
+   "plymouth",
+   "norman-court",
+   "pokanoket"
   ],
   "stories": [
    {
@@ -4396,8 +4742,28 @@ const people=[
      "hopkins",
      "folgerhopkins"
     ]
+   },
+   {
+    "title": "Diplomacy and the Wampanoag alliance",
+    "text": "Stephen helped host Samoset and Tisquantum and joined Edward Winslow on a diplomatic journey to Ousamequin (Massasoit) with Indigenous assistance in 1621. This reflected mutual strategic interests, not European discovery of an empty country. Wampanoag communities had their own political structures.",
+    "sources": [
+     "hopkinsprofileofficial",
+     "hopkinsindigenous"
+    ]
+   },
+   {
+    "title": "Public office, indenture and court convictions",
+    "text": "Two indentured servants, Edward Doty and Edward Leister, traveled with the Hopkins household. Indenture was a form of bound labor distinct from hereditary chattel slavery. Stephen held public office, yet court fines followed a violent dispute with John Tisdale and repeated violations involving drink and excessive charges. The evidence reveals a complex person beyond the Mayflower story.",
+    "sources": [
+     "hopkinsprofileofficial"
+    ]
    }
-  ]
+  ],
+  "parents": [
+   "johnhopkinseng",
+   "elizabethwilliams"
+  ],
+  "parentLead": false
  },
  {
   "id": "marykent",
@@ -4417,11 +4783,23 @@ const people=[
    ]
   ],
   "sources": [
-   "hopkins"
+   "hopkins",
+   "hopkinsengstudy",
+   "hopkinsengarchives"
   ],
   "spouse": "stephenhopkins",
   "places": [
    "hopkins-hursley"
+  ],
+  "stories": [
+   {
+    "title": "A Hampshire shopkeeper",
+    "text": "Research on Mary’s 1613 probate inventory indicates that she and Stephen had operated a shop. He was away in Virginia, and the inventory described her as a widow; historians suggest he was presumed dead. Her own work and property records illuminate a life that otherwise often receives only a maiden name.",
+    "sources": [
+     "hopkinsengstudy",
+     "hopkinsengarchives"
+    ]
+   }
   ]
  },
  {
@@ -4683,6 +5061,368 @@ const people=[
   "places": [
    "culpeper"
   ]
+ },
+ {
+  "id": "johnkimmigrant",
+  "name": "John Kingsley (immigrant)",
+  "dates": "17th century–1678",
+  "branch": "k",
+  "status": "Documented person",
+  "bio": "An early English immigrant, established at Dorchester and later at Rehoboth. He signed the Dorchester church covenant in 1636. In 1676 his appeal to Connecticut described suffering, hunger and exploitation during the colonial war. His 1677 will names wife Mary and son Eldad. His exact English birthplace remains unknown.",
+  "facts": [
+   [
+    "Faith",
+    "Dorchester church covenant signatory, 1636"
+   ],
+   [
+    "Document",
+    "1676 appeal for food relief"
+   ],
+   [
+    "Probate",
+    "1677 will names son Eldad"
+   ],
+   [
+    "English origin",
+    "Not established"
+   ]
+  ],
+  "sources": [
+   "dorchester1636",
+   "johnletter1676",
+   "connecticutrelief",
+   "johnwill1677",
+   "kingsleyhouse",
+   "kingsleyhousenom",
+   "awashonks1671"
+  ],
+  "spouse": "maryjohnson",
+  "places": [
+   "rehoboth",
+   "kingsley-house"
+  ],
+  "stories": [
+   {
+    "title": "In his own words: hunger and relief",
+    "text": "His 1676 letter denounces fellow colonists taking advantage of desperate people, asks for food and calls for organized distribution through a church deacon. It also calls Indigenous enemies “wolfish heathen,” language that reflected his religious worldview and dehumanized Native people. The letter records real civilian suffering, but must be read alongside Indigenous accounts of dispossession and resistance.",
+    "sources": [
+     "johnletter1676",
+     "connecticutrelief",
+     "awashonks1671"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "thomasprence",
+  "name": "Governor Thomas Prence",
+  "dates": "c. 1600–1673",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "Immigrated aboard the Fortune in 1621 and rose from modest English origins to become a leading Plymouth official. He took part in a trade monopoly involving Indigenous peoples and a Kennebec River trading partnership. As governor, he presided over religious restrictions and increasingly coercive colonial policies toward Indigenous neighbors. He died before King Philip’s War.",
+  "facts": [
+   [
+    "English father",
+    "Thomas Prence, Lechlade carriage maker"
+   ],
+   [
+    "Migration",
+    "Fortune, 1621"
+   ],
+   [
+    "Public service",
+    "Assistant or governor, 1632–1673"
+   ],
+   [
+    "Trade",
+    "Colonial undertaker; Kennebec trade partnership"
+   ],
+   [
+    "Daughter",
+    "Jane Prence, with second wife Mary Collier"
+   ]
+  ],
+  "sources": [
+   "prenceodnb",
+   "janeprenceparents",
+   "prencequakers",
+   "baptist1667",
+   "awashonks1671",
+   "plymouthgovernance",
+   "wabanaki",
+   "plymouthwitch",
+   "swanseabaptist"
+  ],
+  "parents": [
+   "thomasprencesr"
+  ],
+  "parentLead": true,
+  "spouse": "marycollier",
+  "places": [
+   "plymouth",
+   "cape-cod",
+   "lechlade",
+   "kennebec-trade"
+  ],
+  "stories": [
+   {
+    "title": "Quaker persecution and the Baptist case",
+    "text": "Colonial officials imposed penalties on religious dissenters. Prence’s court ordered the suppression of the Rehoboth Baptist meetings in 1667, including the congregation Eldad Kingsley helped found. Quakers endured fines, physical punishment and confiscation; royal intervention in 1661 checked the persecution. Prence’s authority and the colony’s institutions both mattered.",
+    "sources": [
+     "prencequakers",
+     "baptist1667",
+     "swanseabaptist"
+    ]
+   },
+   {
+    "title": "Awashonks speaks for her people",
+    "text": "In 1671 the Sakonnet Wampanoag leader Awashonks wrote to Prence. She sought to protect her community’s authority and negotiate Plymouth’s jurisdiction in the face of colonial pressure. The letter is a surviving Indigenous political voice, not simply a footnote to the governor’s biography. He died in 1673 before the war that followed.",
+    "sources": [
+     "awashonks1671",
+     "plymouthgovernance"
+    ]
+   },
+   {
+    "title": "A Plymouth witchcraft accusation — not Salem",
+    "text": "In 1661, during his administration, Goodwife Holmes was accused of witchcraft; the accuser was found liable for false allegations. The case did not establish a personal role for Prence, and was decades before the Salem trials.",
+    "sources": [
+     "plymouthwitch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "marycollier",
+  "name": "Mary Collier Prence",
+  "dates": "Baptized 1612 · 17th century",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "English-born daughter of Plymouth merchant and assistant William Collier. She married Thomas Prence in 1635, after his first wife Patience Brewster died. Jane Prence, the mother of Nicholas Snow Jr., belonged to this second marriage; no descent from William Brewster follows through Jane.",
+  "facts": [
+   [
+    "Baptism",
+    "18 February 1612 · St. Olave, Southwark (reported register)"
+   ],
+   [
+    "Marriage",
+    "1 April 1635 · Thomas Prence"
+   ],
+   [
+    "Daughter",
+    "Jane Prence"
+   ]
+  ],
+  "sources": [
+   "janeprenceparents",
+   "marycolliereng",
+   "colliermerchant"
+  ],
+  "parents": [
+   "williamcollier",
+   "janeclark"
+  ],
+  "parentLead": true,
+  "spouse": "thomasprence",
+  "places": [
+   "st-olave-southwark"
+  ]
+ },
+ {
+  "id": "thomasprencesr",
+  "name": "Thomas Prence Sr.",
+  "dates": "Died c. 1630",
+  "branch": "k",
+  "status": "Strongly supported · English records lead",
+  "bio": "A carriage maker associated with Lechlade in Gloucestershire. Oxford Dictionary of National Biography identifies him as the father of the colonial governor. His own parents and precise life dates remain unresolved.",
+  "facts": [
+   [
+    "Trade",
+    "Carriage maker"
+   ],
+   [
+    "Location",
+    "Lechlade, Gloucestershire, England"
+   ]
+  ],
+  "sources": [
+   "prenceodnb"
+  ],
+  "places": [
+   "lechlade"
+  ]
+ },
+ {
+  "id": "williamcollier",
+  "name": "William Collier",
+  "dates": "c. 1585–c. 1671",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "An English merchant and Plymouth investor who emigrated to New England and served as a colonial magistrate. English guild and parish records are cited in research on his marriage and trade. As an assistant he participated in proceedings that punished Quakers in 1658.",
+  "facts": [
+   [
+    "Trade",
+    "Merchant; London grocers’ guild records cited"
+   ],
+   [
+    "Marriage",
+    "16 May 1611 · St. Olave, Southwark (reported)"
+   ],
+   [
+    "Civic office",
+    "Plymouth Colony assistant"
+   ],
+   [
+    "Religious repression",
+    "Named in 1658 court proceedings"
+   ]
+  ],
+  "sources": [
+   "colliermerchant",
+   "marycolliereng",
+   "collier1658",
+   "collier1658dec"
+  ],
+  "spouse": "janeclark",
+  "places": [
+   "plymouth",
+   "st-olave-southwark"
+  ],
+  "stories": [
+   {
+    "title": "Magistrate and religious restrictions",
+    "text": "The published 1658 proceedings place Collier among court assistants when punishments associated with Quaker gatherings were ordered. That demonstrates institutional participation; the records reviewed do not establish which particular penalties he advocated or administered.",
+    "sources": [
+     "collier1658",
+     "collier1658dec"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "janeclark",
+  "name": "Jane Clark Collier",
+  "dates": "17th century",
+  "branch": "k",
+  "status": "Research lead",
+  "bio": "Reported wife of William Collier and mother of Mary. Their 1611 marriage is cited in English parish research. Original parish entry and maiden-name linkage remain to be independently checked.",
+  "facts": [
+   [
+    "Marriage",
+    "16 May 1611 · St. Olave, Southwark (reported)"
+   ]
+  ],
+  "sources": [
+   "colliermerchant",
+   "marycolliereng"
+  ],
+  "spouse": "williamcollier",
+  "places": [
+   "st-olave-southwark"
+  ]
+ },
+ {
+  "id": "johnhopkinseng",
+  "name": "John Hopkins of Upper Clatford",
+  "dates": "16th century",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "Father of Stephen Hopkins, identified in scholarly Hampshire parish research and the Mayflower Society profile. He had children by first wife Agnes Borrowe and second wife Elizabeth Williams. The Hampshire Archives identifies the Hopkins and Williams families with farming at Norman Court.",
+  "facts": [
+   [
+    "Son",
+    "Stephen, baptized 30 April 1581"
+   ],
+   [
+    "Work context",
+    "Farming families at Norman Court"
+   ]
+  ],
+  "sources": [
+   "hopkinsengarchives",
+   "hopkinsengstudy",
+   "hopkinsprofileofficial"
+  ],
+  "spouse": "elizabethwilliams",
+  "places": [
+   "norman-court",
+   "hopkins-clatford"
+  ]
+ },
+ {
+  "id": "elizabethwilliams",
+  "name": "Elizabeth Williams Hopkins",
+  "dates": "16th century",
+  "branch": "k",
+  "status": "Strongly supported",
+  "bio": "Stephen Hopkins’s mother according to Christensen’s English parish research and the General Society of Mayflower Descendants. The Williams and Hopkins families were associated with farming at Norman Court in Upper Clatford. Her parents have not yet been established here.",
+  "facts": [
+   [
+    "Son",
+    "Stephen Hopkins"
+   ],
+   [
+    "English location",
+    "Upper Clatford, Hampshire"
+   ]
+  ],
+  "sources": [
+   "hopkinsengarchives",
+   "hopkinsengstudy",
+   "hopkinsprofileofficial"
+  ],
+  "spouse": "johnhopkinseng",
+  "places": [
+   "norman-court",
+   "hopkins-clatford"
+  ]
+ },
+ {
+  "id": "johnjohnsoneng",
+  "name": "Capt. John Johnson",
+  "dates": "c. 1588–1659",
+  "branch": "k",
+  "status": "Strongly supported · English records lead",
+  "bio": "English emigrant and colonial quartermaster, associated with the 1613 marriage of John Johnson and Mary Heath in Ware, Hertfordshire. The Mowry family research identifies him as the father of Mary Johnson. More direct parish and probate evidence should be checked.",
+  "facts": [
+   [
+    "Marriage",
+    "1613 · Ware, Hertfordshire (reported)"
+   ],
+   [
+    "Occupation",
+    "Quartermaster / colonial service (reported)"
+   ]
+  ],
+  "sources": [
+   "johnsonheath",
+   "mowryfamily"
+  ],
+  "spouse": "maryheath",
+  "places": [
+   "ware-hertfordshire"
+  ]
+ },
+ {
+  "id": "maryheath",
+  "name": "Mary Heath Johnson",
+  "dates": "1590s–1629 (reported)",
+  "branch": "k",
+  "status": "Research lead",
+  "bio": "Reported first wife of John Johnson and mother of Mary Johnson Mowry. Their Ware marriage and English origins are supported by published research; original parish entries remain to be independently examined.",
+  "facts": [
+   [
+    "Marriage",
+    "1613 · Ware, Hertfordshire (reported)"
+   ]
+  ],
+  "sources": [
+   "johnsonheath",
+   "mowryfamily"
+  ],
+  "spouse": "johnjohnsoneng",
+  "places": [
+   "ware-hertfordshire"
+  ]
  }
 ];
 const journal=[
@@ -4818,6 +5558,27 @@ const journal=[
   "next": "Locate accessible copies of both films or obtain Archion access; check baptism, marriage and burial pages, record precise folios and translate the German handwriting.",
   "link": "https://www.archion.de/en/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-wuerttemberg/dekanat-tuebingen/dusslingen/104277",
   "label": "Dußlingen archival register catalog"
+ },
+ {
+  "title": "Two original Kingsley wills, 1677 and 1679",
+  "text": "John’s will names his son Eldad; Eldad’s names wife Mehitable and his minor son John. Original probate images 479 and 500 (vol. 4 part 1, pp. 4 and 42) were inspected directly. The reported 1665 birth entry supports the younger John’s identification; its original image is still sought. This materially improves the early Kingsley line but cannot resolve Chester’s parentage two centuries later.",
+  "next": "Compare the subsequent Windham probate and land records with the 1665 birth and 1679 will; continue searching Pennsylvania and South Carolina for a contemporary Chester–Wareham link.",
+  "link": "https://www.familysearch.org/ark:/61903/3:1:3QS7-997D-V3DL?cc=2018320",
+  "label": "Eldad’s original will"
+ },
+ {
+  "title": "English ancestry: Hampshire, Gloucestershire, London and Hertfordshire",
+  "text": "Hampshire Archives published images of the 1581 Stephen Hopkins baptism and his children’s parish entries; the Mayflower Society identifies his parents John Hopkins and Elizabeth Williams. Scholarly biographical research identifies Governor Prence’s father, a Lechlade carriage maker. Published research locates the Collier family in Southwark and the Johnson–Heath marriage in Ware. The original Collier and Johnson–Heath registers have not yet been independently inspected.",
+  "next": "Find and inspect surviving parish, probate and guild records before extending beyond the named generations. Do not attach speculative English pedigrees for the immigrant John Kingsley.",
+  "link": "https://hampshirearchivesandlocalstudies681882241.wordpress.com/the-hopkins-family/",
+  "label": "Hampshire Archives exhibit"
+ },
+ {
+  "title": "Religious persecution, colonization and Indigenous voices",
+  "text": "The 1667 court order against the Baptists places Governor Prence and a congregation founded by Eldad Kingsley on opposite sides of colonial religious enforcement. A 1671 letter of Sakonnet leader Awashonks addresses Prence; John Kingsley’s 1676 letter reveals settler hunger, exploitation and hostility toward Native people. The connections to the modern family remain contingent on the unresolved downstream links.",
+  "next": "Review more original court volumes and Indigenous-authored records, including the complete Prence correspondence. Investigate Indigenous land transfers without assuming every settler had the same role.",
+  "link": "https://www.historysource.org/history-source-sets/dawnland-war",
+  "label": "Massachusetts Historical Society source collection"
  }
 ];
 const places=[
@@ -5107,12 +5868,15 @@ const places=[
    "mehitable",
    "samuelsabin",
    "marybillington",
-   "ezra"
+   "ezra",
+   "johnkimmigrant"
   ],
   "sources": [
    "billington",
    "panejoyce",
-   "kingsleygenealogy"
+   "kingsleygenealogy",
+   "johnwill1677",
+   "johnletter1676"
   ]
  },
  {
@@ -5394,10 +6158,14 @@ const places=[
   "query": "All Saints Church Upper Clatford Hampshire England",
   "note": "Stephen Hopkins’s 1581 baptism is recorded at Upper Clatford. This is a church location, not a verified family dwelling.",
   "persons": [
-   "stephenhopkins"
+   "stephenhopkins",
+   "johnhopkinseng",
+   "elizabethwilliams"
   ],
   "sources": [
-   "hopkins"
+   "hopkins",
+   "hopkinsengarchives",
+   "hopkinsengstudy"
   ]
  },
  {
@@ -5559,6 +6327,450 @@ const places=[
    "nashwill1794",
    "nashinventory1795",
    "nashmetts"
+  ]
+ },
+ {
+  "id": "kingsley-house",
+  "label": "Kingsley House · 96 Davis Street",
+  "region": "Rehoboth, Massachusetts",
+  "precision": "Historic identified property · private",
+  "query": "96 Davis Street, Rehoboth, Massachusetts",
+  "note": "National Register site associated with John and Eldad Kingsley and the rebuilding of the town following King Philip’s War. Exterior/site only; respect private property.",
+  "persons": [
+   "johnkimmigrant",
+   "eldad"
+  ],
+  "sources": [
+   "kingsleyhouse",
+   "kingsleyhousenom"
+  ]
+ },
+ {
+  "id": "swansea-baptist",
+  "label": "First Baptist Church in Swansea",
+  "region": "Swansea, Massachusetts",
+  "precision": "Historic congregation / present church",
+  "query": "First Baptist Church, Swansea, Massachusetts",
+  "note": "Congregation founded in 1663; Eldad Kingsley was one of its original members. The surviving church building is later than the foundation.",
+  "persons": [
+   "eldad"
+  ],
+  "sources": [
+   "swanseabaptist",
+   "baptist1667"
+  ]
+ },
+ {
+  "id": "lechlade",
+  "label": "Lechlade",
+  "region": "Gloucestershire, England",
+  "precision": "Town",
+  "query": "Lechlade-on-Thames, Gloucestershire, England",
+  "note": "Oxford’s biographical reference identifies this as the home of Thomas Prence’s carriage-making father. The exact workshop and residence are unknown.",
+  "persons": [
+   "thomasprencesr",
+   "thomasprence"
+  ],
+  "sources": [
+   "prenceodnb"
+  ]
+ },
+ {
+  "id": "st-olave-southwark",
+  "label": "St. Olave parish, Southwark",
+  "region": "London, England",
+  "precision": "Historic parish site",
+  "query": "St Olave Church, Tooley Street, Southwark, London",
+  "note": "Reported 1611 Collier marriage and 1612 Mary baptism. Historic parish, original building no longer survives; current record location and original images must be checked.",
+  "persons": [
+   "williamcollier",
+   "janeclark",
+   "marycollier"
+  ],
+  "sources": [
+   "marycolliereng",
+   "colliermerchant"
+  ]
+ },
+ {
+  "id": "norman-court",
+  "label": "Norman Court farm area · Upper Clatford",
+  "region": "Hampshire, England",
+  "precision": "Village / historic farm association",
+  "query": "Upper Clatford, Hampshire, England",
+  "note": "Hampshire Archives identifies the Hopkins and Williams families in connection with Norman Court farm and references inquisition 29M82/371. Exact historic or modern parcel not established.",
+  "persons": [
+   "johnhopkinseng",
+   "elizabethwilliams",
+   "stephenhopkins"
+  ],
+  "sources": [
+   "hopkinsengarchives"
+  ]
+ },
+ {
+  "id": "ware-hertfordshire",
+  "label": "Ware",
+  "region": "Hertfordshire, England",
+  "precision": "Town",
+  "query": "Ware, Hertfordshire, England",
+  "note": "Reported 1613 parish marriage of John Johnson and Mary Heath. Original marriage entry still to be independently reviewed.",
+  "persons": [
+   "johnjohnsoneng",
+   "maryheath"
+  ],
+  "sources": [
+   "johnsonheath"
+  ]
+ },
+ {
+  "id": "kennebec-trade",
+  "label": "Kennebec River trading region",
+  "region": "Maine",
+  "precision": "Approximate river region",
+  "query": "Fort Western, Augusta, Maine",
+  "note": "Plymouth partners including Prence traded with Wabanaki peoples on the Kennebec. Fort Western is a modern geographic reference near historic Cushnoc, not an assertion of the exact trading post or ownership boundary.",
+  "persons": [
+   "thomasprence"
+  ],
+  "sources": [
+   "prenceodnb",
+   "wabanaki"
+  ]
+ },
+ {
+  "id": "pokanoket",
+  "label": "Pokanoket / Sowams region",
+  "region": "Rhode Island",
+  "precision": "Historic Wampanoag homeland · region only",
+  "query": "Warren, Rhode Island",
+  "note": "The 1621 diplomacy involving Hopkins was conducted within the homeland of Ousamequin’s people, not on unclaimed land. Exact meeting point is not asserted.",
+  "persons": [
+   "stephenhopkins"
+  ],
+  "sources": [
+   "hopkinsindigenous",
+   "hopkinsprofileofficial"
+  ]
+ },
+ {
+  "id": "mowry-tavern",
+  "label": "Former Roger Mowry tavern area",
+  "region": "Providence, Rhode Island",
+  "precision": "Historic intersection · demolished",
+  "query": "North Main Street and Abbott Street, Providence, Rhode Island",
+  "note": "Historic tavern and community meeting site; building demolished in 1900.",
+  "persons": [
+   "rogermowry",
+   "maryjohnson"
+  ],
+  "sources": [
+   "mowrytavern",
+   "mowryfamily"
+  ]
+ },
+ {
+  "id": "hebron-church",
+  "label": "Hebron Lutheran Church",
+  "region": "Madison County, Virginia",
+  "precision": "Surviving historic church",
+  "query": "Hebron Lutheran Church, Madison, Virginia",
+  "note": "1740 church of the congregation formed by the Second Germanna Colony. Individual Broyles membership entries remain to be checked.",
+  "persons": [
+   "johannes",
+   "ursula"
+  ],
+  "sources": [
+   "hebronlutheran",
+   "germannanote70"
+  ]
+ }
+];
+
+const themes=[
+ {
+  "id": "faith",
+  "title": "Religion: belief, dissent and persecution",
+  "period": "1636–2025",
+  "intro": "Faith runs through the written record, but the family’s proposed branches did not share one denomination or one attitude toward religious freedom.",
+  "entries": [
+   {
+    "title": "1636–1667 · From Puritan church to Baptist dissent",
+    "text": "John Kingsley signed the Dorchester church covenant associated with Richard Mather in 1636. His son Eldad helped establish the Baptist congregation at Rehoboth in 1663. In July 1667, Governor Thomas Prence’s court fined three leaders and ordered those involved to stop meeting in Rehoboth. The congregation continued in Swansea. If both proposed descent lines hold, the family descends from people on both sides of this religious dispute. The order does not say Eldad himself was personally fined.",
+    "persons": [
+     "johnkimmigrant",
+     "eldad",
+     "thomasprence"
+    ],
+    "sources": [
+     "dorchester1636",
+     "swanseabaptist",
+     "baptist1667",
+     "johnwill1677"
+    ]
+   },
+   {
+    "title": "1658–1661 · Quakers under colonial government",
+    "text": "Prence’s government enacted punitive restrictions on Quakers. The primary court minutes identify William Collier among assistants at two 1658 sittings involving anti-Quaker orders. Religious dissent could cost people money, personal safety and property. The crown intervened in 1661. This is a documented institutional history, not a claim that Collier personally carried out a particular physical punishment. The 1661 Plymouth witchcraft accusation against Goodwife Holmes also occurred during Prence’s governorship, but the accuser was punished for libel. There is no established relationship to the 1692 Salem trials.",
+    "persons": [
+     "thomasprence",
+     "williamcollier",
+     "rogermowry"
+    ],
+    "sources": [
+     "prencequakers",
+     "collier1658",
+     "collier1658dec",
+     "plymouthwitch"
+    ]
+   },
+   {
+    "title": "1717–1740 · German Lutheran migration",
+    "text": "The Breyel/Broyles line is associated with Württemberg’s Protestant parish records and the Second Germanna Colony. Its congregation sought religious continuity in Virginia, eventually building Hebron Lutheran Church in 1740. Original individual register entries are still to be verified; community membership does not establish every person’s faith.",
+    "persons": [
+     "johannes",
+     "ursula",
+     "jacob"
+    ],
+    "sources": [
+     "germannanote70",
+     "hebronlutheran"
+    ]
+   },
+   {
+    "title": "1871–2025 · Church, family and mutual aid",
+    "text": "Nannie’s 1871 correspondence catalog includes church activities at Mars Hill; the letter itself remains to be acquired. Much later, Betty participated in Family Worship Center, Women’s Aglow and community volunteer work. These are specific documented examples, not evidence of a continuous denomination across every generation.",
+    "persons": [
+     "nannie",
+     "betty"
+    ],
+    "sources": [
+     "ut3",
+     "betty"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "work",
+  "title": "Work, property and everyday life",
+  "period": "1500s–2000s",
+  "intro": "Occupations are tied to named records and scholarly descriptions, including the often-overlooked work of women.",
+  "entries": [
+   {
+    "title": "English farming, shops and trades",
+    "text": "The Hampshire Archives associates the Hopkins and Williams families with Norman Court farm in Upper Clatford. Mary Hopkins’s 1613 inventory indicates that she and Stephen operated a shop. A carriage maker in Lechlade was father of Governor Prence, and William Collier’s English guild records are evidence of his trade. German parish scholarship reports a miller, farmer and weaver on the Breyel line. These occupations illuminate an ordinary working background, rather than a speculative claim of nobility.",
+    "persons": [
+     "johnhopkinseng",
+     "elizabethwilliams",
+     "marykent",
+     "thomasprencesr",
+     "williamcollier",
+     "martin",
+     "conrad",
+     "johannes"
+    ],
+    "sources": [
+     "hopkinsengarchives",
+     "hopkinsengstudy",
+     "prenceodnb",
+     "colliermerchant",
+     "germannanote70"
+    ]
+   },
+   {
+    "title": "Seventeenth-century business and government",
+    "text": "Hopkins worked as a minister’s clerk and later operated a tavern in Plymouth. Two indentured servants accompanied his family on the Mayflower. He held colonial office, but was also fined for violence and for tavern and pricing offenses. Roger Mowry’s Providence tavern served social and civic purposes, and he held local offices. Prence rose to leadership through colonial trade and government, including exclusive rights to trade with Native communities.",
+    "persons": [
+     "stephenhopkins",
+     "rogermowry",
+     "thomasprence"
+    ],
+    "sources": [
+     "hopkinsprofileofficial",
+     "mowrytavern",
+     "mowryfamily",
+     "prenceodnb"
+    ]
+   },
+   {
+    "title": "Kentucky farming and domestic labor",
+    "text": "Samuel Jenkins farmed, with property values reported in the 1850 and 1870 enumerations. Amanda’s 1870 census occupation was keeping house: a record of household labor rather than evidence of a specific paid profession. The Kentucky census, marriage and vital records preserve names and family relationships that are missing from many older accounts.",
+    "persons": [
+     "samueljenkins",
+     "amanda",
+     "john"
+    ],
+    "sources": [
+     "jenkins1850",
+     "jenkins1870",
+     "jenkinsmarriage1848",
+     "maretta1915"
+    ]
+   },
+   {
+    "title": "War, business, dentistry and civic work",
+    "text": "Roswell’s letters include postwar Dallas business correspondence (catalog descriptions, not complete manuscripts); Worley’s death certificate identifies a retired merchant. Kirby trained and served as a Navy dental technician, studied dentistry and practiced in St. Joseph. Betty led community organizations and participated in the dental auxiliary, school PTA and a local musical group. Warnie’s police work and the later associated court record show the need to examine abuses as well as contributions.",
+    "persons": [
+     "roswell",
+     "worley",
+     "kirby",
+     "betty",
+     "warnie"
+    ],
+    "sources": [
+     "ut1",
+     "ut2",
+     "worley",
+     "kirby",
+     "betty",
+     "blanton1922",
+     "blanton1960"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "indigenous",
+  "title": "Indigenous relations, colonization and expansion",
+  "period": "1621–1800s",
+  "intro": "The story includes Indigenous governments and people with their own histories, not just their encounters with settlers. Evidence of particular relatives’ actions is distinguished from the broader history.",
+  "entries": [
+   {
+    "title": "1621 · Diplomacy in Wampanoag country",
+    "text": "Samoset and Tisquantum stayed at Stephen Hopkins’s house, and Hopkins participated in the diplomatic mission to Ousamequin (Massasoit). Early alliance involved strategic choices by Indigenous leaders. It did not make the land unoccupied or erase existing Native sovereignty. Hopkins also served on the settler government.",
+    "persons": [
+     "stephenhopkins"
+    ],
+    "sources": [
+     "hopkinsprofileofficial",
+     "hopkinsindigenous"
+    ]
+   },
+   {
+    "title": "1620s–1671 · Trading power and pressure on sovereignty",
+    "text": "Thomas Prence was one of eight undertakers who accepted colonial debt in exchange for exclusive rights to trade with Indigenous peoples; he later participated in the Kennebec partnership with Wabanaki trading communities. The 1671 letter from Sakonnet Wampanoag leader Awashonks to Prence demonstrates not only colonial coercion but Indigenous efforts to defend political authority. Prence died in 1673, before King Philip’s War. The sources do not specify that he personally enslaved Native people.",
+    "persons": [
+     "thomasprence"
+    ],
+    "sources": [
+     "prenceodnb",
+     "wabanaki",
+     "awashonks1671",
+     "plymouthgovernance"
+    ]
+   },
+   {
+    "title": "1676 · A settler’s letter from a time of war",
+    "text": "John Kingsley’s surviving 1676 letter relates illness, food shortages, property destruction and profiteering by other settlers and appeals for food assistance. It condemns the exploitation of neighbors yet also employs the hostile expression “wolfish heathen” for Indigenous enemies. The war was bound up with colonial expansion and Native resistance; the letter must not be mistaken for an impartial account. Connecticut appealed to other communities for relief.",
+    "persons": [
+     "johnkimmigrant",
+     "eldad"
+    ],
+    "sources": [
+     "johnletter1676",
+     "connecticutrelief",
+     "awashonks1671",
+     "kingsleyhousenom"
+    ]
+   },
+   {
+    "title": "1717 onward · Moving through the colonial frontier",
+    "text": "The Germanna migration and later movement from Virginia to South Carolina, Tennessee and Kentucky formed part of a wider process of settlement on Indigenous homelands. This provides context, not proof that a named Broyles, Nash or Blanton ancestor took part in a particular removal, treaty or attack. The exact land ownership and transfer history needs more documentary work.",
+    "persons": [
+     "johannes",
+     "adam",
+     "johnnash",
+     "cain",
+     "newton"
+    ],
+    "sources": [
+     "germannahistory",
+     "nashwill1794",
+     "nashmetts",
+     "broylespartition"
+    ]
+   },
+   {
+    "title": "Flying Feather · the family’s oral history",
+    "text": "The family remembers Amanda Jenkins as Flying Feather. The censuses and vital records establish a coherent Jenkins–Phipps family. Dawes card 3212 refers to a different woman; the 1880 enumeration reports Amanda as white, which is neither proof nor disproof of distant ancestry. No tribal affiliation or Native ancestry has yet been demonstrated by independent records. Native nation citizenship is distinct from descent or family tradition.",
+    "persons": [
+     "amanda",
+     "samueljenkins",
+     "americajenkins",
+     "iness"
+    ],
+    "sources": [
+     "dawes",
+     "jenkinsmarriage1848",
+     "jenkins1870",
+     "amanda1880",
+     "maretta1915"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "power",
+  "title": "Slavery, law, war and public responsibility",
+  "period": "1790s–1960s",
+  "intro": "The archive preserves individual names and evidence of harm alongside achievement. No descendants bear personal responsibility for what an ancestor did, but the record should not be sanitized.",
+  "entries": [
+   {
+    "title": "1795 · John Nash’s estate",
+    "text": "The original probate inventory records four enslaved people: Edmond, Palliss (reading provisional), Carroline and Hannah. Their names and approximate ages are recoverable; the actual site of Nash’s roughly 401-acre home tract and the people’s later lives remain unknown. Revolutionary service and slaveholding can coexist in one life.",
+    "persons": [
+     "johnnash",
+     "lucinda"
+    ],
+    "sources": [
+     "nashwill1794",
+     "nashinventory1795",
+     "nashmetts"
+    ]
+   },
+   {
+    "title": "1845–1850 · Aaron and Cain Broyles",
+    "text": "Aaron Broyles’s estate appraisal and sale list enslaved people as valuable property. Cain purchased Sam, his wife and their child for $500. The 1850 slave census lists six unnamed individuals under Cain. We cannot assert their identities or individual treatment without additional evidence. The archive gives the names recovered from the 1845 manuscript and explains its uncertainties.",
+    "persons": [
+     "aaron",
+     "cain",
+     "emeline"
+    ],
+    "sources": [
+     "broylesapp",
+     "broyles90",
+     "cainslave"
+    ]
+   },
+   {
+    "title": "1860s · Ancestors on opposing sides",
+    "text": "Roswell Erasmus Kingsley served in the Confederate cavalry, fighting for a government founded in defense of slavery. Individual motives beyond the available records should not be invented. John Martin Phipps served in a Union Kentucky regiment. The letters and pension records document the family’s experiences and provide an avenue for further investigation.",
+    "persons": [
+     "roswell",
+     "nannie",
+     "john"
+    ],
+    "sources": [
+     "war",
+     "pension",
+     "johnva",
+     "john1890"
+    ]
+   },
+   {
+    "title": "1922 and 1960 · Warnie Blanton and the courts",
+    "text": "Newspapers identify Warnie as a deputy sheriff in the family dispute surrounding his father’s death and the later Herron case. An arrest or accusation is not a conviction. An Ohio appellate opinion affirmed a manslaughter conviction involving a same-name man with a closely matching background; the identification remains strongly indicated but not conclusive. The individual profile provides the separate evidence and cautions.",
+    "persons": [
+     "warnie",
+     "william"
+    ],
+    "sources": [
+     "blanton1922",
+     "blanton1922scan",
+     "blanton1960"
+    ]
+   }
   ]
  }
 ];
