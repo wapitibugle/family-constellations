@@ -756,9 +756,36 @@ const sources={
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34X-KS24-8?view=fullText&lang=en",
   "description": "Continuation of receipts from the real estate of Chester, father of the same three wards. The ledger closes with a cumulative total of $7,613.71. Final receipt appears dated April 20, 1855.",
   "person": "chester"
+ },
+ "mowry1900": {
+  "title": "Supplement to the Descendants of Nathaniel Mowry (1900), pp. 4–6",
+  "type": "Published historical genealogy · cites Salem church and Essex court records",
+  "url": "https://www.seekingmyroots.com/members/files/G004703.pdf#page=6",
+  "description": "Church baptisms name Roger and Mary Mowry; a 1700 deposition recalls Roger’s former land near Salem, identified by the author as in what is now Danvers. The author notes conflicting evidence for the exact date the family moved away; Roger died in Providence in January 1666/67.",
+  "person": "rogermowry"
+ },
+ "mowry1685": {
+  "title": "Mehitable Mowry’s 1685 land conveyance",
+  "type": "Genealogical compilation citing Providence Early Records, vol. XIV, pp. 129–131 and 188",
+  "url": "https://www.math.clarku.edu/~djoyce/gen/report/rr03/rr03_442.html",
+  "description": "The cited June 3, 1685 deed names Roger Mowry as Mehitable’s father and identifies her previous husband Eldad Kingsley. Original deed image not yet inspected.",
+  "person": "mehitable"
+ },
+ "mowrymigration": {
+  "title": "Roger Mowry — biographical sketch",
+  "type": "Historical society compilation · cites Robert Charles Anderson, The Great Migration Begins, vol. 2",
+  "url": "https://flagonandtrencher.org/wp-content/uploads/2025/11/mowry-roger.pdf",
+  "description": "Identifies his wife Mary Johnson and daughter Mehitable, her marriage to Eldad Kingsley, and their relatives; includes depiction of his Providence house.",
+  "person": "rogermowry"
+ },
+ "john1665": {
+  "title": "John Kingsley, born 6 May 1665 — Rehoboth vital record citation",
+  "type": "Compiled genealogy citing published town record",
+  "url": "https://www.werelate.org/wiki/Person:John_Kingsley_(5)",
+  "description": "Cites the Rehoboth vital record of John’s birth to Eldad and Mehittabell Kingsley. Original image still sought; corroborates the published Kingsley genealogy.",
+  "person": "johnk"
  }
 };
-
 const certificateImages={
  "worley": "assets/worley.jpg",
  "rosa": "assets/rosa.jpg"
@@ -2815,7 +2842,7 @@ const people=[
   "dates": "1665–1732/33",
   "branch": "k",
   "status": "Strongly supported",
-  "bio": "His marriage to Sarah Saben on July 1, 1686 is recorded in Rehoboth town records, and the 1698 birth record of Ezra names John and Sarah as parents. The 1882 Sabin genealogy links Sarah to Samuel Sabin and Mary Billington. John’s own reported parents still need original-record verification.",
+  "bio": "His marriage to Sarah Saben on July 1, 1686 is recorded in Rehoboth town records, and the 1698 birth record of Ezra names John and Sarah as parents. The 1882 Sabin genealogy links Sarah to Samuel Sabin and Mary Billington. A published genealogy citing the Rehoboth birth record identifies Eldad and Mehitable as John’s parents; the original birth image still needs verification.",
   "facts": [
    [
     "Birth",
@@ -2835,7 +2862,8 @@ const people=[
    "kingsleygenealogy",
    "sarah1686",
    "ezra1698",
-   "sabin1882"
+   "sabin1882",
+   "john1665"
   ],
   "parents": [
    "eldad",
@@ -2913,23 +2941,40 @@ const people=[
  {
   "id": "mehitable",
   "name": "Mehitable Mowry Kingsley",
-  "dates": "17th century",
+  "dates": "c. 1644–after 1685",
   "branch": "k",
   "status": "Research lead",
-  "bio": "Proposed mother of John Kingsley and wife of Eldad, according to the Pane-Joyce compilation. Exact lifespan and parents require original records.",
+  "bio": "Mehitable married Eldad Kingsley in 1662 and later married Timothy Brooks. A 1685 Providence deed, as cited in published genealogies, identifies Roger Mowry as her father and Eldad as her previous husband. Her parents lived in Salem before the witch trials and later in Rhode Island. Compiled records identify her as the mother of John Kingsley; an original birth image is still sought.",
   "facts": [
    [
     "Home region",
     "New England"
+   ],
+   [
+    "First marriage",
+    "9 May 1662 · Providence, Rhode Island"
+   ],
+   [
+    "Second marriage",
+    "Timothy Brooks, by 1680/81"
    ]
   ],
   "sources": [
-   "panejoyce"
+   "panejoyce",
+   "mowry1685",
+   "mowry1900",
+   "mowrymigration",
+   "john1665"
   ],
   "spouse": "eldad",
   "places": [
    "rehoboth"
-  ]
+  ],
+  "parents": [
+   "rogermowry",
+   "maryjohnson"
+  ],
+  "parentLead": true
  },
  {
   "id": "samuelsabin",
@@ -3167,9 +3212,67 @@ const people=[
   "places": [
    "plymouth"
   ]
+ },
+ {
+  "id": "rogermowry",
+  "name": "Roger Mowry",
+  "dates": "c. 1610–1666/67",
+  "branch": "k",
+  "status": "Documented person · ancestry lead",
+  "bio": "Early New England immigrant associated with Plymouth, Salem and Providence. Church baptisms record children of Roger and Mary in Salem in the 1630s and 1640s. A 1700 deposition recalls land he sold to Emanuel Downing west of Salem, in the vicinity of modern Danvers according to a 1900 genealogy. He died decades before the Salem witch trials. There is no evidence that he participated in them.",
+  "facts": [
+   [
+    "Salem connection",
+    "Church records and historic land testimony"
+   ],
+   [
+    "Later residence",
+    "Providence, Rhode Island"
+   ],
+   [
+    "Death",
+    "5 January 1666/67 · Providence"
+   ]
+  ],
+  "sources": [
+   "mowry1900",
+   "mowry1685",
+   "mowrymigration"
+  ],
+  "spouse": "maryjohnson",
+  "places": [
+   "salem-mowry"
+  ]
+ },
+ {
+  "id": "maryjohnson",
+  "name": "Mary Johnson Mowry",
+  "dates": "17th century–1679",
+  "branch": "k",
+  "status": "Documented person · ancestry lead",
+  "bio": "Wife of Roger Mowry, named alongside him in Salem church baptism records. After Roger’s death she married John Kingsley of Rehoboth, according to the 1900 Mowry genealogy. She was buried in January 1679 before the witch trials. The proposed descent is through daughter Mehitable.",
+  "facts": [
+   [
+    "First spouse",
+    "Roger Mowry"
+   ],
+   [
+    "Burial",
+    "29 January 1679 · Rehoboth"
+   ]
+  ],
+  "sources": [
+   "mowry1900",
+   "mowrymigration",
+   "mowry1685"
+  ],
+  "spouse": "rogermowry",
+  "places": [
+   "salem-mowry",
+   "rehoboth"
+  ]
  }
 ];
-
 const journal=[
  {
   "title": "Eight wartime letters",
@@ -3240,9 +3343,15 @@ const journal=[
   "next": "Trace the original partition case for all numbered parcels, look for the 1835 Rhodam Trussell survey, and search for direct evidence identifying Emeline’s parents and Chester’s northern family.",
   "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKW-V3Z7-J?view=fullText&lang=en",
   "label": "1846 equity conveyance naming the minor heirs"
+ },
+ {
+  "title": "Salem, Massachusetts — early family connection",
+  "text": "The Mowry ancestors of the proposed Kingsley line lived in Salem before 1692. Roger and Mary both died before the witch trials. No direct participant has been identified; the geographic connection does not establish involvement.",
+  "next": "Locate the original 1685 Providence deed, Rehoboth birth record and Salem land records; trace collateral Mowry and Johnson branches against the court documents.",
+  "link": "https://salem.lib.virginia.edu/",
+  "label": "Explore the Salem Witch Trials Documentary Archive"
  }
 ];
-
 const places=[
  {
   "id": "shady-grove",
@@ -3250,7 +3359,7 @@ const places=[
   "region": "Anderson County, South Carolina",
   "precision": "Mapped cemetery",
   "query": "34.537050,-82.437899",
-  "note": "The Broyles–Horton–Kingsley family plot sits east of Belton, near Shady Grove Baptist Church. The topographic cemetery point is distinct from the adjacent church. It is a burial site, not the plantation. Local history identifies this area as the former Calhoun settlement, and an 1846 Broyles home survey describes a nearby Baptist meeting house and academy. The precise church and home footprint have not been conclusively matched. Local history identifies this area as the former Calhoun settlement, and an 1846 Broyles home survey describes a nearby Baptist meeting house and academy. The precise church and home footprint have not been conclusively matched.",
+  "note": "The Broyles–Horton–Kingsley family plot sits east of Belton, near Shady Grove Baptist Church. The topographic cemetery point is distinct from the adjacent church. It is a burial site, not the plantation. Local history identifies this area as the former Calhoun settlement, and an 1846 Broyles home survey describes a nearby Baptist meeting house and academy. The precise church and home footprint have not been conclusively matched.",
   "persons": [
    "aaron",
    "fanny",
@@ -3779,6 +3888,23 @@ const places=[
   ],
   "sources": [
    "broylespartition"
+  ]
+ },
+ {
+  "id": "salem-mowry",
+  "label": "Salem and present-day Danvers",
+  "region": "Essex County, Massachusetts",
+  "precision": "Historical town area · no verified parcel",
+  "query": "Danvers, Massachusetts",
+  "note": "Roger and Mary Mowry were recorded in Salem decades before 1692. A later land deposition describes former Mowry property west of Salem, identified in a 1900 genealogy as near present-day Danvers. The tract has not been mapped and no involvement in the witch trials has been established.",
+  "persons": [
+   "rogermowry",
+   "maryjohnson",
+   "mehitable"
+  ],
+  "sources": [
+   "mowry1900",
+   "mowrymigration"
   ]
  }
 ];
