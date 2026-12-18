@@ -1806,6 +1806,209 @@ const sources={
     "url": "https://genealogyofnewengland.com/f_53fa.htm",
     "description": "Lists Benjamin born 6 April 1675 as child of Benjamin (1649) and Abigail Grover. Dates of death differ from the Virginia landholder’s 1743 will; confirm the specific father/son identity with original records rather than relying on the tree.",
     "person": "benborden1649"
+  },
+  "bordenletter1750": {
+    "title": "Deborah Borden’s letter of 19 February 1750 — published passage",
+    "type": "1899 printed historical genealogy · p. 78 · not original manuscript",
+    "url": "https://bordenfamily.info/wp-content/uploads/2025/08/Weld_Book_Complete_Original.pdf#page=88",
+    "description": "Hattie Borden Weld quotes W. A. Obenchain, who consulted Staunton chancery records. Deborah appeals to her brother to settle the estate, referring to Joseph choosing a guardian. The original manuscript and full text have not been located. This original-edition scan correctly gives Benjamin Jr.’s death as 1753.",
+    "person": "deborahborden"
+  },
+  "bordencase1834": {
+    "title": "Borden estate litigation — 3,093 original scanned pages",
+    "type": "Library of Virginia · Augusta Chancery 015-1834-041",
+    "url": "https://old.lva.virginia.gov/chancery/case_detail.asp?CFN=015-1834-041",
+    "description": "The official index lists the 1743 and 1753 Borden wills and Deborah Hendry’s 1799 probate; it indexes China, Hannibal, Jack, Moses and Tom as enslaved. Their specific enslavers have not been established from this index. The 1750 letter is a targeted search within this composite case, not yet located to a page.",
+    "person": "deborahborden"
+  },
+  "bordencasefinding": {
+    "title": "Borden chancery collection — archival finding aid",
+    "type": "Library of Virginia finding aid (ARVAS)",
+    "url": "https://search.arvasarchive.org/catalog/vi_vi03473_c32",
+    "description": "Augusta County chancery 1834-041 incorporates 10 connected suits over the Borden estate and includes more than 50 plats. No restrictions on use are listed. Archives Reference Services: archdesk@lva.virginia.gov. Ask for the letter, deposition and estate-inventory image numbers.",
+    "person": "deborahborden"
+  },
+  "bordencase1804": {
+    "title": "Devisees of Benjamin Borden v. John Bowyer — 1804",
+    "type": "Library of Virginia · Augusta Chancery 015-1804-114",
+    "url": "https://old.lva.virginia.gov/chancery/full_case_detail.asp?CFN=015-1804-114",
+    "description": "A smaller 13-page case concerns Borden, Branson, Harvey, Henry, Peck and others, with a plat. Index consulted; individual documents not successfully read.",
+    "person": "deborahborden"
+  },
+  "bordencase1903": {
+    "title": "Related Borden chancery records ending in 1903",
+    "type": "Library of Virginia · Augusta Chancery 015-1903-119",
+    "url": "https://old.lva.virginia.gov/chancery/case_detail.asp?CFN=015-1903-119",
+    "description": "Includes a 1753 Borden will and names Bill, Dick, Harry, Henry, Jacob, Jim, Mick, Sam, Sawney, Simon, Stephen and Tom as enslaved. The case is a separate composite; named persons cannot be assigned to individual enslavers from the index alone.",
+    "person": "benborden1675"
+  },
+  "bordenappeal1829": {
+    "title": "Harvey and Wife v. Branson (1829) — Virginia high court",
+    "type": "Published judicial decision · 1 Leigh 108 / 28 Va. 108",
+    "url": "https://case-law.vlex.com/vid/harvey-v-branson-1071381409",
+    "description": "Recites the 1742 will’s gift of 1,000 acres each to five daughters, including Deborah; recounts lengthy litigation, including the 1813 and 1820 decrees. Commissioners valued Rebecca’s 1,000-acre share at $20,000; a 1820 decree computed the distributable fund at $75,524.73 as of November 1818. The opinion does not reproduce Deborah’s 1750 letter.",
+    "person": "benborden1675"
+  },
+  "bordenhistorian": {
+    "title": "Benjamin Borden (1675–1743) — scholarly biography",
+    "type": "Dictionary of Virginia Biography · Virginia Humanities",
+    "url": "https://encyclopediavirginia.org/entries/borden-benjamin-1675-1743/",
+    "description": "Historian Warren Hofstra identifies Benjamin’s parents as Benjamin Borden and Abigail Grover and his wife as cousin Zeruiah Winter. Describes tobacco at his 3,143-acre Great Spring tract, 92,100-acre 1739 patent, settlement, public offices and 1786 complaints about the monopolistic grants. Buffalo-calf story is apocryphal.",
+    "person": "benborden1675"
+  },
+  "bordenmortonslavery": {
+    "title": "Borden Tract, smallpox, estate inventory and disputes",
+    "type": "Oren F. Morton, A History of Rockbridge County (1920), pp. 28–30",
+    "url": "https://www.seekingmyroots.com/members/files/H011606.pdf#page=39",
+    "description": "Published county history describes Benjamin Jr.’s 1753 smallpox death, illness among his children and enslaved people, estate valuations and conflicting testimony. Roger is valued at £40; second name appears as Mill in a web transcription, to be checked against inventory. Other enslaved persons are mentioned. Deborah’s 1790 deposition alleges cruel treatment of her sister.",
+    "person": "deborahborden"
+  },
+  "bordenjuniorwill": {
+    "title": "Benjamin Borden Jr.’s 1753 will — Moll",
+    "type": "Lyman Chalkley, Chronicles of the Scotch-Irish Settlement in Virginia, vol. 3 · Augusta Will Book 2 p. 1",
+    "url": "https://www.seibelfamily.net/uploads/1/1/6/5/116501719/chronicles_of_the_scotchirish_settlement_in_va.pdf#page=36",
+    "description": "Abstract of the will written 30 March 1753, proved 21 November, explicitly names an enslaved woman Moll. The owner was Deborah’s brother, not automatically a direct ancestor. Full will and inventory scans sought to establish her fate and other names.",
+    "person": "deborahborden"
+  },
+  "bordenmap": {
+    "title": "Borden Land Grant in Rockbridge County — historic parcel map",
+    "type": "Virginia Genealogical Society · map and purchaser index",
+    "url": "https://www.vgs.org/resources/online-resources/",
+    "description": "1964 Hildebrand map with 2021 purchaser overlay provides a way to identify original parcels; dates and identities still need deed-level verification.",
+    "person": "benborden1675"
+  },
+  "bordenwlu": {
+    "title": "Borden land-grant documents and annotated map",
+    "type": "Washington and Lee University Special Collections · RHS-Coll-0067 folder 5",
+    "url": "https://archivesspace.wlu.edu/repositories/5/archival_objects/17734",
+    "description": "Open research collection includes an annotated grant map and list of early purchasers 1741–1743. This is a separate collection from the chancery file.",
+    "person": "benborden1675"
+  },
+  "greenwaycourt": {
+    "title": "Greenway Court — neighboring Lord Fairfax estate",
+    "type": "Virginia Department of Historic Resources · 021-0028",
+    "url": "https://www.dhr.virginia.gov/historic-registers/021-0028/",
+    "description": "Historic site with surviving eighteenth-century land office. Borden’s own Great Spring property adjoined this estate; the exact Borden house remains unconfirmed. George Washington visited Fairfax here, not proof he met Borden.",
+    "person": "benborden1675"
+  },
+  "thornhill": {
+    "title": "Thorn Hill — Bowyer’s surviving manor",
+    "type": "Virginia Department of Historic Resources · 081-0084",
+    "url": "https://www.dhr.virginia.gov/historic-registers/081-0084/",
+    "description": "Photographs and National Register nomination for the house built about 1792–93 for John Bowyer, who married Benjamin Jr.’s widow in 1754. It is on the later Bowyer estate, not the original 1753 Borden house. Private property; do not trespass.",
+    "person": "deborahborden"
+  },
+  "bowyerbio": {
+    "title": "John Bowyer — scholarly biography",
+    "type": "Dictionary of Virginia Biography · Encyclopedia Virginia",
+    "url": "https://encyclopediavirginia.org/entries/john-bowyer-d-april-24-1806/",
+    "description": "Bowyer married Magdalene in 1754, became guardian of her minor children, later served in militia and legislature and was a presidential elector in 1792 and 1800. He features repeatedly in estate litigation.",
+    "person": "deborahborden"
+  },
+  "hopewell1746": {
+    "title": "Hopewell Friends history — 1746 religious charge",
+    "type": "Published church history (1934), p. 29, transcription",
+    "url": "https://bransoncook.systemaxonline.com/hopewell.htm",
+    "description": "Reports 7 May 1746 grand jury presentment of Zeruiah, Deborah and Mercy Fearnley for words against baptism. Reports religious proceedings involving Benjamin in 1737. Original orders and exact disposition remain to be viewed.",
+    "person": "zeruiahwinter"
+  },
+  "kirkpatrictavern1732": {
+    "title": "Hugh Kirkpatrick — 1732 tavern application",
+    "type": "Chester County Archives official index · vol. 2 pp. 80, 80.5",
+    "url": "https://www.chesco.org/DocumentCenter/View/4011/Tavern-Petitions-1700-1923-Index-J-L?bidId=#page=47",
+    "description": "County index independently confirms a tavern application in 1732; whether a licence was granted or the tavern opened is not yet documented.",
+    "person": "hughkirkpatrick"
+  },
+  "kirkpatrickcourt1734": {
+    "title": "Hugh Kirkpatrick — February 1733/34 examination",
+    "type": "Chester County Archives official Quarter Sessions index",
+    "url": "https://www.chesco.org/DocumentCenter/View/3855#page=77",
+    "description": "Hugh’s examination cross-references Fulton. A separate published family-research document reproduces testimony said to concern stolen cloth; not an accusation against Hugh.",
+    "person": "hughkirkpatrick"
+  },
+  "kirkdeed1765": {
+    "title": "Hugh to son John — 29 October 1765 deed",
+    "type": "Chester County Deed Book P pp. 260–263 · historical abstract",
+    "url": "https://www.caulleyscorner.com/deed2johnkirkpatrick.html",
+    "description": "Tracks the original Penn grant to John Richardson in 1701, the 1726 transfer of land to William Edmeston and Hugh, division and the conveyance of 205 acres to son John for £50 and familial affection. Identifies hickory and white oak trees, Henry Reynolds’ corner, possibly lot 6 or 20.",
+    "person": "johnkirkpatrick"
+  },
+  "kirkwill1768": {
+    "title": "Hugh Kirkpatrick — will and estate inventory",
+    "type": "Will 19 March 1766, proved 18 May 1768 · reproductions and abstract links",
+    "url": "https://caulleyscorner.com/Kirk-Kil/KirkpatrickWills-Probates.html",
+    "description": "Independent researcher provides Hugh’s will and inventory. The published abstract gives John the estate and appoints him executor; David receives £5 and six other children 20 shillings each after prior portions. The spouse’s identity is not established.",
+    "person": "hughkirkpatrick"
+  },
+  "nottinghamchurch": {
+    "title": "West Nottingham Presbyterian Church archive",
+    "type": "Presbyterian Historical Society congregational records",
+    "url": "https://pcusa.org/es/colora-lower-octorarawest-nottingham-church",
+    "description": "Earliest mention in 1724; split in 1741 during Old Side/New Side controversy and reunited 1792. Early session records no longer survive; later registers and 1865 history available. Hugh’s role as elder is a lead from published church history, not independently proved.",
+    "person": "hughkirkpatrick"
+  },
+  "nottinghamlots": {
+    "title": "Land records along the disputed colonial border",
+    "type": "Chester County Archives research guide",
+    "url": "https://www.chesco.org/DocumentCenter/View/55046/In-the-Land-of-Peaceable-Possession-Property-Research-in-Southern-Chester-County#page=5",
+    "description": "Both Pennsylvania and Maryland issued patents on disputed lands until the Mason-Dixon survey. Explains why Hugh’s records appear in Chester County despite the land now being in Cecil County, Maryland.",
+    "person": "hughkirkpatrick"
+  },
+  "carterprobate": {
+    "title": "Carter County loose wills, estate and guardian records",
+    "type": "TNGenWeb index to Tennessee State Library and Archives reels",
+    "url": "https://www.tngenweb.org/carter/probate-court-loose-records-project-inventory-and-access-physical-and-on-line/",
+    "description": "Probate index 1796–1915 (TSLA B-154), Worley surname search within relevant W files, wills index B-158 and guardian index B-154. These are research targets, not records yet found naming Joseph.",
+    "person": "josephworley"
+  },
+  "carterdeeds": {
+    "title": "Carter County deed index 1795–1880",
+    "type": "TNGenWeb index to original records",
+    "url": "https://www.tngenweb.org/carter/deed-index-records-inventory-and-access-physical-and-on-line/",
+    "description": "TSLA reel 104 direct/reverse index. Seek John, Nancy, Joseph, Mary and associated Hendry and Gaines families, particularly 1799–1834.",
+    "person": "josephworley"
+  },
+  "carterrecordloss": {
+    "title": "Early Carter County record coverage and gaps",
+    "type": "Jonesborough Genealogical Society of Tennessee",
+    "url": "https://www.jgsoftn.org/researching-your-ancestors/local-record-resources",
+    "description": "Federal enumerations for Carter County in 1790, 1800, 1810 and 1820 are unavailable; county courthouse fire in 1933. Deeds, wills and surviving court minutes are better avenues for the missing relationship.",
+    "person": "josephworley"
+  },
+  "stuartmethodist": {
+    "title": "George Rutledge Stuart — preacher and educator",
+    "type": "Sketches of Holston Methodist Preachers",
+    "url": "https://sevier.tngenealogy.net/research-assistance/records-resources/25-religion/283-sketches-of-holston-methodist-preachers?showall=1",
+    "description": "Describes early paid work, schooling, conversion from Presbyterianism to Methodism, founding girls’ college and evangelism with Sam P. Jones. The 1911 biography identifies his grandfather as Joseph Worley and grandmother as Maria Gaines.",
+    "person": "josephworley"
+  },
+  "worleyprotest1736": {
+    "title": "Letter of settlers to Maryland’s governor, 11 August 1736",
+    "type": "Published transcription · Archives of Maryland vol. 28 p. 100 (quoted in Pennsylvania-German Society history)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/The_Pennsylvania-German_in_the_settlement_of_Maryland_%28IA_pennsylvaniagerm00nead%29.pdf#page=182",
+    "description": "Signed by Francis Worley Jr. and other residents; objects to Maryland rule and declares allegiance to Pennsylvania pending legal boundary determination. The signatory’s exact connection to Andrea’s family remains conditional.",
+    "person": "francisworley"
+  },
+  "worleywarrant1736": {
+    "title": "Maryland council warrant naming Francis Worley Jr. — 1736",
+    "type": "Maryland State Archives · Proceedings of the Council vol. 28 p. 103",
+    "url": "https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000028/html/am28--103.html",
+    "description": "Official published record directs issuance of warrants for named people during the Pennsylvania–Maryland boundary dispute. Francis Worley Jr. is expressly named; arrest and conviction have not been established.",
+    "person": "francisworley"
+  },
+  "worleyreward1736": {
+    "title": "£10 reward for Francis Worley Jr. — 21 October 1736",
+    "type": "Maryland State Archives · council proceedings vol. 28 p. 106, PDF",
+    "url": "https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000028/pdf/am28--106.pdf",
+    "description": "The governor’s printed proclamation offers £10 apiece for apprehending Francis Worley Jr. and numerous other people in the colonial border dispute.",
+    "person": "francisworley"
+  },
+  "cresapwar": {
+    "title": "Cresap’s War and the disputed boundary",
+    "type": "National Park Service historical context",
+    "url": "https://www.nps.gov/articles/thomas-cresap-and-maryland-s-colonial-frontier.htm",
+    "description": "Context for the dispute between the proprietors of Maryland and Pennsylvania; later survey fixed the Mason-Dixon boundary. No claim Francis participated in violence.",
+    "person": "francisworley"
   }
 };
 const certificateImages={
@@ -6310,6 +6513,26 @@ const people=[
           "worleywhiteconflict",
           "worleyjohnhistorical"
         ]
+      },
+      {
+        "title": "The missing link — county records rather than online trees",
+        "text": "No record yet names Joseph as the child of John and Nancy. A submitted tree lists him among their children with no sources on the linked profile, whereas another compiled family group omits him. Early census returns for Carter County are missing through 1820. The deed index begins in 1795; loose probate and guardian indexes begin in 1796, and surviving Carter, Frederick and Jefferson records offer a better path to his parentage.",
+        "sources": [
+          "worleyelderlead",
+          "worleyjohnhistorical",
+          "carterprobate",
+          "carterdeeds",
+          "carterrecordloss"
+        ]
+      },
+      {
+        "title": "A grandson who founded a women’s college",
+        "text": "Joseph’s 1875 will names his daughter Mariah Stuart. Her son George Rutledge Stuart’s 1911 biography names Joseph Worley and Maria Gaines as his maternal grandparents, suggesting Joseph may have had an earlier marriage. A Methodist history recounts George working for clothing at age twelve, teaching to pay for college, changing denominations and founding Centenary College for girls in Cleveland, Tennessee, then preaching alongside Sam Jones. The maternal identity of Mariah and the possible first marriage still require records.",
+        "sources": [
+          "josephworleywill",
+          "worleystuartbio",
+          "stuartmethodist"
+        ]
       }
     ],
     "sources": [
@@ -6323,7 +6546,11 @@ const people=[
       "worleycensus1850",
       "jacobdeedabstract",
       "worleywhiteconflict",
-      "worleyjohnhistorical"
+      "worleyjohnhistorical",
+      "carterprobate",
+      "carterdeeds",
+      "carterrecordloss",
+      "stuartmethodist"
     ],
     "places": [
       "hamblen-worley",
@@ -6510,7 +6737,8 @@ const people=[
     "sources": [
       "johnkirkdeeds",
       "kirkpatrickgood",
-      "hughkirkproof"
+      "hughkirkproof",
+      "kirkdeed1765"
     ],
     "parents": [
       "hughkirkpatrick"
@@ -6520,6 +6748,17 @@ const people=[
     "places": [
       "bent-creek",
       "nottingham-lots"
+    ],
+    "stories": [
+      {
+        "title": "From a Penn land grant toward Bent Creek",
+        "text": "The 1765 deed explicitly names John as Hugh’s son; the 1769 sale by John and Jane traces the same property. The later 1797 Tennessee deed to Jacob, James and Wilkins is a promising bridge to the next generation. The direct land evidence is more useful than repeating unsupported Scottish pedigrees.",
+        "sources": [
+          "kirkdeed1765",
+          "hughkirkproof",
+          "johnkirkdeeds"
+        ]
+      }
     ]
   },
   {
@@ -6564,14 +6803,62 @@ const people=[
       [
         "Occupation",
         "Tavern license applicant; militia officer (reported)"
+      ],
+      [
+        "Tavern petition",
+        "1732 · Chester County Archives vol. 2 pp. 80, 80.5"
       ]
     ],
     "sources": [
       "hughkirkdeeds",
-      "hughkirkproof"
+      "hughkirkproof",
+      "kirkpatrictavern1732",
+      "kirkpatrickcourt1734",
+      "nottinghamchurch",
+      "kirkdeed1765",
+      "nottinghamlots",
+      "kirkwill1768"
     ],
     "places": [
-      "nottingham-lots"
+      "nottingham-lots",
+      "west-nottingham-church"
+    ],
+    "stories": [
+      {
+        "title": "1732 — an innkeeper on a colonial road?",
+        "text": "The Chester County Archives independently index Hugh’s 1732 tavern petition (vol. 2 pp. 80 and 80.5). Independent research locates it on the Great Road through West Nottingham. In 1733/34 he appeared in an examination referring to a man named Fulton; the reproduced record is described as testimony about stolen cloth. A tavern application is not proof of operation.",
+        "sources": [
+          "kirkpatrictavern1732",
+          "kirkpatrickcourt1734",
+          "hughkirkdeeds"
+        ]
+      },
+      {
+        "title": "Colonial conflict and religious life",
+        "text": "A researcher reproduces an appointment in 1748 as militia captain during King George’s War and cites an 1865 history of the local Presbyterian congregation. That church split in 1741 during the Great Awakening-related Old Side/New Side dispute and reunited in 1792. The Presbyterian Historical Society notes early session registers are lost. Hugh’s reported eldership and military appointment should be checked against surviving records.",
+        "sources": [
+          "hughkirkdeeds",
+          "nottinghamchurch"
+        ]
+      },
+      {
+        "title": "A deed that crosses today’s state line",
+        "text": "The 1765 deed abstract traces a 490-acre Penn grant to John Richardson in 1701, which was later divided when Hugh and William Edmeston purchased it in 1726. Hugh conveyed 205 acres, bounded by marked trees and Henry Reynolds’s property, to his son John in 1765. The same land was sold in 1769 by John and Jane. The tract is likely in present-day Maryland, despite early Chester County records, and no exact lot has been proved.",
+        "sources": [
+          "kirkdeed1765",
+          "nottinghamlots",
+          "hughkirkproof"
+        ]
+      },
+      {
+        "title": "His final instructions — 1766 will, proved 1768",
+        "text": "The published will abstract and estate-paper lead report that John received the remaining estate and was named executor; David received £5, while other children received one pound apiece after earlier portions. These records strengthen the Hugh–John relationship within the candidate family, but establishing that John is the same man who later lived at Bent Creek still matters. Hugh’s wife and European birthplace remain unknown.",
+        "sources": [
+          "kirkwill1768",
+          "hughkirkdeeds",
+          "hughkirkproof"
+        ]
+      }
     ]
   },
   {
@@ -6599,7 +6886,8 @@ const people=[
       "worleyelderlead",
       "worleyjohnhistorical",
       "worleywhiteconflict",
-      "worloldfamily"
+      "worloldfamily",
+      "carterdeeds"
     ],
     "parents": [
       "nathanworley",
@@ -6609,6 +6897,24 @@ const people=[
     "spouse": "nancyhendry",
     "places": [
       "carter-worley"
+    ],
+    "stories": [
+      {
+        "title": "The first years of Carter County",
+        "text": "A county history quoted in family research includes John among jurors in the newly organized county in 1796. He is reported to have witnessed a 1805 agricultural apprenticeship indenture and conveyed land to James I. Tipton in 1806, witnessed by an older Joseph Worley. Verify the originals; this witness cannot readily be Nannie’s father born about 1803.",
+        "sources": [
+          "worleyjohnhistorical",
+          "carterdeeds"
+        ]
+      },
+      {
+        "title": "Minnie — a woman named in a reported 1799 sale",
+        "text": "A historical compilation records that Mary Worley of Carter County bought an enslaved woman named Minnie on July 13, 1799 from John Powers of Frederick County, Virginia, with Abraham Hendry witnessing the transaction. The original bill of sale and Mary’s precise identity have not yet been verified. Do not attribute the purchase to Nancy or John, or assume Mary was their daughter.",
+        "sources": [
+          "worleyjohnhistorical",
+          "carterdeeds"
+        ]
+      }
     ]
   },
   {
@@ -6635,7 +6941,8 @@ const people=[
     "sources": [
       "hendrywills",
       "worleyjohnhistorical",
-      "worleyelderlead"
+      "worleyelderlead",
+      "carterdeeds"
     ],
     "parents": [
       "georgehendry",
@@ -6646,6 +6953,17 @@ const people=[
     "places": [
       "carter-worley",
       "frederick-hendry"
+    ],
+    "stories": [
+      {
+        "title": "The Virginia inheritance followed her to Tennessee",
+        "text": "The 30 June 1799 power-of-attorney abstract identifies Nancy Worley in Carter County and authorizes George Hendry to act on inherited Virginia land. Her parents’ wills identify her by married name and give bequests to daughters Elizabeth and Mary. They do not name Joseph A. Worley as her son. Because her mother died before Joseph’s reported birth, her will would not necessarily name him.",
+        "sources": [
+          "worleyjohnhistorical",
+          "hendrywills",
+          "carterdeeds"
+        ]
+      }
     ]
   },
   {
@@ -6704,12 +7022,38 @@ const people=[
       [
         "Will lead",
         "17 June 1768, proved 10 August 1768, York County"
+      ],
+      [
+        "Colonial protest and warrant",
+        "11 August and 21 October 1736; Maryland council records"
       ]
     ],
     "sources": [
-      "worloldfamily"
+      "worloldfamily",
+      "worleyprotest1736",
+      "cresapwar",
+      "worleywarrant1736",
+      "worleyreward1736"
     ],
-    "spouse": "charityruth"
+    "spouse": "charityruth",
+    "stories": [
+      {
+        "title": "11 August 1736 — a protest against colonial Maryland",
+        "text": "A published transcription of the letter to Maryland’s governor includes Francis Worley Jr. among the signers. The residents allege abusive treatment and announce they will obey Pennsylvania’s government unless a lawful decision places the land in Maryland. The dispute became known as Cresap’s War. No claim can yet be made that this signer participated in fighting or is a proven ancestor.",
+        "sources": [
+          "worleyprotest1736",
+          "cresapwar"
+        ]
+      },
+      {
+        "title": "21 October 1736 — wanted by the governor",
+        "text": "The Maryland State Archives’ published council proceedings identify Francis Worley Jr. among the people for whom warrants were ordered. Governor Samuel Ogle’s proclamation offered £10 for each of numerous named persons including Francis. The outcome of the warrant is unknown. This is an official historical record, not evidence of a conviction; the genealogy to Nannie remains conditional.",
+        "sources": [
+          "worleywarrant1736",
+          "worleyreward1736"
+        ]
+      }
+    ]
   },
   {
     "id": "charityruth",
@@ -6753,7 +7097,25 @@ const people=[
     ],
     "spouse": "deborahborden",
     "places": [
-      "frederick-hendry"
+      "frederick-hendry",
+      "borden-great-spring"
+    ],
+    "stories": [
+      {
+        "title": "A jailer and a disputed 360 acres",
+        "text": "George’s 1782 will and Deborah’s subsequent will describe the claim that Winchester jailer Captain Thomas Campbell used his confinement and impaired capacity to obtain a deed to 360 acres. Deborah left her claim to two daughters and a granddaughter. This is an accusation preserved in family probate records, not an independently verified court finding.",
+        "sources": [
+          "hendrywills"
+        ]
+      },
+      {
+        "title": "1752 — part of Borden’s Marsh",
+        "text": "A published abstract of Frederick County deed book 3 pp. 10–11 records a December 1752 lease and release from Benjamin Borden to George and Deborah Henry (formerly Deborah Borden). Their parcel, half of the 608-acre lot, came from his deceased father’s 3,143-acre Borden’s Marsh tract. Later, in 1798 Deborah conveyed 100 acres of the Well place to son Abraham.",
+        "sources": [
+          "hendrywills",
+          "hendrydeed1798"
+        ]
+      }
     ]
   },
   {
@@ -6775,6 +7137,10 @@ const people=[
       [
         "Letter",
         "19 February 1750, pressing for estate settlement"
+      ],
+      [
+        "Manuscript lead",
+        "Augusta chancery 015-1834-041; 3,093 pages, exact letter page unknown"
       ]
     ],
     "sources": [
@@ -6782,7 +7148,15 @@ const people=[
       "hendrydeed1798",
       "bordenwill1742",
       "bordenreligion",
-      "bordengenealogy"
+      "bordengenealogy",
+      "bordenletter1750",
+      "bordencase1834",
+      "bordencasefinding",
+      "bordencase1804",
+      "bordenappeal1829",
+      "bordenmortonslavery",
+      "bordenjuniorwill",
+      "hopewell1746"
     ],
     "parents": [
       "benborden1675",
@@ -6792,14 +7166,51 @@ const people=[
     "spouse": "georgehendry",
     "places": [
       "frederick-hendry",
-      "borden-grant"
+      "borden-grant",
+      "borden-great-spring",
+      "thorn-hill-bowyer"
     ],
     "stories": [
       {
-        "title": "An 18th-century family letter",
-        "text": "A published historical genealogy cites Deborah’s 1750 letter to her brother asking for action on their long-unsettled inheritance. It is an important potential addition to the family correspondence archive, but the manuscript and the descent through Joseph still need verification.",
+        "title": "19 February 1750 — a letter in Deborah’s own words",
+        "text": "Six years after her father’s death, Deborah wrote affectionately to her brother but urged him to return by March and settle the estate. The 1899 Borden genealogy quotes her: “Brother Joseph has chosen him a guardian, and I and my brothers are great sufferers by its [the estate’s] not being divided sooner.” She closes by urging an end to the delay. Source is a published excerpt from the Staunton chancery records, not the original manuscript. The original-edition scan of Hattie Borden Weld’s book, p. 78, credits W. A. Obenchain. The likely archive is the Augusta chancery composite 015-1834-041 (3,093 pages). Exact page not yet located.",
         "sources": [
-          "bordenwill1742"
+          "bordenletter1750",
+          "bordencase1834",
+          "bordencasefinding"
+        ]
+      },
+      {
+        "title": "1790 — testimony against her brother",
+        "text": "Morton’s 1920 county history reports Deborah testified that her brother had treated Mrs. Worthington cruelly in words and conduct. Her own 1750 letter and 1796 will show that the legacy was a lifelong problem. Her brother Benjamin Jr. served in colonial government but was also convicted in 1748 of issuing false receipts for quit-rents; other witnesses defended his reputation. The depositions themselves remain to be examined.",
+        "sources": [
+          "bordenmortonslavery",
+          "bordencase1834"
+        ]
+      },
+      {
+        "title": "1796 — a graveyard, a saddle, and a family quarrel",
+        "text": "In her will Deborah directed that her burial ground be kept for herself and her heirs forever. She left Nancy her saddle, clothing to Nancy and granddaughters Elizabeth and Mary, and only five shillings each to daughters Betty and Rebecca, expressing disapproval of their conduct. She also set out the claim to recover 360 acres allegedly lost when her husband was jailed, and provided for her brother Joseph to pursue the unpaid inheritance from her father. These are paraphrases of the published probate transcription.",
+        "sources": [
+          "hendrywills",
+          "bordencase1834"
+        ]
+      },
+      {
+        "title": "Smallpox and slavery in her brother’s household",
+        "text": "Deborah’s brother Benjamin Jr. died during a smallpox epidemic in 1753. Morton reports that children, his brother Joseph and enslaved members of the household fell ill, with one or two of his children dying. The 1753 will abstract names Moll, an enslaved woman; the published estate appraisal values Roger at £40 and another person, transcribed as Mill, at £30, plus other enslaved persons. These are people, not merely assets. The precise original names, ages, family relationships and subsequent lives remain to be researched. Benjamin Jr. was Deborah’s brother, not her father.",
+        "sources": [
+          "bordenjuniorwill",
+          "bordenmortonslavery",
+          "bordencase1834"
+        ]
+      },
+      {
+        "title": "1746 — religious dissent before a colonial grand jury",
+        "text": "On 7 May 1746, Frederick County’s grand jury reportedly presented Zeruiah and her daughters Deborah and Mercy for remarks opposing the religious rite of baptism. The charge comes from a published church history quoting county records. The outcome and exact religious affiliations are not settled.",
+        "sources": [
+          "hopewell1746",
+          "bordenreligion"
         ]
       }
     ]
@@ -6810,7 +7221,7 @@ const people=[
     "dates": "c. 1675–1743",
     "branch": "k",
     "status": "Research lead · historical person with probate",
-    "bio": "Benjamin Borden was a major colonial Virginia land promoter. His will of 1742, proved 1743, names daughter Deborah and wife Zeruiah. A historical study describes a 92,100-acre grant in the Shenandoah/James River valley and recruitment of settler families as Indigenous peoples were pushed west. His will does not mention enslaved people; this alone does not establish that he never held any.",
+    "bio": "Benjamin Borden was a major colonial Virginia land promoter. His will of 1742, proved 1743, names daughter Deborah and wife Zeruiah. A historical study describes a 92,100-acre grant in the Shenandoah/James River valley and recruitment of settler families as Indigenous peoples were pushed west. His will does not mention enslaved people; this alone does not establish that he never held any. A scholarly Dictionary of Virginia Biography account explicitly identifies his parents as Benjamin Borden and Abigail Grover; this strengthens that historical relationship independently, but not the missing link to Joseph Worley.",
     "facts": [
       [
         "Grant",
@@ -6823,13 +7234,27 @@ const people=[
       [
         "Proposed older parents",
         "Benjamin Borden and Abigail Grover; identity to prove"
+      ],
+      [
+        "Home tract",
+        "3,143 acres · Great Spring, present Clarke County; adjacent to Greenway Court"
       ]
     ],
     "sources": [
       "bordenwill1742",
       "bordenland",
       "bordenfamilygroup",
-      "bordenreligion"
+      "bordenreligion",
+      "bordenhistorian",
+      "bordenmap",
+      "bordenappeal1829",
+      "bordencase1834",
+      "bordencasefinding",
+      "greenwaycourt",
+      "bordenwlu",
+      "bordenjuniorwill",
+      "bordenmortonslavery",
+      "bordencase1903"
     ],
     "parents": [
       "benborden1649",
@@ -6838,7 +7263,49 @@ const people=[
     "parentLead": true,
     "spouse": "zeruiahwinter",
     "places": [
-      "borden-grant"
+      "borden-grant",
+      "borden-great-spring"
+    ],
+    "stories": [
+      {
+        "title": "The grant, 92,100 acres, and an old legend",
+        "text": "Historian Warren Hofstra documents the 1734 Great Spring patent (3,143 acres), tobacco farming, judicial appointment, 1735 grant authorization and 6 November 1739 patent for 92,100 acres. The story that a buffalo calf won him Governor Gooch’s favor is legend, not established fact. Recruitment promoted immigration but also expanded settler control over Indigenous homelands. In 1786 Rockbridge settlers complained that enormous grants favored monopolists and imposed unfair land prices.",
+        "sources": [
+          "bordenhistorian",
+          "bordenland",
+          "bordenmap"
+        ]
+      },
+      {
+        "title": "A dispute outliving the American Revolution",
+        "text": "The Virginia Court of Appeals decision Harvey v. Branson (1829) recounts the elder Borden’s bequests of 1,000 acres to each of five daughters and disputes involving the next generations. An 1820 decree computed $75,524.73 in distributable land-sale funds as of 1818. The larger chancery collection runs to 3,093 pages and contains property plats, separate wills and testimony; the scholarly biography reports disputes persisted until 1885. The family’s apparent financial success did not accrue equally to every child.",
+        "sources": [
+          "bordenappeal1829",
+          "bordencase1834",
+          "bordencasefinding",
+          "bordenhistorian"
+        ]
+      },
+      {
+        "title": "Where the home plantation stood",
+        "text": "The 1734 Great Spring tract lay next to Lord Fairfax’s Greenway Court in present Clarke County. The local history places Borden’s home near the later Federal Hill. It is not the same as his much larger Rockbridge grant or the younger Borden’s estate near Lexington. The surviving Fairfax land office is a useful landmark, not Borden’s house.",
+        "sources": [
+          "bordenhistorian",
+          "bordenreligion",
+          "greenwaycourt",
+          "bordenwlu"
+        ]
+      },
+      {
+        "title": "Slavery in the estate records — precise attribution matters",
+        "text": "The elder Benjamin’s published will does not name enslaved people. His son’s 1753 will names Moll and the county history gives valuations for Roger and a second person whose name is uncertain. The composite 1834 case index names China, Hannibal, Jack, Moses and Tom, and a separate related 1903 index identifies additional enslaved people. The indexes do not establish their enslavers. Individual records are the next target; neither absence of names in the elder’s will nor the presence of names in a composite index settles whether he held enslaved people.",
+        "sources": [
+          "bordenjuniorwill",
+          "bordenmortonslavery",
+          "bordencase1834",
+          "bordencase1903"
+        ]
+      }
     ]
   },
   {
@@ -6861,11 +7328,26 @@ const people=[
     "sources": [
       "bordenwill1742",
       "bordenreligion",
-      "bordengenealogy"
+      "bordengenealogy",
+      "hopewell1746",
+      "bordenletter1750",
+      "bordenmortonslavery"
     ],
     "spouse": "benborden1675",
     "places": [
-      "borden-grant"
+      "borden-grant",
+      "borden-great-spring"
+    ],
+    "stories": [
+      {
+        "title": "Religious dissent and smallpox",
+        "text": "Hopewell Friends history dates the grand jury presentment to May 7, 1746. The 1899 genealogy reports that she and her son Benjamin Jr. died of smallpox in 1753, with her death just before his; this date conflicts with some compiled trees and awaits contemporary confirmation.",
+        "sources": [
+          "hopewell1746",
+          "bordenletter1750",
+          "bordenmortonslavery"
+        ]
+      }
     ]
   },
   {
@@ -6874,7 +7356,7 @@ const people=[
     "dates": "1649–early 1700s",
     "branch": "k",
     "status": "Research lead",
-    "bio": "A published Borden pedigree identifies Benjamin as child of Richard Borden and Joan Fowle, married to Abigail Grover. A compiled list identifies their son Benjamin born 1675. The son’s identification with the Virginia landholder still needs verification.",
+    "bio": "A published Borden pedigree identifies Benjamin as child of Richard Borden and Joan Fowle, married to Abigail Grover. A compiled list identifies their son Benjamin born 1675. The son’s identification with the Virginia landholder still needs verification. The Dictionary of Virginia Biography’s account of the Virginia land promoter explicitly identifies this couple as his parents, corroborating the compiled family histories. The chain back to Richard Borden and through Joseph Worley remains provisional.",
     "facts": [
       [
         "Born",
@@ -6887,7 +7369,8 @@ const people=[
     ],
     "sources": [
       "bordenpedigree",
-      "bordenfamilygroup"
+      "bordenfamilygroup",
+      "bordenhistorian"
     ],
     "parents": [
       "richardborden",
@@ -6905,7 +7388,7 @@ const people=[
     "dates": "17th century",
     "branch": "k",
     "status": "Research lead",
-    "bio": "Spouse of Benjamin Borden in the published Richard Borden pedigree. The connection to the Virginia Borden generation is provisional.",
+    "bio": "Spouse of Benjamin Borden in the published Richard Borden pedigree. The connection to the Virginia Borden generation is provisional. Warren Hofstra’s scholarly biography independently identifies her as the mother of Benjamin Borden of Virginia.",
     "facts": [
       [
         "Marriage",
@@ -6914,7 +7397,8 @@ const people=[
     ],
     "sources": [
       "bordenpedigree",
-      "bordenfamilygroup"
+      "bordenfamilygroup",
+      "bordenhistorian"
     ],
     "spouse": "benborden1649"
   },
@@ -7208,6 +7692,13 @@ const journal=[
     "next": "Obtain Jefferson County deed book W pp. 215, 218–220, 222 (film 968324 / DGS 8478662), 1823 and 1834 marriage originals, 1797 deed book E and 1765/1769 Nottingham deeds. Seek Carter County estate, guardianship, deed and church records linking the specific Joseph to John and Nancy. Do not confuse the White County household. Obtain the original 1916 certificate and validate dates and informant.",
     "link": "https://www.familysearch.org/ark:/61903/1:1:F34T-BBV",
     "label": "Nannie’s 1916 death record"
+  },
+  {
+    "title": "Borden and Kirkpatrick: original archive targets, 1736 protest, slavery and family stories",
+    "text": "Found Weld’s original-edition 1899 printed excerpt of Deborah’s 19 February 1750 letter and corresponding likely composite Augusta chancery archive with 3,093 pages. Identified the 1829 Virginia appellate decision, named enslaved people Moll and Roger in published 1753 probate records, and distinct case-index names needing attribution. A scholarly biography corroborates the elder Benjamin’s parents. Chester County’s official records independently index Hugh’s 1732 tavern application and 1733/34 examination. Maryland State Archives names Francis Worley Jr. in 1736 warrants and a £10 reward after a protest. Added maps, estates, church history and biographies. Joseph Worley’s parentage remains unresolved.",
+    "next": "Request from Library of Virginia Archives Reference Services (archdesk@lva.virginia.gov): exact image/page of Deborah Borden’s 19 February 1750 letter to her brother, 1790 deposition about Worthington, 1753 estate inventory and named enslaved persons; 015-1834-041 and related 015-1804-114 / 015-1903-119. Search Carter deed index reel 104, probate B-154, guardian B-154, wills B-158 and Jefferson deeds for Joseph’s parentage. Check 1765 and 1769 Kirkpatrick deeds and original will. Do not presume multiple similarly named Worleys are the same person.",
+    "link": "https://old.lva.virginia.gov/chancery/case_detail.asp?CFN=015-1834-041",
+    "label": "Open 3,093-page Borden chancery case"
   }
 ];
 const places=[
@@ -8257,7 +8748,9 @@ const places=[
     ],
     "sources": [
       "hughkirkdeeds",
-      "hughkirkproof"
+      "hughkirkproof",
+      "kirkdeed1765",
+      "nottinghamlots"
     ]
   },
   {
@@ -8272,7 +8765,10 @@ const places=[
       "nancyhendry"
     ],
     "sources": [
-      "worleyjohnhistorical"
+      "worleyjohnhistorical",
+      "carterdeeds",
+      "carterprobate",
+      "carterrecordloss"
     ]
   },
   {
@@ -8294,11 +8790,11 @@ const places=[
   },
   {
     "id": "borden-grant",
-    "label": "Borden’s Grant and Great Spring tract",
-    "region": "Rockbridge and Clarke counties, Virginia",
+    "label": "Borden’s 92,100-acre Grant (Irish Tract)",
+    "region": "Rockbridge County and vicinity, Virginia",
     "precision": "Historic grant and general region; no exact home footprint",
     "query": "Rockbridge County, Virginia",
-    "note": "A historically documented 92,100-acre colonial grant encompassed much of present Rockbridge County; separate Great Spring tract associated with present Clarke County. The Borden descent through Joseph is not established.",
+    "note": "Patented 6 November 1739. This is distinct from the Great Spring home tract in Clarke County. Parcel maps are available through Virginia Genealogical Society and Washington and Lee University; no individual parcel is yet established for Deborah.",
     "persons": [
       "benborden1675",
       "deborahborden",
@@ -8306,7 +8802,11 @@ const places=[
     ],
     "sources": [
       "bordenland",
-      "bordenreligion"
+      "bordenreligion",
+      "bordenhistorian",
+      "bordenmap",
+      "bordenwlu",
+      "bordencasefinding"
     ]
   },
   {
@@ -8340,6 +8840,57 @@ const places=[
     ],
     "sources": [
       "bordenpedigree"
+    ]
+  },
+  {
+    "id": "borden-great-spring",
+    "label": "Borden’s Great Spring / Borden’s Marsh tract",
+    "region": "Clarke County, Virginia",
+    "precision": "Historic tract near Greenway Court; exact home site uncertain",
+    "query": "Greenway Court, White Post, Virginia",
+    "note": "Home plantation of Benjamin Borden Sr., 3,143 acres; George and Deborah received part of the tract in 1752. Greenway Court belonged to Lord Fairfax, not Borden. A local history places the original Borden home near Federal Hill.",
+    "persons": [
+      "benborden1675",
+      "zeruiahwinter",
+      "georgehendry",
+      "deborahborden"
+    ],
+    "sources": [
+      "bordenhistorian",
+      "bordenreligion",
+      "hendrywills",
+      "greenwaycourt"
+    ]
+  },
+  {
+    "id": "thorn-hill-bowyer",
+    "label": "Thorn Hill — later Bowyer estate",
+    "region": "Rockbridge County, Virginia",
+    "precision": "Historic registered property, private residence",
+    "query": "Thorn Hill, Lexington, Virginia",
+    "note": "Near site of Benjamin Borden Jr.’s household; the surviving Georgian house was built in the 1790s by John Bowyer. Not the elder Benjamin’s home. See historic register photos.",
+    "persons": [
+      "deborahborden"
+    ],
+    "sources": [
+      "thornhill",
+      "bowyerbio",
+      "bordenmortonslavery"
+    ]
+  },
+  {
+    "id": "west-nottingham-church",
+    "label": "West Nottingham Presbyterian Church",
+    "region": "Colora, Cecil County, Maryland",
+    "precision": "Historic congregation; present church site from 1800",
+    "query": "West Nottingham Presbyterian Church, Colora, Maryland",
+    "note": "Congregation attested by 1724; split in 1741 and reunited in 1792. Hugh’s possible role in the early congregation merits further research; current site is not the original meetinghouse.",
+    "persons": [
+      "hughkirkpatrick"
+    ],
+    "sources": [
+      "nottinghamchurch",
+      "hughkirkdeeds"
     ]
   }
 ];
@@ -8419,6 +8970,19 @@ const themes=[
         "sources": [
           "bordenreligion",
           "kirkpatrickgood"
+        ]
+      },
+      {
+        "title": "1741 and 1884 · Presbyterian and Methodist lives",
+        "text": "Nottingham Presbyterian congregation split during the Old Side/New Side controversy. In Tennessee Joseph Worley’s apparent grandson George Rutledge Stuart changed from Presbyterianism to Methodism and founded a college for girls in 1884. These records add context without assigning denominations to every family member.",
+        "persons": [
+          "hughkirkpatrick",
+          "josephworley"
+        ],
+        "sources": [
+          "nottinghamchurch",
+          "worleystuartbio",
+          "stuartmethodist"
         ]
       }
     ]
@@ -8502,6 +9066,21 @@ const themes=[
           "blanton1922",
           "blanton1960"
         ]
+      },
+      {
+        "title": "1732–1768 · Tavern petition, militia and land on the border",
+        "text": "Hugh Kirkpatrick’s 1732 petition and court examination are indexed by Chester County. An illustrated research study reports a militia commission in 1748 and documents his 205-acre deed to John in 1765. The 1768 probate date and 1769 same-property sale anchor the candidate lineage in the disputed Pennsylvania–Maryland border country.",
+        "persons": [
+          "hughkirkpatrick",
+          "johnkirkpatrick"
+        ],
+        "sources": [
+          "kirkpatrictavern1732",
+          "kirkpatrickcourt1734",
+          "kirkdeed1765",
+          "kirkwill1768",
+          "nottinghamlots"
+        ]
       }
     ]
   },
@@ -8582,13 +9161,25 @@ const themes=[
           "amanda1880",
           "maretta1915"
         ]
+      },
+      {
+        "title": "1739 · Borden’s land grant and colonial settlement",
+        "text": "The 92,100-acre patent brought new settlers into the Shenandoah Valley in the larger process of colonial displacement. The grant’s later economic history included 1786 complaints over concentrated landownership. No direct encounter by Deborah or Hugh is established.",
+        "persons": [
+          "benborden1675"
+        ],
+        "sources": [
+          "bordenhistorian",
+          "bordenland",
+          "bordenmap"
+        ]
       }
     ]
   },
   {
     "id": "power",
     "title": "Slavery, law, war and public responsibility",
-    "period": "1790s–1960s",
+    "period": "1730s–1960s",
     "intro": "The archive preserves individual names and evidence of harm alongside achievement. No descendants bear personal responsibility for what an ancestor did, but the record should not be sanitized.",
     "entries": [
       {
@@ -8646,13 +9237,29 @@ const themes=[
           "blanton1960",
           "warnie1966notice"
         ]
+      },
+      {
+        "title": "1753 and 1799 · Moll, Roger and Minnie",
+        "text": "A 1753 will abstract names Moll in Benjamin Borden Jr.’s household and a published appraisal names Roger and others. A 1799 transaction compiled from historical records names Minnie in a purchase by Mary Worley. The Borden chancery indexes additionally identify named enslaved persons whose specific enslavers have not yet been determined. The proposed Worley–Hendry link and Mary’s identity remain unproved.",
+        "persons": [
+          "deborahborden",
+          "benborden1675",
+          "johnjosephworley"
+        ],
+        "sources": [
+          "bordenjuniorwill",
+          "bordenmortonslavery",
+          "worleyjohnhistorical",
+          "bordencase1834",
+          "bordencase1903"
+        ]
       }
     ]
   },
   {
     "id": "earlyletters",
     "title": "Early letters and parish documents",
-    "period": "1579–1705",
+    "period": "1579–1750",
     "intro": "Open the surviving documents and published transcriptions behind the earliest profiles. These are historical records about people in proposed lines; not every descendant connection is yet verified.",
     "entries": [
       {
@@ -8733,6 +9340,31 @@ const themes=[
           "germanMarriage1703",
           "germanTwins1705",
           "germanEarlyMarriage"
+        ]
+      },
+      {
+        "title": "1736 · The Worley protest against Maryland",
+        "text": "A letter signed by Francis Worley Jr. and other settlers protests Maryland government and declares allegiance to Pennsylvania. Official Maryland records name Francis in an arrest warrant and £10 reward. The proposed relationship is conditional.",
+        "persons": [
+          "francisworley"
+        ],
+        "sources": [
+          "worleyprotest1736",
+          "worleywarrant1736",
+          "worleyreward1736"
+        ]
+      },
+      {
+        "title": "1750 · Deborah asks her brother for justice",
+        "text": "Weld’s 1899 genealogy preserves a fragment of Deborah’s 19 February 1750 letter concerning her father’s unsettled estate. The manuscript is sought in the Augusta County chancery collection 015-1834-041.",
+        "persons": [
+          "deborahborden",
+          "benborden1675"
+        ],
+        "sources": [
+          "bordenletter1750",
+          "bordencase1834",
+          "bordencasefinding"
         ]
       }
     ]
