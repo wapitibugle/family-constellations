@@ -2149,6 +2149,13 @@ const sources={
     "url": "https://wctnarchives.org/wp-content/uploads/2018/09/wills-public1.pdf#page=50",
     "description": "Official archive index of the original will; seek the will and the deed of trust. The index is not the full will.",
     "person": "nancyhendry"
+  },
+  "vancesynod1735": {
+    "title": "17 June 1735 — Patrick Vance’s church proceedings in Ireland",
+    "type": "Contemporary synod minutes · 1897 printed edition, vol. 2 pp. 208–209",
+    "url": "https://archive.org/details/recordsofgeneral02pres/page/208/mode/2up",
+    "description": "Records of the General Synod of Ulster, June 1735, Dungannon. The digitized edition’s OCR says Vance acknowledged writing the letter at the request of a visitor from America, saying he aimed to protect the infant church against Hemphill’s teachings. He acknowledged calling Hemphill an instrument of the Devil. Strabane Presbytery objected, and the synod debated the case. The minutes do not name the American recipient in this passage; Franklin’s pamphlet does. Scan and remaining pages 215–223 should be checked for exact wording and further details.",
+    "person": "hughkirkpatrick"
   }
 };
 const certificateImages={
@@ -6979,7 +6986,8 @@ const people=[
       "kirkchestergenealogy",
       "burtarchive",
       "burtsession",
-      "burtchurchhistory"
+      "burtchurchhistory",
+      "vancesynod1735"
     ],
     "places": [
       "nottingham-lots",
@@ -7025,7 +7033,7 @@ const people=[
       },
       {
         "title": "A possible Irish kinship — printed by Benjamin Franklin in 1735",
-        "text": "Hugh’s reported older brother John (d. 1772) appears in the early Lower Brandywine church history by 1720. Gayley’s 1865 Nottingham history identifies elder John as brother-in-law of the Rev. Patrick Vance; a researcher cites James Vance’s 1738 Delaware will naming Hannah Killpatrick, wife of John. Franklin’s 1735 pamphlet defending the Rev. Samuel Hemphill identifies a letter sent by a northern Irish minister Vance to his brother-in-law J. Kilpatrick in Pennsylvania. The Irish biographical dictionary confirms Vance’s objection to Hemphill’s theology and identifies Vance as minister of Ray, Co. Donegal. Franklin supported the controversial preacher. The contemporary pamphlet, colonial church history and later research create a strong collateral lead; whether elder John was definitely Hugh’s brother and whether he was the letter recipient still need record-level proof. John is not the younger John who received Hugh’s land. No evidence shows Hugh met Franklin.",
+        "text": "Hugh’s reported older brother John (d. 1772) appears in the early Lower Brandywine church history by 1720. Gayley’s 1865 Nottingham history identifies elder John as brother-in-law of the Rev. Patrick Vance; a researcher cites James Vance’s 1738 Delaware will naming Hannah Killpatrick, wife of John. Franklin’s 1735 pamphlet defending the Rev. Samuel Hemphill identifies a letter sent by a northern Irish minister Vance to his brother-in-law J. Kilpatrick in Pennsylvania. The Irish biographical dictionary confirms Vance’s objection to Hemphill’s theology and identifies Vance as minister of Ray, Co. Donegal. Franklin supported the controversial preacher. The contemporary pamphlet, colonial church history and later research create a strong collateral lead; whether elder John was definitely Hugh’s brother and whether he was the letter recipient still need record-level proof. John is not the younger John who received Hugh’s land. No evidence shows Hugh met Franklin. The published records of the Irish synod (Dungannon, June 17, 1735, pp. 208–209) independently show Vance acknowledging the letter and defending his motivation; the digitized OCR has been located.",
         "sources": [
           "franklin1735",
           "franklin1735catalog",
@@ -7033,7 +7041,8 @@ const people=[
           "hemphilllebeau",
           "kirkjohncollateral",
           "kirkbrandywine1720",
-          "kirkchestergenealogy"
+          "kirkchestergenealogy",
+          "vancesynod1735"
         ]
       },
       {
@@ -7946,8 +7955,8 @@ const journal=[
   },
   {
     "title": "Kirkpatrick origins — an Irish link in Franklin’s 1735 pamphlet",
-    "text": "Franklin’s contemporary pamphlet names J. Kilpatrick as northern Irish minister Vance’s brother-in-law. Gayley’s later church history reportedly identifies elder John as Patrick Vance’s brother-in-law. The Dictionary of Irish Biography identifies Vance as minister of Ray. Cresswell’s Burt session-book extracts cover 1676–1719; Vance is present but no exact Kirkpatrick or Kilpatrick match was found. No verified European generation is added.",
-    "next": "Recover the 1722/23 Hugh land survey, 1738 James Vance will (Kent County Delaware, H-I), Gayley 1865 pp. 10 and relevant sibling entries, and Irish General Synod vol. 2 pp. 208–209, 215–223. Test variants in Ray and adjacent parishes and Scottish records only with identifying evidence.",
+    "text": "Franklin’s contemporary pamphlet names J. Kilpatrick as northern Irish minister Vance’s brother-in-law. Gayley’s later church history reportedly identifies elder John as Patrick Vance’s brother-in-law. The Dictionary of Irish Biography identifies Vance as minister of Ray. Cresswell’s Burt session-book extracts cover 1676–1719; Vance is present but no exact Kirkpatrick or Kilpatrick match was found. No verified European generation is added. Located the printed 1735 synod minutes: Vance acknowledges his letter and argues he wrote to protect the American church.",
+    "next": "Recover the 1722/23 Hugh land survey, 1738 James Vance will (Kent County Delaware, H-I), Gayley 1865 pp. 10 and relevant sibling entries, and compare the digitized Irish General Synod vol. 2 pp. 208–209 with pp. 215–223. Test variants in Ray and adjacent parishes and Scottish records only with identifying evidence.",
     "link": "https://www.dib.ie/biography/hemphill-samuel-a3919",
     "label": "Dictionary of Irish Biography"
   },
@@ -9293,7 +9302,7 @@ const themes=[
       },
       {
         "title": "1735 · Franklin, Vance and the Kilpatrick letter",
-        "text": "Benjamin Franklin defended Samuel Hemphill in an early religious dispute and named the Irish minister Vance’s brother-in-law J. Kilpatrick in his pamphlet. A later Nottingham history connects elder John Kirkpatrick to Patrick Vance. Hugh’s exact birthplace and sibling relationship remain provisional.",
+        "text": "Benjamin Franklin defended Samuel Hemphill in an early religious dispute and named the Irish minister Vance’s brother-in-law J. Kilpatrick in his pamphlet. A later Nottingham history connects elder John Kirkpatrick to Patrick Vance. Hugh’s exact birthplace and sibling relationship remain provisional. The 1735 Irish synod minutes record Vance acknowledging that he wrote the letter and explaining his reasons. The available printed minutes have been located.",
         "persons": [
           "hughkirkpatrick"
         ],
@@ -9302,7 +9311,8 @@ const themes=[
           "franklin1735catalog",
           "hemphillireland",
           "hemphilllebeau",
-          "kirkjohncollateral"
+          "kirkjohncollateral",
+          "vancesynod1735"
         ]
       },
       {
@@ -9719,14 +9729,15 @@ const themes=[
       },
       {
         "title": "1735 · a transatlantic religious controversy",
-        "text": "A contemporary Franklin pamphlet refers to Vance’s letter to his brother-in-law in Pennsylvania. This is a reference to correspondence, not the original letter. The Irish General Synod minutes, vol. 2 pp. 208–209 and 215–223, are a priority for recovering more of the record.",
+        "text": "A contemporary Franklin pamphlet refers to Vance’s letter to his brother-in-law in Pennsylvania. This is a reference to correspondence, not the original letter. The Irish General Synod minutes, vol. 2 pp. 208–209 and 215–223, are a priority for recovering more of the record. The 1735 Irish synod minutes record Vance acknowledging that he wrote the letter and explaining his reasons. The available printed minutes have been located.",
         "persons": [
           "hughkirkpatrick"
         ],
         "sources": [
           "franklin1735",
           "hemphillireland",
-          "hemphilllebeau"
+          "hemphilllebeau",
+          "vancesynod1735"
         ]
       }
     ]
