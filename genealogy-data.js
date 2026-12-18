@@ -1547,6 +1547,48 @@ const sources={
     "url": "https://www.masshist.org/database/7879",
     "description": "Letter from Sakonnet leader Awashonks, dictated through an interpreter. The MHS exhibit supplies image and transcript context; the direct item link is cited by the exhibit. The letter addresses diplomatic negotiation under pressure from Plymouth.",
     "person": "thomasprence"
+  },
+  "oregon1950warnie": {
+    "title": "1950 U.S. census — Warren H. Blanton (very strongly matched to Warnie)",
+    "type": "Original population schedule and index; Redmond, Oregon, ED 9-24, sheet 14, line 6",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:6XVB-YYCN",
+    "description": "Enumerated April 18, 1950 at Ken-Mar Auto Court, Redmond, Deschutes County. The name is indexed Warren H.; age 50, Kentucky-born, motel manager, working on own account. Wife Bertha M., age 46, and two daughters match the family and the subsequent 1966 death-notice index. The original image was inspected; the name appears consistent with Warren, not necessarily intentional use of an alias.",
+    "person": "warnie"
+  },
+  "oregon1950bertha": {
+    "title": "1950 U.S. census — Bertha M. Blanton, with 1949 Phoenix residence",
+    "type": "Original population schedule and index; Redmond, Oregon, ED 9-24, sheet 14, line 7",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:6XVB-YYCV",
+    "description": "Bertha, age 46, born Kentucky, reported maid service at the motel, and was selected for supplemental census questions. Her prior-year residence was Phoenix, Maricopa County, Arizona. Both spouses are indexed as working on own account, 112 hours the preceding week. This establishes Bertha in Arizona by 1949, but does not explain the family’s migrations.",
+    "person": "bertha"
+  },
+  "oregon1950image": {
+    "title": "1950 federal census — original Redmond household image",
+    "type": "Population schedule; ED 9-24, page 14, lines 6–9, image 15 of 39",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QHN-LQH7-TZ6M",
+    "description": "Original handwritten schedule inspected via FamilySearch. The federal census is also freely available from NARA at 1950census.archives.gov; search Oregon, Deschutes County and ED 9-24. No purchased or restricted reproduction is hosted here.",
+    "person": "warnie"
+  },
+  "oregon1950nara": {
+    "title": "National Archives — free 1950 census image search",
+    "type": "Federal archive; free public access without a genealogy subscription",
+    "url": "https://1950census.archives.gov/",
+    "description": "Search Oregon, Deschutes County, enumeration district 9-24, sheet 14 (image 15 in FamilySearch). The Blanton household is on lines 6–9.",
+    "person": "warnie"
+  },
+  "kenmar1954": {
+    "title": "Ken Mar Motor Court — 1954 Bend Bulletin report",
+    "type": "Contemporary newspaper, April 10, 1954; University of Oregon Historic Oregon Newspapers",
+    "url": "https://oregonnews.uoregon.edu/lccn/sn90051770/1954-04-10/ed-1/seq-1/ocr/",
+    "description": "Independent newspaper confirms the Redmond motor court’s name and identifies different operators in a 1954 court report concerning an incident in 1952. The article does not establish the Blantons’ departure date or ownership.",
+    "person": "warnie"
+  },
+  "warehamconstable": {
+    "title": "Wyalusing town officers — Wareham Kingsley, constable",
+    "type": "Published county history; local government chapter",
+    "url": "https://www.joycetice.com/heverly/locgovt.htm",
+    "description": "Lists Wareham Kingsley as constable of Wyalusing in 1792 and 1797. This places him in the locality close to Chester’s reported 1798 birth; it does not establish paternity.",
+    "person": "wareham"
   }
 };
 const certificateImages={
@@ -1724,7 +1766,8 @@ const people=[
       "census1940",
       "betty1966notice",
       "warnie1966notice",
-      "blanton1960"
+      "blanton1960",
+      "oregon1950bertha"
     ],
     "stories": [
       {
@@ -1743,11 +1786,12 @@ const people=[
       },
       {
         "title": "The Arizona years",
-        "text": "Family oral history confirms that Betty lived in Arizona. Her father’s 1966 Arizona Republic death notice names her as his daughter and identifies his wife Bertha and eight children. The precise dates of Betty’s Arizona residence are still unknown; the court opinion places Warnie in Phoenix by 1958.",
+        "text": "Family oral history confirms that Betty lived in Arizona. Her father’s 1966 Arizona Republic death notice names her as his daughter and identifies his wife Bertha and eight children. The precise dates of Betty’s Arizona residence are still unknown; the court opinion places Warnie in Phoenix by 1958. Her mother’s 1950 census supplemental answers put Bertha in Phoenix in 1949 and the parents in Redmond, Oregon the following April. Betty was not listed in that Oregon household, so her location at that date is not established.",
         "sources": [
           "betty1966notice",
           "warnie1966notice",
-          "blanton1960"
+          "blanton1960",
+          "oregon1950bertha"
         ]
       }
     ],
@@ -1853,7 +1897,7 @@ const people=[
     ],
     "parentLead": false,
     "spouse": "bertha",
-    "bio": "Betty’s father. Three indexed censuses connect the family: in 1910 and 1920, Warnie lived with William and Inness in Kentucky; in 1940, he lived with wife Bertha and their daughter Betty Jean in Ohio. Birth estimates differ across sources, but the family relationships correspond closely. A 1922 local newspaper reports that Warnie was a deputy sheriff involved in events surrounding his father’s death; the report explicitly names him as Harrison’s brother and Will Blanton’s son. A 1960 Ohio appellate decision concerns a same-name defendant with matching age, Ashland-area police background and Phoenix residence. A June 1966 Arizona Republic death-notice index explicitly identifies Betty Kingsley as his daughter and Bertha as his wife, and lists all eight children. The court defendant’s unusual name, age, earlier police work, Phoenix residence and eight children match. The identification is very strongly supported; no prison record has yet been obtained.",
+    "bio": "Betty’s father. Three indexed censuses connect the family: in 1910 and 1920, Warnie lived with William and Inness in Kentucky; in 1940, he lived with wife Bertha and their daughter Betty Jean in Ohio. Birth estimates differ across sources, but the family relationships correspond closely. A 1922 local newspaper reports that Warnie was a deputy sheriff involved in events surrounding his father’s death; the report explicitly names him as Harrison’s brother and Will Blanton’s son. A 1960 Ohio appellate decision concerns a same-name defendant with matching age, Ashland-area police background and Phoenix residence. A June 1966 Arizona Republic death-notice index explicitly identifies Betty Kingsley as his daughter and Bertha as his wife, and lists all eight children. The court defendant’s unusual name, age, earlier police work, Phoenix residence and eight children match. The identification is very strongly supported; no prison record has yet been obtained. The 1950 Redmond, Oregon census lists a Kentucky-born motel manager indexed as Warren H. Blanton, age 50, with Bertha M. and two daughters whose identities match the 1966 notice. Bertha reported 1949 residence in Phoenix. This documents a previously unknown Oregon chapter.",
     "facts": [
       [
         "Relationship",
@@ -1873,7 +1917,7 @@ const people=[
       ],
       [
         "Migration",
-        "Kentucky → Ohio → Arizona; 1935 Mount Sterling, Kentucky"
+        "1935 Kentucky → 1940 Ohio → 1949 Phoenix (Bertha’s reported residence) → 1950 Redmond, Oregon → by 1958 Phoenix"
       ],
       [
         "1922 occupation",
@@ -1886,6 +1930,10 @@ const people=[
       [
         "Arizona",
         "Phoenix resident by December 1958; death notice published there June 30, 1966"
+      ],
+      [
+        "1950 occupation",
+        "Motel manager · Ken-Mar Auto Court, Redmond, Oregon (census name indexed Warren H.)"
       ]
     ],
     "sources": [
@@ -1901,7 +1949,12 @@ const people=[
       "blanton1960",
       "williamjr1922",
       "warnie1966notice",
-      "warnie1966scan"
+      "warnie1966scan",
+      "oregon1950warnie",
+      "oregon1950bertha",
+      "oregon1950image",
+      "oregon1950nara",
+      "kenmar1954"
     ],
     "places": [
       "magoffin",
@@ -1910,7 +1963,8 @@ const people=[
       "fairfield",
       "phoenix",
       "grayson",
-      "phoenix-area"
+      "phoenix-area",
+      "redmond-oregon"
     ],
     "stories": [
       {
@@ -1938,13 +1992,15 @@ const people=[
         ]
       },
       {
-        "title": "Kentucky, Ohio and Arizona: a family migration question",
-        "text": "The family remembers Betty living in Arizona and recalls frequent, sometimes abrupt moves. The 1940 census locates the family in Fairfield County, Ohio, and records a 1935 residence in Mount Sterling, Kentucky. The 1960 opinion states that Warnie was already living in Phoenix when the 1958 homicide occurred; he was still conducting business in the Ashland/Ironton tri-state area. His 1966 death notice was published in Phoenix. This chronology does not establish why anyone moved, when Betty arrived in Arizona, or whether earlier moves reflected legal trouble. No fugitive status has been documented.",
+        "title": "Kentucky, Ohio, Arizona and Oregon: tracing the moves",
+        "text": "Family recollection confirms Betty lived in Arizona and remembers frequent, sometimes abrupt moves. The 1940 census places the household in Ohio, with 1935 residence in Mount Sterling, Kentucky. The 1950 census records Bertha’s 1949 residence in Phoenix, Arizona, and the couple in Redmond, Oregon, on April 18, 1950. Both worked at the Ken-Mar Auto Court. Warnie is indexed as Warren H. (age and Kentucky birthplace match; wife and two daughters match the later notice). The handwriting appears consistent with the index, but whether this was a census-taker error, alternate name or other circumstance is unknown. The 1960 court opinion states he was already a Phoenix resident when the 1958 homicide occurred. Thus the later homicide cannot explain the first known Arizona move. The reasons for earlier moves, any fugitive status, and precisely when Betty lived in Arizona are not established.",
         "sources": [
           "census1940",
+          "oregon1950warnie",
+          "oregon1950bertha",
+          "oregon1950image",
           "blanton1960",
-          "warnie1966notice",
-          "warnie1966scan"
+          "warnie1966notice"
         ]
       }
     ]
@@ -1958,7 +2014,7 @@ const people=[
     "y": 510,
     "status": "Strongly supported",
     "spouse": "warnie",
-    "bio": "Betty’s mother. The 1940 census identifies Bertha as Warnie’s wife; a 1928 Kentucky birth registration supports the maiden name Adkins. Her reported birth, marriage and death dates are from a shared family tree, not yet verified from original vital records.",
+    "bio": "Betty’s mother. The 1940 census identifies Bertha as Warnie’s wife; a 1928 Kentucky birth registration supports the maiden name Adkins. Her reported birth, marriage and death dates are from a shared family tree, not yet verified from original vital records. In the 1950 federal census, she was a motel worker in Redmond, Oregon, and reported Phoenix as her residence one year earlier.",
     "facts": [
       [
         "Birth",
@@ -1979,6 +2035,14 @@ const people=[
       [
         "Parents",
         "Not yet identified"
+      ],
+      [
+        "1949 residence",
+        "Phoenix, Maricopa County, Arizona (1950 census supplement)"
+      ],
+      [
+        "1950 occupation",
+        "Maid service at Ken-Mar Auto Court, Redmond, Oregon"
       ]
     ],
     "sources": [
@@ -1987,13 +2051,31 @@ const people=[
       "berthabirth",
       "berthaprofile",
       "census1940",
-      "warnie1966notice"
+      "warnie1966notice",
+      "oregon1950warnie",
+      "oregon1950bertha",
+      "oregon1950image",
+      "oregon1950nara",
+      "kenmar1954"
     ],
     "places": [
       "mount-sterling",
       "fairfield",
       "phoenix",
-      "phoenix-area"
+      "phoenix-area",
+      "redmond-oregon"
+    ],
+    "stories": [
+      {
+        "title": "Working at the Ken-Mar Auto Court",
+        "text": "The 1950 schedule records both spouses as motel workers on their own account, each with 112 hours in the preceding week. Bertha was recorded doing maid service; her husband managed the motel. Her supplemental answers report a Phoenix residence in 1949. Two daughters were in the household, consistent with the later obituary index. No claim is made that Betty was in this Oregon household or that the couple owned the property.",
+        "sources": [
+          "oregon1950bertha",
+          "oregon1950warnie",
+          "oregon1950image",
+          "kenmar1954"
+        ]
+      }
     ]
   },
   {
@@ -2626,7 +2708,8 @@ const people=[
       "darcriteria",
       "dargrs",
       "warehamKeeler",
-      "susquehanna344"
+      "susquehanna344",
+      "warehamconstable"
     ],
     "spouse": "emeline",
     "parents": [
@@ -2663,13 +2746,14 @@ const people=[
       },
       {
         "title": "New route to a contemporary record",
-        "text": "The 1878 Wyalusing account also identifies Wareham’s daughter Lydia, wife of Jabez Brown, a carpenter who lived in Oswego, and brother Roswell (later Standing Stone). The Carolina history describes Chester traveling south as a cabinetmaker. Search Wareham’s Connecticut-title transactions, collateral family estates, and the 1798–1820 period in Pennsylvania and New York. The family connection is strong but still unproved by a contemporaneous parent–child record.",
+        "text": "The 1878 Wyalusing account also identifies Wareham’s daughter Lydia, wife of Jabez Brown, a carpenter who lived in Oswego, and brother Roswell (later Standing Stone). The Carolina history describes Chester traveling south as a cabinetmaker. Search Wareham’s Connecticut-title transactions, collateral family estates, and the 1798–1820 period in Pennsylvania and New York. The family connection is strong but still unproved by a contemporaneous parent–child record. Wyalusing officers in the county history list Wareham as constable in 1792 and 1797, close to Chester’s reported birth year. This helps narrow the location and dates of the relevant records.",
         "sources": [
           "bradford",
           "heverly1913",
           "chesterhistory",
           "warehamKeeler",
-          "susquehanna344"
+          "susquehanna344",
+          "warehamconstable"
         ]
       }
     ],
@@ -2747,6 +2831,10 @@ const people=[
       [
         "Father",
         "Lieutenant Nathan Kingsley · explicitly named in sworn declaration"
+      ],
+      [
+        "Civic office",
+        "Constable of Wyalusing, 1792 and 1797 (published county history)"
       ]
     ],
     "sources": [
@@ -2768,7 +2856,8 @@ const people=[
       "warehamKeeler",
       "susquehanna344",
       "susquehannaLibers",
-      "susquehannaEdition"
+      "susquehannaEdition",
+      "warehamconstable"
     ],
     "spouse": "urania",
     "parents": [
@@ -5991,7 +6080,7 @@ const journal=[
   {
     "title": "Blanton family: 1922 and 1958–60 court history",
     "text": "Newspaper reports place William and his son Warnie in the 1922 Carter County tragedy. Accounts report Harrison killing Paul Herron after Herron’s acquittal, and accessory allegations against Warnie and Erna. A much later Ohio appellate case concerns a Warnie Blanton whose age, former Ashland police occupation and Phoenix residence fit the family; a manslaughter conviction was affirmed. The indexed June 30, 1966 Arizona Republic death notice names Betty Kingsley, Bertha and eight children; the court also identifies a Phoenix resident and father of eight. The identity is now very strongly supported; actual imprisonment and motives for moving are not established. No family member is assigned guilt on the basis of an accusation. A separate original 1922 certificate documents 15-year-old William Blanton’s October death from typhoid fever; it names the Blanton–Phipps parents and Warnie was the informant.",
-    "next": "Seek Carter County court dockets for the 1922 prosecutions, the original 1966 Arizona Republic page, city directories, the 1950 census, and Ohio prison records for the final disposition and actual time served.",
+    "next": "Seek Carter County court dockets for the 1922 prosecutions, the original 1966 Arizona Republic page, city directories (1950 census located in Redmond, Oregon), and Ohio prison records for the final disposition and actual time served.",
     "link": "https://openjurist.org/111/ohioapp/111/state-v-blanton",
     "label": "Read the 1960 judicial opinion"
   },
@@ -6059,11 +6148,11 @@ const journal=[
     "label": "Massachusetts Historical Society source collection"
   },
   {
-    "title": "Arizona: Betty, Warnie and the eight children",
-    "text": "The Arizona Republic’s 30 June 1966 death-notice index names Betty Kingsley as daughter of Warnie H. Blanton and lists Bertha and all eight children. The court opinion places the same-name father of eight in Phoenix by December 1958. Family recollection confirms Betty lived in Arizona. The date and reason for the family’s moves remain unproved.",
-    "next": "Search 1950 census, city directories, marriage record and prison commitment/release registers. Obtain original 1966 newspaper scan.",
-    "link": "https://www.familysearch.org/ark:/61903/1:1:X4TJ-PM1S",
-    "label": "1966 death notice index"
+    "title": "Arizona and Oregon: the Blanton family’s moves",
+    "text": "The 1966 Arizona Republic death-notice index explicitly names Betty Kingsley, Bertha and all eight children. The 1950 Redmond census records the couple with matching age, birthplace, wife and two daughters; Warnie is indexed as Warren H. They worked at Ken-Mar Auto Court; Bertha reported 1949 residence in Phoenix. The 1958 homicide took place well after the first recorded Arizona residence. Family recollections of abrupt moves are important but no evidence of flight or fugitive status has been discovered.",
+    "next": "Search 1940s and 1950s Phoenix and Redmond directories, motel licensing and conveyance records, Betty’s marriage record, and 1922 court and 1959–60 prison commitment/release records. Obtain original 1966 newspaper scan.",
+    "link": "https://www.familysearch.org/ark:/61903/1:1:6XVB-YYCV",
+    "label": "1950 census and 1949 Phoenix residence"
   },
   {
     "title": "Chester–Wareham: Connecticut-title records",
@@ -7002,7 +7091,7 @@ const places=[
     "region": "Maricopa County, Arizona",
     "precision": "Mapped city; exact residences unknown",
     "query": "Phoenix, Arizona",
-    "note": "The 1960 Ohio opinion identifies Warnie as a resident of Phoenix at the time of the 1958 homicide. His Arizona Republic death notice was published June 30, 1966. Family recollection also places Betty in Arizona at an undetermined date. This is a city-level location, not a verified street address or evidence of why the family moved.",
+    "note": "Bertha reported living in Phoenix in 1949 in the 1950 census. The 1960 Ohio opinion identifies Warnie as a Phoenix resident during 1958; his death notice was published there in 1966. Family recollection places Betty in Arizona at an undetermined date. Exact residences and motives for migration are unknown.",
     "persons": [
       "warnie",
       "bertha",
@@ -7011,7 +7100,8 @@ const places=[
     "sources": [
       "warnie1966notice",
       "betty1966notice",
-      "blanton1960"
+      "blanton1960",
+      "oregon1950bertha"
     ]
   },
   {
@@ -7027,6 +7117,25 @@ const places=[
     "sources": [
       "warehamKeeler",
       "susquehanna344"
+    ]
+  },
+  {
+    "id": "redmond-oregon",
+    "label": "Ken-Mar Auto Court, Redmond",
+    "region": "Deschutes County, Oregon",
+    "precision": "Mapped town; historic motel location not yet verified",
+    "query": "Redmond, Oregon",
+    "note": "The April 18, 1950 federal census identifies the Blantons at the Ken-Mar Auto Court. The number 350 is recorded, but no verified street name or present-day property location has been established. An independent 1954 newspaper report confirms the motor court’s existence.",
+    "persons": [
+      "warnie",
+      "bertha"
+    ],
+    "sources": [
+      "oregon1950warnie",
+      "oregon1950bertha",
+      "oregon1950image",
+      "oregon1950nara",
+      "kenmar1954"
     ]
   }
 ];
