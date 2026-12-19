@@ -1,6 +1,41 @@
 "use strict";
 // Deceased-person-only dataset. Uncertain claims retain labels.
 const sources={
+  "embreefull": {
+    "title": "The Emancipator — all seven issues, 1820",
+    "type": "Newspaper facsimiles · searchable OCR · 111 scanned pages",
+    "url": "emancipator.html",
+    "description": "Dedicated reader with all seven issues, page-aligned OCR of every available UTK scan, full-text search and individual source links. Printed page 48 (June issue) is absent from the university’s digital edition and explicitly marked missing. OCR is first-pass machine transcription, not a verified diplomatic edition. UT Libraries Special Collections, E446 .E48, 1932 facsimile; No Copyright – United States.",
+    "person": "nancyhendry"
+  },
+  "worley1793tax": {
+    "title": "John Worley — 1793 tax list",
+    "type": "Washington County Archives · county tax-list transcription",
+    "url": "https://wctnarchives.org/wp-content/uploads/2025/10/1793-maxwell-tax-list-transcription.pdf#page=1",
+    "description": "The county archives’ transcription names John Worley with 100 acres and one white taxable poll; the column for Black taxable polls is blank. This is an earlier regional clue, not proof of his identity, children, or whether he enslaved anyone at other dates.",
+    "person": "johnjosephworley"
+  },
+  "embree1820cases": {
+    "title": "Embree estate and debt litigation, 1820–1827",
+    "type": "Washington County Archives · original court-record index",
+    "url": "https://wctnarchives.org/wp-content/uploads/2024/01/j1820-1829.pdf",
+    "description": "The index lists James P. Carter v. Elihu Embree and Jonathan Collins v. Elihu Embree in 1820 (box 68; Collins case noted as debt); a 1827 suit names Elijah Embree as Elihu’s executor (box 91, Thomas Embree for the use of Thomas Vincent v. Elijah Embree). These records may illuminate his finances and disposition of Nancy’s family. Case documents themselves are not yet examined.",
+    "person": "nancyhendry"
+  },
+  "carriger1844lead": {
+    "title": "Carriger estate dispute, 1844 — prospective court file",
+    "type": "Compiled family history citing a Tennessee Supreme Court case · lead only",
+    "url": "https://www.anamericanfamilyhistory.com/Virginia%20Early%20Families/Carriger%20Family.html",
+    "description": "Reports John Cariger et al. v. Christian Cariger, executor of Godfrey Carriger’s estate, with additional Humphreys plaintiffs. The original case could identify heirs, spouses and estate distributions. It has not been obtained; the reference and overlapping surnames prove neither Elizabeth or Joseph’s parentage nor Nancy’s emancipation.",
+    "person": "nancyhendry"
+  },
+  "carriger1932hathi": {
+    "title": "The Emancipator (complete) — alternate facsimile",
+    "type": "HathiTrust catalog · 1932 complete reprint",
+    "url": "https://catalog.hathitrust.org/Record/000527203",
+    "description": "Bibliographic listing located via University of Pennsylvania’s Online Books Page. Alternate source for printed p. 48; the page itself could not yet be retrieved from HathiTrust.",
+    "person": "nancyhendry"
+  },
   "kirby": {
     "title": "Kirby Kingsley — obituary",
     "type": "Published obituary",
@@ -2105,7 +2140,7 @@ const sources={
     "title": "Elizabeth Worley Carriger Embree — proposed relationship",
     "type": "Contributed genealogy · not proof",
     "url": "https://www.wikitree.com/wiki/Worley-945",
-    "description": "Lists Elizabeth (Worley) Embree as child of John and Nancy, and Joseph as another child. This is not independent proof of either relationship; Nancy’s parents’ will abstracts identify a daughter Elizabeth, not her married identity.",
+    "description": "Lists Elizabeth (Worley) Embree as child of John and Nancy, and Joseph as another child. This is not independent proof of either relationship; Nancy Hendry’s mother’s will abstract names Nancy’s daughter Elizabeth, but gives no married identity for that Elizabeth.",
     "person": "nancyhendry"
   },
   "embreebible": {
@@ -6707,6 +6742,19 @@ const people=[
     ],
     "stories": [
       {
+        "title": "Elizabeth Worley and Joseph’s parentage: evidence audit",
+        "text": "Elizabeth Worley Carriger’s marriage to Elihu Embree is supported by a scholarly biography and an indexed family Bible; the Hendry wills name an Elizabeth Worley in the older family. Neither proves she was the same Elizabeth, nor identifies Joseph A. as her brother. John Worley’s 1793 tax-list entry supplies another location clue, not a parent-child record. No relationship is promoted from hypothesis; the 1815 White County will remains inconsistent with Joseph’s reported 1803 birth.",
+        "sources": [
+          "embreeanb",
+          "embreebible",
+          "hendrywills",
+          "worley1793tax",
+          "worleywhiteconflict",
+          "josephworleywill",
+          "embreefull"
+        ]
+      },
+      {
         "title": "The original will and family estate",
         "text": "Joseph directs the disposal of land and other property and distribution among his children. His instructions expressly identify Nannie by her married name and give her and two sisters what appears to be an extra $350 each; his son-in-law Roswell is an executor. He provides for land sale terms and a subsequent codicil. The precise estate valuation and settlement are still sought.",
         "sources": [
@@ -6755,6 +6803,8 @@ const people=[
       }
     ],
     "sources": [
+      "worley1793tax",
+      "embreefull",
       "josephworleywill",
       "josephworleycodicil",
       "josephworleyabstract",
@@ -7172,6 +7222,8 @@ const people=[
       ]
     ],
     "sources": [
+      "worley1793tax",
+      "embreefull",
       "worleyelderlead",
       "worleyjohnhistorical",
       "worleywhiteconflict",
@@ -7195,6 +7247,15 @@ const people=[
       "carter-worley"
     ],
     "stories": [
+      {
+        "title": "1793 — a tax-list entry prior to Carter County’s creation",
+        "text": "Washington County Archives’ transcription names John Worley, 100 acres, and one white taxable poll. The Black taxable-poll column has no number. This is a new location clue corroborating an early Worley presence; identity, family relationships and the full history of enslaved people cannot be inferred from this one entry.",
+        "sources": [
+          "worley1793tax",
+          "worleyjohnhistorical",
+          "hendrywills"
+        ]
+      },
       {
         "title": "The first years of Carter County",
         "text": "A county history quoted in family research includes John among jurors in the newly organized county in 1796. He is reported to have witnessed a 1805 agricultural apprenticeship indenture and conveyed land to James I. Tipton in 1806, witnessed by an older Joseph Worley. Verify the originals; this witness cannot readily be Nannie’s father born about 1803.",
@@ -7236,6 +7297,10 @@ const people=[
       ]
     ],
     "sources": [
+      "embreefull",
+      "embree1820cases",
+      "carriger1844lead",
+      "carriger1932hathi",
       "hendrywills",
       "worleyjohnhistorical",
       "worleyelderlead",
@@ -7264,6 +7329,18 @@ const people=[
       "jonesborough-embree"
     ],
     "stories": [
+      {
+        "title": "All seven issues of The Emancipator, April–October 1820",
+        "text": "The family archive now has searchable first-pass OCR of the 111 pages available in the University of Tennessee’s digitization of the 1932 facsimile, linked to original scans. The June issue has only 15 scans; printed page 48 is missing. The October masthead confirms October 31. This is historical context for a possible collateral connection, never evidence of Elizabeth’s or Joseph’s parentage. Embree’s will directs emancipation of Nancy and her children subject to resolution of a debt. New court-file references offer a route to investigate the estate; an 1844 Carriger estate-dispute lead may identify heirs.",
+        "sources": [
+          "embreefull",
+          "embreewill1820",
+          "embreenancy",
+          "embree1820cases",
+          "carriger1844lead",
+          "carriger1932hathi"
+        ]
+      },
       {
         "title": "The Virginia inheritance followed her to Tennessee",
         "text": "The 30 June 1799 power-of-attorney abstract identifies Nancy Worley in Carter County and authorizes George Hendry to act on inherited Virginia land. Her parents’ wills identify her by married name and give bequests to daughters Elizabeth and Mary. They do not name Joseph A. Worley as her son. Because her mother died before Joseph’s reported birth, her will would not necessarily name him.",
@@ -9745,7 +9822,7 @@ const themes=[
       },
       {
         "title": "1808–1820 · abolitionism and continued enslavement",
-        "text": "Elihu Embree, husband of Elizabeth Worley, published The Emancipator in 1820. Elizabeth’s ownership of enslaved people and the constraints surrounding Nancy and her children reveal a complicated history. Elizabeth’s proposed relationship to John and Nancy Worley is not proved; neither is the older generation’s link to Joseph. The original newspaper is available through the Tennessee Virtual Archive.",
+        "text": "Elihu Embree, husband of Elizabeth Worley, published The Emancipator in 1820. Elizabeth’s ownership of enslaved people and the constraints surrounding Nancy and her children reveal a complicated history. Elizabeth’s proposed relationship to John and Nancy Worley is not proved; neither is the older generation’s link to Joseph. All seven issues can be browsed in the newspaper reader with searchable OCR of 111 available pages; printed page 48 is missing from the UT digital edition.",
         "persons": [
           "nancyhendry",
           "johnjosephworley"
@@ -9753,6 +9830,7 @@ const themes=[
         "sources": [
           "embreegenealogy",
           "embreebible",
+          "embreefull",
           "embreeemancipator",
           "embreewriting",
           "embreenancy",
@@ -10605,8 +10683,11 @@ const noteworthy = [
       "Religion & clergy"
     ],
     "title": "Antislavery publishing and the enslaved people in Embree’s will",
-    "text": "Elizabeth Worley married abolitionist and ironmaster Elihu Embree in 1808. His 1820 newspaper campaigned against slavery, yet the two filmed pages of his will show he still held Nancy and her children legally enslaved and directed legal emancipation and support.",
+    "text": "Elizabeth Worley married abolitionist and ironmaster Elihu Embree in 1808. His 1820 newspaper campaigned against slavery, yet his January will identifies Nancy and her children as still legally enslaved and directs emancipation and support after a Carriger estate claim is settled. Scholarly research confirms he died with Nancy and her children still enslaved. Read all seven issues and search the 111 digitized pages in the newspaper archive.",
     "sources": [
+      "embreefull",
+      "embree1820cases",
+      "carriger1844lead",
       "embreeanb",
       "embreeemancipator",
       "embreewill1820",
