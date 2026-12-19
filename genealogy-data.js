@@ -1,6 +1,13 @@
 "use strict";
 // Deceased-person-only dataset. Uncertain claims retain labels.
 const sources={
+  "embreeadmission1820": {
+    "title": "Embree’s public admission of slave ownership — August 31, 1820, p. 80",
+    "type": "Primary newspaper text · inspected facsimile and image-checked transcription",
+    "url": "emancipator.html#issue-5-page-16",
+    "description": "Responding to a Nashville-area correspondent, Embree openly admitted owning enslaved people, marrying an enslaver, buying a family, transferring family members to pay debts, and later allowing people to go free. He acknowledged that legal emancipation was still prevented. His account is his own self-report, not independent proof of treatment or freedom. Read the complete page and corresponding facsimile.",
+    "person": "nancyhendry"
+  },
   "embreefull": {
     "title": "The Emancipator — all seven issues, 1820",
     "type": "Newspaper facsimiles · searchable OCR · 111 scanned pages",
@@ -7297,6 +7304,7 @@ const people=[
       ]
     ],
     "sources": [
+      "embreeadmission1820",
       "embreefull",
       "embree1820cases",
       "carriger1844lead",
@@ -7329,6 +7337,16 @@ const people=[
       "jonesborough-embree"
     ],
     "stories": [
+      {
+        "title": "August 31, 1820 — the editor admits he owned enslaved people",
+        "text": "The newspaper’s actual printed page 80 was located and checked against the scan. Responding to a reader who questioned his behavior, Embree acknowledged marrying a woman who owned enslaved people, purchasing another family, transferring their members to repay debt, then allowing several people to live free. In the same published statement he acknowledged legal emancipation was not yet achieved. This is his own contemporary testimony, independent of later biographical summaries; it must be read critically and does not establish what Nancy’s family actually experienced or whether they attained legal freedom.",
+        "sources": [
+          "embreeadmission1820",
+          "embreefull",
+          "embreewill1820",
+          "embreenancy"
+        ]
+      },
       {
         "title": "All seven issues of The Emancipator, April–October 1820",
         "text": "The family archive now has searchable first-pass OCR of the 111 pages available in the University of Tennessee’s digitization of the 1932 facsimile, linked to original scans. The June issue has only 15 scans; printed page 48 is missing. The October masthead confirms October 31. This is historical context for a possible collateral connection, never evidence of Elizabeth’s or Joseph’s parentage. Embree’s will directs emancipation of Nancy and her children subject to resolution of a debt. New court-file references offer a route to investigate the estate; an 1844 Carriger estate-dispute lead may identify heirs.",
@@ -10683,8 +10701,9 @@ const noteworthy = [
       "Religion & clergy"
     ],
     "title": "Antislavery publishing and the enslaved people in Embree’s will",
-    "text": "Elizabeth Worley married abolitionist and ironmaster Elihu Embree in 1808. His 1820 newspaper campaigned against slavery, yet his January will identifies Nancy and her children as still legally enslaved and directs emancipation and support after a Carriger estate claim is settled. Scholarly research confirms he died with Nancy and her children still enslaved. Read all seven issues and search the 111 digitized pages in the newspaper archive.",
+    "text": "Elizabeth Worley married abolitionist and ironmaster Elihu Embree in 1808. His 1820 newspaper campaigned against slavery, yet his January will identifies Nancy and her children as still legally enslaved and directs emancipation and support after a Carriger estate claim is settled. Scholarly research confirms he died with Nancy and her children still enslaved. In the August 31 issue he publicly admitted owning enslaved people and acknowledged an unresolved barrier to legal emancipation. Read his own admission on printed page 80, and search 111 digitized pages.",
     "sources": [
+      "embreeadmission1820",
       "embreefull",
       "embree1820cases",
       "carriger1844lead",
