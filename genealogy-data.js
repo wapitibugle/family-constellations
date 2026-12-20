@@ -2261,6 +2261,83 @@ const sources={
     "url": "https://holmes-history.com/donegal/#",
     "description": "The transcription names a minister John Homes near Donegal, uncle Alexander Vance in Londonderry, half-brother Charles Stewart, sister Mary Vance’s children Patrick and Elizabeth, and Hannah Kilpatrick of Nottingham. The key Hannah bequest has been visually corroborated; the remaining names should be checked against the original handwriting. The Patrick named as a child of Mary is not automatically the minister Patrick Vance.",
     "person": "hughkirkpatrick"
+  },
+  "embreejeforycourt": {
+    "title": "Jefory and Jane — the 1806–1807 court files",
+    "type": "Official county court case index · RG 5.F.1, boxes 37 and 38",
+    "url": "https://wctnarchives.org/wp-content/uploads/2026/06/Judicial-Court-Case-Files-1778-1960-ALL-CASES.xlsx-Sheet1-1.pdf#page=101",
+    "description": "The Washington County Archives index (printed pp. 101, 104) identifies Jefory, a Black apprentice, v. Elihu Embree, 1806, box 37; State v. Elihue Embree, 1806–1807, box 38, concerning unlawful beating of Jefory and Jane, a free woman of color. The actual files are not yet examined; these are exact archival retrieval references.",
+    "person": "nancyhendry"
+  },
+  "embreejeforymason": {
+    "title": "A historian’s account of Jefory’s suit",
+    "type": "Heritage Alliance · Anne G’Fellers-Mason, November 2020",
+    "url": "https://www.heritageall.org/2020/11/a-call-for-thorough-and-honest-history/",
+    "description": "The historian describes February and May 1806 proceedings over the beating and abuse of a Black apprentice, Jefory, and reports that Embree admitted the beatings. This is a historian’s account of records examined at the county archives, not our own transcription or proof of disposition.",
+    "person": "nancyhendry"
+  },
+  "nancy1830index": {
+    "title": "Possible Nancy Embree household — Sullivan County, 1830",
+    "type": "Census surname index · NARA M19 roll 175, stamped page 300",
+    "url": "https://www.skcensus.com/1830-census-index-sullivan-county-tennessee/",
+    "description": "The surname index locates Embree on stamped page 300. Historian Anne G’Fellers Mason reports a woman named Nancy Embree recorded there as free and five other free people of color in her household. Original image and ages/sexes have not yet been checked; identity and relationships remain unproved.",
+    "person": "nancyhendry"
+  },
+  "nancyfreedom2026": {
+    "title": "Nancy’s fate remains unresolved — June 2026",
+    "type": "Contemporary interview · Heritage Alliance executive director",
+    "url": "https://www.aol.com/articles/tennessee-oldest-town-played-role-214816000.html",
+    "description": "Katie Edwards told WJHL that no record had established whether Nancy and her family were actually freed. This cautions against treating the conditional will or possible 1830 household as conclusive evidence.",
+    "person": "nancyhendry"
+  },
+  "nancyarchiveguide": {
+    "title": "Washington County African American history records",
+    "type": "Official county archive finding guide",
+    "url": "https://wctnarchives.org/wp-content/uploads/2024/01/website-copy-african-american-history-finding-guide-1.pdf",
+    "description": "The archives identify estate and will files, twelve petitions (1815–1930, predominantly freedom petitions), and twelve emancipation bonds (1802–1841). These are targeted record groups to search for the Carriger debt satisfaction, Nancy’s legal emancipation or later disposition.",
+    "person": "nancyhendry"
+  },
+  "embreepaulpapers": {
+    "title": "Joseph M. Paul papers, 1810–1829 — Embree correspondence and estate",
+    "type": "Historical Society of Pennsylvania · collection 192, formerly Embree Papers",
+    "url": "https://www2.hsp.org/collections/manuscripts/0100.htm",
+    "description": "About 50 items, including letters and accounts with the Embree brothers from 1817 to 1825. Philadelphia Quaker and abolitionist Joseph M. Paul acted as agent for Elihu’s estate; the collection also contains Paul’s journal and letterbook. These papers may illuminate debt settlement or Nancy’s fate. No images of the correspondence retrieved yet.",
+    "person": "nancyhendry"
+  },
+  "josephwarclaim1876": {
+    "title": "Congress authorizes $228 for Joseph Worley — July 19, 1876",
+    "type": "U.S. Statutes at Large, 19 Stat. 456, 459 · primary federal legislation",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-19/pdf/STATUTE-19-Pg456.pdf#page=4",
+    "description": "The act directs payment of $228 to Joseph Worley of Hamblen County, Tennessee, under Treasury accounting-officer claims allowed pursuant to the July 4, 1864 law for military stores and subsistence. It strongly supports a potential Union-loyalty and military-supply claim for the same man; identifying the underlying claim and proving actual receipt are still necessary. Not a Southern Claims Commission award merely by inference.",
+    "person": "josephworley"
+  },
+  "josephwarclaim1900": {
+    "title": "A later congressional bill for Joseph Worley’s estate — December 5, 1899",
+    "type": "Congressional Record · H.R. 1417, 56th Congress, first session",
+    "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1900-pt1-v33/pdf/GPO-CRECB-1900-pt1-v33-2.pdf#page=42",
+    "description": "The House record refers a bill for the estate of deceased Joseph Worley of Hamblen County to the Committee on War Claims. The bill and underlying case papers may include estate or kinship details; the outcome and relationship to the 1876 allowance are not yet established.",
+    "person": "josephworley"
+  },
+  "josephclaimlaw": {
+    "title": "1864 federal law governing claims for Union Army supplies",
+    "type": "Historical federal statute · 13 Stat. 381",
+    "url": "https://encyclopediavirginia.org/primary-documents/an-act-to-restrict-the-jurisdiction-of-the-court-of-claims-july-4-1864/",
+    "description": "The act provided an administrative path for payment of military stores or subsistence claims from loyal citizens; subsequently extended to loyal citizens of Tennessee. The statutory reference is in Joseph’s 1876 allowance.",
+    "person": "josephworley"
+  },
+  "josephpatentlead": {
+    "title": "1840 straw-cutter patent signed Joseph Worley — possible namesake",
+    "type": "United States patent no. 1,643, June 20, 1840 · primary patent record",
+    "url": "https://patents.google.com/patent/US1643A",
+    "description": "A Joseph Worley of Hawkins County, Tennessee, patented a machine to cut straw, hay, and other animal fodder. Hawkins and Jefferson contributed land to Hamblen County in 1870. This could be the same Joseph, but the inventor’s identity has not been independently established; do not attribute the patent to the ancestor yet.",
+    "person": "josephworley"
+  },
+  "josephclaimsstate": {
+    "title": "Tennessee General Claims Commission records, 1868",
+    "type": "State Library and Archives · RG 247 · archival finding aid",
+    "url": "https://tsla.tnsosfiles.com.s3.amazonaws.com/history/state/recordgroups/findingaids/GENERAL_CLAIMS_COMMISSION_RECORDS_1868.pdf",
+    "description": "Six books of claims from Tennessee residents seeking civil-war compensation, including testimony of Union loyalty. This is a potential additional source, not evidence that Joseph appears in it.",
+    "person": "josephworley"
   }
 };
 const certificateImages={
@@ -6749,6 +6826,23 @@ const people=[
     ],
     "stories": [
       {
+        "title": "An early American inventor? A patent to investigate",
+        "text": "The original U.S. patent no. 1,643 was granted on June 20, 1840 to Joseph Worley of Hawkins County, Tennessee, for a machine to cut animal feed. The name and neighboring county fit the broad geography of our Joseph; confirmation requires residence, occupation or signature comparisons. It is not treated as his patent until the inventor has been identified.",
+        "sources": [
+          "josephpatentlead"
+        ]
+      },
+      {
+        "title": "Federal war claims offer a new route to Joseph’s identity and family",
+        "text": "Congress authorized $228 to Joseph Worley of Hamblen County in July 1876 under the 1864 Treasury claims law for military stores and subsistence supplied to the United States Army. The law had been extended to loyal citizens of Tennessee; this is strong evidence of a plausible Union-loyalty claim, not proof of military service. In December 1899 a separate congressional bill sought relief for the estate of a deceased Joseph Worley of Hamblen County. These are promising original federal records, especially if the underlying claim has affidavits and names of relatives or heirs. The claims files, outcome of the later bill, and any connection to Elizabeth remain unverified.",
+        "sources": [
+          "josephwarclaim1876",
+          "josephwarclaim1900",
+          "josephclaimlaw",
+          "josephclaimsstate"
+        ]
+      },
+      {
         "title": "Elizabeth Worley and Joseph’s parentage: evidence audit",
         "text": "Elizabeth Worley Carriger’s marriage to Elihu Embree is supported by a scholarly biography and an indexed family Bible; the Hendry wills name an Elizabeth Worley in the older family. Neither proves she was the same Elizabeth, nor identifies Joseph A. as her brother. John Worley’s 1793 tax-list entry supplies another location clue, not a parent-child record. No relationship is promoted from hypothesis; the 1815 White County will remains inconsistent with Joseph’s reported 1803 birth.",
         "sources": [
@@ -6810,6 +6904,11 @@ const people=[
       }
     ],
     "sources": [
+      "josephpatentlead",
+      "josephwarclaim1876",
+      "josephwarclaim1900",
+      "josephclaimlaw",
+      "josephclaimsstate",
       "worley1793tax",
       "embreefull",
       "josephworleywill",
@@ -7304,10 +7403,18 @@ const people=[
       ]
     ],
     "sources": [
-      "embreeadmission1820",
-      "embreefull",
+      "embreepaulpapers",
+      "nancyarchiveguide",
       "embree1820cases",
       "carriger1844lead",
+      "embreejeforycourt",
+      "embreejeforymason",
+      "nancy1830index",
+      "embreenancy",
+      "nancyfreedom2026",
+      "embreewill1820",
+      "embreeadmission1820",
+      "embreefull",
       "carriger1932hathi",
       "hendrywills",
       "worleyjohnhistorical",
@@ -7319,9 +7426,7 @@ const people=[
       "embreeanb",
       "embreeemancipator",
       "embreewriting",
-      "embreenancy",
       "embreewillindex",
-      "embreewill1820",
       "embreewill1820end",
       "cartermarriageinventory"
     ],
@@ -7337,6 +7442,34 @@ const people=[
       "jonesborough-embree"
     ],
     "stories": [
+      {
+        "title": "After the will: an estate agent and county freedom records",
+        "text": "Joseph M. Paul, a Quaker merchant and abolitionist in Philadelphia, acted as an agent for Elihu Embree’s estate. His collection at the Historical Society of Pennsylvania contains around 50 items, including correspondence and accounts with the Embree brothers through 1825. Letters after 1820, county estate accountings, the agreement with the Carriger executors, and the surviving freedom petitions and emancipation bonds are high-priority records. None has yet proved what became of Nancy or her children.",
+        "sources": [
+          "embreepaulpapers",
+          "nancyarchiveguide",
+          "embree1820cases",
+          "carriger1844lead"
+        ]
+      },
+      {
+        "title": "1806–1807: abuse of Jefory and Jane",
+        "text": "The county archive’s own case index identifies two proceedings involving Elihu Embree: Jefory, a Black apprentice, sued him over unlawful beating in 1806 (box 37); State v. Elihue Embree, 1806–1807 (box 38), concerns unlawful beating of Jefory and Jane, a free Black woman. A historian who saw related records reports that Embree admitted the beatings. The underlying case files and any verdict or sentence have not yet been examined. These records independently complicate his later public narrative and recognize the two people harmed by the allegations.",
+        "sources": [
+          "embreejeforycourt",
+          "embreejeforymason"
+        ]
+      },
+      {
+        "title": "Nancy and her children: a possible free household in 1830",
+        "text": "Nancy was about 25 in 1809; her children then recorded were Frank (9), William (7), Abigail (4), and Sophia (six weeks). The 1820 will names Francis, Abigail, Sophia, Moriah and John. Frank may be Francis; William’s absence from the later will is unresolved. Historian Anne G’Fellers Mason identified a free household headed by Nancy Embree in Sullivan County in 1830, with five other free people of color. The surname index independently points to stamped page 300, NARA M19 roll 175. The original image has not been inspected, and Nancy’s identity, legal emancipation and the identities of all household members remain unproved. A June 2026 interview with Heritage Alliance confirms the fate is still an open research question.",
+        "sources": [
+          "nancy1830index",
+          "embreenancy",
+          "nancyfreedom2026",
+          "embreewill1820"
+        ]
+      },
       {
         "title": "August 31, 1820 — the editor admits he owned enslaved people",
         "text": "The newspaper’s actual printed page 80 was located and checked against the scan. Responding to a reader who questioned his behavior, Embree acknowledged marrying a woman who owned enslaved people, purchasing another family, transferring their members to repay debt, then allowing several people to live free. In the same published statement he acknowledged legal emancipation was not yet achieved. This is his own contemporary testimony, independent of later biographical summaries; it must be read critically and does not establish what Nancy’s family actually experienced or whether they attained legal freedom.",
@@ -10568,6 +10701,25 @@ const noteworthy = [
     "caution": "His own parents and the possible sister Elizabeth are still unproved."
   },
   {
+    "id": "joseph-worley-war-claims",
+    "person": "josephworley",
+    "name": "Joseph A. Worley",
+    "tags": [
+      "Letters & testimony",
+      "Civic leadership",
+      "Work & enterprise"
+    ],
+    "title": "Postwar federal compensation records",
+    "text": "The U.S. Congress authorized $228 for a Joseph Worley of Hamblen County in 1876 under a claims law for military supplies; a later bill for the estate of a deceased Joseph Worley of Hamblen County was referred to the House war claims committee in December 1899. Claim files and testimony may help establish the family and wartime allegiances.",
+    "sources": [
+      "josephwarclaim1876",
+      "josephwarclaim1900",
+      "josephclaimlaw",
+      "josephclaimsstate"
+    ],
+    "caution": "Name and county fit the ancestor, but identity, original case records and the 1899 bill’s outcome still need verification. Not proof of military service."
+  },
+  {
     "id": "janekirkpatrick",
     "person": "janekirkpatrick",
     "name": "Jane Kirkpatrick Brown Worley",
@@ -10714,6 +10866,44 @@ const noteworthy = [
       "embreenancy"
     ],
     "caution": "Possible collateral family only: whether Elizabeth was Nancy Hendry’s daughter and Joseph’s sister is unproved. Actual manumission and later lives are not yet established. The enslaved Nancy was not Nancy Hendry."
+  },
+  {
+    "id": "embree-nancy",
+    "person": "nancyhendry",
+    "name": "Nancy, Frank/Francis, William, Abigail, Sophia, Moriah and John",
+    "tags": [
+      "Slavery & emancipation",
+      "Law & crime",
+      "Letters & testimony"
+    ],
+    "title": "The people whose legal freedom was at stake",
+    "text": "Nancy and four children appeared in an 1809 deed of trust; five children were named in Elihu Embree’s 1820 will, which made legal freedom dependent on settling an estate claim. Historian Anne G’Fellers Mason found a possible free household headed by Nancy Embree in Sullivan County’s 1830 census. A surname index locates Embree on stamped p. 300; this remains a possible match rather than a confirmed identification. The 2026 Heritage Alliance interview confirms the question remains open.",
+    "sources": [
+      "embreenancy",
+      "embreewill1820",
+      "nancy1830index",
+      "nancyfreedom2026",
+      "embreepaulpapers",
+      "nancyarchiveguide"
+    ],
+    "caution": "Nancy’s later identity, her children’s fates and the legal freedom of each have not been established. Nancy is not Nancy Hendry; relation of the Worley and Embree families remains unproved."
+  },
+  {
+    "id": "embree-jefory-jane",
+    "person": "nancyhendry",
+    "name": "Jefory and Jane",
+    "tags": [
+      "Law & crime",
+      "Slavery & emancipation",
+      "Letters & testimony"
+    ],
+    "title": "The 1806–1807 cases involving Elihu Embree",
+    "text": "Independent county court indexes identify two proceedings involving unlawful beatings: Black apprentice Jefory’s case against Embree, and the state’s case involving Jefory and Jane, a free woman of color. Historian Anne G’Fellers-Mason reports that Embree admitted the beatings.",
+    "sources": [
+      "embreejeforycourt",
+      "embreejeforymason"
+    ],
+    "caution": "The case index and historian’s report are available; original case papers and disposition have not yet been obtained. Elihu is only a possible collateral relation by marriage."
   },
   {
     "id": "francisworley",
