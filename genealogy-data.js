@@ -2338,6 +2338,160 @@ const sources={
     "url": "https://tsla.tnsosfiles.com.s3.amazonaws.com/history/state/recordgroups/findingaids/GENERAL_CLAIMS_COMMISSION_RECORDS_1868.pdf",
     "description": "Six books of claims from Tennessee residents seeking civil-war compensation, including testimony of Union loyalty. This is a potential additional source, not evidence that Joseph appears in it.",
     "person": "josephworley"
+  },
+  "kempsisters": {
+    "title": "Elise Mauldin Paget, A Record of the Ancestry of Annie Pinckney Brown Ledbetter — p. 55 (PDF p. 57)",
+    "type": "Archived family genealogy · descendant account",
+    "url": "https://www.andersoncounty.scgen.org/library/family%20collections/fc-004.pdf#page=57",
+    "description": "Explicitly identifies Judge Jacob Pinckney Reed’s grandparents as Jacob Reed and Sarah Kemp, and says Sarah, Mildred (wife of Jacob’s brother John Reed), and Elizabeth (wife of Reuben Brock) were sisters. This is family research rather than a contemporary birth or marriage record; it names neither their parents nor the people killed. The title page credits Elise Mauldin Paget.",
+    "person": "sarahkemp"
+  },
+  "reed1789deed": {
+    "title": "Jacob and Sarah Reed sell 199 acres to John Cobb, August 25, 1789",
+    "type": "Published deed abstract and historic plat · Old Pendleton District Messenger, January 2023, p. 7",
+    "url": "https://www.oldpendleton.scgen.org/newsletters/2023/2023-01.pdf#page=7",
+    "description": "Anderson County Deeds, vol. A, pp. 66–68: Jacob and Sarah Reed convey 199 acres on Broadmouth Creek, waters of the Saluda, for £100 sterling. The article reproduces the land plat. It also cites John Cobb’s 1793 estate inventory (roll 114, book C, p.17), which lists debts involving Jacob Reed and Aaron Broyles. Original deed text has not yet been independently read. This confirms a record target for the Reed couple and their shared neighborhood with the Broyles.",
+    "person": "jacobreed"
+  },
+  "reed1790census": {
+    "title": "1790 federal census — Pendleton County, South Carolina, printed p. 82",
+    "type": "U.S. Census Bureau historical transcription of original schedule",
+    "url": "https://www2.census.gov/prod2/decennial/documents/1790k-03.pdf",
+    "description": "Aaron Broyles (indexed Briles, Aron), Millicent Reed and Jacob Reed appear close together. Jacob’s household lists three males aged 16+, three younger males and four free white females; no enslaved people are recorded for the household. Millicent is separately enumerated with three younger males and three free white females. The census does not establish their exact kinship, maiden names or later slaveholding.",
+    "person": "jacobreed"
+  },
+  "kempbroylesgeneanet": {
+    "title": "Geneanet, Cain Broyles family profile — candidate maternal grandparents",
+    "type": "User-contributed genealogy · secondary research lead",
+    "url": "https://gw.geneanet.org/tdowling?lang=en&n=broyles&p=cain",
+    "description": "Lists Frances Reed (1769–1841), wife of Aaron Broyles and mother of Cain, as a daughter of Jacob Reed and Sarah Kemp. This is not independent primary proof; the direct parentage of Frances still needs a contemporary record.",
+    "person": "fanny"
+  },
+  "kempdates": {
+    "title": "Ancestry public profile of George Reed — Sarah Kemp (Camp) and Jacob Reed",
+    "type": "User-contributed genealogy · dates unverified",
+    "url": "https://www.ancestry.it/genealogy/records/george-reed-24-1jkfwg",
+    "description": "Lists George’s proposed parents as Jacob Reed (1750–1801) and Sarah Kemp (Camp) (1755–1842). Birth and death dates are estimates from a compiled tree, not confirmed vital records.",
+    "person": "sarahkemp"
+  },
+  "kemp1790name": {
+    "title": "John Reid and Millicent “Millie” Kemp — Ancestry profile",
+    "type": "User-contributed genealogy · identity conflict",
+    "url": "https://www.ancestry.com/genealogy/records/john-reid-24-1zwqz0d",
+    "description": "Names John Reid’s wife Millicent Kemp, whereas Paget’s manuscript calls her Mildred. The census records a separate Millicent Reed household near Jacob. Do not assume Millicent was Sarah’s middle name or that Mildred and Millicent are the same woman without a direct record.",
+    "person": "sarahkemp"
+  },
+  "kempfsmillicent": {
+    "title": "FamilySearch shared tree — Archibald C. Reed profile",
+    "type": "User-contributed genealogy · name conflation possible",
+    "url": "https://ancestors.familysearch.org/en/PMPH-XD1/archibald-c-reed-sr-1770-1832",
+    "description": "Uses Sarah Millicent Camp as Jacob’s wife and lists Frances among Archibald’s siblings. This conflicts with records distinguishing Sarah and a separately enumerated Millicent. The combined name is not accepted as proven.",
+    "person": "sarahkemp"
+  },
+  "kemp1928": {
+    "title": "Louise Ayer Vandiver, Traditions and History of Anderson County (1928), pp. 6–8, 176",
+    "type": "Published local oral history · retrospective accounts, not contemporary documentation",
+    "url": "https://www.seekingmyroots.com/members/files/H010968.pdf",
+    "description": "Reports a settler family killed near old Calhoun; the surname varies among accounts (Kemp, Smith, Callahan). O. E. Horton attributed one version to his grandfather Major Aaron Broyles, who reportedly knew the family; Judge J. P. Reed wrote a different version which Vandiver warns may contain fiction. The account describes an enslaving family and a surviving Black child. Later in the book the burial ground is identified as Sally Reed Cemetery. Neither named victims nor their relationship to Sarah is established.",
+    "person": "sarahkemp"
+  },
+  "kemp1923": {
+    "title": "Anderson County, Economic and Social (University of South Carolina bulletin no. 126, 1923), Calhoun section",
+    "type": "Published local history · earlier retrospective account",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Anderson_county%2C_economic_and_social%2C_%28IA_andersoncountyec00john%29.pdf#page=13",
+    "description": "Olin D. Johnston, Frank T. Meeks, L. B. Cox and A. M. Bowen report the same local tradition, with uncertainty among the surnames Kemp, Smith and Callahan. They say the cemetery was named for Judge J. P. Reed’s mother, who lived nearby. The 1923 and 1928 accounts may draw on shared oral tradition and are not independent contemporary verification.",
+    "person": "sarahkemp"
+  },
+  "kempgrave": {
+    "title": "Anderson County cemetery directory — Kemp family / Sally Reed Cemetery, A235",
+    "type": "Genealogical cemetery directory · geographic cross-reference",
+    "url": "https://www.cemeteryscgs.scgen.org/SC%20-%20ANDERSON/cemetery-html/anderson4.html",
+    "description": "Cross-references the Kemp family burial ground to cemetery A235, Sally Reed, approximately three miles east of Belton. This is a useful location lead, not proof of victim identities. Individual grave locations, inscriptions and public access remain unverified.",
+    "person": "sarahkemp"
+  },
+  "kempgraveholdings": {
+    "title": "Anderson County Genealogical Society — Sally Reed Cemetery A235 holdings",
+    "type": "Cemetery holdings and reference index",
+    "url": "https://www.andersoncounty.scgen.org/library/holdings.html",
+    "description": "Lists cemetery A235 about three miles east of Belton. Cemetery survey indexes are a promising follow-up, especially for old fieldstone graves without names.",
+    "person": "sarahkemp"
+  },
+  "kempbrownland": {
+    "title": "Vandiver, Traditions and History of Anderson County — Calhoun Academy and the former Kemp land",
+    "type": "Published land-ownership tradition · unresolved deed chain",
+    "url": "https://www.seekingmyroots.com/members/files/H010968.pdf#page=104",
+    "description": "Associates the former Kemp property with the family of Georgia governor Joseph E. Brown and with the Calhoun Academy neighborhood. This suggests researching the former Brown tract’s grant, deed and probate chain; it does not prove the identity of the deceased settlers or Sarah’s interest in that land.",
+    "person": "sarahkemp"
+  },
+  "kempbrockpension": {
+    "title": "Reuben Brock Revolutionary War pension application S9285 — September 27, 1832",
+    "type": "Transcribed sworn original pension statement · Will Graves, 2010",
+    "url": "https://revwarapps.org/s9285.pdf",
+    "description": "The 78-year-old Anderson District resident swore he was born in Orange County, North Carolina, served in the North Carolina militia in 1776, and later paid for a substitute because of family obligations. The pension supports the identity and migration of Elizabeth Kemp’s reported husband but does not name Elizabeth, her sisters, or her parents, or establish their involvement in the reported massacre.",
+    "person": "sarahkemp"
+  },
+  "kempbrockfamily": {
+    "title": "Carroll County Genealogical Quarterly, Spring 2011 — Brock family and Civil War letters",
+    "type": "Genealogical society article · secondary family history",
+    "url": "https://www.ccgsga.org/wp-content/uploads/2011/10/CCGS-Spring-2011.pdf#page=5",
+    "description": "Identifies Reuben Brock Jr. as Elizabeth Kemp’s husband and names their son William. Provides corroborating family-history evidence for the marriage, not a contemporary marriage record.",
+    "person": "sarahkemp"
+  },
+  "campcandidate": {
+    "title": "Elizabeth Camp — proposed parents Thomas Camp and Winifred Starling",
+    "type": "Compiled family database · proposed, not established",
+    "url": "https://www.bmgen.com/python/bmgen_db.py?f=Individual&x=7123",
+    "description": "A compiled pedigree places Elizabeth, wife of Reuben Brock, in Thomas Camp’s family. This is a candidate for research, not an established parent-child relationship. Do not attach Thomas or Winifred to the family tree on this basis.",
+    "person": "sarahkemp"
+  },
+  "camp1798will": {
+    "title": "Thomas Camp’s Rutherford County, North Carolina will — January 8, 1798",
+    "type": "Published transcription of probate record · original to verify",
+    "url": "https://www.bmgen.com/document/pdf/Will_NC_Rutherford_Thomas_Camp_1798.pdf",
+    "description": "Names wife Margaret and multiple children, but does not explicitly name Sarah, Mildred, Millicent or Elizabeth. Omission does not establish non-kinship. The will does not corroborate the candidate parents or identify the family in the Calhoun tradition.",
+    "person": "sarahkemp"
+  },
+  "frostbroyles2022": {
+    "title": "Cathi Clore Frost, The Broyles Family: The First Four Generations (Germanna Record 22, 2022)",
+    "type": "Publisher’s announcement · major sourced genealogy to consult",
+    "url": "https://germanna.org/2022/02/08/new-germanna-record-22-published-the-broyles-family/",
+    "description": "Historic Germanna describes a 720-page researched genealogy with over 12,000 notes. It is the strongest identified published research target for the Reed–Broyles parentage question. Specific relevant pages and their primary citations have not been obtained.",
+    "person": "fanny"
+  },
+  "frostreader": {
+    "title": "A Family Tapestry — January 30–31, 2023, discussion of Frost’s Broyles genealogy",
+    "type": "Descendant researcher’s account of a cited publication · indirect evidence",
+    "url": "https://afamilytapestry.blogspot.com/2023/01/",
+    "description": "Summarizes Frost as identifying Frances as Jacob Reed’s daughter, with Cain as Aaron and Frances’s oldest child. Reports that Judge Jacob Pinckney Reed was the son of Aaron Broyles and Frances’s sister Sally Reed (later White). This potentially links the two narrators of the Kemp tradition even more closely. The original cited evidence in Frost has not yet been inspected; treat the reported parentage as a lead.",
+    "person": "fanny"
+  },
+  "emmalauniv": {
+    "title": "Coastal Carolina University — A Faithful Heart: The Journals of Emmala Reed, 1865 and 1866",
+    "type": "University publication announcement and diary context",
+    "url": "https://www.coastal.edu/news/archivednews/news-article/index.php?id=965",
+    "description": "Identifies diarist Emmala Reed as Judge Jacob Pinckney Reed’s daughter and her father as a prominent lawyer, merchant and prewar Unionist. This is a separate collateral-family manuscript source, not evidence identifying the Kemp victims.",
+    "person": "fanny"
+  },
+  "reedwillindex": {
+    "title": "Anderson / Pendleton wills index — Reed and Reid",
+    "type": "Published testator index · archival research target",
+    "url": "https://sampubco.com/wills/sc/scanderson01.htm",
+    "description": "Lists Judge Jacob P. Reed, will book 3 p. 767, and Nathaniel Reed, book C p.150. No clear early Jacob Reed will was found in the listed Reed/Reid entries; estate packets, guardianships and deeds remain to be checked. An index absence is not proof an estate never existed.",
+    "person": "jacobreed"
+  },
+  "asakemp1804": {
+    "title": "Asa Kemp of Pendleton District — will book A, p. 57; c. 1804",
+    "type": "Published probate abstract and state archive index transcription",
+    "url": "https://www.oldpendleton.scgen.org/newsletters/1999/1999.pdf#page=136",
+    "description": "Names wife Mary and daughters Judah and Martha. This is a separately documented Kemp household in the district. State archives index (S108093, reel 4, frame 139) also names enslaved people Abb, Ned, Will and Winney. No evidence yet links Asa to Sarah or to the victims of the Calhoun tradition.",
+    "person": "sarahkemp"
+  },
+  "asakempindex": {
+    "title": "South Carolina archive index transcription — Asa Kemp will and enslaved people",
+    "type": "Archive index transcription · S108093 reel 0004 frame 00139",
+    "url": "https://www.olddobbers.net/kilpatrick/sckilpatricks.pdf#page=35",
+    "description": "Identifies the 1804-era Asa Kemp will, Pendleton District will book A p.57, and lists the names of four enslaved people: Abb, Ned, Will and Winney. Original will needs inspection; Asa’s kinship to Sarah is not established.",
+    "person": "sarahkemp"
   }
 };
 const certificateImages={
@@ -4013,7 +4167,13 @@ const people=[
       "calhounroad",
       "shadychurch",
       "shady1833",
-      "reedcalhoun"
+      "reedcalhoun",
+      "kemp1928",
+      "kemp1923",
+      "frostreader",
+      "frostbroyles2022",
+      "kempsisters",
+      "reed1789deed"
     ],
     "spouse": "fanny",
     "parents": [
@@ -4053,6 +4213,17 @@ const people=[
           "broylesapp",
           "aaronland"
         ]
+      },
+      {
+        "title": "The Calhoun family tragedy in oral history",
+        "text": "The 1928 county history credits O. E. Horton with recounting an account he attributed to his grandfather Aaron Broyles, who reportedly knew the family identified as Kemp. Judge J. P. Reed reportedly wrote another version; the surviving published summaries disagree on the family surname. The reported connection to Sarah Kemp is being investigated. A descendant’s summary of Frost’s 2022 genealogy also reports that Judge Reed was Aaron’s son by Sally, sister of his wife Frances. That parentage and the identities of the deceased family require verification.",
+        "sources": [
+          "kemp1928",
+          "kemp1923",
+          "kempsisters",
+          "frostreader",
+          "frostbroyles2022"
+        ]
       }
     ],
     "places": [
@@ -4060,7 +4231,9 @@ const people=[
       "calhoun",
       "culpeper",
       "limestone",
-      "campbell-broyles"
+      "campbell-broyles",
+      "reed-broadmouth",
+      "sally-reed-cemetery"
     ]
   },
   {
@@ -4069,7 +4242,7 @@ const people=[
     "dates": "1769–1841",
     "branch": "k",
     "status": "Research lead",
-    "bio": "Proposed wife of Aaron and mother of Cain. Lived in the household recorded as enslaving people; separate ownership or actions are not established.",
+    "bio": "Proposed wife of Aaron and mother of Cain. Lived in the household recorded as enslaving people; separate ownership or actions are not established. A 2022 Germanna genealogy, as summarized by a descendant researcher, identifies Frances as Jacob Reed’s daughter and Cain as her eldest child; a compiled tree also names Sarah Kemp as her mother. Jacob and Sarah occur together in the abstract of a 1789 Broadmouth Creek deed; a descendant family manuscript confirms Sarah's proposed maiden name and reports two sisters. The original parentage records remain to be found.",
     "facts": [
       [
         "Evidence",
@@ -4080,12 +4253,205 @@ const people=[
       "aaron",
       "cain",
       "broyleshomeplat",
-      "calhounroad"
+      "calhounroad",
+      "frostbroyles2022",
+      "frostreader",
+      "kempbroylesgeneanet",
+      "kempsisters",
+      "reed1789deed"
     ],
     "spouse": "aaron",
     "places": [
       "shady-grove",
-      "calhoun"
+      "calhoun",
+      "reed-broadmouth"
+    ],
+    "parents": [
+      "jacobreed",
+      "sarahkemp"
+    ],
+    "parentLead": true,
+    "stories": [
+      {
+        "title": "A proposed Reed–Kemp connection",
+        "text": "The candidate parents Jacob Reed and Sarah Kemp are now shown as proposed ancestors. Paget’s family genealogy names Sarah as Judge Jacob Pinckney Reed’s grandmother; an account of Frost’s research identifies Frances and Sally Reed as sisters. The relationship between Sarah and the unidentified settlers described in the Calhoun tradition is not established.",
+        "sources": [
+          "frostreader",
+          "frostbroyles2022",
+          "kempsisters",
+          "kemp1928",
+          "reed1789deed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jacobreed",
+    "name": "Jacob Reed / Reid",
+    "dates": "c. 1750–1801 (reported)",
+    "branch": "k",
+    "status": "Research lead · documented locality",
+    "spouse": "sarahkemp",
+    "bio": "Proposed father of Frances “Fanny” Reed Broyles, and husband of Sarah Kemp. A local historical society reports a deed dated August 25, 1789 in which Jacob and Sarah sold 199 acres on Broadmouth Creek to John Cobb for £100 sterling. The 1790 Pendleton census records Jacob near Aron Briles and a separate Millicent Reed household. The 1793 Cobb estate abstract names both Jacob Reed and Aaron Broyles in its debt records. These are important contemporaneous record targets connecting the families geographically, but do not prove Frances’s parentage. The reported lifespan is from a compiled tree and remains unverified.",
+    "facts": [
+      [
+        "Spouse",
+        "Sarah Kemp (proposed maiden name; family manuscript)"
+      ],
+      [
+        "Land",
+        "Anderson County deed book A, pp. 66–68 (1789)"
+      ],
+      [
+        "1790 household",
+        "No enslaved people recorded; later ownership unknown"
+      ],
+      [
+        "Research priority",
+        "Locate estate/guardianship and land records naming his children"
+      ]
+    ],
+    "sources": [
+      "reed1789deed",
+      "reed1790census",
+      "kempsisters",
+      "kempbroylesgeneanet",
+      "kempdates",
+      "frostreader",
+      "reedwillindex"
+    ],
+    "stories": [
+      {
+        "title": "The same Broadmouth Creek neighborhood",
+        "text": "The 1789 deed abstract and 1793 probate abstract place the Reed and Broyles families in the same local network. The deed’s historic land plat is reproduced in the historical society article; this is not yet a surveyed modern location or proof that the land belonged to the people described in the later Kemp tradition.",
+        "sources": [
+          "reed1789deed",
+          "reed1790census"
+        ]
+      }
+    ],
+    "places": [
+      "reed-broadmouth"
+    ]
+  },
+  {
+    "id": "sarahkemp",
+    "name": "Sarah Kemp (also Camp) Reed",
+    "short": "Sarah Kemp (Camp)",
+    "dates": "c. 1755–1842 (reported)",
+    "branch": "k",
+    "status": "Research lead · parentage unproved",
+    "spouse": "jacobreed",
+    "bio": "Proposed mother of Frances “Fanny” Reed Broyles. Elise Mauldin Paget’s archived family genealogy names Sarah and Jacob as grandparents of Judge Jacob Pinckney Reed, and identifies her reported sisters as Mildred Kemp (wife of John Reed) and Elizabeth Kemp (wife of Reuben Brock). The 1789 deed abstract names Jacob and Sarah together on Broadmouth Creek. The 1923 and 1928 county histories record the killing of an early settler household near Calhoun and give competing surnames, including Kemp. Although the accounts connect directly to the Reed–Broyles social and family network, no record identifies the victims as Sarah’s parents or siblings. Her personal slaveholding, parents, birthplace, and lifespan are not established.",
+    "note": "Do not conflate Sarah Kemp with the separate Millicent Reed household, or with Sally Reed White, reportedly Sarah’s daughter and the mother of Judge Reed. Ancestry trees and local tradition are leads, not proof. The potential descent through Frances, Cain, and Emeline is still conditional.",
+    "facts": [
+      [
+        "Husband",
+        "Jacob Reed"
+      ],
+      [
+        "Reported sisters",
+        "Mildred (possibly Millicent) Kemp Reed; Elizabeth Kemp Brock"
+      ],
+      [
+        "Document trail",
+        "1789 deed abstract; 1790 census; archived family manuscript"
+      ],
+      [
+        "Victims’ relationship to Sarah",
+        "Unresolved; no named victim or parentage record located"
+      ],
+      [
+        "Candidate parents",
+        "Thomas Camp / Winifred Starling — explicitly unproved"
+      ]
+    ],
+    "sources": [
+      "kempsisters",
+      "reed1789deed",
+      "reed1790census",
+      "kempbroylesgeneanet",
+      "kempdates",
+      "kemp1790name",
+      "kempfsmillicent",
+      "kemp1928",
+      "kemp1923",
+      "kempgrave",
+      "kempgraveholdings",
+      "kempbrownland",
+      "kempbrockpension",
+      "kempbrockfamily",
+      "campcandidate",
+      "camp1798will",
+      "frostreader",
+      "emmalauniv",
+      "asakemp1804",
+      "asakempindex"
+    ],
+    "stories": [
+      {
+        "title": "Three reported Kemp sisters",
+        "text": "Paget’s family manuscript explicitly associates Sarah, Mildred and Elizabeth as sisters; Elizabeth’s marriage to Reuben Brock is repeated in a genealogical society article. Ancestry calls John Reed’s wife Millicent (Millie). A 1790 census names Jacob and Millicent as separate household heads, while some online trees use the combined name Sarah Millicent Camp. This raises a real risk of merging two women; Sarah’s middle name has not been proven.",
+        "sources": [
+          "kempsisters",
+          "kempbrockfamily",
+          "kemp1790name",
+          "reed1790census",
+          "kempfsmillicent"
+        ]
+      },
+      {
+        "title": "The Kemp family deaths in oral history",
+        "text": "Vandiver’s 1928 county history reports that a settler family in the Calhoun area was killed by Indigenous people; a local Loyalist allegedly encouraged the violence. The family reportedly enslaved people; a young Black child survived. The account identifies no victim by personal name and gives alternate family surnames Kemp, Smith and Callahan. A 1923 university bulletin tells a similar version; shared oral traditions may underlie both. Neither record independently establishes who was responsible, a specific Indigenous nation, or the victims’ kinship to Sarah. The events are part of the larger history of colonial expansion, dispossession and conflict.",
+        "sources": [
+          "kemp1928",
+          "kemp1923"
+        ]
+      },
+      {
+        "title": "Why the Broyles and Reed narrators matter",
+        "text": "Vandiver attributes the Kemp version to O. E. Horton’s recollection of his grandfather Aaron Broyles, who reportedly knew the family. Judge J. P. Reed wrote a different version, which Vandiver regarded as potentially fictionalized. Paget names Sarah and Jacob as that judge’s grandparents. A descendant’s summary of Cathi Clore Frost’s 2022 Germanna genealogy further identifies the judge as a child of Aaron and his wife Frances’s sister Sally Reed. If borne out, the two storytellers are closely linked to Sarah’s family. This strengthens the case for researching the connection but does not identify the victims or prove the alleged paternity.",
+        "sources": [
+          "kemp1928",
+          "kempsisters",
+          "frostreader",
+          "frostbroyles2022",
+          "emmalauniv"
+        ]
+      },
+      {
+        "title": "Elizabeth's husband left sworn testimony",
+        "text": "Reuben Brock’s 1832 Revolutionary War pension application, S9285, describes his North Carolina origins, militia service and family obligations. This is a useful original-record lead for Sarah’s reported sister Elizabeth, but the pension transcription names neither his wife nor her parents. The wider Camp pedigree assigning Elizabeth to Thomas Camp remains unproved; Thomas’s 1798 will names no Sarah, Mildred, Millicent or Elizabeth.",
+        "sources": [
+          "kempbrockpension",
+          "kempbrockfamily",
+          "campcandidate",
+          "camp1798will"
+        ]
+      },
+      {
+        "title": "Burial ground and next records",
+        "text": "The county history places the settler family in the Sally Reed Cemetery, listed as A235 in county directories. Sally is identified as Judge Reed’s mother, not necessarily Sarah Kemp. The history also associates the former Kemp property with the Brown family and Calhoun Academy. A title chain, cemetery survey (A235 / BOTD-128), estate packets and land grants might name the original settlers. None has yet established the exact family relationship.",
+        "sources": [
+          "kempgrave",
+          "kempgraveholdings",
+          "kemp1923",
+          "kempbrownland",
+          "reedwillindex"
+        ]
+      },
+      {
+        "title": "A separate Kemp family in Pendleton probate",
+        "text": "An Asa Kemp will abstract from c. 1804 names his wife Mary and daughters Judah and Martha; the state archive index transcription also names Abb, Ned, Will and Winney as enslaved people. This proves that the Kemp surname appears in another local probate record and gives further research leads. It does not demonstrate that Asa was related to Sarah or identify the family in the Calhoun tragedy.",
+        "sources": [
+          "asakemp1804",
+          "asakempindex"
+        ]
+      }
+    ],
+    "places": [
+      "reed-broadmouth",
+      "sally-reed-cemetery"
     ]
   },
   {
@@ -8100,6 +8466,13 @@ const people=[
 ];
 const journal=[
   {
+    "title": "Kemp / Camp family: Sarah Reed and the Calhoun tragedy",
+    "text": "New candidate maternal branch: compiled genealogy identifies Frances Reed’s parents as Jacob Reed and Sarah Kemp. Paget’s archived descendant genealogy names Sarah, Mildred and Elizabeth as sisters; the 1789 deed abstract locates Jacob and Sarah on Broadmouth Creek. A 1923 bulletin and Vandiver’s 1928 history preserve the Calhoun family tragedy under several surnames. Aaron Broyles and Judge J. P. Reed are associated with the later accounts. Cemetery A235 and the Brown family property history offer targeted research avenues. The exact relationship of the deceased family to Sarah remains unknown.",
+    "next": "Obtain originals of Anderson deed A:66–68 and Cobb estate roll 114; search Pendleton estate packets, guardianships and grant/deed chains under Kemp, Camp, Smith, Callahan, Reed/Reid, and Brown. Request the Sally Reed A235 cemetery survey and Judge J. P. Reed’s manuscript, and check the citations in Frost’s 2022 genealogy. Do not add victim names, parentage or North Carolina origins without evidence.",
+    "link": "https://www.andersoncounty.scgen.org/library/family%20collections/fc-004.pdf#page=57",
+    "label": "Read Paget’s archived family genealogy, p. 55"
+  },
+  {
     "title": "Eight wartime letters",
     "text": "First-pass manual transcriptions exist for all seventeen located images, arranged into eight candidate 1863 letter groups (seven dated and one undated signed fragment). Expanded abstracts are available in the Archive, without needing a genealogy account. One torn March letter cannot be recovered in full from the copy; the undated fragment may belong to another letter.",
     "next": "Request directly from the original Tennessee custodian a fresh pension 5576 copy and written permission for online transcriptions and any chosen images. Compare page sequence, check uncertain readings and include complete verified texts after permissions are clear.",
@@ -8325,6 +8698,43 @@ const journal=[
   }
 ];
 const places=[
+  {
+    "id": "reed-broadmouth",
+    "label": "Jacob and Sarah Reed’s 1789 Broadmouth Creek land",
+    "region": "Former Pendleton District · near Belton / Honea Path, South Carolina",
+    "precision": "Recorded 199-acre deed; precise modern boundaries unresolved",
+    "query": "Broadmouth Creek, Anderson County, South Carolina",
+    "note": "A published deed abstract records Jacob and Sarah Reed’s conveyance of 199 acres to John Cobb. Its historic plat is reproduced in the January 2023 Old Pendleton District Messenger. The map link is a general area, not the exact historic parcel or proof of ownership of the former Kemp land.",
+    "persons": [
+      "jacobreed",
+      "sarahkemp",
+      "fanny",
+      "aaron"
+    ],
+    "sources": [
+      "reed1789deed",
+      "reed1790census"
+    ]
+  },
+  {
+    "id": "sally-reed-cemetery",
+    "label": "Sally Reed Cemetery (A235) / Kemp family burial tradition",
+    "region": "East of Belton, Anderson County, South Carolina",
+    "precision": "Cemetery directory gives approximate area; exact coordinates unverified",
+    "query": "Sally Reed Cemetery, Belton, Anderson County, South Carolina",
+    "note": "The county cemetery directory cross-references the Kemp family cemetery to Sally Reed A235, about three miles east of Belton. Vandiver identifies the settler family’s burial ground here; individual identities and graves have not been confirmed. Verify location and access before visiting; do not assume this is the Shady Grove Cemetery.",
+    "persons": [
+      "sarahkemp",
+      "jacobreed",
+      "aaron"
+    ],
+    "sources": [
+      "kempgrave",
+      "kempgraveholdings",
+      "kemp1923",
+      "kemp1928"
+    ]
+  },
   {
     "id": "shady-grove",
     "label": "Shady Grove Cemetery and family plot",
@@ -9888,6 +10298,23 @@ const themes=[
           "bordenland",
           "bordenmap"
         ]
+      },
+      {
+        "title": "Calhoun settler deaths — the Kemp / Camp connection under review",
+        "text": "The 1923 county bulletin and 1928 local history preserve a family tragedy involving Indigenous people, with competing surnames and an allegation of Loyalist instigation. The family reportedly enslaved people; a young Black child survived. The accounts came through a settler community engaged in colonial expansion into Indigenous land; their terminology and perspective are not a neutral record. Aaron Broyles and Judge Reed reportedly transmitted variants of the story. Archived family genealogy names Sarah Kemp as the judge’s grandmother, but the victims’ identities, exact kinship and the Indigenous participants’ identities remain unverified.",
+        "persons": [
+          "sarahkemp",
+          "jacobreed",
+          "fanny",
+          "aaron"
+        ],
+        "sources": [
+          "kemp1923",
+          "kemp1928",
+          "kempsisters",
+          "kempgrave",
+          "frostreader"
+        ]
       }
     ]
   },
@@ -11013,6 +11440,102 @@ const noteworthy = [
       "bordenpedigree"
     ],
     "caution": "The early descent is a research lead, and the original English entries still need review."
+  },
+  {
+    "id": "sarahkemp",
+    "person": "sarahkemp",
+    "name": "Sarah Kemp (also Camp) Reed",
+    "tags": [
+      "Family records",
+      "Land & property",
+      "Migration & settlement"
+    ],
+    "title": "A newly traced Reed–Kemp family and the Broadmouth Creek deed",
+    "text": "A descendant’s archived genealogy names Sarah, Mildred and Elizabeth as Kemp sisters. A 1789 deed abstract names Jacob and Sarah Reed, and a shared genealogy proposes them as Frances Reed’s parents. The 1790 census separately lists Millicent Reed, cautioning against the online combined name Sarah Millicent Camp.",
+    "sources": [
+      "kempsisters",
+      "reed1789deed",
+      "reed1790census",
+      "kempbroylesgeneanet"
+    ],
+    "caution": "Parentage, birth/death dates and maiden-name variants remain research leads."
+  },
+  {
+    "id": "kemp-calhoun-tragedy",
+    "person": "sarahkemp",
+    "name": "The unidentified Calhoun settler family (traditionally called Kemp)",
+    "tags": [
+      "Indigenous history & family lore",
+      "Family tragedy",
+      "Slavery & emancipation",
+      "Land & property",
+      "Letters & testimony"
+    ],
+    "title": "The family tragedy and its possible connection to Sarah",
+    "text": "County histories published in 1923 and 1928 recount a settler family killed near Calhoun, with alternate surnames Kemp, Smith and Callahan. They associate the story with Aaron Broyles and Judge J. P. Reed and identify the Sally Reed cemetery tradition. The reported family enslaved people; a Black child survived. The identity of the victims and their relationship to Sarah are unresolved.",
+    "sources": [
+      "kemp1923",
+      "kemp1928",
+      "kempgrave",
+      "kempsisters",
+      "kempbrownland"
+    ],
+    "caution": "Retrospective oral history, not a proven family relationship. The accounts are told from the settler perspective and are not independent contemporary evidence."
+  },
+  {
+    "id": "jacobreed-land",
+    "person": "jacobreed",
+    "name": "Jacob Reed / Reid",
+    "tags": [
+      "Land & property",
+      "Family records"
+    ],
+    "title": "1790 census and 1789 land transaction",
+    "text": "Jacob and Sarah reportedly sold 199 acres on Broadmouth Creek to John Cobb; Jacob and Aaron Broyles appear in the same 1793 estate abstract. The federal census separately names Jacob and Millicent Reed. No people are listed as enslaved in Jacob’s 1790 household.",
+    "sources": [
+      "reed1789deed",
+      "reed1790census"
+    ],
+    "caution": "Original deed and estate pages need to be inspected; no conclusion about later slaveholding."
+  },
+  {
+    "id": "brock-kemp-pension",
+    "person": "sarahkemp",
+    "name": "Reuben Brock and Elizabeth Kemp",
+    "tags": [
+      "Revolutionary patriot",
+      "Military service",
+      "Family records",
+      "Letters & testimony"
+    ],
+    "title": "The reported brother-in-law’s 1832 Revolutionary War pension",
+    "text": "Reuben Brock’s sworn pension application S9285 records his North Carolina origins and military service. A published family genealogy identifies his wife as Elizabeth Kemp; Paget calls Elizabeth Sarah’s sister.",
+    "sources": [
+      "kempbrockpension",
+      "kempbrockfamily",
+      "kempsisters"
+    ],
+    "caution": "Collateral relationship proposed; the pension does not name his wife or establish the Kemp parents."
+  },
+  {
+    "id": "reed-broyles-narrators",
+    "person": "aaron",
+    "name": "Aaron Broyles and Judge Jacob Pinckney Reed",
+    "tags": [
+      "Family records",
+      "Letters & testimony",
+      "Indigenous history & family lore"
+    ],
+    "title": "Two family-linked narrators and a reported additional child",
+    "text": "Vandiver attributes the Kemp version to Aaron via his grandson O. E. Horton, and mentions Judge Reed’s manuscript. Paget identifies Sarah Kemp as the judge’s grandmother. A derivative account of Frost’s 2022 genealogy reports that the judge was Aaron’s son by Frances Reed’s sister Sally; the historian’s original sources need review. The judge’s daughter Emmala left journals about Reconstruction.",
+    "sources": [
+      "kemp1928",
+      "kempsisters",
+      "frostreader",
+      "frostbroyles2022",
+      "emmalauniv"
+    ],
+    "caution": "Reported paternity is not independently verified. Neither narrator names the actual victims or proves their connection to Sarah."
   }
 ];
 const noteworthyAliases = {
@@ -11022,7 +11545,7 @@ const noteworthyAliases = {
   "Revolutionary patriot": "patriot dar sar revolution american revolutionary militia",
   "Union service": "union federal army civil war",
   "Confederate service": "confederacy confederate csa civil war",
-  "Indigenous history & family lore": "native american cherokee indian indigenous flying feather oral history settlement",
+  "Indigenous history & family lore": "native american cherokee indian indigenous flying feather oral history settlement kemp camp calhoun massacre",
   "Medicine & education": "dentist doctor medical school university teacher",
   "Family tragedy": "death loss grief epidemic tragedy",
   "Letters & testimony": "letter letters correspondence journal affidavit petition manuscript testimony",
