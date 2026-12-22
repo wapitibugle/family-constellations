@@ -10322,7 +10322,7 @@ const themes=[
     "id": "power",
     "title": "Slavery, law, war and public responsibility",
     "period": "1730s–1960s",
-    "intro": "The archive preserves individual names and evidence of harm alongside achievement. No descendants bear personal responsibility for what an ancestor did, but the record should not be sanitized.",
+    "intro": "",
     "entries": [
       {
         "title": "1795 · John Nash’s estate",
